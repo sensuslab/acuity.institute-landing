@@ -8,6 +8,12 @@ export interface VideoEntry {
 
 export const VIDEO_CATALOGUE: VideoEntry[] = [
   {
+    id: 'HFhrrLBRip4',
+    title: 'Acuity.Institute - The Tools, The Progress, The Platform',
+    description: 'An unscripted introduction to Acuity Institute: where it came from, what is free, and how the library, the tools, and the practices fit together.',
+    date: '2026-11-27',
+  },
+  {
     id: 'Ndc40wZ046c',
     title: 'Spiritual Awakening, Boundaries & Self-Worth | Webinar Three',
     description: 'What changes when you stop sacrificing your peace to keep other people comfortable?',
