@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { X, Volume2, VolumeX, ChevronUp, ChevronDown } from 'lucide-react';
 import { SHORTS_CATALOGUE, type ShortEntry } from '../data/shortsCatalogue';
 
@@ -10,6 +10,24 @@ function formatTime(seconds: number) {
   return `${m}:${s.toString().padStart(2, '0')}`;
 }
 
+/** New order each time Shorts opens, and again after the deck has played through. */
+function shuffleShorts(items: readonly ShortEntry[], avoidFirstId?: string) {
+  const next = items.slice();
+  for (let i = next.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const swap = next[i];
+    next[i] = next[j];
+    next[j] = swap;
+  }
+  if (avoidFirstId && next.length > 1 && next[0].id === avoidFirstId) {
+    const swapWith = 1 + Math.floor(Math.random() * (next.length - 1));
+    const first = next[0];
+    next[0] = next[swapWith];
+    next[swapWith] = first;
+  }
+  return next;
+}
+
 export default function ShortsModal({
   open,
   onClose,
@@ -18,14 +36,45 @@ export default function ShortsModal({
   onClose: () => void;
 }) {
   const scrollerRef = useRef<HTMLDivElement>(null);
+  const [queue, setQueue] = useState<ShortEntry[]>(() => shuffleShorts(SHORTS_CATALOGUE));
   const [activeIndex, setActiveIndex] = useState(0);
   const [muted, setMuted] = useState(true);
+  const activeIndexRef = useRef(0);
+  const queueRef = useRef(queue);
+  const scrollTopAfterShuffle = useRef(false);
+  activeIndexRef.current = activeIndex;
+  queueRef.current = queue;
 
   const handleClose = useCallback(() => {
     setActiveIndex(0);
     setMuted(true);
     onClose();
   }, [onClose]);
+
+  const scrollToIndex = (index: number) => {
+    const el = scrollerRef.current?.children[index] as HTMLElement | undefined;
+    el?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
+  const playNext = useCallback(() => {
+    const current = activeIndexRef.current;
+    const deck = queueRef.current;
+    if (deck.length < 2) return;
+    if (current < deck.length - 1) {
+      scrollToIndex(current + 1);
+      return;
+    }
+    const finishedId = deck[current]?.id;
+    scrollTopAfterShuffle.current = true;
+    setQueue(shuffleShorts(SHORTS_CATALOGUE, finishedId));
+    setActiveIndex(0);
+  }, []);
+
+  useLayoutEffect(() => {
+    if (!scrollTopAfterShuffle.current) return;
+    scrollTopAfterShuffle.current = false;
+    scrollerRef.current?.scrollTo({ top: 0 });
+  }, [queue]);
 
   useEffect(() => {
     if (!open) return;
@@ -37,19 +86,14 @@ export default function ShortsModal({
       }
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
         e.preventDefault();
-        const delta = e.key === 'ArrowDown' ? 1 : -1;
-        const next = Math.min(
-          SHORTS_CATALOGUE.length - 1,
-          Math.max(0, activeIndex + delta)
-        );
-        const el = scrollerRef.current?.children[next] as HTMLElement | undefined;
-        el?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (e.key === 'ArrowDown') playNext();
+        else if (activeIndex > 0) scrollToIndex(activeIndex - 1);
       }
     };
 
     document.addEventListener('keydown', onKey);
     return () => document.removeEventListener('keydown', onKey);
-  }, [open, activeIndex, handleClose]);
+  }, [open, activeIndex, handleClose, playNext]);
 
   useEffect(() => {
     if (open) {
@@ -64,14 +108,15 @@ export default function ShortsModal({
 
   useEffect(() => {
     if (!open) return;
-    scrollerRef.current?.scrollTo({ top: 0 });
+    setQueue(shuffleShorts(SHORTS_CATALOGUE));
     setActiveIndex(0);
     setMuted(true);
+    scrollerRef.current?.scrollTo({ top: 0 });
   }, [open]);
 
   if (!open) return null;
 
-  const total = SHORTS_CATALOGUE.length;
+  const total = queue.length;
 
   return (
     <div
@@ -123,18 +168,21 @@ export default function ShortsModal({
       ) : (
         <div
           ref={scrollerRef}
-          className="flex-1 overflow-y-auto snap-y snap-mandatory overscroll-y-contain"
+          className="flex-1 overflow-y-auto snap-y snap-mandatory overscroll-y-contain [overflow-anchor:none]"
           style={{ scrollSnapType: 'y mandatory', WebkitOverflowScrolling: 'touch' }}
         >
-          {SHORTS_CATALOGUE.map((short, index) => (
+          {queue.map((short, index) => (
             <ShortSlide
               key={short.id}
               short={short}
               index={index}
               isActive={index === activeIndex}
+              warm={index === activeIndex || index === activeIndex + 1}
               muted={muted}
+              advanceOnEnd={total > 1}
               onBecomeActive={setActiveIndex}
               onToggleMute={() => setMuted((m) => !m)}
+              onAdvance={playNext}
             />
           ))}
         </div>
@@ -145,23 +193,9 @@ export default function ShortsModal({
           <NavChevron
             direction="up"
             disabled={activeIndex === 0}
-            onClick={() => {
-              const el = scrollerRef.current?.children[activeIndex - 1] as
-                | HTMLElement
-                | undefined;
-              el?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }}
+            onClick={() => scrollToIndex(activeIndex - 1)}
           />
-          <NavChevron
-            direction="down"
-            disabled={activeIndex >= total - 1}
-            onClick={() => {
-              const el = scrollerRef.current?.children[activeIndex + 1] as
-                | HTMLElement
-                | undefined;
-              el?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }}
-          />
+          <NavChevron direction="down" onClick={playNext} />
         </div>
       )}
 
@@ -176,11 +210,11 @@ export default function ShortsModal({
 
 function NavChevron({
   direction,
-  disabled,
+  disabled = false,
   onClick,
 }: {
   direction: 'up' | 'down';
-  disabled: boolean;
+  disabled?: boolean;
   onClick: () => void;
 }) {
   const Icon = direction === 'up' ? ChevronUp : ChevronDown;
@@ -201,16 +235,22 @@ function ShortSlide({
   short,
   index,
   isActive,
+  warm,
   muted,
+  advanceOnEnd,
   onBecomeActive,
   onToggleMute,
+  onAdvance,
 }: {
   short: ShortEntry;
   index: number;
   isActive: boolean;
+  warm: boolean;
   muted: boolean;
+  advanceOnEnd: boolean;
   onBecomeActive: (index: number) => void;
   onToggleMute: () => void;
+  onAdvance: () => void;
 }) {
   const rootRef = useRef<HTMLElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -302,9 +342,12 @@ function ShortSlide({
           poster={short.poster}
           playsInline
           autoPlay={isActive}
-          loop
+          loop={!advanceOnEnd}
           muted
-          preload={isActive || index <= 1 ? 'auto' : 'metadata'}
+          preload={warm ? 'auto' : 'metadata'}
+          onEnded={() => {
+            if (isActive && advanceOnEnd) onAdvance();
+          }}
           onClick={onToggleMute}
           onError={() => setFailed(true)}
           onLoadedMetadata={(e) => {
