@@ -39,11 +39,23 @@ export default function ShortsModal({
   const [queue, setQueue] = useState<ShortEntry[]>(() => shuffleShorts(SHORTS_CATALOGUE));
   const [activeIndex, setActiveIndex] = useState(0);
   const [muted, setMuted] = useState(true);
+  const [deckId, setDeckId] = useState(0);
+  const [openGeneration, setOpenGeneration] = useState(open);
   const activeIndexRef = useRef(0);
   const queueRef = useRef(queue);
   const scrollTopAfterShuffle = useRef(false);
   activeIndexRef.current = activeIndex;
   queueRef.current = queue;
+
+  if (open !== openGeneration) {
+    setOpenGeneration(open);
+    if (open) {
+      setQueue(shuffleShorts(SHORTS_CATALOGUE));
+      setActiveIndex(0);
+      setMuted(true);
+      setDeckId((id) => id + 1);
+    }
+  }
 
   const handleClose = useCallback(() => {
     setActiveIndex(0);
@@ -66,6 +78,7 @@ export default function ShortsModal({
     }
     const finishedId = deck[current]?.id;
     scrollTopAfterShuffle.current = true;
+    setDeckId((id) => id + 1);
     setQueue(shuffleShorts(SHORTS_CATALOGUE, finishedId));
     setActiveIndex(0);
   }, []);
@@ -104,14 +117,6 @@ export default function ShortsModal({
     return () => {
       document.body.style.overflow = '';
     };
-  }, [open]);
-
-  useEffect(() => {
-    if (!open) return;
-    setQueue(shuffleShorts(SHORTS_CATALOGUE));
-    setActiveIndex(0);
-    setMuted(true);
-    scrollerRef.current?.scrollTo({ top: 0 });
   }, [open]);
 
   if (!open) return null;
@@ -167,6 +172,7 @@ export default function ShortsModal({
         </div>
       ) : (
         <div
+          key={deckId}
           ref={scrollerRef}
           className="flex-1 overflow-y-auto snap-y snap-mandatory overscroll-y-contain [overflow-anchor:none]"
           style={{ scrollSnapType: 'y mandatory', WebkitOverflowScrolling: 'touch' }}
