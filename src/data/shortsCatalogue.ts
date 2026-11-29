@@ -179,6 +179,16 @@ export const SHORTS_CATALOGUE: ShortEntry[] = [
     src: shortUrl('09-day-review'),
   },
   {
+    id: '10-confidence',
+    title: 'Self-Trust',
+    src: shortUrl('10-confidence'),
+  },
+  {
+    id: '11-hope',
+    title: 'Hope on a Low Day',
+    src: shortUrl('11-hope'),
+  },
+  {
     id: '12-patience',
     title: 'Patience Before Replying',
     src: shortUrl('12-patience'),
@@ -473,5 +483,15 @@ export const SHORTS_CATALOGUE: ShortEntry[] = [
     id: 'LT-86--an-experience-of-your-own',
     title: 'An Experience of Your Own',
     src: shortUrl('LT-86--an-experience-of-your-own'),
+  },
+  {
+    id: 'LT-87--the-practice-and-its-meaning',
+    title: 'The Practice and Its Meaning',
+    src: shortUrl('LT-87--the-practice-and-its-meaning'),
+  },
+  {
+    id: 'LT-88--whose-story-do-we-ask-for',
+    title: 'Whose Story Do We Ask For',
+    src: shortUrl('LT-88--whose-story-do-we-ask-for'),
   },
 ];
