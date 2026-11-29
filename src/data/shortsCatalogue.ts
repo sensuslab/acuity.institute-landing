@@ -164,6 +164,31 @@ export const SHORTS_CATALOGUE: ShortEntry[] = [
   },
   // --- LumenNous 3-minute guided meditations (from Drive README) ---
   {
+    id: '01-grounding',
+    title: 'Grounding After a Busy Day',
+    src: shortUrl('01-grounding'),
+  },
+  {
+    id: '02-release-tension',
+    title: 'Release Tension',
+    src: shortUrl('02-release-tension'),
+  },
+  {
+    id: '03-open-heart',
+    title: 'Open Heart',
+    src: shortUrl('03-open-heart'),
+  },
+  {
+    id: '05-stillness',
+    title: 'Stillness',
+    src: shortUrl('05-stillness'),
+  },
+  {
+    id: '06-peace-amid-stress',
+    title: 'Peace Amid Stress',
+    src: shortUrl('06-peace-amid-stress'),
+  },
+  {
     id: '07-gratitude',
     title: 'Gratitude',
     src: shortUrl('07-gratitude'),
