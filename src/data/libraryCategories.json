@@ -6,7 +6,7 @@
       "Esoteric"
     ],
     "depth": 0,
-    "count": 102
+    "count": 169
   },
   {
     "key": "Esoteric/Astrology and Cosmology",
@@ -26,7 +26,7 @@
       "Christian Mysticism"
     ],
     "depth": 1,
-    "count": 21
+    "count": 56
   },
   {
     "key": "Esoteric/Hermeticism",
@@ -36,7 +36,7 @@
       "Hermeticism"
     ],
     "depth": 1,
-    "count": 2
+    "count": 17
   },
   {
     "key": "Esoteric/Kabbalah",
@@ -46,7 +46,7 @@
       "Kabbalah"
     ],
     "depth": 1,
-    "count": 17
+    "count": 21
   },
   {
     "key": "Esoteric/Occult",
@@ -56,7 +56,7 @@
       "Occult"
     ],
     "depth": 1,
-    "count": 19
+    "count": 25
   },
   {
     "key": "Esoteric/Sufism",
@@ -66,7 +66,7 @@
       "Sufism"
     ],
     "depth": 1,
-    "count": 13
+    "count": 18
   },
   {
     "key": "Esoteric/Taoist Practice",
@@ -86,7 +86,7 @@
       "Theosophy"
     ],
     "depth": 1,
-    "count": 12
+    "count": 14
   },
   {
     "key": "Health",
@@ -152,7 +152,47 @@
       "Philosophy"
     ],
     "depth": 0,
-    "count": 27
+    "count": 67
+  },
+  {
+    "key": "Philosophy/Ancient Greek Philosophy",
+    "label": "Ancient Greek Philosophy",
+    "path": [
+      "Philosophy",
+      "Ancient Greek Philosophy"
+    ],
+    "depth": 1,
+    "count": 5
+  },
+  {
+    "key": "Philosophy/Buddhist Philosophy",
+    "label": "Buddhist Philosophy",
+    "path": [
+      "Philosophy",
+      "Buddhist Philosophy"
+    ],
+    "depth": 1,
+    "count": 3
+  },
+  {
+    "key": "Philosophy/Daoist Philosophy",
+    "label": "Daoist Philosophy",
+    "path": [
+      "Philosophy",
+      "Daoist Philosophy"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Philosophy/Islamic Philosophy",
+    "label": "Islamic Philosophy",
+    "path": [
+      "Philosophy",
+      "Islamic Philosophy"
+    ],
+    "depth": 1,
+    "count": 2
   },
   {
     "key": "Philosophy/Kashmir Shaivism",
@@ -165,6 +205,36 @@
     "count": 1
   },
   {
+    "key": "Philosophy/Medieval Jewish Philosophy",
+    "label": "Medieval Jewish Philosophy",
+    "path": [
+      "Philosophy",
+      "Medieval Jewish Philosophy"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Philosophy/Modern Philosophy",
+    "label": "Modern Philosophy",
+    "path": [
+      "Philosophy",
+      "Modern Philosophy"
+    ],
+    "depth": 1,
+    "count": 3
+  },
+  {
+    "key": "Philosophy/Neo-Confucian Philosophy",
+    "label": "Neo Confucian Philosophy",
+    "path": [
+      "Philosophy",
+      "Neo Confucian Philosophy"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
     "key": "Philosophy/Neoplatonism",
     "label": "Neoplatonism",
     "path": [
@@ -172,7 +242,27 @@
       "Neoplatonism"
     ],
     "depth": 1,
-    "count": 21
+    "count": 30
+  },
+  {
+    "key": "Philosophy/Process Philosophy",
+    "label": "Process Philosophy",
+    "path": [
+      "Philosophy",
+      "Process Philosophy"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Philosophy/Rationalism",
+    "label": "Rationalism",
+    "path": [
+      "Philosophy",
+      "Rationalism"
+    ],
+    "depth": 1,
+    "count": 3
   },
   {
     "key": "Philosophy/Stoicism",
@@ -182,7 +272,7 @@
       "Stoicism"
     ],
     "depth": 1,
-    "count": 1
+    "count": 4
   },
   {
     "key": "Philosophy/Vedanta",
@@ -192,7 +282,7 @@
       "Vedanta"
     ],
     "depth": 1,
-    "count": 4
+    "count": 10
   },
   {
     "key": "Presentations",
@@ -214,13 +304,1082 @@
     "count": 97
   },
   {
+    "key": "Sacred-Texts",
+    "label": "Sacred Texts",
+    "path": [
+      "Sacred Texts"
+    ],
+    "depth": 0,
+    "count": 330
+  },
+  {
+    "key": "Sacred-Texts/aboriginal-australian",
+    "label": "Aboriginal Australian",
+    "path": [
+      "Sacred Texts",
+      "Aboriginal Australian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/african-akan",
+    "label": "African Akan",
+    "path": [
+      "Sacred Texts",
+      "African Akan"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/african-bantu",
+    "label": "African Bantu",
+    "path": [
+      "Sacred Texts",
+      "African Bantu"
+    ],
+    "depth": 1,
+    "count": 4
+  },
+  {
+    "key": "Sacred-Texts/afro-caribbean",
+    "label": "Afro Caribbean",
+    "path": [
+      "Sacred Texts",
+      "Afro Caribbean"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/ainu",
+    "label": "Ainu",
+    "path": [
+      "Sacred Texts",
+      "Ainu"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/akan",
+    "label": "Akan",
+    "path": [
+      "Sacred Texts",
+      "Akan"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/amazonian",
+    "label": "Amazonian",
+    "path": [
+      "Sacred Texts",
+      "Amazonian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/andamanese",
+    "label": "Andamanese",
+    "path": [
+      "Sacred Texts",
+      "Andamanese"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/arctic-inuit",
+    "label": "Arctic Inuit",
+    "path": [
+      "Sacred Texts",
+      "Arctic Inuit"
+    ],
+    "depth": 1,
+    "count": 7
+  },
+  {
+    "key": "Sacred-Texts/armenian",
+    "label": "Armenian",
+    "path": [
+      "Sacred Texts",
+      "Armenian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/arthurian",
+    "label": "Arthurian",
+    "path": [
+      "Sacred Texts",
+      "Arthurian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/australian-aboriginal",
+    "label": "Australian Aboriginal",
+    "path": [
+      "Sacred Texts",
+      "Australian Aboriginal"
+    ],
+    "depth": 1,
+    "count": 5
+  },
+  {
+    "key": "Sacred-Texts/basque",
+    "label": "Basque",
+    "path": [
+      "Sacred Texts",
+      "Basque"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/bavili",
+    "label": "Bavili",
+    "path": [
+      "Sacred Texts",
+      "Bavili"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/biblical",
+    "label": "Biblical",
+    "path": [
+      "Sacred Texts",
+      "Biblical"
+    ],
+    "depth": 1,
+    "count": 8
+  },
+  {
+    "key": "Sacred-Texts/buddhist",
+    "label": "Buddhist",
+    "path": [
+      "Sacred Texts",
+      "Buddhist"
+    ],
+    "depth": 1,
+    "count": 18
+  },
+  {
+    "key": "Sacred-Texts/burmese",
+    "label": "Burmese",
+    "path": [
+      "Sacred Texts",
+      "Burmese"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/buryat-mongol",
+    "label": "Buryat Mongol",
+    "path": [
+      "Sacred Texts",
+      "Buryat Mongol"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/caucasian",
+    "label": "Caucasian",
+    "path": [
+      "Sacred Texts",
+      "Caucasian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/celtic",
+    "label": "Celtic",
+    "path": [
+      "Sacred Texts",
+      "Celtic"
+    ],
+    "depth": 1,
+    "count": 9
+  },
+  {
+    "key": "Sacred-Texts/celtic-irish",
+    "label": "Celtic Irish",
+    "path": [
+      "Sacred Texts",
+      "Celtic Irish"
+    ],
+    "depth": 1,
+    "count": 4
+  },
+  {
+    "key": "Sacred-Texts/celtic-welsh",
+    "label": "Celtic Welsh",
+    "path": [
+      "Sacred Texts",
+      "Celtic Welsh"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/chaco-amerindian",
+    "label": "Chaco Amerindian",
+    "path": [
+      "Sacred Texts",
+      "Chaco Amerindian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/christian",
+    "label": "Christian",
+    "path": [
+      "Sacred Texts",
+      "Christian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/christian-apocrypha",
+    "label": "Christian Apocrypha",
+    "path": [
+      "Sacred Texts",
+      "Christian Apocrypha"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/confucian",
+    "label": "Confucian",
+    "path": [
+      "Sacred Texts",
+      "Confucian"
+    ],
+    "depth": 1,
+    "count": 7
+  },
+  {
+    "key": "Sacred-Texts/daoist",
+    "label": "Daoist",
+    "path": [
+      "Sacred Texts",
+      "Daoist"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/egyptian",
+    "label": "Egyptian",
+    "path": [
+      "Sacred Texts",
+      "Egyptian"
+    ],
+    "depth": 1,
+    "count": 13
+  },
+  {
+    "key": "Sacred-Texts/ekoi",
+    "label": "Ekoi",
+    "path": [
+      "Sacred Texts",
+      "Ekoi"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/estonian",
+    "label": "Estonian",
+    "path": [
+      "Sacred Texts",
+      "Estonian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/ethiopian-christian",
+    "label": "Ethiopian Christian",
+    "path": [
+      "Sacred Texts",
+      "Ethiopian Christian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/fijian",
+    "label": "Fijian",
+    "path": [
+      "Sacred Texts",
+      "Fijian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/filipino",
+    "label": "Filipino",
+    "path": [
+      "Sacred Texts",
+      "Filipino"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/finnic",
+    "label": "Finnic",
+    "path": [
+      "Sacred Texts",
+      "Finnic"
+    ],
+    "depth": 1,
+    "count": 3
+  },
+  {
+    "key": "Sacred-Texts/finnish-karelian",
+    "label": "Finnish Karelian",
+    "path": [
+      "Sacred Texts",
+      "Finnish Karelian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/fjort",
+    "label": "Fjort",
+    "path": [
+      "Sacred Texts",
+      "Fjort"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/ganda",
+    "label": "Ganda",
+    "path": [
+      "Sacred Texts",
+      "Ganda"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/georgian",
+    "label": "Georgian",
+    "path": [
+      "Sacred Texts",
+      "Georgian"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/germanic",
+    "label": "Germanic",
+    "path": [
+      "Sacred Texts",
+      "Germanic"
+    ],
+    "depth": 1,
+    "count": 7
+  },
+  {
+    "key": "Sacred-Texts/gnostic",
+    "label": "Gnostic",
+    "path": [
+      "Sacred Texts",
+      "Gnostic"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/greek",
+    "label": "Greek",
+    "path": [
+      "Sacred Texts",
+      "Greek"
+    ],
+    "depth": 1,
+    "count": 17
+  },
+  {
+    "key": "Sacred-Texts/greek-roman",
+    "label": "Greek Roman",
+    "path": [
+      "Sacred Texts",
+      "Greek Roman"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/guiana-amerindian",
+    "label": "Guiana Amerindian",
+    "path": [
+      "Sacred Texts",
+      "Guiana Amerindian"
+    ],
+    "depth": 1,
+    "count": 4
+  },
+  {
+    "key": "Sacred-Texts/hausa",
+    "label": "Hausa",
+    "path": [
+      "Sacred Texts",
+      "Hausa"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/hawaiian",
+    "label": "Hawaiian",
+    "path": [
+      "Sacred Texts",
+      "Hawaiian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/hermetic",
+    "label": "Hermetic",
+    "path": [
+      "Sacred Texts",
+      "Hermetic"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/hindu",
+    "label": "Hindu",
+    "path": [
+      "Sacred Texts",
+      "Hindu"
+    ],
+    "depth": 1,
+    "count": 24
+  },
+  {
+    "key": "Sacred-Texts/hopi",
+    "label": "Hopi",
+    "path": [
+      "Sacred Texts",
+      "Hopi"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/inca",
+    "label": "Inca",
+    "path": [
+      "Sacred Texts",
+      "Inca"
+    ],
+    "depth": 1,
+    "count": 3
+  },
+  {
+    "key": "Sacred-Texts/indigenous-australian",
+    "label": "Indigenous Australian",
+    "path": [
+      "Sacred Texts",
+      "Indigenous Australian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/inuit",
+    "label": "Inuit",
+    "path": [
+      "Sacred Texts",
+      "Inuit"
+    ],
+    "depth": 1,
+    "count": 3
+  },
+  {
+    "key": "Sacred-Texts/islamic",
+    "label": "Islamic",
+    "path": [
+      "Sacred Texts",
+      "Islamic"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/islamicate-folklore",
+    "label": "Islamicate Folklore",
+    "path": [
+      "Sacred Texts",
+      "Islamicate Folklore"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/jain",
+    "label": "Jain",
+    "path": [
+      "Sacred Texts",
+      "Jain"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/japanese",
+    "label": "Japanese",
+    "path": [
+      "Sacred Texts",
+      "Japanese"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/jewish-christian",
+    "label": "Jewish Christian",
+    "path": [
+      "Sacred Texts",
+      "Jewish Christian"
+    ],
+    "depth": 1,
+    "count": 5
+  },
+  {
+    "key": "Sacred-Texts/jewish-pseudepigrapha",
+    "label": "Jewish Pseudepigrapha",
+    "path": [
+      "Sacred Texts",
+      "Jewish Pseudepigrapha"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/khoekhoe",
+    "label": "Khoekhoe",
+    "path": [
+      "Sacred Texts",
+      "Khoekhoe"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/khoisan-south-african",
+    "label": "Khoisan South African",
+    "path": [
+      "Sacred Texts",
+      "Khoisan South African"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/kikuyu",
+    "label": "Kikuyu",
+    "path": [
+      "Sacred Texts",
+      "Kikuyu"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/kimbundu",
+    "label": "Kimbundu",
+    "path": [
+      "Sacred Texts",
+      "Kimbundu"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/korean",
+    "label": "Korean",
+    "path": [
+      "Sacred Texts",
+      "Korean"
+    ],
+    "depth": 1,
+    "count": 3
+  },
+  {
+    "key": "Sacred-Texts/malagasy",
+    "label": "Malagasy",
+    "path": [
+      "Sacred Texts",
+      "Malagasy"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/malay",
+    "label": "Malay",
+    "path": [
+      "Sacred Texts",
+      "Malay"
+    ],
+    "depth": 1,
+    "count": 3
+  },
+  {
+    "key": "Sacred-Texts/mangaian",
+    "label": "Mangaian",
+    "path": [
+      "Sacred Texts",
+      "Mangaian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/maori",
+    "label": "Maori",
+    "path": [
+      "Sacred Texts",
+      "Maori"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/maya",
+    "label": "Maya",
+    "path": [
+      "Sacred Texts",
+      "Maya"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/maya-quiche",
+    "label": "Maya Quiche",
+    "path": [
+      "Sacred Texts",
+      "Maya Quiche"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/melanesian",
+    "label": "Melanesian",
+    "path": [
+      "Sacred Texts",
+      "Melanesian"
+    ],
+    "depth": 1,
+    "count": 3
+  },
+  {
+    "key": "Sacred-Texts/mesopotamian",
+    "label": "Mesopotamian",
+    "path": [
+      "Sacred Texts",
+      "Mesopotamian"
+    ],
+    "depth": 1,
+    "count": 7
+  },
+  {
+    "key": "Sacred-Texts/micronesian",
+    "label": "Micronesian",
+    "path": [
+      "Sacred Texts",
+      "Micronesian"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/mongol",
+    "label": "Mongol",
+    "path": [
+      "Sacred Texts",
+      "Mongol"
+    ],
+    "depth": 1,
+    "count": 3
+  },
+  {
+    "key": "Sacred-Texts/nahua",
+    "label": "Nahua",
+    "path": [
+      "Sacred Texts",
+      "Nahua"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/nahua-maya-inca",
+    "label": "Nahua Maya Inca",
+    "path": [
+      "Sacred Texts",
+      "Nahua Maya Inca"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/native-american-california",
+    "label": "Native American California",
+    "path": [
+      "Sacred Texts",
+      "Native American California"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/native-american-great-lakes",
+    "label": "Native American Great Lakes",
+    "path": [
+      "Sacred Texts",
+      "Native American Great Lakes"
+    ],
+    "depth": 1,
+    "count": 5
+  },
+  {
+    "key": "Sacred-Texts/native-american-northeast-woodlands",
+    "label": "Native American Northeast Woodlands",
+    "path": [
+      "Sacred Texts",
+      "Native American Northeast Woodlands"
+    ],
+    "depth": 1,
+    "count": 3
+  },
+  {
+    "key": "Sacred-Texts/native-american-northwest-coast",
+    "label": "Native American Northwest Coast",
+    "path": [
+      "Sacred Texts",
+      "Native American Northwest Coast"
+    ],
+    "depth": 1,
+    "count": 8
+  },
+  {
+    "key": "Sacred-Texts/native-american-plains",
+    "label": "Native American Plains",
+    "path": [
+      "Sacred Texts",
+      "Native American Plains"
+    ],
+    "depth": 1,
+    "count": 12
+  },
+  {
+    "key": "Sacred-Texts/native-american-plateau",
+    "label": "Native American Plateau",
+    "path": [
+      "Sacred Texts",
+      "Native American Plateau"
+    ],
+    "depth": 1,
+    "count": 3
+  },
+  {
+    "key": "Sacred-Texts/native-american-southeast",
+    "label": "Native American Southeast",
+    "path": [
+      "Sacred Texts",
+      "Native American Southeast"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/native-american-southwest",
+    "label": "Native American Southwest",
+    "path": [
+      "Sacred Texts",
+      "Native American Southwest"
+    ],
+    "depth": 1,
+    "count": 8
+  },
+  {
+    "key": "Sacred-Texts/navajo",
+    "label": "Navajo",
+    "path": [
+      "Sacred Texts",
+      "Navajo"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/norse",
+    "label": "Norse",
+    "path": [
+      "Sacred Texts",
+      "Norse"
+    ],
+    "depth": 1,
+    "count": 9
+  },
+  {
+    "key": "Sacred-Texts/oceanic",
+    "label": "Oceanic",
+    "path": [
+      "Sacred Texts",
+      "Oceanic"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/persian",
+    "label": "Persian",
+    "path": [
+      "Sacred Texts",
+      "Persian"
+    ],
+    "depth": 1,
+    "count": 4
+  },
+  {
+    "key": "Sacred-Texts/roman",
+    "label": "Roman",
+    "path": [
+      "Sacred Texts",
+      "Roman"
+    ],
+    "depth": 1,
+    "count": 7
+  },
+  {
+    "key": "Sacred-Texts/romanian",
+    "label": "Romanian",
+    "path": [
+      "Sacred Texts",
+      "Romanian"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/samoan",
+    "label": "Samoan",
+    "path": [
+      "Sacred Texts",
+      "Samoan"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/san",
+    "label": "San",
+    "path": [
+      "Sacred Texts",
+      "San"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/shan",
+    "label": "Shan",
+    "path": [
+      "Sacred Texts",
+      "Shan"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/shinto",
+    "label": "Shinto",
+    "path": [
+      "Sacred Texts",
+      "Shinto"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/siberian",
+    "label": "Siberian",
+    "path": [
+      "Sacred Texts",
+      "Siberian"
+    ],
+    "depth": 1,
+    "count": 4
+  },
+  {
+    "key": "Sacred-Texts/sikh",
+    "label": "Sikh",
+    "path": [
+      "Sacred Texts",
+      "Sikh"
+    ],
+    "depth": 1,
+    "count": 2
+  },
+  {
+    "key": "Sacred-Texts/slavic",
+    "label": "Slavic",
+    "path": [
+      "Sacred Texts",
+      "Slavic"
+    ],
+    "depth": 1,
+    "count": 5
+  },
+  {
+    "key": "Sacred-Texts/sufi",
+    "label": "Sufi",
+    "path": [
+      "Sacred Texts",
+      "Sufi"
+    ],
+    "depth": 1,
+    "count": 6
+  },
+  {
+    "key": "Sacred-Texts/taoist",
+    "label": "Taoist",
+    "path": [
+      "Sacred Texts",
+      "Taoist"
+    ],
+    "depth": 1,
+    "count": 4
+  },
+  {
+    "key": "Sacred-Texts/temne",
+    "label": "Temne",
+    "path": [
+      "Sacred Texts",
+      "Temne"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/tibetan-buddhist",
+    "label": "Tibetan Buddhist",
+    "path": [
+      "Sacred Texts",
+      "Tibetan Buddhist"
+    ],
+    "depth": 1,
+    "count": 3
+  },
+  {
+    "key": "Sacred-Texts/tongan",
+    "label": "Tongan",
+    "path": [
+      "Sacred Texts",
+      "Tongan"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/vietnamese",
+    "label": "Vietnamese",
+    "path": [
+      "Sacred Texts",
+      "Vietnamese"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/xhosa",
+    "label": "Xhosa",
+    "path": [
+      "Sacred Texts",
+      "Xhosa"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/yoruba",
+    "label": "Yoruba",
+    "path": [
+      "Sacred Texts",
+      "Yoruba"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/zoroastrian",
+    "label": "Zoroastrian",
+    "path": [
+      "Sacred Texts",
+      "Zoroastrian"
+    ],
+    "depth": 1,
+    "count": 5
+  },
+  {
+    "key": "Sacred-Texts/zulu",
+    "label": "Zulu",
+    "path": [
+      "Sacred Texts",
+      "Zulu"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
+    "key": "Sacred-Texts/zuni",
+    "label": "Zuni",
+    "path": [
+      "Sacred Texts",
+      "Zuni"
+    ],
+    "depth": 1,
+    "count": 1
+  },
+  {
     "key": "Scripture",
     "label": "Scripture",
     "path": [
       "Scripture"
     ],
     "depth": 0,
-    "count": 41
+    "count": 79
   },
   {
     "key": "Scripture/Apocrypha and Pseudepigrapha",
@@ -230,7 +1389,7 @@
       "Apocrypha and Pseudepigrapha"
     ],
     "depth": 1,
-    "count": 4
+    "count": 8
   },
   {
     "key": "Scripture/Bahai",
@@ -250,7 +1409,7 @@
       "Buddhism"
     ],
     "depth": 1,
-    "count": 3
+    "count": 13
   },
   {
     "key": "Scripture/Christian",
@@ -260,7 +1419,7 @@
       "Christian"
     ],
     "depth": 1,
-    "count": 8
+    "count": 15
   },
   {
     "key": "Scripture/Early Church Fathers",
@@ -270,7 +1429,7 @@
       "Early Church Fathers"
     ],
     "depth": 1,
-    "count": 3
+    "count": 12
   },
   {
     "key": "Scripture/Gnostic",
@@ -280,7 +1439,7 @@
       "Gnostic"
     ],
     "depth": 1,
-    "count": 11
+    "count": 12
   },
   {
     "key": "Scripture/Hinduism",
@@ -290,7 +1449,7 @@
       "Hinduism"
     ],
     "depth": 1,
-    "count": 2
+    "count": 4
   },
   {
     "key": "Scripture/Islam",
@@ -300,7 +1459,7 @@
       "Islam"
     ],
     "depth": 1,
-    "count": 1
+    "count": 2
   },
   {
     "key": "Scripture/Judaism",
@@ -310,7 +1469,7 @@
       "Judaism"
     ],
     "depth": 1,
-    "count": 2
+    "count": 7
   },
   {
     "key": "Scripture/Taoism",
@@ -320,7 +1479,7 @@
       "Taoism"
     ],
     "depth": 1,
-    "count": 2
+    "count": 1
   },
   {
     "key": "Scripture/Zoroastrianism",

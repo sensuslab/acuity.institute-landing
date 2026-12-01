@@ -27,7 +27,28 @@ const graphOf = html => [...html.matchAll(/<script type="application\/ld\+json">
 test('Slugs are stable record ids, unique and clear of reserved Library paths', () => {
   validateSlugs(books);
   assert.throws(() => validateSlugs([{id: 'books'}]), /reserved/);
+  assert.throws(() => validateSlugs([{id: 'timeline'}]), /reserved/);
   assert.throws(() => validateSlugs([{id: 'a'}, {id: 'a'}]), /Duplicate/);
+});
+
+test('Timeline is discoverable and its direct URL retains view filters', async () => {
+  const query = '?view=content&collection=Philosophy';
+  const redirect = await fetch(`${origin}/library/timeline${query}`, {redirect: 'manual'});
+  assert.equal(redirect.status, 308);
+  assert.equal(redirect.headers.get('location'), `/library/timeline/${query}`);
+  const response = await fetch(`${origin}/library/timeline/${query}`);
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  const canonical = 'https://acuity.institute/library/timeline/';
+  assert.match(html, /<h1>Library Timeline<\/h1>/);
+  assert.ok(html.includes(`<link rel="canonical" href="${canonical}" />`));
+  assert.ok(html.includes(`<meta property="og:url" content="${canonical}" />`));
+  assert.ok(html.includes('/tools/icons/library/favicon.ico'));
+  assert.ok(graphOf(html).some(node => node['@type'] === 'WebPage' && node.url === canonical));
+  const catalogue = await (await fetch(`${origin}/library/`)).text();
+  assert.ok(catalogue.includes('href="/library/timeline/"'));
+  const sitemap = await (await fetch(`${origin}/sitemap.xml`)).text();
+  assert.ok(sitemap.includes(`<loc>${canonical}</loc>`));
 });
 
 test('Every record has a unique title and meta description', () => {

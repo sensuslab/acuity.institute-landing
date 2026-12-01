@@ -6,6 +6,8 @@ import { createAssetRegistry } from './library-asset-registry.mjs';
 import { compileLibrary } from './library-catalogue.mjs';
 import { hydrateLibraryImports } from './fetch-library-imports.mjs';
 import { attachLibraryOverviews } from './library-overviews.mjs';
+import { attachLibraryAudio } from './library-audio.mjs';
+import { buildLibraryManifestCsv } from './library-manifest.mjs';
 import { isPublicSourceUrl } from './library-seo.mjs';
 import { buildReaderGuide } from './build-reader-guide.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -27,6 +29,10 @@ if(assetRegistry && fs.existsSync(path.join(root,'data/sources/ancient-wisdom-at
   mergeSacredTexts(result.books,compileSacredTexts(read(path.join(root,'data/sources/ancient-wisdom-atlas.json')),assetRegistry));
   result.categories=indexLibraryCategories(result.books);
 }
+const audioCsvPath = path.join(root,'content/library-audio.csv');
+if (fs.existsSync(audioCsvPath)) {
+  result.books = attachLibraryAudio({books:result.books, csvText:fs.readFileSync(audioCsvPath,'utf8')});
+}
 // Intake links (e.g. Dropbox shared links with access keys) stay in the authenticated R2
 // provenance release; they must never reach the browser bundle, static pages or public JSON.
 for (const book of result.books) if (book.sourceUrl && !isPublicSourceUrl(book.sourceUrl)) book.sourceUrl = '';
@@ -45,7 +51,7 @@ for (const source of Object.keys(redirects)) {
   if (seen.has(target) || source===target) delete redirects[source]; else redirects[source]=target;
 }
 for (const [file,data] of [[catalogue,result.books],[path.join(root,'src/data/libraryCategories.json'),result.categories],[manifestPath,result.manifest],[redirectsPath,redirects]]) fs.writeFileSync(file,JSON.stringify(data,null,2)+'\n');
-console.log(`Indexed ${result.books.length} curated records across ${result.categories.length} categories. Ebook launchers: ${result.books.filter(b=>b.capabilities.ebook).length}.`);
+console.log(`Indexed ${result.books.length} curated records across ${result.categories.length} categories. Ebook launchers: ${result.books.filter(b=>b.capabilities.ebook).length}. Audio/video companions: ${result.books.filter(b=>b.audio).length}.`);
 await buildReaderGuide(root);
 
 
@@ -53,3 +59,18 @@ if (assetRegistry) {
   const registry = read(registryPath,{});
   fs.writeFileSync(path.join(root,'public/library/release.json'),JSON.stringify({version:1,release:registry.release,sourceCommit:registry.sourceCommit,assetCount:assetRegistry.assets.length,catalogueUrl:`https://assets.acuity.institute/library/catalogues/public-${registry.release}.json`},null,2)+'\n');
 }
+
+const timelineResearch = [
+  ...read(path.join(root, 'src/data/libraryTimelineAtlas.json'), []),
+  ...read(path.join(root, 'src/data/libraryTimelineEditions.json'), []),
+];
+const researchById = new Map(timelineResearch.map(item => [item.id, item]));
+const manifestCsvPath = path.join(root, 'content/library-manifest.csv');
+const existingManifestCsv = fs.existsSync(manifestCsvPath) ? fs.readFileSync(manifestCsvPath, 'utf8') : '';
+const releaseName = read(path.join(root, 'public/library/release.json'), {}).release || '';
+fs.writeFileSync(manifestCsvPath, buildLibraryManifestCsv({
+  books: result.books,
+  researchById,
+  existingCsvText: existingManifestCsv,
+  release: releaseName,
+}));

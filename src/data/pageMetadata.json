@@ -11,6 +11,12 @@
     "title": "Open Library | Ancient Wisdom & Philosophy | Acuity Institute",
     "description": "Read and download available editions of sacred texts, philosophy and esoteric literature. Explore the Acuity open library, virtual e-reader and presentations."
   },
+  "/library/timeline/": {
+    "path": "/library/timeline/",
+    "name": "Library Timeline",
+    "title": "Library Timeline | Acuity Institute",
+    "description": "Explore the Acuity Open Library by publication date or by the period a work covers. Browse the full library or choose a collection."
+  },
   "/tools/": {
     "path": "/tools/",
     "name": "The Tools",

@@ -40,8 +40,12 @@ test('Direct tool arrival followed by Home, Library and browser back uses destin
     check('Acuity Institute | Pathways to Wisdom', 'https://acuity.institute/');
     await harness.go('/library?format=pdf');
     check('Open Library | Ancient Wisdom & Philosophy | Acuity Institute', 'https://acuity.institute/library/');
+    await harness.go('/library/timeline/?view=content');
+    check('Library Timeline | Acuity Institute', 'https://acuity.institute/library/timeline/');
     await harness.go('/tools/search/');
     check('Acuity.Search — Acuity.Institute', 'https://acuity.institute/tools/search/');
+    await harness.go(-1);
+    check('Library Timeline | Acuity Institute', 'https://acuity.institute/library/timeline/');
     await harness.go(-1);
     check('Open Library | Ancient Wisdom & Philosophy | Acuity Institute', 'https://acuity.institute/library/');
     await harness.go(-1);

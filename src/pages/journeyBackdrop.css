@@ -1,0 +1,38 @@
+.journey-backdrop {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  isolation: isolate;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 78% 38%, #41504a 0%, #253c3a 38%, #102627 85%);
+}
+
+.journey-backdrop-layer, .journey-backdrop-drift { position: absolute; inset: 0; }
+.journey-backdrop-layer {
+  overflow: hidden;
+  animation: journey-scene-reveal 800ms cubic-bezier(.22,.62,.28,1) both;
+}
+.journey-backdrop-drift {
+  transform-origin: 65% 52%;
+  animation: journey-scene-drift 19s ease-in-out infinite alternate;
+}
+.journey-backdrop img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--journey-crop) 48%;
+  transform: scale(var(--journey-zoom));
+  transform-origin: var(--journey-crop) 48%;
+  filter: saturate(.94) brightness(.96);
+}
+@keyframes journey-scene-reveal { from { opacity: 0; } to { opacity: 1; } }
+@keyframes journey-scene-drift {
+  from { transform: scale(1.012) translate3d(.2%, -.1%, 0); }
+  to { transform: scale(1.05) translate3d(-.65%, .25%, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .journey-backdrop-layer { animation-duration: 1ms; }
+  .journey-backdrop-drift { animation: none; }
+}
