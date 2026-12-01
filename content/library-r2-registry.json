@@ -21796,11 +21796,2491 @@
       "status": "verified",
       "verifiedAt": "2026-11-18T11:40:32.488341+00:00",
       "verification": "independent R2 GET stream byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "fe6e5ba0b535a393f6790ba20de331e292cec9622371e60a5928cc1ae42600fd",
+      "bytes": 13047561,
+      "key": "library/assets/fe6e5ba0b535a393f6790ba20de331e292cec9622371e60a5928cc1ae42600fd.pdf",
+      "url": "https://assets.acuity.institute/library/assets/fe6e5ba0b535a393f6790ba20de331e292cec9622371e60a5928cc1ae42600fd.pdf",
+      "legacyUrl": "/library/books/Philosophy/Neoplatonism/enneads-mackenna-page-vol-5-1930.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "enneads-mackenna-page-vol-5-1930"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:27:39.313784+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "97c06d901494e5403b5b5dae3f4cc062ea840df6c586b1c503a29667acecc304",
+      "bytes": 2432028,
+      "key": "library/assets/97c06d901494e5403b5b5dae3f4cc062ea840df6c586b1c503a29667acecc304.epub",
+      "url": "https://assets.acuity.institute/library/assets/97c06d901494e5403b5b5dae3f4cc062ea840df6c586b1c503a29667acecc304.epub",
+      "legacyUrl": "/library/books/Philosophy/Neoplatonism/enneads-mackenna-page-vol-5-1930.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "enneads-mackenna-page-vol-5-1930"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:27:17.795073+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "3661fd6c1e1d3b86385b6a701799650dc6c6f56590dd10d316734b6f3075fdeb",
+      "bytes": 26358579,
+      "key": "library/assets/3661fd6c1e1d3b86385b6a701799650dc6c6f56590dd10d316734b6f3075fdeb.pdf",
+      "url": "https://assets.acuity.institute/library/assets/3661fd6c1e1d3b86385b6a701799650dc6c6f56590dd10d316734b6f3075fdeb.pdf",
+      "legacyUrl": "/library/books/Philosophy/Neoplatonism/thrice-greatest-hermes-vol-3-mead-1906.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "thrice-greatest-hermes-vol-3-mead-1906"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:27:55.174974+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "0500859ad4457b53bcc258c34e432d4ee6f3a769639a7c1709086af716dc8895",
+      "bytes": 3812120,
+      "key": "library/assets/0500859ad4457b53bcc258c34e432d4ee6f3a769639a7c1709086af716dc8895.epub",
+      "url": "https://assets.acuity.institute/library/assets/0500859ad4457b53bcc258c34e432d4ee6f3a769639a7c1709086af716dc8895.epub",
+      "legacyUrl": "/library/books/Philosophy/Neoplatonism/thrice-greatest-hermes-vol-3-mead-1906.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "thrice-greatest-hermes-vol-3-mead-1906"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:27:24.850807+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "989d785e5599fd5b9b9af8025f65cac5d801f2f736bc09e13fdc8cc7a52c26ec",
+      "bytes": 27298673,
+      "key": "library/assets/989d785e5599fd5b9b9af8025f65cac5d801f2f736bc09e13fdc8cc7a52c26ec.pdf",
+      "url": "https://assets.acuity.institute/library/assets/989d785e5599fd5b9b9af8025f65cac5d801f2f736bc09e13fdc8cc7a52c26ec.pdf",
+      "legacyUrl": "/library/books/Philosophy/Rationalism/spinoza-chief-works-elwes-ttp-1891.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "spinoza-chief-works-elwes-ttp-1891"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:29:23.288551+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "972de3002e7761d94fe5754864ca4fb1e56ebef041570ab18c0426dcf3add311",
+      "bytes": 2190164,
+      "key": "library/assets/972de3002e7761d94fe5754864ca4fb1e56ebef041570ab18c0426dcf3add311.epub",
+      "url": "https://assets.acuity.institute/library/assets/972de3002e7761d94fe5754864ca4fb1e56ebef041570ab18c0426dcf3add311.epub",
+      "legacyUrl": "/library/books/Philosophy/Rationalism/spinoza-chief-works-elwes-ttp-1891.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "spinoza-chief-works-elwes-ttp-1891"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:27:44.103421+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "a6bb42540798f540d49b29b0b792e039b72e3923d7bcf13811cdabb33248dd8e",
+      "bytes": 38304512,
+      "key": "library/assets/a6bb42540798f540d49b29b0b792e039b72e3923d7bcf13811cdabb33248dd8e.pdf",
+      "url": "https://assets.acuity.institute/library/assets/a6bb42540798f540d49b29b0b792e039b72e3923d7bcf13811cdabb33248dd8e.pdf",
+      "legacyUrl": "/library/books/Philosophy/Ancient%20Greek%20Philosophy/plato-dialogues-jowett-vol-1-1875.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "plato-dialogues-jowett-vol-1-1875"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:28:54.788418+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "5297c86a5cdff2ada0c4681f9e1f0b69493a8a530c279c35290802db59c4b16e",
+      "bytes": 55111841,
+      "key": "library/assets/5297c86a5cdff2ada0c4681f9e1f0b69493a8a530c279c35290802db59c4b16e.pdf",
+      "url": "https://assets.acuity.institute/library/assets/5297c86a5cdff2ada0c4681f9e1f0b69493a8a530c279c35290802db59c4b16e.pdf",
+      "legacyUrl": "/library/books/Scripture/Early%20Church%20Fathers/origen-contra-celsum-crombie-1872.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "origen-contra-celsum-crombie-1872"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:28:47.604484+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "fc96e3130aea76f4207e06fdb0c1e4b52a4c86e1abdae4043194721d64869d5d",
+      "bytes": 2432639,
+      "key": "library/assets/fc96e3130aea76f4207e06fdb0c1e4b52a4c86e1abdae4043194721d64869d5d.epub",
+      "url": "https://assets.acuity.institute/library/assets/fc96e3130aea76f4207e06fdb0c1e4b52a4c86e1abdae4043194721d64869d5d.epub",
+      "legacyUrl": "/library/books/Scripture/Early%20Church%20Fathers/origen-contra-celsum-crombie-1872.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "origen-contra-celsum-crombie-1872"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:28:52.726385+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "b5d873568fa1680b1c222fa3a73da3c4ab97d0943471bfc57d9eeda5b64913e1",
+      "bytes": 9367133,
+      "key": "library/assets/b5d873568fa1680b1c222fa3a73da3c4ab97d0943471bfc57d9eeda5b64913e1.pdf",
+      "url": "https://assets.acuity.institute/library/assets/b5d873568fa1680b1c222fa3a73da3c4ab97d0943471bfc57d9eeda5b64913e1.pdf",
+      "legacyUrl": "/library/books/Scripture/Islam/palmer-quran-sbe-vol-6-1880.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "palmer-quran-sbe-vol-6-1880"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:29:02.192022+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d4e650f27e1baf7651317456b26a6e20e3ff490e0cdc74e507cdd0f901d96e24",
+      "bytes": 16514212,
+      "key": "library/assets/d4e650f27e1baf7651317456b26a6e20e3ff490e0cdc74e507cdd0f901d96e24.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d4e650f27e1baf7651317456b26a6e20e3ff490e0cdc74e507cdd0f901d96e24.pdf",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/ginzberg-legends-of-the-jews-vol-2-1910.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "ginzberg-legends-of-the-jews-vol-2-1910"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:29:38.832077+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "7d7def4193cf22b4e0532e54c85a53764923a20f9c9af96d7d5c5ea5d8a6178b",
+      "bytes": 3605285,
+      "key": "library/assets/7d7def4193cf22b4e0532e54c85a53764923a20f9c9af96d7d5c5ea5d8a6178b.epub",
+      "url": "https://assets.acuity.institute/library/assets/7d7def4193cf22b4e0532e54c85a53764923a20f9c9af96d7d5c5ea5d8a6178b.epub",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/ginzberg-legends-of-the-jews-vol-2-1910.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "ginzberg-legends-of-the-jews-vol-2-1910"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:29:07.556123+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "f2500d074efe56dd4c4e213dcd4393b5a89cd3a322820a4f4f542a21b41a008c",
+      "bytes": 14417745,
+      "key": "library/assets/f2500d074efe56dd4c4e213dcd4393b5a89cd3a322820a4f4f542a21b41a008c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/f2500d074efe56dd4c4e213dcd4393b5a89cd3a322820a4f4f542a21b41a008c.pdf",
+      "legacyUrl": "/library/books/Scripture/Christian/carmina-gadelica-carmichael-vol-2-1900.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "carmina-gadelica-carmichael-vol-2-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:30:00.908469+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "94b4b3cf45cb40d24dffe5f620830abc6d8c0f61ab182db69c96b2072e329ebc",
+      "bytes": 1632661,
+      "key": "library/assets/94b4b3cf45cb40d24dffe5f620830abc6d8c0f61ab182db69c96b2072e329ebc.epub",
+      "url": "https://assets.acuity.institute/library/assets/94b4b3cf45cb40d24dffe5f620830abc6d8c0f61ab182db69c96b2072e329ebc.epub",
+      "legacyUrl": "/library/books/Scripture/Christian/carmina-gadelica-carmichael-vol-2-1900.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "carmina-gadelica-carmichael-vol-2-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:29:30.663303+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "41152f03f9881ce0859eab5c49aeb9834e5e293b6f892bf3c280234a739cf208",
+      "bytes": 7286038,
+      "key": "library/assets/41152f03f9881ce0859eab5c49aeb9834e5e293b6f892bf3c280234a739cf208.pdf",
+      "url": "https://assets.acuity.institute/library/assets/41152f03f9881ce0859eab5c49aeb9834e5e293b6f892bf3c280234a739cf208.pdf",
+      "legacyUrl": "/library/books/Sacred-Texts/egyptian/budge-egyptian-heaven-and-hell-vol-2-1905.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "budge-egyptian-heaven-and-hell-vol-2-1905"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:29:39.705979+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "21690450f274b576fe01b37ef5c77f4778e6e3d4990708f9eea1ff4170942a21",
+      "bytes": 30123689,
+      "key": "library/assets/21690450f274b576fe01b37ef5c77f4778e6e3d4990708f9eea1ff4170942a21.pdf",
+      "url": "https://assets.acuity.institute/library/assets/21690450f274b576fe01b37ef5c77f4778e6e3d4990708f9eea1ff4170942a21.pdf",
+      "legacyUrl": "/library/books/Sacred-Texts/zoroastrian/west-pahlavi-texts-part-2-sbe-18-1882.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "west-pahlavi-texts-part-2-sbe-18-1882"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:30:01.725127+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "89990826c0d97bdeba9d9e2137d2e17d561b4ecfa8130d1f527c4fea46fcb535",
+      "bytes": 26784437,
+      "key": "library/assets/89990826c0d97bdeba9d9e2137d2e17d561b4ecfa8130d1f527c4fea46fcb535.pdf",
+      "url": "https://assets.acuity.institute/library/assets/89990826c0d97bdeba9d9e2137d2e17d561b4ecfa8130d1f527c4fea46fcb535.pdf",
+      "legacyUrl": "/library/books/Sacred-Texts/sikh/macauliffe-sikh-religion-vol-2-1909.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "macauliffe-sikh-religion-vol-2-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:30:57.841226+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "a29d015c0a945549d92b92b80370e9a93161c8c705f6bdbb7587998baad9b19c",
+      "bytes": 6764409,
+      "key": "library/assets/a29d015c0a945549d92b92b80370e9a93161c8c705f6bdbb7587998baad9b19c.epub",
+      "url": "https://assets.acuity.institute/library/assets/a29d015c0a945549d92b92b80370e9a93161c8c705f6bdbb7587998baad9b19c.epub",
+      "legacyUrl": "/library/books/Sacred-Texts/sikh/macauliffe-sikh-religion-vol-2-1909.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "macauliffe-sikh-religion-vol-2-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:30:08.141003+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "e94e4e2fb84aa249d6be25b2122713266e05616ad43aa72956aee329e86d1034",
+      "bytes": 21821668,
+      "key": "library/assets/e94e4e2fb84aa249d6be25b2122713266e05616ad43aa72956aee329e86d1034.pdf",
+      "url": "https://assets.acuity.institute/library/assets/e94e4e2fb84aa249d6be25b2122713266e05616ad43aa72956aee329e86d1034.pdf",
+      "legacyUrl": "/library/books/Sacred-Texts/buddhist/cowell-jataka-vol-2-rouse-1895.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "cowell-jataka-vol-2-rouse-1895"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:31:01.904831+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "0aa6c85a89a7d28914ea6017a55b3f372fe8bfe0970317be8e93b1bfb0275203",
+      "bytes": 24595773,
+      "key": "library/assets/0aa6c85a89a7d28914ea6017a55b3f372fe8bfe0970317be8e93b1bfb0275203.pdf",
+      "url": "https://assets.acuity.institute/library/assets/0aa6c85a89a7d28914ea6017a55b3f372fe8bfe0970317be8e93b1bfb0275203.pdf",
+      "legacyUrl": "/library/books/Philosophy/Medieval%20Jewish%20Philosophy/maimonides-guide-for-the-perplexed-friedlander-1904.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "maimonides-guide-for-the-perplexed-friedlander-1904"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:30:30.909558+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "704b4b2fd9a190a2ddc53fcd085b3b8bcc28347cb9884fc59f5850ac90ad1244",
+      "bytes": 3761041,
+      "key": "library/assets/704b4b2fd9a190a2ddc53fcd085b3b8bcc28347cb9884fc59f5850ac90ad1244.epub",
+      "url": "https://assets.acuity.institute/library/assets/704b4b2fd9a190a2ddc53fcd085b3b8bcc28347cb9884fc59f5850ac90ad1244.epub",
+      "legacyUrl": "/library/books/Philosophy/Medieval%20Jewish%20Philosophy/maimonides-guide-for-the-perplexed-friedlander-1904.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "maimonides-guide-for-the-perplexed-friedlander-1904"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:30:37.226948+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "5380cfb0f4e394724533f6eaee9f94b7376ca5ab5cfe550a2f9d20a13d07e8b9",
+      "bytes": 22088239,
+      "key": "library/assets/5380cfb0f4e394724533f6eaee9f94b7376ca5ab5cfe550a2f9d20a13d07e8b9.pdf",
+      "url": "https://assets.acuity.institute/library/assets/5380cfb0f4e394724533f6eaee9f94b7376ca5ab5cfe550a2f9d20a13d07e8b9.pdf",
+      "legacyUrl": "/library/books/Philosophy/Medieval%20Jewish%20Philosophy/halevi-kuzari-hirschfeld-1905.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "halevi-kuzari-hirschfeld-1905"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:32:00.218453+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "fe4ca8cf218c6b7eba96f6f8e3f07d25d88a387eb206132d18ec390e610ff97f",
+      "bytes": 1770449,
+      "key": "library/assets/fe4ca8cf218c6b7eba96f6f8e3f07d25d88a387eb206132d18ec390e610ff97f.epub",
+      "url": "https://assets.acuity.institute/library/assets/fe4ca8cf218c6b7eba96f6f8e3f07d25d88a387eb206132d18ec390e610ff97f.epub",
+      "legacyUrl": "/library/books/Philosophy/Medieval%20Jewish%20Philosophy/halevi-kuzari-hirschfeld-1905.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "halevi-kuzari-hirschfeld-1905"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:31:03.606745+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "a6a8a16f171c2f0702ef7471a17c997a78bd8e05d4efc65a13812324393f31ad",
+      "bytes": 10312131,
+      "key": "library/assets/a6a8a16f171c2f0702ef7471a17c997a78bd8e05d4efc65a13812324393f31ad.pdf",
+      "url": "https://assets.acuity.institute/library/assets/a6a8a16f171c2f0702ef7471a17c997a78bd8e05d4efc65a13812324393f31ad.pdf",
+      "legacyUrl": "/library/books/Philosophy/Islamic%20Philosophy/ibn-tufayl-hayy-ibn-yaqzan-ockley-1708.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "ibn-tufayl-hayy-ibn-yaqzan-ockley-1708"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:31:26.280102+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "74135f47a1461f808a0708251655d61ff4d8eabe185171173a05a49918dadba7",
+      "bytes": 233314,
+      "key": "library/assets/74135f47a1461f808a0708251655d61ff4d8eabe185171173a05a49918dadba7.epub",
+      "url": "https://assets.acuity.institute/library/assets/74135f47a1461f808a0708251655d61ff4d8eabe185171173a05a49918dadba7.epub",
+      "legacyUrl": "/library/books/Philosophy/Islamic%20Philosophy/ibn-tufayl-hayy-ibn-yaqzan-ockley-1708.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "ibn-tufayl-hayy-ibn-yaqzan-ockley-1708"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:31:11.328561+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "324fecc2adf831ccfbe323b8d786d87b987fc9cbf4549405d6d79de48215c8f8",
+      "bytes": 11490325,
+      "key": "library/assets/324fecc2adf831ccfbe323b8d786d87b987fc9cbf4549405d6d79de48215c8f8.pdf",
+      "url": "https://assets.acuity.institute/library/assets/324fecc2adf831ccfbe323b8d786d87b987fc9cbf4549405d6d79de48215c8f8.pdf",
+      "legacyUrl": "/library/books/Philosophy/Islamic%20Philosophy/de-boer-history-of-philosophy-in-islam-1903.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "de-boer-history-of-philosophy-in-islam-1903"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:31:22.141614+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "926523bc7696cbc37e02da22a943b76d076f701a0e079eb0abc5ba503769fba9",
+      "bytes": 994580,
+      "key": "library/assets/926523bc7696cbc37e02da22a943b76d076f701a0e079eb0abc5ba503769fba9.pdf",
+      "url": "https://assets.acuity.institute/library/assets/926523bc7696cbc37e02da22a943b76d076f701a0e079eb0abc5ba503769fba9.pdf",
+      "legacyUrl": "/library/books/Philosophy/Neoplatonism/boethius-consolation-of-philosophy-james-1897.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "boethius-consolation-of-philosophy-james-1897"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:31:25.452945+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "7d4185d0814373e61d18d4e7d7aa2f84fe550152a3161b2e522396f9543bd92c",
+      "bytes": 292682,
+      "key": "library/assets/7d4185d0814373e61d18d4e7d7aa2f84fe550152a3161b2e522396f9543bd92c.epub",
+      "url": "https://assets.acuity.institute/library/assets/7d4185d0814373e61d18d4e7d7aa2f84fe550152a3161b2e522396f9543bd92c.epub",
+      "legacyUrl": "/library/books/Philosophy/Neoplatonism/boethius-consolation-of-philosophy-james-1897.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "boethius-consolation-of-philosophy-james-1897"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:31:28.493598+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "b92905c0eb2d7c70246c5766d76ab4f41bf60275316fea737770724094ff81a0",
+      "bytes": 32213033,
+      "key": "library/assets/b92905c0eb2d7c70246c5766d76ab4f41bf60275316fea737770724094ff81a0.pdf",
+      "url": "https://assets.acuity.institute/library/assets/b92905c0eb2d7c70246c5766d76ab4f41bf60275316fea737770724094ff81a0.pdf",
+      "legacyUrl": "/library/books/Philosophy/Ancient%20Greek%20Philosophy/burnet-early-greek-philosophy-1920.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "burnet-early-greek-philosophy-1920"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:32:39.310015+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "2902c69bbc9b0cd4f474707607b6e90e0a1c50298ab7c19007ef10db1ed56cf6",
+      "bytes": 607262,
+      "key": "library/assets/2902c69bbc9b0cd4f474707607b6e90e0a1c50298ab7c19007ef10db1ed56cf6.epub",
+      "url": "https://assets.acuity.institute/library/assets/2902c69bbc9b0cd4f474707607b6e90e0a1c50298ab7c19007ef10db1ed56cf6.epub",
+      "legacyUrl": "/library/books/Philosophy/Ancient%20Greek%20Philosophy/burnet-early-greek-philosophy-1920.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "burnet-early-greek-philosophy-1920"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:31:39.633588+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "6d6cab19dc87f51a28677d6d3edfc1164c3fa804387e989e017ee7b77d3d5199",
+      "bytes": 19243554,
+      "key": "library/assets/6d6cab19dc87f51a28677d6d3edfc1164c3fa804387e989e017ee7b77d3d5199.pdf",
+      "url": "https://assets.acuity.institute/library/assets/6d6cab19dc87f51a28677d6d3edfc1164c3fa804387e989e017ee7b77d3d5199.pdf",
+      "legacyUrl": "/library/books/Philosophy/Ancient%20Greek%20Philosophy/aristotle-nicomachean-ethics-peters-1886.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "aristotle-nicomachean-ethics-peters-1886"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:31:58.419656+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "cdcc9d7b45b16d1ebc816ea82e87fd812a565edb2ca0a425f0a785171259305c",
+      "bytes": 32167482,
+      "key": "library/assets/cdcc9d7b45b16d1ebc816ea82e87fd812a565edb2ca0a425f0a785171259305c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/cdcc9d7b45b16d1ebc816ea82e87fd812a565edb2ca0a425f0a785171259305c.pdf",
+      "legacyUrl": "/library/books/Philosophy/Ancient%20Greek%20Philosophy/aristotle-metaphysics-ross-vol-1-1924.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "aristotle-metaphysics-ross-vol-1-1924"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:32:36.237426+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "8a6a91320014e31f36ae39c422b8bc4e1609b85c17944ee5530984c57ac7bb23",
+      "bytes": 3162537,
+      "key": "library/assets/8a6a91320014e31f36ae39c422b8bc4e1609b85c17944ee5530984c57ac7bb23.epub",
+      "url": "https://assets.acuity.institute/library/assets/8a6a91320014e31f36ae39c422b8bc4e1609b85c17944ee5530984c57ac7bb23.epub",
+      "legacyUrl": "/library/books/Philosophy/Ancient%20Greek%20Philosophy/aristotle-metaphysics-ross-vol-1-1924.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "aristotle-metaphysics-ross-vol-1-1924"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:32:17.220039+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "a7d2c0fa042fcd580357144267246de90e6008b04eeed89d4a25c3134cfb6a51",
+      "bytes": 24796327,
+      "key": "library/assets/a7d2c0fa042fcd580357144267246de90e6008b04eeed89d4a25c3134cfb6a51.pdf",
+      "url": "https://assets.acuity.institute/library/assets/a7d2c0fa042fcd580357144267246de90e6008b04eeed89d4a25c3134cfb6a51.pdf",
+      "legacyUrl": "/library/books/Philosophy/Rationalism/leibniz-monadology-latta-1925.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "leibniz-monadology-latta-1925"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:32:38.278192+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "462a1fd824348f13a8d4a5c0ee561f0279c25678c34739479f000380364b7ea4",
+      "bytes": 2049294,
+      "key": "library/assets/462a1fd824348f13a8d4a5c0ee561f0279c25678c34739479f000380364b7ea4.epub",
+      "url": "https://assets.acuity.institute/library/assets/462a1fd824348f13a8d4a5c0ee561f0279c25678c34739479f000380364b7ea4.epub",
+      "legacyUrl": "/library/books/Philosophy/Rationalism/leibniz-monadology-latta-1925.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "leibniz-monadology-latta-1925"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:32:41.507857+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "f3b6b6ce6b16368aa7b703bebced02a82ff9ccb9d9b68a3b7509fedd6de6fab5",
+      "bytes": 36181978,
+      "key": "library/assets/f3b6b6ce6b16368aa7b703bebced02a82ff9ccb9d9b68a3b7509fedd6de6fab5.pdf",
+      "url": "https://assets.acuity.institute/library/assets/f3b6b6ce6b16368aa7b703bebced02a82ff9ccb9d9b68a3b7509fedd6de6fab5.pdf",
+      "legacyUrl": "/library/books/Philosophy/Modern%20Philosophy/schopenhauer-world-as-will-and-idea-vol-1-1909.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "schopenhauer-world-as-will-and-idea-vol-1-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:34:08.955067+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "56d61ac9fd34a94d57385d955b2d32db9fa80b9f17d342458de14e1bbba5b4c5",
+      "bytes": 1767440,
+      "key": "library/assets/56d61ac9fd34a94d57385d955b2d32db9fa80b9f17d342458de14e1bbba5b4c5.epub",
+      "url": "https://assets.acuity.institute/library/assets/56d61ac9fd34a94d57385d955b2d32db9fa80b9f17d342458de14e1bbba5b4c5.epub",
+      "legacyUrl": "/library/books/Philosophy/Modern%20Philosophy/schopenhauer-world-as-will-and-idea-vol-1-1909.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "schopenhauer-world-as-will-and-idea-vol-1-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:33:04.860959+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "7dbeedfcff49b804cf0d50ba065088ec3064548403f45d062d23c429918f8ffb",
+      "bytes": 33828254,
+      "key": "library/assets/7dbeedfcff49b804cf0d50ba065088ec3064548403f45d062d23c429918f8ffb.pdf",
+      "url": "https://assets.acuity.institute/library/assets/7dbeedfcff49b804cf0d50ba065088ec3064548403f45d062d23c429918f8ffb.pdf",
+      "legacyUrl": "/library/books/Philosophy/Modern%20Philosophy/emerson-essays-first-and-second-series-1883.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "emerson-essays-first-and-second-series-1883"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:33:09.953385+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "759954e4f38cbc184b6c949933db05678c5f64a6def8e65cacfc64a47c1c2f7c",
+      "bytes": 6630378,
+      "key": "library/assets/759954e4f38cbc184b6c949933db05678c5f64a6def8e65cacfc64a47c1c2f7c.epub",
+      "url": "https://assets.acuity.institute/library/assets/759954e4f38cbc184b6c949933db05678c5f64a6def8e65cacfc64a47c1c2f7c.epub",
+      "legacyUrl": "/library/books/Philosophy/Modern%20Philosophy/emerson-essays-first-and-second-series-1883.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "emerson-essays-first-and-second-series-1883"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:33:13.678402+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "bb1b08e93e78ad24b2b6b590442320f371da30e4fb217467d3138e800f96cfd1",
+      "bytes": 33449321,
+      "key": "library/assets/bb1b08e93e78ad24b2b6b590442320f371da30e4fb217467d3138e800f96cfd1.pdf",
+      "url": "https://assets.acuity.institute/library/assets/bb1b08e93e78ad24b2b6b590442320f371da30e4fb217467d3138e800f96cfd1.pdf",
+      "legacyUrl": "/library/books/Philosophy/Vedanta/vedanta-sutras-sankara-thibaut-sbe-34-1890.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "vedanta-sutras-sankara-thibaut-sbe-34-1890"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:34:10.496977+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "5b6e0d73fe524d213b38a3b68c5a7b48ce3fb3471896a5cd89eb0671f483754f",
+      "bytes": 2268618,
+      "key": "library/assets/5b6e0d73fe524d213b38a3b68c5a7b48ce3fb3471896a5cd89eb0671f483754f.epub",
+      "url": "https://assets.acuity.institute/library/assets/5b6e0d73fe524d213b38a3b68c5a7b48ce3fb3471896a5cd89eb0671f483754f.epub",
+      "legacyUrl": "/library/books/Philosophy/Vedanta/vedanta-sutras-sankara-thibaut-sbe-34-1890.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "vedanta-sutras-sankara-thibaut-sbe-34-1890"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:33:18.346877+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "ee3eed1af9f27257c9f0f7c85eb48130192cdf64ac1a4790792d66edf09cd3ee",
+      "bytes": 21757208,
+      "key": "library/assets/ee3eed1af9f27257c9f0f7c85eb48130192cdf64ac1a4790792d66edf09cd3ee.pdf",
+      "url": "https://assets.acuity.institute/library/assets/ee3eed1af9f27257c9f0f7c85eb48130192cdf64ac1a4790792d66edf09cd3ee.pdf",
+      "legacyUrl": "/library/books/Philosophy/Vedanta/bhagavad-gita-sankara-sastri-1901.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "bhagavad-gita-sankara-sastri-1901"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:33:39.625384+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "9777f388e29c020e329b2a6731914379f316d3d75d0b6ae7435f519edc3817ee",
+      "bytes": 2750592,
+      "key": "library/assets/9777f388e29c020e329b2a6731914379f316d3d75d0b6ae7435f519edc3817ee.epub",
+      "url": "https://assets.acuity.institute/library/assets/9777f388e29c020e329b2a6731914379f316d3d75d0b6ae7435f519edc3817ee.epub",
+      "legacyUrl": "/library/books/Philosophy/Vedanta/bhagavad-gita-sankara-sastri-1901.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "bhagavad-gita-sankara-sastri-1901"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:33:47.442986+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "3942776f0e6ef943ec8115c6dfa5762f349dc3a4f9b4313e9ade81572fab0713",
+      "bytes": 37069285,
+      "key": "library/assets/3942776f0e6ef943ec8115c6dfa5762f349dc3a4f9b4313e9ade81572fab0713.pdf",
+      "url": "https://assets.acuity.institute/library/assets/3942776f0e6ef943ec8115c6dfa5762f349dc3a4f9b4313e9ade81572fab0713.pdf",
+      "legacyUrl": "/library/books/Philosophy/Vedanta/muller-six-systems-of-indian-philosophy-1899.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "muller-six-systems-of-indian-philosophy-1899"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:35:45.964824+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "b9b4d388c689c8c170d62a6c7fc32935a35fa10eda88ad371f01d09a9d0c2dbc",
+      "bytes": 2779235,
+      "key": "library/assets/b9b4d388c689c8c170d62a6c7fc32935a35fa10eda88ad371f01d09a9d0c2dbc.epub",
+      "url": "https://assets.acuity.institute/library/assets/b9b4d388c689c8c170d62a6c7fc32935a35fa10eda88ad371f01d09a9d0c2dbc.epub",
+      "legacyUrl": "/library/books/Philosophy/Vedanta/muller-six-systems-of-indian-philosophy-1899.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "muller-six-systems-of-indian-philosophy-1899"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:34:13.685991+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "e7d394057a1e0af01ef7eb22f9042efcd6414c6640d114026945c9ed7a5d2a9d",
+      "bytes": 556641,
+      "key": "library/assets/e7d394057a1e0af01ef7eb22f9042efcd6414c6640d114026945c9ed7a5d2a9d.pdf",
+      "url": "https://assets.acuity.institute/library/assets/e7d394057a1e0af01ef7eb22f9042efcd6414c6640d114026945c9ed7a5d2a9d.pdf",
+      "legacyUrl": "/library/books/Philosophy/Vedanta/vivekananda-jnana-yoga-1899.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "vivekananda-jnana-yoga-1899"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:34:17.057255+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "702b0620516791100caec43bc5825e1aadb0dca6b9dde31365a92f6746c2af3c",
+      "bytes": 262939,
+      "key": "library/assets/702b0620516791100caec43bc5825e1aadb0dca6b9dde31365a92f6746c2af3c.epub",
+      "url": "https://assets.acuity.institute/library/assets/702b0620516791100caec43bc5825e1aadb0dca6b9dde31365a92f6746c2af3c.epub",
+      "legacyUrl": "/library/books/Philosophy/Vedanta/vivekananda-jnana-yoga-1899.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "vivekananda-jnana-yoga-1899"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:34:16.536575+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "c01eecabeb16112bfc7e7b169e998f370d05a8c9e44f9cbae772cce2badb9aaa",
+      "bytes": 11695334,
+      "key": "library/assets/c01eecabeb16112bfc7e7b169e998f370d05a8c9e44f9cbae772cce2badb9aaa.pdf",
+      "url": "https://assets.acuity.institute/library/assets/c01eecabeb16112bfc7e7b169e998f370d05a8c9e44f9cbae772cce2badb9aaa.pdf",
+      "legacyUrl": "/library/books/Philosophy/Buddhist%20Philosophy/asvaghosha-awakening-of-faith-suzuki-1900.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "asvaghosha-awakening-of-faith-suzuki-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:34:31.774037+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "b535cc3aa8ce7d46f0c58250c2ce6e110e8228e27e892816281ba0aaad318716",
+      "bytes": 221893,
+      "key": "library/assets/b535cc3aa8ce7d46f0c58250c2ce6e110e8228e27e892816281ba0aaad318716.epub",
+      "url": "https://assets.acuity.institute/library/assets/b535cc3aa8ce7d46f0c58250c2ce6e110e8228e27e892816281ba0aaad318716.epub",
+      "legacyUrl": "/library/books/Philosophy/Buddhist%20Philosophy/asvaghosha-awakening-of-faith-suzuki-1900.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "asvaghosha-awakening-of-faith-suzuki-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:34:22.097013+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d33ebe69e3bcb94548c08e3ce8b81d03f59054afa796ab6449fba0746c7e35cc",
+      "bytes": 19308810,
+      "key": "library/assets/d33ebe69e3bcb94548c08e3ce8b81d03f59054afa796ab6449fba0746c7e35cc.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d33ebe69e3bcb94548c08e3ce8b81d03f59054afa796ab6449fba0746c7e35cc.pdf",
+      "legacyUrl": "/library/books/Philosophy/Buddhist%20Philosophy/suzuki-outlines-of-mahayana-buddhism-1907.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "suzuki-outlines-of-mahayana-buddhism-1907"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:34:41.724266+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "daacd97470bb2680e63e69db9ad0eacb7a8bd5af7972bdafcff45118ceb72755",
+      "bytes": 3453953,
+      "key": "library/assets/daacd97470bb2680e63e69db9ad0eacb7a8bd5af7972bdafcff45118ceb72755.epub",
+      "url": "https://assets.acuity.institute/library/assets/daacd97470bb2680e63e69db9ad0eacb7a8bd5af7972bdafcff45118ceb72755.epub",
+      "legacyUrl": "/library/books/Philosophy/Buddhist%20Philosophy/suzuki-outlines-of-mahayana-buddhism-1907.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "suzuki-outlines-of-mahayana-buddhism-1907"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:34:38.719742+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "0f08c362fbca3a698a8d84263b7048c50dda6c1694a9be4ab6de4830cbc214fd",
+      "bytes": 6293230,
+      "key": "library/assets/0f08c362fbca3a698a8d84263b7048c50dda6c1694a9be4ab6de4830cbc214fd.pdf",
+      "url": "https://assets.acuity.institute/library/assets/0f08c362fbca3a698a8d84263b7048c50dda6c1694a9be4ab6de4830cbc214fd.pdf",
+      "legacyUrl": "/library/books/Philosophy/Daoist%20Philosophy/lieh-tzu-taoist-teachings-giles-1912.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "lieh-tzu-taoist-teachings-giles-1912"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:34:46.820535+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "8d096b252db4718f39eb96e88afe5962bfeda4e4637ba9c88eeef52a31980d12",
+      "bytes": 2577386,
+      "key": "library/assets/8d096b252db4718f39eb96e88afe5962bfeda4e4637ba9c88eeef52a31980d12.epub",
+      "url": "https://assets.acuity.institute/library/assets/8d096b252db4718f39eb96e88afe5962bfeda4e4637ba9c88eeef52a31980d12.epub",
+      "legacyUrl": "/library/books/Philosophy/Daoist%20Philosophy/lieh-tzu-taoist-teachings-giles-1912.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "lieh-tzu-taoist-teachings-giles-1912"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:34:47.825826+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "3fdef60eda1e8965e5d1c35f083c6559bf5abe649ebdf0823ada8e90af1659bd",
+      "bytes": 32133055,
+      "key": "library/assets/3fdef60eda1e8965e5d1c35f083c6559bf5abe649ebdf0823ada8e90af1659bd.pdf",
+      "url": "https://assets.acuity.institute/library/assets/3fdef60eda1e8965e5d1c35f083c6559bf5abe649ebdf0823ada8e90af1659bd.pdf",
+      "legacyUrl": "/library/books/Philosophy/Neo-Confucian%20Philosophy/wang-yang-ming-philosophy-henke-1916.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "wang-yang-ming-philosophy-henke-1916"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:35:14.210055+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "000df6aa3ebd30de46290e78485bc34b31373e89c9b82457c67d96ed391e5726",
+      "bytes": 2698932,
+      "key": "library/assets/000df6aa3ebd30de46290e78485bc34b31373e89c9b82457c67d96ed391e5726.epub",
+      "url": "https://assets.acuity.institute/library/assets/000df6aa3ebd30de46290e78485bc34b31373e89c9b82457c67d96ed391e5726.epub",
+      "legacyUrl": "/library/books/Philosophy/Neo-Confucian%20Philosophy/wang-yang-ming-philosophy-henke-1916.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "wang-yang-ming-philosophy-henke-1916"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:35:00.801803+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "aaebb93e2361dfce300bd49168cd9d582821eba5cbaf5a78a825a248fe17eea8",
+      "bytes": 10653490,
+      "key": "library/assets/aaebb93e2361dfce300bd49168cd9d582821eba5cbaf5a78a825a248fe17eea8.pdf",
+      "url": "https://assets.acuity.institute/library/assets/aaebb93e2361dfce300bd49168cd9d582821eba5cbaf5a78a825a248fe17eea8.pdf",
+      "legacyUrl": "/library/books/Philosophy/Modern%20Philosophy/coomaraswamy-dance-of-siva-1918.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "coomaraswamy-dance-of-siva-1918"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:35:26.788821+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "d21e1199619118be2aea1c399d5b8c081dcd852873bdcabd6955bd7795959ac2",
+      "bytes": 16159981,
+      "key": "library/assets/d21e1199619118be2aea1c399d5b8c081dcd852873bdcabd6955bd7795959ac2.epub",
+      "url": "https://assets.acuity.institute/library/assets/d21e1199619118be2aea1c399d5b8c081dcd852873bdcabd6955bd7795959ac2.epub",
+      "legacyUrl": "/library/books/Philosophy/Modern%20Philosophy/coomaraswamy-dance-of-siva-1918.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "coomaraswamy-dance-of-siva-1918"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:35:29.416896+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d32ef7d710bf5bd89cd6a0c186a8f5a09d5c5ea041ab754debe399da46c77676",
+      "bytes": 15317641,
+      "key": "library/assets/d32ef7d710bf5bd89cd6a0c186a8f5a09d5c5ea041ab754debe399da46c77676.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d32ef7d710bf5bd89cd6a0c186a8f5a09d5c5ea041ab754debe399da46c77676.pdf",
+      "legacyUrl": "/library/books/Philosophy/Buddhist%20Philosophy/nukariya-religion-of-the-samurai-1913.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "nukariya-religion-of-the-samurai-1913"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:35:41.702522+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "0d3b0e0388da96a2d543ba086d56c0300a1fd5572ffca01db1f51c0ccc07bfac",
+      "bytes": 834783,
+      "key": "library/assets/0d3b0e0388da96a2d543ba086d56c0300a1fd5572ffca01db1f51c0ccc07bfac.epub",
+      "url": "https://assets.acuity.institute/library/assets/0d3b0e0388da96a2d543ba086d56c0300a1fd5572ffca01db1f51c0ccc07bfac.epub",
+      "legacyUrl": "/library/books/Philosophy/Buddhist%20Philosophy/nukariya-religion-of-the-samurai-1913.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "nukariya-religion-of-the-samurai-1913"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:35:37.933227+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "5e328ea366cacd93479035e03a6a57ad9fe32e60d061e1482d76eb1a0c63c3dd",
+      "bytes": 7974216,
+      "key": "library/assets/5e328ea366cacd93479035e03a6a57ad9fe32e60d061e1482d76eb1a0c63c3dd.pdf",
+      "url": "https://assets.acuity.institute/library/assets/5e328ea366cacd93479035e03a6a57ad9fe32e60d061e1482d76eb1a0c63c3dd.pdf",
+      "legacyUrl": "/library/books/Esoteric/Sufism/ibn-arabi-tarjuman-al-ashwaq-nicholson-1911.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "ibn-arabi-tarjuman-al-ashwaq-nicholson-1911"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:36:04.619760+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "8fe0e414170864c659324440772f152a5e8c1488aa8bbb00fa3e6ff315e0215f",
+      "bytes": 3169633,
+      "key": "library/assets/8fe0e414170864c659324440772f152a5e8c1488aa8bbb00fa3e6ff315e0215f.epub",
+      "url": "https://assets.acuity.institute/library/assets/8fe0e414170864c659324440772f152a5e8c1488aa8bbb00fa3e6ff315e0215f.epub",
+      "legacyUrl": "/library/books/Esoteric/Sufism/ibn-arabi-tarjuman-al-ashwaq-nicholson-1911.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "ibn-arabi-tarjuman-al-ashwaq-nicholson-1911"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:35:51.169301+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "923694382bcdfcbff4106a34e09438a2da2f68a48af21bd5cdc5b7b42b54fde9",
+      "bytes": 38103190,
+      "key": "library/assets/923694382bcdfcbff4106a34e09438a2da2f68a48af21bd5cdc5b7b42b54fde9.pdf",
+      "url": "https://assets.acuity.institute/library/assets/923694382bcdfcbff4106a34e09438a2da2f68a48af21bd5cdc5b7b42b54fde9.pdf",
+      "legacyUrl": "/library/books/Esoteric/Sufism/hujwiri-kashf-al-mahjub-nicholson-1911.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "hujwiri-kashf-al-mahjub-nicholson-1911"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:37:23.188125+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "0b37f2c62d52f5c1c0b75a81bebe9c5b740be40d34bb49ae9f397679c301c469",
+      "bytes": 2696357,
+      "key": "library/assets/0b37f2c62d52f5c1c0b75a81bebe9c5b740be40d34bb49ae9f397679c301c469.epub",
+      "url": "https://assets.acuity.institute/library/assets/0b37f2c62d52f5c1c0b75a81bebe9c5b740be40d34bb49ae9f397679c301c469.epub",
+      "legacyUrl": "/library/books/Esoteric/Sufism/hujwiri-kashf-al-mahjub-nicholson-1911.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "hujwiri-kashf-al-mahjub-nicholson-1911"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:35:55.919331+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "11f3dec8166181a1808a182ed6121f2c5886592552e636d5812a0f43b6438d0c",
+      "bytes": 13969586,
+      "key": "library/assets/11f3dec8166181a1808a182ed6121f2c5886592552e636d5812a0f43b6438d0c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/11f3dec8166181a1808a182ed6121f2c5886592552e636d5812a0f43b6438d0c.pdf",
+      "legacyUrl": "/library/books/Esoteric/Sufism/rumi-divani-shamsi-tabriz-nicholson-1898.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "rumi-divani-shamsi-tabriz-nicholson-1898"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:36:42.992397+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "80fe02d96a4c4e5cb1884ddf31e574f4ecc767a1a30b904cc36065ba2279e8c5",
+      "bytes": 370176304,
+      "key": "library/assets/80fe02d96a4c4e5cb1884ddf31e574f4ecc767a1a30b904cc36065ba2279e8c5.epub",
+      "url": "https://assets.acuity.institute/library/assets/80fe02d96a4c4e5cb1884ddf31e574f4ecc767a1a30b904cc36065ba2279e8c5.epub",
+      "legacyUrl": "/library/books/Esoteric/Sufism/rumi-divani-shamsi-tabriz-nicholson-1898.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "rumi-divani-shamsi-tabriz-nicholson-1898"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:58.709269+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "9f9b9e8dc391cb3adf8911f9228dd31d28db9c12f58d916df858141e212f722a",
+      "bytes": 8611625,
+      "key": "library/assets/9f9b9e8dc391cb3adf8911f9228dd31d28db9c12f58d916df858141e212f722a.pdf",
+      "url": "https://assets.acuity.institute/library/assets/9f9b9e8dc391cb3adf8911f9228dd31d28db9c12f58d916df858141e212f722a.pdf",
+      "legacyUrl": "/library/books/Esoteric/Sufism/jami-lawaih-whinfield-1906.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "jami-lawaih-whinfield-1906"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:37:23.207043+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "ef53e3cc550d1c678fc27a4da07064d5b5d3e03ec0076b87a1aadb8eb7bff258",
+      "bytes": 11929508,
+      "key": "library/assets/ef53e3cc550d1c678fc27a4da07064d5b5d3e03ec0076b87a1aadb8eb7bff258.epub",
+      "url": "https://assets.acuity.institute/library/assets/ef53e3cc550d1c678fc27a4da07064d5b5d3e03ec0076b87a1aadb8eb7bff258.epub",
+      "legacyUrl": "/library/books/Esoteric/Sufism/jami-lawaih-whinfield-1906.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "jami-lawaih-whinfield-1906"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:37:38.174393+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d666fab3c9d7b995631b3d8f5476aa4617b974fc10595d7b140fc937824536a1",
+      "bytes": 27999742,
+      "key": "library/assets/d666fab3c9d7b995631b3d8f5476aa4617b974fc10595d7b140fc937824536a1.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d666fab3c9d7b995631b3d8f5476aa4617b974fc10595d7b140fc937824536a1.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/hermes-divine-pymander-everard-1650.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "hermes-divine-pymander-everard-1650"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:38:49.888190+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "b5b0e0c5ce496ed9cec30fdbe74496995297ee623b45fe845e2dd20b25d04331",
+      "bytes": 38138098,
+      "key": "library/assets/b5b0e0c5ce496ed9cec30fdbe74496995297ee623b45fe845e2dd20b25d04331.epub",
+      "url": "https://assets.acuity.institute/library/assets/b5b0e0c5ce496ed9cec30fdbe74496995297ee623b45fe845e2dd20b25d04331.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/hermes-divine-pymander-everard-1650.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "hermes-divine-pymander-everard-1650"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:40:21.733029+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "5c22317a1c2a4bf194981b3d5e71d22db16a8418fb3698e153866d5365820b6a",
+      "bytes": 18092542,
+      "key": "library/assets/5c22317a1c2a4bf194981b3d5e71d22db16a8418fb3698e153866d5365820b6a.pdf",
+      "url": "https://assets.acuity.institute/library/assets/5c22317a1c2a4bf194981b3d5e71d22db16a8418fb3698e153866d5365820b6a.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/hermetic-museum-waite-vol-1-1893.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "hermetic-museum-waite-vol-1-1893"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:39:14.178201+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "3424079241e0996b1c7c7c8e9dbad3ac65264c4dd01d5eaaef874b94df43d0e6",
+      "bytes": 481872,
+      "key": "library/assets/3424079241e0996b1c7c7c8e9dbad3ac65264c4dd01d5eaaef874b94df43d0e6.epub",
+      "url": "https://assets.acuity.institute/library/assets/3424079241e0996b1c7c7c8e9dbad3ac65264c4dd01d5eaaef874b94df43d0e6.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/hermetic-museum-waite-vol-1-1893.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "hermetic-museum-waite-vol-1-1893"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:39:18.064953+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "7ba81ded3d8b3ec9d096da74f1a5c775ff3696fd0ea1e61aea4967995d68064d",
+      "bytes": 15829037,
+      "key": "library/assets/7ba81ded3d8b3ec9d096da74f1a5c775ff3696fd0ea1e61aea4967995d68064d.pdf",
+      "url": "https://assets.acuity.institute/library/assets/7ba81ded3d8b3ec9d096da74f1a5c775ff3696fd0ea1e61aea4967995d68064d.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/hermetic-museum-waite-vol-2-1893.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "hermetic-museum-waite-vol-2-1893"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:39:37.170548+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "38a0e0819ff56ef54dfada5adcd0862a112e72a6cb92173ad95b5d06ab4b1baa",
+      "bytes": 452202,
+      "key": "library/assets/38a0e0819ff56ef54dfada5adcd0862a112e72a6cb92173ad95b5d06ab4b1baa.epub",
+      "url": "https://assets.acuity.institute/library/assets/38a0e0819ff56ef54dfada5adcd0862a112e72a6cb92173ad95b5d06ab4b1baa.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/hermetic-museum-waite-vol-2-1893.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "hermetic-museum-waite-vol-2-1893"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:39:40.571456+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "0341d19eca830cc17f5049920333cffb6f07f22800a20855e3b54480c774614c",
+      "bytes": 21076919,
+      "key": "library/assets/0341d19eca830cc17f5049920333cffb6f07f22800a20855e3b54480c774614c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/0341d19eca830cc17f5049920333cffb6f07f22800a20855e3b54480c774614c.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/paracelsus-hermetic-writings-waite-vol-1-1894.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "paracelsus-hermetic-writings-waite-vol-1-1894"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:40:08.729486+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "448cf67aa5dbf059644fe608c2ab690d6e4bfeb1fff1cc78242ec38201fdc1e7",
+      "bytes": 3904377,
+      "key": "library/assets/448cf67aa5dbf059644fe608c2ab690d6e4bfeb1fff1cc78242ec38201fdc1e7.epub",
+      "url": "https://assets.acuity.institute/library/assets/448cf67aa5dbf059644fe608c2ab690d6e4bfeb1fff1cc78242ec38201fdc1e7.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/paracelsus-hermetic-writings-waite-vol-1-1894.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "paracelsus-hermetic-writings-waite-vol-1-1894"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:40:19.381145+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "8c284f549815f62c1926fcbb4432cc3e464b448bc81a4fa100085557b95a1620",
+      "bytes": 10146241,
+      "key": "library/assets/8c284f549815f62c1926fcbb4432cc3e464b448bc81a4fa100085557b95a1620.pdf",
+      "url": "https://assets.acuity.institute/library/assets/8c284f549815f62c1926fcbb4432cc3e464b448bc81a4fa100085557b95a1620.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/basil-valentine-triumphal-chariot-waite-1893.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "basil-valentine-triumphal-chariot-waite-1893"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:54:50.790183+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "2c1fdb6f06efc2e3bfc789c0e0b088ca6b68a2d3f524a192cb1979ce7b1b0196",
+      "bytes": 5149417,
+      "key": "library/assets/2c1fdb6f06efc2e3bfc789c0e0b088ca6b68a2d3f524a192cb1979ce7b1b0196.epub",
+      "url": "https://assets.acuity.institute/library/assets/2c1fdb6f06efc2e3bfc789c0e0b088ca6b68a2d3f524a192cb1979ce7b1b0196.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/basil-valentine-triumphal-chariot-waite-1893.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "basil-valentine-triumphal-chariot-waite-1893"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:40:30.110266+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "65688ea14f42a9c10b67498e2ff617f69ac86b756b95d118d4ba2f1db342eb32",
+      "bytes": 113792017,
+      "key": "library/assets/65688ea14f42a9c10b67498e2ff617f69ac86b756b95d118d4ba2f1db342eb32.pdf",
+      "url": "https://assets.acuity.institute/library/assets/65688ea14f42a9c10b67498e2ff617f69ac86b756b95d118d4ba2f1db342eb32.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/ruska-tabula-smaragdina-1926.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "ruska-tabula-smaragdina-1926"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:43:26.982997+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "a90a1a3b7263dbb91bcd5d8e5411917c9e6ac4e2148ff0f209b9c72a73279da7",
+      "bytes": 3885751,
+      "key": "library/assets/a90a1a3b7263dbb91bcd5d8e5411917c9e6ac4e2148ff0f209b9c72a73279da7.pdf",
+      "url": "https://assets.acuity.institute/library/assets/a90a1a3b7263dbb91bcd5d8e5411917c9e6ac4e2148ff0f209b9c72a73279da7.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/bruno-heroic-enthusiasts-williams-1887.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "bruno-heroic-enthusiasts-williams-1887"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:42:09.716387+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "28830adc532d1c8b50401d6bcd0ace0eb125ddab99689e2e81480c76751ac6c4",
+      "bytes": 336291,
+      "key": "library/assets/28830adc532d1c8b50401d6bcd0ace0eb125ddab99689e2e81480c76751ac6c4.epub",
+      "url": "https://assets.acuity.institute/library/assets/28830adc532d1c8b50401d6bcd0ace0eb125ddab99689e2e81480c76751ac6c4.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/bruno-heroic-enthusiasts-williams-1887.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "bruno-heroic-enthusiasts-williams-1887"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:42:12.958358+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "348c18393c4c36f55229b9d0fec0f0fa4f376379c0e2439e966e769c070ef51d",
+      "bytes": 14065090,
+      "key": "library/assets/348c18393c4c36f55229b9d0fec0f0fa4f376379c0e2439e966e769c070ef51d.pdf",
+      "url": "https://assets.acuity.institute/library/assets/348c18393c4c36f55229b9d0fec0f0fa4f376379c0e2439e966e769c070ef51d.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/orphic-hymns-taylor-1824.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "orphic-hymns-taylor-1824"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:42:57.596533+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "d3b012139711fbade6778a17f3c688518300cc4be722668a20f079d209956df6",
+      "bytes": 3341736,
+      "key": "library/assets/d3b012139711fbade6778a17f3c688518300cc4be722668a20f079d209956df6.epub",
+      "url": "https://assets.acuity.institute/library/assets/d3b012139711fbade6778a17f3c688518300cc4be722668a20f079d209956df6.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/orphic-hymns-taylor-1824.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "orphic-hymns-taylor-1824"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:43:03.954138+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "08325b9e393aab4124cbd1aee0310ac682be621d94912400af551e05dc82711c",
+      "bytes": 16577672,
+      "key": "library/assets/08325b9e393aab4124cbd1aee0310ac682be621d94912400af551e05dc82711c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/08325b9e393aab4124cbd1aee0310ac682be621d94912400af551e05dc82711c.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/taylor-eleusinian-and-bacchic-mysteries-1891.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "taylor-eleusinian-and-bacchic-mysteries-1891"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:43:19.347163+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "8bebd286c0f003808b3bbf1e43bde3a79066e09384a0469ba1a0d7eb2e4f7c11",
+      "bytes": 18997168,
+      "key": "library/assets/8bebd286c0f003808b3bbf1e43bde3a79066e09384a0469ba1a0d7eb2e4f7c11.epub",
+      "url": "https://assets.acuity.institute/library/assets/8bebd286c0f003808b3bbf1e43bde3a79066e09384a0469ba1a0d7eb2e4f7c11.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/taylor-eleusinian-and-bacchic-mysteries-1891.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "taylor-eleusinian-and-bacchic-mysteries-1891"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:43:32.389213+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "4a683d55454574ebba8934a386d6531147139a1c56817646be19115c68b789b8",
+      "bytes": 6625093,
+      "key": "library/assets/4a683d55454574ebba8934a386d6531147139a1c56817646be19115c68b789b8.pdf",
+      "url": "https://assets.acuity.institute/library/assets/4a683d55454574ebba8934a386d6531147139a1c56817646be19115c68b789b8.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/mead-doctrine-of-the-subtle-body-1919.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "mead-doctrine-of-the-subtle-body-1919"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:43:34.323296+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "25666af3b9c78aaf9f47ce7d6b8dc9aebcc8eea71e3bb8621e8adbac9c085730",
+      "bytes": 1344130,
+      "key": "library/assets/25666af3b9c78aaf9f47ce7d6b8dc9aebcc8eea71e3bb8621e8adbac9c085730.epub",
+      "url": "https://assets.acuity.institute/library/assets/25666af3b9c78aaf9f47ce7d6b8dc9aebcc8eea71e3bb8621e8adbac9c085730.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/mead-doctrine-of-the-subtle-body-1919.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "mead-doctrine-of-the-subtle-body-1919"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:43:34.320475+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "056af599c2b20578823c36d3378f4f596ad71262384ac830b924b68cefac2f56",
+      "bytes": 12781613,
+      "key": "library/assets/056af599c2b20578823c36d3378f4f596ad71262384ac830b924b68cefac2f56.pdf",
+      "url": "https://assets.acuity.institute/library/assets/056af599c2b20578823c36d3378f4f596ad71262384ac830b924b68cefac2f56.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/mead-apollonius-of-tyana-1901.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "mead-apollonius-of-tyana-1901"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:43:44.123346+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "6c60acd6e7c57d28c95f62b0b661ac8ee2a8834480e97778c3ba4d3016dc801b",
+      "bytes": 127656,
+      "key": "library/assets/6c60acd6e7c57d28c95f62b0b661ac8ee2a8834480e97778c3ba4d3016dc801b.epub",
+      "url": "https://assets.acuity.institute/library/assets/6c60acd6e7c57d28c95f62b0b661ac8ee2a8834480e97778c3ba4d3016dc801b.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/mead-apollonius-of-tyana-1901.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "mead-apollonius-of-tyana-1901"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:43:35.507704+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "94b7f75fc05b290a8a107d15021c664c691618d1bc65343259b6f2377f691914",
+      "bytes": 2241704,
+      "key": "library/assets/94b7f75fc05b290a8a107d15021c664c691618d1bc65343259b6f2377f691914.pdf",
+      "url": "https://assets.acuity.institute/library/assets/94b7f75fc05b290a8a107d15021c664c691618d1bc65343259b6f2377f691914.pdf",
+      "legacyUrl": "/library/books/Esoteric/Occult/waite-pictorial-key-to-the-tarot-1911.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "waite-pictorial-key-to-the-tarot-1911"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:43:43.407013+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "1edb5e9382580299e68c8759bec2dd8316f792712ec5d3d53c34ae61144bfda2",
+      "bytes": 33452012,
+      "key": "library/assets/1edb5e9382580299e68c8759bec2dd8316f792712ec5d3d53c34ae61144bfda2.epub",
+      "url": "https://assets.acuity.institute/library/assets/1edb5e9382580299e68c8759bec2dd8316f792712ec5d3d53c34ae61144bfda2.epub",
+      "legacyUrl": "/library/books/Esoteric/Occult/waite-pictorial-key-to-the-tarot-1911.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "waite-pictorial-key-to-the-tarot-1911"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:06.346876+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "5ac7f120917179f35945aec220c4b1ab6ecb0072e2032416d7446d3152bdfae4",
+      "bytes": 22886410,
+      "key": "library/assets/5ac7f120917179f35945aec220c4b1ab6ecb0072e2032416d7446d3152bdfae4.pdf",
+      "url": "https://assets.acuity.institute/library/assets/5ac7f120917179f35945aec220c4b1ab6ecb0072e2032416d7446d3152bdfae4.pdf",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/john-of-the-cross-ascent-of-mount-carmel-1922.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "john-of-the-cross-ascent-of-mount-carmel-1922"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:26.017961+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "e34ccefa4983699280a923c46c094680907b41dd11ad685fc1a44a043f825f12",
+      "bytes": 507053,
+      "key": "library/assets/e34ccefa4983699280a923c46c094680907b41dd11ad685fc1a44a043f825f12.epub",
+      "url": "https://assets.acuity.institute/library/assets/e34ccefa4983699280a923c46c094680907b41dd11ad685fc1a44a043f825f12.epub",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/john-of-the-cross-ascent-of-mount-carmel-1922.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "john-of-the-cross-ascent-of-mount-carmel-1922"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:08.059386+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "e8a127566f68087c8c8ee9d66234ebec4d678352daa59873e9216e9916f887dd",
+      "bytes": 20903116,
+      "key": "library/assets/e8a127566f68087c8c8ee9d66234ebec4d678352daa59873e9216e9916f887dd.pdf",
+      "url": "https://assets.acuity.institute/library/assets/e8a127566f68087c8c8ee9d66234ebec4d678352daa59873e9216e9916f887dd.pdf",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/rolle-fire-of-love-comper-1920.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "rolle-fire-of-love-comper-1920"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:29.697094+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "da719546911c314f3de927cc6dd32f3e2e25c3c7c39f1e5de82885af42c9ad69",
+      "bytes": 414209,
+      "key": "library/assets/da719546911c314f3de927cc6dd32f3e2e25c3c7c39f1e5de82885af42c9ad69.epub",
+      "url": "https://assets.acuity.institute/library/assets/da719546911c314f3de927cc6dd32f3e2e25c3c7c39f1e5de82885af42c9ad69.epub",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/rolle-fire-of-love-comper-1920.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "rolle-fire-of-love-comper-1920"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:26.990189+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "4b94ba60780ab09ff74230ebb1907ecbcadaee4ee37c84dba4352391ba4eee17",
+      "bytes": 15654265,
+      "key": "library/assets/4b94ba60780ab09ff74230ebb1907ecbcadaee4ee37c84dba4352391ba4eee17.pdf",
+      "url": "https://assets.acuity.institute/library/assets/4b94ba60780ab09ff74230ebb1907ecbcadaee4ee37c84dba4352391ba4eee17.pdf",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/suso-life-knox-1865.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "suso-life-knox-1865"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:39.563592+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "bcced22f564dd74a1e8889df03e14d5f7deb615a00e3a3e392d4d2a45c501ec3",
+      "bytes": 2257644,
+      "key": "library/assets/bcced22f564dd74a1e8889df03e14d5f7deb615a00e3a3e392d4d2a45c501ec3.epub",
+      "url": "https://assets.acuity.institute/library/assets/bcced22f564dd74a1e8889df03e14d5f7deb615a00e3a3e392d4d2a45c501ec3.epub",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/suso-life-knox-1865.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "suso-life-knox-1865"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:37.169044+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "1719ea3e3d3f8bab20980880964f9d162a7b4e5032012a424a59c410f85d8dbe",
+      "bytes": 13264328,
+      "key": "library/assets/1719ea3e3d3f8bab20980880964f9d162a7b4e5032012a424a59c410f85d8dbe.pdf",
+      "url": "https://assets.acuity.institute/library/assets/1719ea3e3d3f8bab20980880964f9d162a7b4e5032012a424a59c410f85d8dbe.pdf",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/tauler-inner-way-hutton-1900.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "tauler-inner-way-hutton-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:56.969361+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "468a9a1106f56237022716622fd3a3b8665211a46e01a604fdb5cc6193d16e17",
+      "bytes": 3430784,
+      "key": "library/assets/468a9a1106f56237022716622fd3a3b8665211a46e01a604fdb5cc6193d16e17.epub",
+      "url": "https://assets.acuity.institute/library/assets/468a9a1106f56237022716622fd3a3b8665211a46e01a604fdb5cc6193d16e17.epub",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/tauler-inner-way-hutton-1900.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "tauler-inner-way-hutton-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:42.662489+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "2b56b772e1a9009ae2704530f49fdfc631f25afe83163b19142fd05e0be30052",
+      "bytes": 4898852,
+      "key": "library/assets/2b56b772e1a9009ae2704530f49fdfc631f25afe83163b19142fd05e0be30052.pdf",
+      "url": "https://assets.acuity.institute/library/assets/2b56b772e1a9009ae2704530f49fdfc631f25afe83163b19142fd05e0be30052.pdf",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/llull-book-of-the-lover-and-the-beloved-1923.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "llull-book-of-the-lover-and-the-beloved-1923"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:47.548685+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "874612f3b5f4ef558d8895dbd0e1cc0f7ba132d0c3ef864eff0d39d00c42016c",
+      "bytes": 678813,
+      "key": "library/assets/874612f3b5f4ef558d8895dbd0e1cc0f7ba132d0c3ef864eff0d39d00c42016c.epub",
+      "url": "https://assets.acuity.institute/library/assets/874612f3b5f4ef558d8895dbd0e1cc0f7ba132d0c3ef864eff0d39d00c42016c.epub",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/llull-book-of-the-lover-and-the-beloved-1923.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "llull-book-of-the-lover-and-the-beloved-1923"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:49.269262+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "86969bc908a8bfe38256e58e6a3fb2ea209bd67a6f9fd1a03c319a50beefed74",
+      "bytes": 592623,
+      "key": "library/assets/86969bc908a8bfe38256e58e6a3fb2ea209bd67a6f9fd1a03c319a50beefed74.pdf",
+      "url": "https://assets.acuity.institute/library/assets/86969bc908a8bfe38256e58e6a3fb2ea209bd67a6f9fd1a03c319a50beefed74.pdf",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/bernard-on-loving-god-patmore-1881.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "bernard-on-loving-god-patmore-1881"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:50.760681+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "75f5921efab4183f7aa2188a4376c48ebe933915ed45c818e661f24955f87d0e",
+      "bytes": 295163,
+      "key": "library/assets/75f5921efab4183f7aa2188a4376c48ebe933915ed45c818e661f24955f87d0e.epub",
+      "url": "https://assets.acuity.institute/library/assets/75f5921efab4183f7aa2188a4376c48ebe933915ed45c818e661f24955f87d0e.epub",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/bernard-on-loving-god-patmore-1881.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "bernard-on-loving-god-patmore-1881"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:51.564351+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d162ba5fa84d658cf648c4bed6d647606c9ba078f235385a8604e53296d50200",
+      "bytes": 2980703,
+      "key": "library/assets/d162ba5fa84d658cf648c4bed6d647606c9ba078f235385a8604e53296d50200.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d162ba5fa84d658cf648c4bed6d647606c9ba078f235385a8604e53296d50200.pdf",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/bahya-duties-of-the-heart-collins-1905.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "bahya-duties-of-the-heart-collins-1905"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:58.275045+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "06e84c26dc3539589934e00a58c22ae21c420e44d71796db68f5ce248317ad74",
+      "bytes": 1303519,
+      "key": "library/assets/06e84c26dc3539589934e00a58c22ae21c420e44d71796db68f5ce248317ad74.epub",
+      "url": "https://assets.acuity.institute/library/assets/06e84c26dc3539589934e00a58c22ae21c420e44d71796db68f5ce248317ad74.epub",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/bahya-duties-of-the-heart-collins-1905.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "bahya-duties-of-the-heart-collins-1905"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:44:58.831116+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "f23d6ca07b5b8b14bdc01be774359ebe5380047ed22c1c956840e26fe14e4a14",
+      "bytes": 4260888,
+      "key": "library/assets/f23d6ca07b5b8b14bdc01be774359ebe5380047ed22c1c956840e26fe14e4a14.pdf",
+      "url": "https://assets.acuity.institute/library/assets/f23d6ca07b5b8b14bdc01be774359ebe5380047ed22c1c956840e26fe14e4a14.pdf",
+      "legacyUrl": "/library/books/Esoteric/Occult/kirk-secret-commonwealth-lang-1893.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "kirk-secret-commonwealth-lang-1893"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:45:02.882039+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "b803d22976c74f918006f5fb658627d503bb7f3a5a29a40db70df43582f703d3",
+      "bytes": 81456616,
+      "key": "library/assets/b803d22976c74f918006f5fb658627d503bb7f3a5a29a40db70df43582f703d3.epub",
+      "url": "https://assets.acuity.institute/library/assets/b803d22976c74f918006f5fb658627d503bb7f3a5a29a40db70df43582f703d3.epub",
+      "legacyUrl": "/library/books/Esoteric/Occult/kirk-secret-commonwealth-lang-1893.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "kirk-secret-commonwealth-lang-1893"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:46:31.524667+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "f0edc9a23e495c57583352e67c68da5498b63b42eb71da33523789972eec5b47",
+      "bytes": 20684774,
+      "key": "library/assets/f0edc9a23e495c57583352e67c68da5498b63b42eb71da33523789972eec5b47.pdf",
+      "url": "https://assets.acuity.institute/library/assets/f0edc9a23e495c57583352e67c68da5498b63b42eb71da33523789972eec5b47.pdf",
+      "legacyUrl": "/library/books/Scripture/Early%20Church%20Fathers/augustine-confessions-pusey-1909.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "augustine-confessions-pusey-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:45:38.477534+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "e66702e49fc3b201689af31e82de6e8cd95a03ddf8f954102a3507a049fc3ef1",
+      "bytes": 2420228,
+      "key": "library/assets/e66702e49fc3b201689af31e82de6e8cd95a03ddf8f954102a3507a049fc3ef1.epub",
+      "url": "https://assets.acuity.institute/library/assets/e66702e49fc3b201689af31e82de6e8cd95a03ddf8f954102a3507a049fc3ef1.epub",
+      "legacyUrl": "/library/books/Scripture/Early%20Church%20Fathers/augustine-confessions-pusey-1909.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "augustine-confessions-pusey-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:45:11.379233+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "6b83a83116e840c669a96618b388a3e6a609b994fd5f4dfa79c30bc624f411c1",
+      "bytes": 10852114,
+      "key": "library/assets/6b83a83116e840c669a96618b388a3e6a609b994fd5f4dfa79c30bc624f411c1.pdf",
+      "url": "https://assets.acuity.institute/library/assets/6b83a83116e840c669a96618b388a3e6a609b994fd5f4dfa79c30bc624f411c1.pdf",
+      "legacyUrl": "/library/books/Scripture/Early%20Church%20Fathers/schaff-ante-nicene-fathers-vol-1-1885.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "schaff-ante-nicene-fathers-vol-1-1885"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:45:27.599094+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "61e09768e1bb2b675bad85c0701ede841df87a8faad58cddad163d21de0fb55b",
+      "bytes": 2712555,
+      "key": "library/assets/61e09768e1bb2b675bad85c0701ede841df87a8faad58cddad163d21de0fb55b.epub",
+      "url": "https://assets.acuity.institute/library/assets/61e09768e1bb2b675bad85c0701ede841df87a8faad58cddad163d21de0fb55b.epub",
+      "legacyUrl": "/library/books/Scripture/Early%20Church%20Fathers/schaff-ante-nicene-fathers-vol-1-1885.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "schaff-ante-nicene-fathers-vol-1-1885"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:45:36.496292+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "b4c27339c65166d988453176842e3a37c73ddda0f5fef694839996dd8e248d5e",
+      "bytes": 9900241,
+      "key": "library/assets/b4c27339c65166d988453176842e3a37c73ddda0f5fef694839996dd8e248d5e.pdf",
+      "url": "https://assets.acuity.institute/library/assets/b4c27339c65166d988453176842e3a37c73ddda0f5fef694839996dd8e248d5e.pdf",
+      "legacyUrl": "/library/books/Scripture/Early%20Church%20Fathers/schaff-npnf-augustine-city-of-god-1887.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "schaff-npnf-augustine-city-of-god-1887"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:45:45.632299+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "b693cb8144801fc6aba214066016eed32afd6550121462b35c8fd5f07a49e8f7",
+      "bytes": 3050257,
+      "key": "library/assets/b693cb8144801fc6aba214066016eed32afd6550121462b35c8fd5f07a49e8f7.epub",
+      "url": "https://assets.acuity.institute/library/assets/b693cb8144801fc6aba214066016eed32afd6550121462b35c8fd5f07a49e8f7.epub",
+      "legacyUrl": "/library/books/Scripture/Early%20Church%20Fathers/schaff-npnf-augustine-city-of-god-1887.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "schaff-npnf-augustine-city-of-god-1887"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:45:54.258584+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "78388b9515258d53378610fe14e33ec55ee6dea448179aa95a6c93fb5c745bf5",
+      "bytes": 9574968,
+      "key": "library/assets/78388b9515258d53378610fe14e33ec55ee6dea448179aa95a6c93fb5c745bf5.pdf",
+      "url": "https://assets.acuity.institute/library/assets/78388b9515258d53378610fe14e33ec55ee6dea448179aa95a6c93fb5c745bf5.pdf",
+      "legacyUrl": "/library/books/Scripture/Early%20Church%20Fathers/palladius-lausiac-history-clarke-1918.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "palladius-lausiac-history-clarke-1918"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:45:56.657953+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "a0a2a295388a86005a44ddd9264460c6a286becfccd6bc8d23f3a2249c80f16d",
+      "bytes": 1561350,
+      "key": "library/assets/a0a2a295388a86005a44ddd9264460c6a286becfccd6bc8d23f3a2249c80f16d.epub",
+      "url": "https://assets.acuity.institute/library/assets/a0a2a295388a86005a44ddd9264460c6a286becfccd6bc8d23f3a2249c80f16d.epub",
+      "legacyUrl": "/library/books/Scripture/Early%20Church%20Fathers/palladius-lausiac-history-clarke-1918.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "palladius-lausiac-history-clarke-1918"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:45:57.132321+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "56140023e7243e711a081198ad236f1062e8e8249d519db5b17bc7ec1849bcc9",
+      "bytes": 22344754,
+      "key": "library/assets/56140023e7243e711a081198ad236f1062e8e8249d519db5b17bc7ec1849bcc9.pdf",
+      "url": "https://assets.acuity.institute/library/assets/56140023e7243e711a081198ad236f1062e8e8249d519db5b17bc7ec1849bcc9.pdf",
+      "legacyUrl": "/library/books/Scripture/Apocrypha%20and%20Pseudepigrapha/charles-testaments-of-the-twelve-patriarchs-1908.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "charles-testaments-of-the-twelve-patriarchs-1908"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:46:15.818518+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "2712e8e425516975722b58e93b7ca7da561c83184ba0588d0af34d8b68ad63d0",
+      "bytes": 941574,
+      "key": "library/assets/2712e8e425516975722b58e93b7ca7da561c83184ba0588d0af34d8b68ad63d0.epub",
+      "url": "https://assets.acuity.institute/library/assets/2712e8e425516975722b58e93b7ca7da561c83184ba0588d0af34d8b68ad63d0.epub",
+      "legacyUrl": "/library/books/Scripture/Apocrypha%20and%20Pseudepigrapha/charles-testaments-of-the-twelve-patriarchs-1908.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "charles-testaments-of-the-twelve-patriarchs-1908"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:46:08.637614+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d9ef9a5f1ba8b0f92e5a34529820f04454706ece145f5325af5a6e735f84216b",
+      "bytes": 11671625,
+      "key": "library/assets/d9ef9a5f1ba8b0f92e5a34529820f04454706ece145f5325af5a6e735f84216b.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d9ef9a5f1ba8b0f92e5a34529820f04454706ece145f5325af5a6e735f84216b.pdf",
+      "legacyUrl": "/library/books/Scripture/Apocrypha%20and%20Pseudepigrapha/charles-apocalypse-of-baruch-1896.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "charles-apocalypse-of-baruch-1896"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:46:32.912154+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "5d68306d8fc63739e2033bcc90fb5c65c7482ffc39e2c51680b66c4897bd5cd9",
+      "bytes": 1524314,
+      "key": "library/assets/5d68306d8fc63739e2033bcc90fb5c65c7482ffc39e2c51680b66c4897bd5cd9.epub",
+      "url": "https://assets.acuity.institute/library/assets/5d68306d8fc63739e2033bcc90fb5c65c7482ffc39e2c51680b66c4897bd5cd9.epub",
+      "legacyUrl": "/library/books/Scripture/Apocrypha%20and%20Pseudepigrapha/charles-apocalypse-of-baruch-1896.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "charles-apocalypse-of-baruch-1896"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:46:18.371320+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "f7e884eba3a25e0ed52341192881378e6f5314396d5a8a73be0f5f11f13262f9",
+      "bytes": 7638783,
+      "key": "library/assets/f7e884eba3a25e0ed52341192881378e6f5314396d5a8a73be0f5f11f13262f9.pdf",
+      "url": "https://assets.acuity.institute/library/assets/f7e884eba3a25e0ed52341192881378e6f5314396d5a8a73be0f5f11f13262f9.pdf",
+      "legacyUrl": "/library/books/Scripture/Apocrypha%20and%20Pseudepigrapha/charles-ascension-of-isaiah-1900.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "charles-ascension-of-isaiah-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:46:26.444317+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "27a7e5879fffa3b06791b2b7801f4315531ec0f4c89e8c627424b48315f4cf27",
+      "bytes": 308129,
+      "key": "library/assets/27a7e5879fffa3b06791b2b7801f4315531ec0f4c89e8c627424b48315f4cf27.epub",
+      "url": "https://assets.acuity.institute/library/assets/27a7e5879fffa3b06791b2b7801f4315531ec0f4c89e8c627424b48315f4cf27.epub",
+      "legacyUrl": "/library/books/Scripture/Apocrypha%20and%20Pseudepigrapha/charles-ascension-of-isaiah-1900.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "charles-ascension-of-isaiah-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:46:27.512318+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "52da0a34eff087b601398015197a3a8e30c9fe6b3f81e0ca802e19d084882bcd",
+      "bytes": 35686647,
+      "key": "library/assets/52da0a34eff087b601398015197a3a8e30c9fe6b3f81e0ca802e19d084882bcd.pdf",
+      "url": "https://assets.acuity.institute/library/assets/52da0a34eff087b601398015197a3a8e30c9fe6b3f81e0ca802e19d084882bcd.pdf",
+      "legacyUrl": "/library/books/Scripture/Apocrypha%20and%20Pseudepigrapha/james-apocryphal-new-testament-1924.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "james-apocryphal-new-testament-1924"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:47:00.105331+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "ffc452db89546ef5de4e108fe4a4721d11a80fed5bc6936b158232969a23525f",
+      "bytes": 16736868,
+      "key": "library/assets/ffc452db89546ef5de4e108fe4a4721d11a80fed5bc6936b158232969a23525f.pdf",
+      "url": "https://assets.acuity.institute/library/assets/ffc452db89546ef5de4e108fe4a4721d11a80fed5bc6936b158232969a23525f.pdf",
+      "legacyUrl": "/library/books/Scripture/Judaism/taylor-pirqe-aboth-1897.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "taylor-pirqe-aboth-1897"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:47:32.132587+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "84f43060d53fcdefded6b21f22e6388f99e60a65079b42eb39e0bd942bc84209",
+      "bytes": 3206408,
+      "key": "library/assets/84f43060d53fcdefded6b21f22e6388f99e60a65079b42eb39e0bd942bc84209.epub",
+      "url": "https://assets.acuity.institute/library/assets/84f43060d53fcdefded6b21f22e6388f99e60a65079b42eb39e0bd942bc84209.epub",
+      "legacyUrl": "/library/books/Scripture/Judaism/taylor-pirqe-aboth-1897.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "taylor-pirqe-aboth-1897"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:46:44.499025+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "875d3be83cb49581598e4f3d96fa93a346124554111bb175aa85150d39edb2fe",
+      "bytes": 20828513,
+      "key": "library/assets/875d3be83cb49581598e4f3d96fa93a346124554111bb175aa85150d39edb2fe.pdf",
+      "url": "https://assets.acuity.institute/library/assets/875d3be83cb49581598e4f3d96fa93a346124554111bb175aa85150d39edb2fe.pdf",
+      "legacyUrl": "/library/books/Scripture/Hinduism/woodroffe-mahanirvana-tantra-1913.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "woodroffe-mahanirvana-tantra-1913"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:47:06.754152+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "d8aa5223beeb1e8e198b6e5697bbc46fb3081f7fcf0a560148a0e2394642e021",
+      "bytes": 241675380,
+      "key": "library/assets/d8aa5223beeb1e8e198b6e5697bbc46fb3081f7fcf0a560148a0e2394642e021.epub",
+      "url": "https://assets.acuity.institute/library/assets/d8aa5223beeb1e8e198b6e5697bbc46fb3081f7fcf0a560148a0e2394642e021.epub",
+      "legacyUrl": "/library/books/Scripture/Hinduism/woodroffe-mahanirvana-tantra-1913.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "woodroffe-mahanirvana-tantra-1913"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:51:08.913145+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "3edc0d640daa6b001a2800178c1cb1b63299a6ae33b5eea9dcb76071496b8ff3",
+      "bytes": 399154,
+      "key": "library/assets/3edc0d640daa6b001a2800178c1cb1b63299a6ae33b5eea9dcb76071496b8ff3.pdf",
+      "url": "https://assets.acuity.institute/library/assets/3edc0d640daa6b001a2800178c1cb1b63299a6ae33b5eea9dcb76071496b8ff3.pdf",
+      "legacyUrl": "/library/books/Scripture/Hinduism/kabir-songs-tagore-1915.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "kabir-songs-tagore-1915"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:47:09.270027+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "95d5b6222da072e0761ae904780d53da7f937fa4eebcc1464f483f3d3d4f882e",
+      "bytes": 170813,
+      "key": "library/assets/95d5b6222da072e0761ae904780d53da7f937fa4eebcc1464f483f3d3d4f882e.epub",
+      "url": "https://assets.acuity.institute/library/assets/95d5b6222da072e0761ae904780d53da7f937fa4eebcc1464f483f3d3d4f882e.epub",
+      "legacyUrl": "/library/books/Scripture/Hinduism/kabir-songs-tagore-1915.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "kabir-songs-tagore-1915"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:47:11.119732+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "fd9e705c9695696b101d8df0f3bb1b3d0166d706f023753a7cc6d6f8efab3e3c",
+      "bytes": 33605306,
+      "key": "library/assets/fd9e705c9695696b101d8df0f3bb1b3d0166d706f023753a7cc6d6f8efab3e3c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/fd9e705c9695696b101d8df0f3bb1b3d0166d706f023753a7cc6d6f8efab3e3c.pdf",
+      "legacyUrl": "/library/books/Sacred-Texts/hindu/griffith-atharva-veda-vol-1-1916.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "griffith-atharva-veda-vol-1-1916"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:48:25.488757+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "5a983d064504e2932b8b813b182b8784929d2cd29f799947cf461cbe7da9153c",
+      "bytes": 700810,
+      "key": "library/assets/5a983d064504e2932b8b813b182b8784929d2cd29f799947cf461cbe7da9153c.epub",
+      "url": "https://assets.acuity.institute/library/assets/5a983d064504e2932b8b813b182b8784929d2cd29f799947cf461cbe7da9153c.epub",
+      "legacyUrl": "/library/books/Sacred-Texts/hindu/griffith-atharva-veda-vol-1-1916.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "griffith-atharva-veda-vol-1-1916"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:47:35.747005+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "da5fe5e66f2b6572176cc4fd98d403de46fbd417b8c43a4ff7b43e68c488841a",
+      "bytes": 28929000,
+      "key": "library/assets/da5fe5e66f2b6572176cc4fd98d403de46fbd417b8c43a4ff7b43e68c488841a.pdf",
+      "url": "https://assets.acuity.institute/library/assets/da5fe5e66f2b6572176cc4fd98d403de46fbd417b8c43a4ff7b43e68c488841a.pdf",
+      "legacyUrl": "/library/books/Scripture/Buddhism/rhys-davids-digha-nikaya-part-1-1899.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "rhys-davids-digha-nikaya-part-1-1899"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:48:50.322531+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "2c2cb9a1c2a2603385545c84025e35da95a0a7a7c209d0a3c70e953098552f43",
+      "bytes": 407764585,
+      "key": "library/assets/2c2cb9a1c2a2603385545c84025e35da95a0a7a7c209d0a3c70e953098552f43.epub",
+      "url": "https://assets.acuity.institute/library/assets/2c2cb9a1c2a2603385545c84025e35da95a0a7a7c209d0a3c70e953098552f43.epub",
+      "legacyUrl": "/library/books/Scripture/Buddhism/rhys-davids-digha-nikaya-part-1-1899.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "rhys-davids-digha-nikaya-part-1-1899"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:54:27.823148+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "6dd9381b1f8116e953183c3d2aa2b05109e591ecb2d76bb850591fe581ca2b45",
+      "bytes": 1512057,
+      "key": "library/assets/6dd9381b1f8116e953183c3d2aa2b05109e591ecb2d76bb850591fe581ca2b45.epub",
+      "url": "https://assets.acuity.institute/library/assets/6dd9381b1f8116e953183c3d2aa2b05109e591ecb2d76bb850591fe581ca2b45.epub",
+      "legacyUrl": "/library/books/Scripture/Buddhism/sujato-long-discourses-digha-nikaya-2026.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sujato-long-discourses-digha-nikaya-2026"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:49:01.918297+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "d9ab6c14eb63cee4cfc71bf54c6e369c740931e9dcfe024275c29be8041993ea",
+      "bytes": 1351689,
+      "key": "library/assets/d9ab6c14eb63cee4cfc71bf54c6e369c740931e9dcfe024275c29be8041993ea.epub",
+      "url": "https://assets.acuity.institute/library/assets/d9ab6c14eb63cee4cfc71bf54c6e369c740931e9dcfe024275c29be8041993ea.epub",
+      "legacyUrl": "/library/books/Scripture/Buddhism/sujato-numbered-discourses-anguttara-nikaya-2026.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sujato-numbered-discourses-anguttara-nikaya-2026"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:49:14.660726+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "713b76931638bccb3cd58a5a07bb368a3a991a3749e6d5a7fd8d314c59dd8a6a",
+      "bytes": 17524692,
+      "key": "library/assets/713b76931638bccb3cd58a5a07bb368a3a991a3749e6d5a7fd8d314c59dd8a6a.pdf",
+      "url": "https://assets.acuity.institute/library/assets/713b76931638bccb3cd58a5a07bb368a3a991a3749e6d5a7fd8d314c59dd8a6a.pdf",
+      "legacyUrl": "/library/books/Scripture/Buddhism/strong-udana-1902.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "strong-udana-1902"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:50:28.117440+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "748748afa67e02121eb19b19a1f2b81bfd2cfc0e5100d400c3f3ada5e3f5330e",
+      "bytes": 4533014,
+      "key": "library/assets/748748afa67e02121eb19b19a1f2b81bfd2cfc0e5100d400c3f3ada5e3f5330e.epub",
+      "url": "https://assets.acuity.institute/library/assets/748748afa67e02121eb19b19a1f2b81bfd2cfc0e5100d400c3f3ada5e3f5330e.epub",
+      "legacyUrl": "/library/books/Scripture/Buddhism/strong-udana-1902.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "strong-udana-1902"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:50:45.745441+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "c7ebb7949bcc6545468121334bede72ee36057ccf7ed21295542ddd6253bcee2",
+      "bytes": 75646673,
+      "key": "library/assets/c7ebb7949bcc6545468121334bede72ee36057ccf7ed21295542ddd6253bcee2.pdf",
+      "url": "https://assets.acuity.institute/library/assets/c7ebb7949bcc6545468121334bede72ee36057ccf7ed21295542ddd6253bcee2.pdf",
+      "legacyUrl": "/library/books/Scripture/Buddhism/rhys-davids-therigatha-1909.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "rhys-davids-therigatha-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:52:42.076977+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "8b804a8eb9e3e21b1f77551226c7ab4a2d35d66f50bbdb11938e01e18538acb9",
+      "bytes": 2523138,
+      "key": "library/assets/8b804a8eb9e3e21b1f77551226c7ab4a2d35d66f50bbdb11938e01e18538acb9.epub",
+      "url": "https://assets.acuity.institute/library/assets/8b804a8eb9e3e21b1f77551226c7ab4a2d35d66f50bbdb11938e01e18538acb9.epub",
+      "legacyUrl": "/library/books/Scripture/Buddhism/rhys-davids-therigatha-1909.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "rhys-davids-therigatha-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:51:26.991263+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "1f702d286042f299bfed963d9af78cad653db103827a39e486da0a92c560572c",
+      "bytes": 42404485,
+      "key": "library/assets/1f702d286042f299bfed963d9af78cad653db103827a39e486da0a92c560572c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/1f702d286042f299bfed963d9af78cad653db103827a39e486da0a92c560572c.pdf",
+      "legacyUrl": "/library/books/Scripture/Buddhism/evans-wentz-milarepa-1928.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "evans-wentz-milarepa-1928"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:21.608278+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "5743817c1ea9098848831cdd41bb176d01dcd27a231c6d029e284766f2eb78ae",
+      "bytes": 8746039,
+      "key": "library/assets/5743817c1ea9098848831cdd41bb176d01dcd27a231c6d029e284766f2eb78ae.pdf",
+      "url": "https://assets.acuity.institute/library/assets/5743817c1ea9098848831cdd41bb176d01dcd27a231c6d029e284766f2eb78ae.pdf",
+      "legacyUrl": "/library/books/Sacred-Texts/mesopotamian/king-seven-tablets-of-creation-vol-1-1902.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "king-seven-tablets-of-creation-vol-1-1902"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:16.207125+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "80b0508304a346c848030eb2f7b0da93966cdb611558460b4e3254bcca7d0538",
+      "bytes": 457060,
+      "key": "library/assets/80b0508304a346c848030eb2f7b0da93966cdb611558460b4e3254bcca7d0538.epub",
+      "url": "https://assets.acuity.institute/library/assets/80b0508304a346c848030eb2f7b0da93966cdb611558460b4e3254bcca7d0538.epub",
+      "legacyUrl": "/library/books/Sacred-Texts/mesopotamian/king-seven-tablets-of-creation-vol-1-1902.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "king-seven-tablets-of-creation-vol-1-1902"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:18.315508+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "05fdc622d3097dbee04718c76e829923d64161348ff5bccdde9b5de558cc1064",
+      "bytes": 5199221,
+      "key": "library/assets/05fdc622d3097dbee04718c76e829923d64161348ff5bccdde9b5de558cc1064.pdf",
+      "url": "https://assets.acuity.institute/library/assets/05fdc622d3097dbee04718c76e829923d64161348ff5bccdde9b5de558cc1064.pdf",
+      "legacyUrl": "/library/books/Sacred-Texts/egyptian/gunn-instruction-of-ptah-hotep-1912.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "gunn-instruction-of-ptah-hotep-1912"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:24.224651+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "0eda38eeb884e0fd1bd781555ced476c5ade2bbd175b033bb9eb295ee38132d5",
+      "bytes": 129637,
+      "key": "library/assets/0eda38eeb884e0fd1bd781555ced476c5ade2bbd175b033bb9eb295ee38132d5.epub",
+      "url": "https://assets.acuity.institute/library/assets/0eda38eeb884e0fd1bd781555ced476c5ade2bbd175b033bb9eb295ee38132d5.epub",
+      "legacyUrl": "/library/books/Sacred-Texts/egyptian/gunn-instruction-of-ptah-hotep-1912.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "gunn-instruction-of-ptah-hotep-1912"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:23.611869+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "b77927dcdfe2d2b0d0b6008e9f67bab85092df9f2b7c35b185b37db92ece3a6a",
+      "bytes": 465822,
+      "key": "library/assets/b77927dcdfe2d2b0d0b6008e9f67bab85092df9f2b7c35b185b37db92ece3a6a.pdf",
+      "url": "https://assets.acuity.institute/library/assets/b77927dcdfe2d2b0d0b6008e9f67bab85092df9f2b7c35b185b37db92ece3a6a.pdf",
+      "legacyUrl": "/library/books/Philosophy/Neoplatonism/inge-neoplatonism-upon-christianity-ajt-1900.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "inge-neoplatonism-upon-christianity-ajt-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:25.078753+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "6fd3f27d626a577f6aa5a80fda6882cd2f35d520836cf8c5238a0a16505791c0",
+      "bytes": 31526,
+      "key": "library/assets/6fd3f27d626a577f6aa5a80fda6882cd2f35d520836cf8c5238a0a16505791c0.epub",
+      "url": "https://assets.acuity.institute/library/assets/6fd3f27d626a577f6aa5a80fda6882cd2f35d520836cf8c5238a0a16505791c0.epub",
+      "legacyUrl": "/library/books/Philosophy/Neoplatonism/inge-neoplatonism-upon-christianity-ajt-1900.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "inge-neoplatonism-upon-christianity-ajt-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:25.026190+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "300edbc3811423267265059be9df8b455e1a5c40ffe61494141449182d387957",
+      "bytes": 1794275,
+      "key": "library/assets/300edbc3811423267265059be9df8b455e1a5c40ffe61494141449182d387957.pdf",
+      "url": "https://assets.acuity.institute/library/assets/300edbc3811423267265059be9df8b455e1a5c40ffe61494141449182d387957.pdf",
+      "legacyUrl": "/library/books/Philosophy/Neoplatonism/bentwich-philo-to-plotinus-jqr-1913.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "bentwich-philo-to-plotinus-jqr-1913"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:28.866573+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "3e9540e3175615f03dd46711d744e068d3c63cf953bce9dfb2e3fdae3fd583ee",
+      "bytes": 1656589,
+      "key": "library/assets/3e9540e3175615f03dd46711d744e068d3c63cf953bce9dfb2e3fdae3fd583ee.pdf",
+      "url": "https://assets.acuity.institute/library/assets/3e9540e3175615f03dd46711d744e068d3c63cf953bce9dfb2e3fdae3fd583ee.pdf",
+      "legacyUrl": "/library/books/Philosophy/Vedanta/radhakrishnan-vedanta-and-maya-ije-1914.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "radhakrishnan-vedanta-and-maya-ije-1914"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:28.727424+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "ffd9aeedae209b4977d6a83c8fd0837f286a26b619fb2624da64ed023d9b1320",
+      "bytes": 1054766,
+      "key": "library/assets/ffd9aeedae209b4977d6a83c8fd0837f286a26b619fb2624da64ed023d9b1320.pdf",
+      "url": "https://assets.acuity.institute/library/assets/ffd9aeedae209b4977d6a83c8fd0837f286a26b619fb2624da64ed023d9b1320.pdf",
+      "legacyUrl": "/library/books/Philosophy/Daoist%20Philosophy/liu-origin-of-taoism-monist-1917.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "liu-origin-of-taoism-monist-1917"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:31.141452+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "acfa079ceb7e92fa3647f90a6613e91cbeb6477519e00813036065b3db61595f",
+      "bytes": 671167,
+      "key": "library/assets/acfa079ceb7e92fa3647f90a6613e91cbeb6477519e00813036065b3db61595f.pdf",
+      "url": "https://assets.acuity.institute/library/assets/acfa079ceb7e92fa3647f90a6613e91cbeb6477519e00813036065b3db61595f.pdf",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/james-suggestion-about-mysticism-1910.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "james-suggestion-about-mysticism-1910"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:31.123116+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "eb37b565155061b88aefb9aab0fe92d75e347337318134a3464649adfc50a2ad",
+      "bytes": 18392,
+      "key": "library/assets/eb37b565155061b88aefb9aab0fe92d75e347337318134a3464649adfc50a2ad.epub",
+      "url": "https://assets.acuity.institute/library/assets/eb37b565155061b88aefb9aab0fe92d75e347337318134a3464649adfc50a2ad.epub",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/james-suggestion-about-mysticism-1910.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "james-suggestion-about-mysticism-1910"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:31.868063+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d7e2a558fa7a1341c8c49430021b922e1d619afe8e0ba07b361bba35dd89733c",
+      "bytes": 523610,
+      "key": "library/assets/d7e2a558fa7a1341c8c49430021b922e1d619afe8e0ba07b361bba35dd89733c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d7e2a558fa7a1341c8c49430021b922e1d619afe8e0ba07b361bba35dd89733c.pdf",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/neubauer-bahir-and-the-zohar-jqr-1892.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "neubauer-bahir-and-the-zohar-jqr-1892"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:32.624796+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "d1b66c531fc2c519fa09f341efcb9ae7d246c21244d43699776837022a7f5fd8",
+      "bytes": 24153,
+      "key": "library/assets/d1b66c531fc2c519fa09f341efcb9ae7d246c21244d43699776837022a7f5fd8.epub",
+      "url": "https://assets.acuity.institute/library/assets/d1b66c531fc2c519fa09f341efcb9ae7d246c21244d43699776837022a7f5fd8.epub",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/neubauer-bahir-and-the-zohar-jqr-1892.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "neubauer-bahir-and-the-zohar-jqr-1892"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:32.554315+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "e6b06b57dca57056ced2a4ab843e945b3bd0137ce5d501ed76e21bf3e5e0e9f7",
+      "bytes": 3677586,
+      "key": "library/assets/e6b06b57dca57056ced2a4ab843e945b3bd0137ce5d501ed76e21bf3e5e0e9f7.pdf",
+      "url": "https://assets.acuity.institute/library/assets/e6b06b57dca57056ced2a4ab843e945b3bd0137ce5d501ed76e21bf3e5e0e9f7.pdf",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/margoliouth-ether-in-the-kabbalah-jqr-1908.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "margoliouth-ether-in-the-kabbalah-jqr-1908"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:37.609701+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "7bcd21b9497804d250baebb4a701f807bd15b2cd04cf57adadbdb1213092ecad",
+      "bytes": 58505,
+      "key": "library/assets/7bcd21b9497804d250baebb4a701f807bd15b2cd04cf57adadbdb1213092ecad.epub",
+      "url": "https://assets.acuity.institute/library/assets/7bcd21b9497804d250baebb4a701f807bd15b2cd04cf57adadbdb1213092ecad.epub",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/margoliouth-ether-in-the-kabbalah-jqr-1908.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "margoliouth-ether-in-the-kabbalah-jqr-1908"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:33.461344+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "b31abca85e7c055db1fce26820644063c5bc48c116ef4dfa1b416ee068dd0779",
+      "bytes": 962988,
+      "key": "library/assets/b31abca85e7c055db1fce26820644063c5bc48c116ef4dfa1b416ee068dd0779.pdf",
+      "url": "https://assets.acuity.institute/library/assets/b31abca85e7c055db1fce26820644063c5bc48c116ef4dfa1b416ee068dd0779.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/browne-theophrastos-sacred-art-1920.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "browne-theophrastos-sacred-art-1920"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:37.845342+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "99d282c20a4ae6c55f7fae7b054ef16787b144e51cb6441088a5d7548d60a55d",
+      "bytes": 1006669,
+      "key": "library/assets/99d282c20a4ae6c55f7fae7b054ef16787b144e51cb6441088a5d7548d60a55d.pdf",
+      "url": "https://assets.acuity.institute/library/assets/99d282c20a4ae6c55f7fae7b054ef16787b144e51cb6441088a5d7548d60a55d.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/hopkins-earliest-alchemy-1918.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "hopkins-earliest-alchemy-1918"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-11-30T11:53:39.403246+00:00",
+      "verification": "independent GET byte count and SHA-256"
     }
   ],
-  "release": "2026-11-18-r2-v5",
+  "release": "2026-11-30-r2-v6",
   "publication": {
-    "confirmedAt": "2026-10-27T13:47:54.019Z",
-    "scope": "All 617 unique approved corpus files are public; user explicitly confirmed the 391 previously flagged files."
+    "confirmedAt": "2026-11-30T12:00:00Z",
+    "scope": "Added 155 independently verified expansion assets. All previously public keys remain public."
   }
 }

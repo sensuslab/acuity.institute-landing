@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-const fields=['id','title','subtitle','author','translator','collection','period','language','description','shortDescription','editionNote','tags','accent','order','categoryKey','categoryPath','categoryLabel','kind','primaryFormat','capabilities','pages','pdfBytes','direction','rights','rightsMetadata','trademark','sourceMetadata','sourcePath','upstreamCommit','sourceBodySha256','relatedEditionIds','atlasSourceId'];
+const fields=['id','title','subtitle','author','translator','collection','period','language','description','shortDescription','editionNote','tags','accent','order','categoryKey','categoryPath','categoryLabel','kind','primaryFormat','capabilities','pages','pdfBytes','direction','rights','rightsMetadata','trademark','sourceMetadata','sourcePath','upstreamCommit','sourceBodySha256','relatedEditionIds','atlasSourceId','audio'];
 function clean(value) {
   if(typeof value==='string')return value.replace(/https?:\/\/[^\s"'<>]+/gi,url=>{
     try {const u=new URL(url);if(/(^|\.)dropbox\.com$|(^|\.)dropboxusercontent\.com$/.test(u.hostname)||[...u.searchParams.keys()].some(k=>/token|signature|secret|^(rlkey|api_key|key|sig|auth)$/i.test(k)))return '[provenance retained privately]';}catch { /* Ordinary text is retained. */ }

@@ -1,0 +1,133 @@
+.ages-constellation {
+  --star-brass: #e9ca87;
+  --star-light: #fff5d7;
+  position: relative;
+  isolation: isolate;
+  padding: 0 clamp(1.25rem, 4.2vw, 4.5rem) 9px;
+  color: var(--star-light);
+}
+
+.ages-starplot { position: relative; height: 192px; }
+.ages-star-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.ages-star-lines path, .ages-star-lines polyline { fill: none; vector-effect: non-scaling-stroke; }
+.ages-axis-mark { stroke: #f0d79c42; stroke-dasharray: 1 5; }
+.ages-star-plumb { stroke: #f5cc7b83; stroke-dasharray: 2 3; }
+.ages-star-thread { stroke: #f4d69cd1; stroke-width: 1.3; filter: drop-shadow(0 1px 2px #18312f); }
+.ages-star-axis { stroke: #d6c494a8; }
+.ages-star-tick { position: absolute; top: 174px; transform: translateX(-50%); color: #f0e5c9; font: 500 10px/1.4 var(--tl-mono, monospace); text-shadow: 0 1px 4px #061010; white-space: nowrap; }
+
+.ages-star {
+  position: absolute;
+  z-index: 1;
+  animation: ages-star-in .45s backwards ease-out;
+  animation-delay: var(--star-delay);
+}
+.ages-star:is(:hover, :focus-within) { z-index: 2; }
+.ages-star-hit, .ages-star-tag, .ages-star-count { position: absolute; cursor: pointer; }
+.ages-star-hit { inset: -15px auto auto -15px; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; }
+.ages-star-core {
+  display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fffbea 0 21%, #eac27a 23% 35%, #172925 39% 59%, #efd291 63% 70%, transparent 73%);
+  box-shadow: 0 0 0 3px #59432266, 0 0 0 4px #ffe1a254, 0 0 14px #efbb5080;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.ages-star:is(:hover, :focus-within) .ages-star-core { transform: scale(1.24); box-shadow: 0 0 0 4px #edc9894d, 0 0 18px #fbd07c; }
+.ages-star-tag {
+  transform: translateX(-50%);
+  top: 13px;
+  width: max-content;
+  max-width: 128px;
+  padding: 3px 7px 4px;
+  border-radius: 3px;
+  background: #102325eb;
+  border: 1px solid #cbb58668;
+  text-align: center;
+  box-shadow: 0 2px 6px #040e1030;
+  color: #fff5df;
+}
+.ages-star-tag strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 500 13px/1.17 Georgia, serif; }
+.ages-star-tag small { display: block; margin-top: 2px; color: var(--star-brass); font: 500 9px/1.3 var(--tl-mono, monospace); }
+.ages-star-leading .ages-star-tag { transform: translateX(-9%); text-align: left; }
+.ages-star-trailing .ages-star-tag { transform: translateX(-91%); text-align: right; }
+.ages-star-count {
+  bottom: 20px;
+  left: 22px;
+  min-width: 26px;
+  min-height: 24px;
+  padding: 1px 5px;
+  color: #ffdda0;
+  text-shadow: 0 1px 3px #0c1715, 0 0 5px #071513;
+  font: 600 10px/1 var(--tl-mono, monospace);
+}
+.ages-star-trailing .ages-star-count { left: auto; right: 21px; }
+.ages-star :is(button:hover, button:focus-visible) { color: #ffde97; }
+.ages-constellation :focus-visible { outline: 2px solid #f8d995; outline-offset: 2px; }
+.ages-star-preview {
+  position: absolute;
+  left: 0;
+  top: -8px;
+  z-index: 3;
+  width: min(42%, 290px);
+  padding: 11px 14px;
+  pointer-events: none;
+  border: 1px solid #b8a378;
+  border-radius: 4px;
+  box-shadow: 0 8px 35px #060b0d66;
+  background: #112426f7;
+  color: #fcf2dc;
+}
+.ages-star-preview.ages-preview-right { left: auto; right: 0; }
+.ages-star-preview > span { display: block; color: var(--star-brass); font: 500 10px/1.35 var(--tl-mono, monospace); }
+.ages-star-preview strong { display: block; font: 500 19px/1.08 Georgia, serif; margin: 5px 0; }
+.ages-star-preview p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; font: 400 12px/1.45 system-ui, sans-serif; color: #e4e4d7; }
+.ages-star-preview small { display: block; margin-top: 5px; color: #e9ca87; font: 500 10px/1.3 var(--tl-mono, monospace); }
+.ages-star-audio-note { display: inline-flex; align-items: center; gap: 5px; margin-top: 6px; padding: 3px 7px; border: 1px solid #9dc0aa4d; border-radius: 999px; color: #cde3d3; font: 500 10px/1.25 system-ui, sans-serif; }
+.ages-sky-empty { position: absolute; top: 42%; left: 50%; width: max-content; max-width: 95%; transform: translateX(-50%); padding: 8px 14px; color: #fff0d3; background: #102325e8; font-size: .9rem; border: 1px solid #e0c38d55; border-radius: 3px; text-align: center; }
+
+.ages-star-dialog { margin: auto; padding: 0; width: min(500px, calc(100% - 2rem)); max-height: min(570px, 78dvh); overflow: auto; border: 1px solid #a68e63; border-radius: 7px; color: #f6eedb; background: #152729; box-shadow: 0 20px 60px #0711139c; }
+.ages-star-dialog::backdrop { background: #091312b8; }
+.ages-star-dialog-body { position: relative; padding: clamp(1.25rem, 3vw, 2rem); }
+.ages-star-dialog-body > p { color: #e3c58b; font: 500 .74rem/1.4 var(--tl-mono, monospace); }
+.ages-star-dialog h2 { padding-right: 34px; margin: 4px 0 18px; color: #fff2d8; font: 400 clamp(26px, 5vw, 35px)/1.12 Georgia, serif; }
+.ages-star-close { position: absolute; top: 12px; right: 12px; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; }
+.ages-star-close:hover { background: #ffffff10; }
+.ages-star-dialog li { border-top: 1px solid #d1b7813b; }
+.ages-star-dialog-row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .75rem; padding: 9px 2px; }
+.ages-star-dialog-open { flex: 1; min-width: 180px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 2px 0; text-align: left; }
+.ages-star-dialog-open:hover { color: #ffdc9a; }
+.ages-star-dialog li strong, .ages-star-dialog li small { display: block; }
+.ages-star-dialog li strong { font: 500 17px/1.25 Georgia, serif; }
+.ages-star-dialog li small { margin-top: 4px; color: #dacdb4; font: 400 12px/1.45 system-ui, sans-serif; }
+.ages-star-dialog-open svg { flex: none; color: #e4c68b; }
+.ages-star-audio-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border: 1px solid #9dc0aa55;
+  border-radius: 999px;
+  background: #89b29a14;
+  color: #cde3d3;
+  font: 500 11px/1.2 system-ui, sans-serif;
+  white-space: nowrap;
+}
+.ages-star-audio-btn:hover { background: #89b29a28; border-color: #9dc0aa; color: #fff; }
+.ages-star-audio-btn-explainer { border-color: #a997cc55; background: #9f8cd014; color: #d7cce9; }
+.ages-star-audio-btn-explainer:hover { background: #9f8cd028; border-color: #b8a6dc; color: #fff; }
+@keyframes ages-star-in { from { opacity: 0; translate: 0 4px; } to { opacity: 1; translate: 0 0; } }
+@media (max-width: 620px) {
+  .ages-constellation { padding-inline: 1.65rem; }
+  .ages-star-tag { max-width: 95px; }
+  .ages-star-tag strong { font-size: 12px; }
+  .ages-star-tick { font-size: 9px; }
+  .ages-star-preview { width: min(51%, 200px); padding: 7px 9px; }
+  .ages-star-preview strong { font-size: 15px; }
+  .ages-star-preview p { font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ages-star { animation: none; }
+  .ages-star-core { transition: none; }
+}

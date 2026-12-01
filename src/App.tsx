@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 const LibraryPage = lazy(() => import('./components/LibraryPage'));
+const LibraryTimelinePage = lazy(() => import('./pages/LibraryTimelinePage'));
 import Navigation from './components/Navigation';
 import HeroSection from './components/HeroSection';
 import ManifestoSection from './components/ManifestoSection';
@@ -115,6 +116,11 @@ export default function App() {
     <Routes>
       <Route path="/" element={libraryHost ? <LibraryEntry /> : <HomePage />} />
       <Route path="/library" element={<LibraryEntry />} />
+      <Route path="/library/timeline" element={
+        <Suspense fallback={<main id="main" className="p-12 text-starlight">Opening the Library Timeline…</main>}>
+          <LibraryTimelinePage />
+        </Suspense>
+      } />
       <Route path="/tools" element={<ToolsShell><ToolsIndex /></ToolsShell>} />
       <Route path="/tools/agent" element={<ToolsShell><AgentPage /></ToolsShell>} />
       <Route path="/tools/codex" element={<ToolsShell><CodexPage /></ToolsShell>} />

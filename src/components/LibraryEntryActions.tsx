@@ -1,5 +1,5 @@
-import { ArrowDownToLine, Bookmark, BookOpen, FileText, Presentation, Share2 } from 'lucide-react';
-import { canReadEbook, type LibraryBook } from '../data/library';
+import { ArrowDownToLine, Bookmark, BookOpen, FileText, Headphones, PlayCircle, Presentation, Share2 } from 'lucide-react';
+import { audioBadgeLabel, canReadEbook, isExplainerVideo, type LibraryBook } from '../data/library';
 import type { ReaderMode } from './BookActions';
 import { libraryArticleUrl, showArticleShare } from './libraryShare';
 import './libraryShare.css';
@@ -43,10 +43,11 @@ export function ShareArticleButton({ book, showLabel = false }: {
   );
 }
 
-export function LibraryFormatActions({ book, onOpen, onOverview }: {
+export function LibraryFormatActions({ book, onOpen, onOverview, onAudio }: {
   book: LibraryBook;
   onOpen: (mode: ReaderMode) => void;
   onOverview: () => void;
+  onAudio?: () => void;
 }) {
   const downloads = [
     { label: 'EPUB', url: book.epub },
@@ -54,10 +55,12 @@ export function LibraryFormatActions({ book, onOpen, onOverview }: {
     { label: 'PowerPoint', url: book.pptx },
     { label: 'Markdown', url: book.markdown },
   ].filter(file => file.url);
+  const explainer = isExplainerVideo(book.audio);
 
   return <>
     {canReadEbook(book) && <button className="library-icon-action" aria-label={`Read ${book.title} as an e-book`} title="Read E-Book" onClick={() => onOpen('ebook')}><BookOpen size={17} aria-hidden="true" /></button>}
     {!!book.overviews?.length && <button className="library-icon-action" aria-label={`Visual overview of ${book.title}`} title="Visual overview available" onClick={onOverview}><Presentation size={17} aria-hidden="true" /></button>}
+    {book.audio && onAudio && <button className="library-icon-action" aria-label={`${audioBadgeLabel(book.audio)} for ${book.title}`} title={audioBadgeLabel(book.audio)} onClick={onAudio}>{explainer ? <PlayCircle size={17} aria-hidden="true" /> : <Headphones size={17} aria-hidden="true" />}</button>}
     {book.pdf && <button className="library-icon-action" aria-label={`Read ${book.title} as a PDF`} title="Read PDF" onClick={() => onOpen('pdf')}><FileText size={17} aria-hidden="true" /></button>}
     {!!downloads.length && <details className="library-download-menu">
       <summary className="library-icon-action" aria-label={`Download formats for ${book.title}`} title="Download formats"><ArrowDownToLine size={17} aria-hidden="true" /></summary>

@@ -7,8 +7,12 @@ const categories = JSON.parse(fs.readFileSync('src/data/libraryCategories.json',
 const registry = fs.existsSync('content/library-r2-registry.json') ? JSON.parse(fs.readFileSync('content/library-r2-registry.json', 'utf8')) : {assets: []};
 const verifiedAt = new Map(registry.assets.map(asset => [asset.sha256, asset.verifiedAt]));
 const escape = text => String(text).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-const title = 'Open Library | Ancient Wisdom & Philosophy | Acuity Institute';
-const description = 'Read and download PDF and EPUB editions of ancient wisdom, philosophy and esoteric traditions. Explore source editions in the Acuity open library.';
+const indexPage = {
+  path: '/library/',
+  title: 'Open Library | Ancient Wisdom & Philosophy | Acuity Institute',
+  description: 'Read and download PDF and EPUB editions of ancient wisdom, philosophy and esoteric traditions. Explore source editions in the Acuity open library.',
+};
+const timelinePage = JSON.parse(fs.readFileSync('src/data/pageMetadata.json', 'utf8'))['/library/timeline/'];
 validateSlugs(books);
 const {hubs, byKey} = categoryHubs(books, categories);
 const texts = pageTexts(books);
@@ -21,20 +25,37 @@ html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `
   .replace(/https:\/\/acuity\.institute\/og-agent\.jpg/g, 'https://acuity.institute/og.png')
   .replace(/(<meta property="og:image:type" content=")[^"]*/, '$1image/png')
   .replace(/(<meta (?:property="og:image:alt"|name="twitter:image:alt") content=")[^"]*/g, '$1Acuity Institute: Pathways to wisdom.');
-html = html.replace(/<title>.*?<\/title>/, `<title>${title}</title>`)
-  .replace(/(<meta name="description" content=")[^"]*/, `$1${description}`)
-  .replace(/(<link rel="canonical" href=")[^"]*/, '$1https://acuity.institute/library/')
-  .replace(/(<meta property="og:url" content=")[^"]*/, '$1https://acuity.institute/library/')
-  .replace(/(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*/g, `$1${title}`)
-  .replace(/(<meta (?:property="og:description"|name="twitter:description") content=")[^"]*/g, `$1${description}`);
-// Crawlable index: plain links to every record page and collection hub. React replaces it on mount.
-html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root">${renderIndexBody(books, {hubs, description})}</div>`);
-const structured = {'@context':'https://schema.org','@type':'CollectionPage','@id':'https://acuity.institute/library/#collection',url:'https://acuity.institute/library/',name:'Acuity Open Library',description,
+function writeLibraryPage({path, title, description}, body, structured) {
+  const canonical = ORIGIN + path;
+  const page = html.replace(/<title>.*?<\/title>/, () => `<title>${escape(title)}</title>`)
+    .replace(/(<meta name="description" content=")[^"]*/, (_match, tag) => tag + escape(description))
+    .replace(/(<link rel="canonical" href=")[^"]*/, (_match, tag) => tag + canonical)
+    .replace(/(<meta property="og:url" content=")[^"]*/, (_match, tag) => tag + canonical)
+    .replace(/(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*/g, (_match, tag) => tag + escape(title))
+    .replace(/(<meta (?:property="og:description"|name="twitter:description") content=")[^"]*/g, (_match, tag) => tag + escape(description))
+    .replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root">${body}</div>`)
+    .replace('</head>', () => `<script type="application/ld+json">${JSON.stringify(structured).replace(/</g,'\\u003c')}</script></head>`);
+  fs.mkdirSync(`dist${path}`, {recursive: true});
+  fs.writeFileSync(`dist${path}index.html`, withBrandIcons(page, 'library'));
+}
+
+// React replaces the crawlable catalogue and the timeline's reading fallback on mount.
+const structured = {'@context':'https://schema.org','@type':'CollectionPage','@id':'https://acuity.institute/library/#collection',url:'https://acuity.institute/library/',name:'Acuity Open Library',description:indexPage.description,
   isPartOf:{'@id':'https://acuity.institute/#website'},publisher:{'@id':'https://acuity.institute/#organization'},
   hasPart:hubs.filter(h=>h.depth===0).map(h=>({'@type':'CollectionPage',name:h.label,url:ORIGIN+h.path})),
   mainEntity:{'@type':'ItemList',numberOfItems:books.length,itemListElement:books.map((book,i)=>({'@type':'ListItem',position:i+1,url:ORIGIN+bookPath(book),name:book.title}))}};
-html = html.replace('</head>', `<script type="application/ld+json">${JSON.stringify(structured).replace(/</g,'\\u003c')}</script></head>`);
-fs.mkdirSync('dist/library', {recursive:true}); fs.writeFileSync('dist/library/index.html',withBrandIcons(html, 'library'));
+writeLibraryPage(indexPage, renderIndexBody(books, {hubs, description: indexPage.description}), structured);
+writeLibraryPage(timelinePage, `<main id="main" class="home-fallback" tabindex="-1">
+<p><a href="/library/">Acuity Open Library</a></p>
+<h1>${escape(timelinePage.name)}</h1>
+<p>${escape(timelinePage.description)}</p>
+<p><a href="/library/timeline/?layout=journey&amp;view=content">Journey through time</a> in the immersive timeline.</p>
+<noscript><p>Enable JavaScript to use the interactive timeline.</p></noscript>
+</main>`, {
+  '@context': 'https://schema.org', '@type': 'WebPage',
+  url: ORIGIN + timelinePage.path, name: timelinePage.name, description: timelinePage.description,
+  isPartOf: {'@id': structured['@id']},
+});
 await build({ entryPoints: ['src/components/libraryShare.ts'], bundle: true, format: 'esm', minify: true, outfile: 'dist/library/share.js' });
 fs.copyFileSync('src/components/libraryShare.css', 'dist/library/share.css');
 
@@ -58,7 +79,7 @@ const leaked = [...fs.readdirSync('dist/library', {recursive:true})].filter(f =>
 if (leaked || books.some(b => b.sourceUrl && !isPublicSourceUrl(b.sourceUrl))) throw new Error('Access-bearing source URL reached generated Library pages');
 
 const libraryLastmod = [TEMPLATE_DATE, ...sitemapEntries.map(entry => entry.lastmod)].sort().at(-1);
-const urls = [{path:'/', lastmod: libraryLastmod}, {path:'/library/', lastmod: libraryLastmod}, {path:'/about/'}, {path:'/privacy/'}, ...sitemapEntries];
+const urls = [{path:'/', lastmod: libraryLastmod}, {path:indexPage.path, lastmod: libraryLastmod}, {path:timelinePage.path}, {path:'/about/'}, {path:'/privacy/'}, ...sitemapEntries];
 fs.writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u=>`<url><loc>${ORIGIN}${escape(u.path)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
 if (fs.existsSync('dist/llms.txt')) {
   const llms = fs.readFileSync('dist/llms.txt', 'utf8');

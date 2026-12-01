@@ -1,6 +1,35 @@
 import catalogue from './libraryCatalogue.json';
 import categoryIndex from './libraryCategories.json';
 import readerGuideData from './readerGuide.json';
+import {
+  audioActionLabel,
+  audioBadgeLabel,
+  audioCompactLabel,
+  isAudiobook,
+  isExplainerVideo,
+  mergeBundledAudio,
+  mergeCatalogueWithBundled,
+  youtubeEmbedUrl,
+  youtubeWatchUrl,
+  type LibraryAudio,
+  type LibraryAudioChapter,
+  type LibraryAudioMediaType,
+} from './libraryAudio';
+
+export {
+  audioActionLabel,
+  audioBadgeLabel,
+  audioCompactLabel,
+  isAudiobook,
+  isExplainerVideo,
+  mergeBundledAudio,
+  mergeCatalogueWithBundled,
+  youtubeEmbedUrl,
+  youtubeWatchUrl,
+  type LibraryAudio,
+  type LibraryAudioChapter,
+  type LibraryAudioMediaType,
+};
 export type LibraryOverview = {
   id:string; title:string; sourceBookIds:string[]; language:string; pages:number;
   imageOnly:boolean; pdf?:string; pptx?:string; pdfBytes?:number;
@@ -18,9 +47,10 @@ export type LibraryBook = {
   assets: {format:string;url:string;bytes:number;sha256:string}[];
   direction?: 'ltr' | 'rtl';
   overviews?: LibraryOverview[];
+  audio?: LibraryAudio;
 };
 export type LibraryCategory = {key:string;label:string;path:string[];depth:number;count:number};
-export const books: LibraryBook[] = catalogue.map(book => ({
+export const books: LibraryBook[] = (catalogue as LibraryBook[]).map(book => ({
   ...book,
   direction: book.direction === 'rtl' ? 'rtl' : 'ltr',
 }));
@@ -60,7 +90,14 @@ export function filterBooks(query: string, collection: string, format: string, c
   const terms = query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
   return catalogue.filter(book => {
     const searchable = [book.title, book.subtitle, book.author, book.translator, book.collection, book.categoryLabel, book.description, ...book.tags].join(' ').toLocaleLowerCase();
-    const hasFormat = format === 'all' || (format === 'ebook' ? canReadEbook(book) : format === 'pdf' ? !!book.pdf : format === 'pptx' ? !!book.pptx : !!book.epub);
+    const hasFormat = format === 'all' || (
+      format === 'ebook' ? canReadEbook(book)
+        : format === 'pdf' ? !!book.pdf
+          : format === 'pptx' ? !!book.pptx
+            : format === 'audio' ? !!book.audio
+              : format === 'audiobook' ? isAudiobook(book.audio)
+                : !!book.epub
+    );
     return terms.every(term => searchable.includes(term)) &&
       (collection === 'All collections' || book.collection === collection) && hasFormat && inCategory(book,category);
   });

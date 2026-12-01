@@ -9,7 +9,7 @@ export const DEFAULT_OG_IMAGE = ORIGIN + '/og.png';
 // Bump when the generated page templates change so sitemap lastmod stays truthful.
 export const TEMPLATE_DATE = '2026-11-17';
 // Paths already used under /library/ by assets, data files and hubs.
-export const RESERVED_SLUGS = new Set(['books', 'overviews', 'collections', 'assets', 'catalogues', 'pdfjs', 'index.html', 'provenance.json', 'redirects.json', 'categories.json', 'release.json']);
+export const RESERVED_SLUGS = new Set(['books', 'overviews', 'collections', 'assets', 'catalogues', 'timeline', 'pdfjs', 'index.html', 'provenance.json', 'redirects.json', 'categories.json', 'release.json']);
 
 export const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const jsonLd = data => `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
@@ -246,19 +246,24 @@ export function renderBookPage(book, {books, texts, byKey, lastmod}) {
   ].filter(Boolean);
   const related = relatedWithFallback(book, books);
   const hub = [...trail].reverse().find(c => c.path.startsWith('/library/collections/'));
+  const audio = book.audio;
+  const isAudiobook = audio && audio.mediaType !== 'explainer_overview';
+  const audioAction = audio ? `<a href="/library/?book=${escapeHtml(book.id)}&amp;audio=1">${isAudiobook ? 'Listen to audio version' : 'Watch explainer video'}</a>` : '';
+  const audioSection = audio ? `<h3>${isAudiobook ? 'Audio version' : 'Explainer video'}</h3><p>${escapeHtml(audio.title)}${audio.channel ? ` · ${escapeHtml(audio.channel)}` : ''}${audio.duration ? ` · ${escapeHtml(audio.duration)}` : ''}${audio.playlistCount ? ` (${audio.playlistCount} videos)` : ''}</p><ul><li><a href="/library/?book=${escapeHtml(book.id)}&amp;audio=1">Open embedded player</a></li><li><a href="${escapeHtml(audio.youtubeUrl)}" target="_blank" rel="noopener noreferrer">Open on YouTube</a></li></ul>` : '';
   const body = `${crumbHtml(trail)}
 <article itemscope>
 <p class="tags">${escapeHtml(isPresentation ? 'Research presentation' : 'Text')} · Acuity Open Library</p>
 <h1>${escapeHtml(book.title)}</h1>
 ${book.subtitle ? `<p class="subtitle">${escapeHtml(book.subtitle)}</p>` : ''}
 <dl class="facts">${facts.map(([k, v]) => `<dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd>`).join('')}</dl>
-<div class="actions"><a class="primary" href="/library/?book=${escapeHtml(book.id)}">Open in the Acuity reader</a><button type="button" class="article-share-trigger" data-article-share aria-haspopup="dialog" hidden>Share</button>${formats.filter(x => x.format !== 'markdown').map(x => `<a href="${escapeHtml(x.url)}"${x.format === 'pdf' || x.format === 'text' ? '' : ' download'}>${x.format === 'pdf' ? 'Read or download PDF' : `Download ${FORMAT_LABEL[x.format]}`}</a>`).join('')}</div>
+<div class="actions"><a class="primary" href="/library/?book=${escapeHtml(book.id)}">Open in the Acuity reader</a>${audioAction}<button type="button" class="article-share-trigger" data-article-share aria-haspopup="dialog" hidden>Share</button>${formats.filter(x => x.format !== 'markdown').map(x => `<a href="${escapeHtml(x.url)}"${x.format === 'pdf' || x.format === 'text' ? '' : ' download'}>${x.format === 'pdf' ? 'Read or download PDF' : `Download ${FORMAT_LABEL[x.format]}`}</a>`).join('')}</div>
 <h2>About this ${isPresentation ? 'presentation' : 'text'}</h2>
 ${String(book.description || '').split(/\n{2,}/).map(p => `<p>${escapeHtml(p)}</p>`).join('\n')}
 ${book.editionNote ? `<h2>About this edition</h2><p>${escapeHtml(book.editionNote)}</p>` : ''}
 ${book.rights ? `<h3>Rights</h3><p>${escapeHtml(book.rights)}</p>` : ''}
 ${source ? `<p><a href="${escapeHtml(source)}" rel="noopener">View the edition source</a></p>` : ''}
 ${(book.overviews || []).length ? `<h3>Visual overviews</h3><ul>${book.overviews.map(o => `<li><a href="/library/?book=${escapeHtml(book.id)}&amp;overview=${escapeHtml(o.id)}">${escapeHtml(o.title)}</a> · ${o.pages} slides</li>`).join('')}</ul>` : ''}
+${audioSection}
 ${book.tags?.length ? `<p class="tags">Topics: ${book.tags.map(escapeHtml).join(' · ')}</p>` : ''}
 </article>
 ${related.length ? `<section><h2>Related in the Library</h2><ul class="books">${related.map(b => listItem(b)).join('')}</ul></section>` : ''}
@@ -298,6 +303,7 @@ export function renderIndexBody(books, {hubs, description}) {
   const uncategorised = books.filter(b => !b.categoryKey);
   return `<main><h1>The Acuity Open Library</h1><p>${escapeHtml(description)}</p>
 <p>${books.length} records: ${books.filter(b => b.kind !== 'presentation').length} texts and ${books.filter(b => b.kind === 'presentation').length} research presentations, all free to read and download.</p>
+<p><a href="/library/timeline/">Browse the timeline</a> by publication date or historical subject period.</p>
 <nav aria-label="Collections"><h2>Collections</h2><ul>${tops.map(h => `<li><a href="${h.path}">${escapeHtml(h.label)}</a> (${h.books.length})</li>`).join('')}</ul></nav>
 ${tops.map(h => `<section><h2><a href="${h.path}">${escapeHtml(h.label)}</a></h2><ul>${h.books.map(b => `<li><a href="${bookPath(b)}">${escapeHtml(b.title)}</a> — ${escapeHtml(b.author)}${b.translator ? `, trans. ${escapeHtml(b.translator)}` : ''}</li>`).join('')}</ul></section>`).join('\n')}
 ${uncategorised.length ? `<section><h2>Other texts</h2><ul>${uncategorised.map(b => `<li><a href="${bookPath(b)}">${escapeHtml(b.title)}</a></li>`).join('')}</ul></section>` : ''}

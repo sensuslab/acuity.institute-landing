@@ -83,6 +83,24 @@ public/library/books/Scripture/Early Church Fathers/*.epub
 public/library/books/Scripture/Early Church Fathers/*.pdf
 public/library/books/Scripture/Hinduism/*.epub
 public/library/books/Scripture/Hinduism/*.pdf
+public/library/books/Philosophy/Rationalism/*.epub
+public/library/books/Philosophy/Rationalism/*.pdf
+public/library/books/Philosophy/Ancient Greek Philosophy/*.epub
+public/library/books/Philosophy/Ancient Greek Philosophy/*.pdf
+public/library/books/Philosophy/Medieval Jewish Philosophy/*.epub
+public/library/books/Philosophy/Medieval Jewish Philosophy/*.pdf
+public/library/books/Philosophy/Islamic Philosophy/*.epub
+public/library/books/Philosophy/Islamic Philosophy/*.pdf
+public/library/books/Philosophy/Buddhist Philosophy/*.epub
+public/library/books/Philosophy/Buddhist Philosophy/*.pdf
+public/library/books/Philosophy/Daoist Philosophy/*.epub
+public/library/books/Philosophy/Daoist Philosophy/*.pdf
+public/library/books/Philosophy/Neo-Confucian Philosophy/*.epub
+public/library/books/Philosophy/Neo-Confucian Philosophy/*.pdf
+public/library/books/Philosophy/Modern Philosophy/*.epub
+public/library/books/Philosophy/Modern Philosophy/*.pdf
+public/library/books/Sacred-Texts/**/*.epub
+public/library/books/Sacred-Texts/**/*.pdf
 
 
 # Local Worker credentials and generated runtime types

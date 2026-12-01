@@ -1,4 +1,10 @@
 {
   "Bible": "Bibles",
-  "Presentations/NotebookLM": "NotebookLM decks"
+  "Presentations/NotebookLM": "NotebookLM decks",
+  "Sacred-Texts/egyptian": "Egyptian",
+  "Sacred-Texts/buddhist": "Buddhist",
+  "Sacred-Texts/zoroastrian": "Zoroastrian",
+  "Sacred-Texts/sikh": "Sikh",
+  "Sacred-Texts/hindu": "Hindu",
+  "Sacred-Texts/mesopotamian": "Mesopotamian"
 }
