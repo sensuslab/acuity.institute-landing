@@ -1,0 +1,32 @@
+/* Homepage "Updates from the Institute": the three newest Ghost posts. */
+.updates-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 44px; }
+.updates-head-links { display: flex; align-items: center; gap: 22px; }
+.updates-grid { display: grid; gap: 24px; grid-template-columns: 1fr; }
+@media (min-width: 768px) { .updates-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .updates-grid > li:first-child { grid-column: 1 / -1; } }
+@media (min-width: 1024px) { .updates-grid { grid-template-columns: 1.4fr 1fr 1fr; } .updates-grid > li:first-child { grid-column: auto; } }
+.updates-grid > li { display: flex; }
+.update-card { position: relative; width: 100%; display: flex; flex-direction: column; overflow: hidden; border-radius: 24px; transition: transform .4s ease, border-color .4s ease, box-shadow .4s ease; }
+.update-media { aspect-ratio: 16 / 10; overflow: hidden; background: radial-gradient(ellipse at 50% 80%, rgba(212,168,67,.12), transparent 70%), #0d0b12; border-bottom: 1px solid rgba(212,168,67,.18); display: grid; place-items: center; }
+.update-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s ease; }
+.update-media svg { width: 58%; }
+.update-card.is-lead .update-media { aspect-ratio: 16 / 9; }
+.update-body { display: flex; flex-direction: column; flex: 1; padding: 22px 24px 24px; }
+.update-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font: 9.5px "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: .1em; color: rgba(250,250,250,.6); }
+.update-tag { padding: 3px 10px; border: 1px solid rgba(212,168,67,.35); border-radius: 999px; background: rgba(212,168,67,.06); color: #e3c790; letter-spacing: .14em; }
+.update-title { margin-top: 14px; font: 400 25px/1.15 "Cormorant Garamond", Georgia, serif; color: #fafafa; letter-spacing: -.01em; text-wrap: balance; }
+.update-card.is-lead .update-title { font-size: 31px; }
+.update-excerpt { margin-top: 10px; flex: 1; font-size: 14px; line-height: 1.7; font-weight: 300; color: rgba(250,250,250,.62); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.update-more { margin-top: 18px; display: inline-flex; align-items: center; gap: 6px; font: 9.5px "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: .2em; color: rgba(212,168,67,.85); }
+.update-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.update-link:focus-visible { outline: none; }
+.update-card:has(.update-link:focus-visible) { outline: 2px solid #efd18c; outline-offset: 4px; }
+@media (hover: hover) and (pointer: fine) {
+  .update-card:hover { transform: translateY(-3px); }
+  .update-card:hover .update-media img { transform: scale(1.03); }
+}
+.update-card.is-skeleton { border: 1px solid rgba(212,168,67,.15); background: rgba(255,255,255,.02); min-height: 360px; }
+.update-card.is-skeleton .update-body span { display: block; height: 12px; margin-top: 14px; border-radius: 6px; background: linear-gradient(90deg, rgba(255,255,255,.04), rgba(255,255,255,.09), rgba(255,255,255,.04)); background-size: 200% 100%; animation: updatesShimmer 1.6s linear infinite; }
+.update-card.is-skeleton .update-body span:nth-child(2) { width: 80%; height: 22px; }
+.update-card.is-skeleton .update-body span:nth-child(3) { width: 60%; }
+@keyframes updatesShimmer { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .update-card:hover { transform: none; } .update-card.is-skeleton .update-body span { animation: none; } }

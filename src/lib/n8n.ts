@@ -5,7 +5,7 @@
  * submitted_at an ISO timestamp and page_url exactly https://acuity.institute.
  */
 export const WEBHOOK_URL =
-  (import.meta.env.VITE_N8N_CONTACT_WEBHOOK_URL as string | undefined) ||
+  (import.meta.env?.VITE_N8N_CONTACT_WEBHOOK_URL as string | undefined) ||
   'https://n8n-production-f93d.up.railway.app/webhook/acuity-contact';
 
 export const PAGE_URL = 'https://acuity.institute';
