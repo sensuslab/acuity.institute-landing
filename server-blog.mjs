@@ -73,7 +73,7 @@ export function toCard(post) {
     imageAlt: post.feature_image_alt || '',
     tag: post.primary_tag?.name || null,
     publishedAt: post.published_at || null,
-    readingTime: Number(post.reading_time) || null,
+    readingTime: post.reading_time == null || Number.isNaN(Number(post.reading_time)) ? null : Math.max(1, Math.round(Number(post.reading_time))),
   };
 }
 
@@ -104,7 +104,7 @@ export function createLatestHandler(config, getJson = requestJson) {
     url.searchParams.set('key', config.contentKey);
     url.searchParams.set('limit', '3');
     url.searchParams.set('include', 'tags');
-    url.searchParams.set('fields', 'title,url,custom_excerpt,excerpt,feature_image,feature_image_alt,published_at,reading_time');
+    url.searchParams.set('formats', 'plaintext'); // smallest body format; reading_time and primary_tag need full post objects
     const publicHost = host || config.upstream.host;
     const body = await getJson(url, { 'Accept-Version': 'v6.0', Accept: 'application/json', Host: publicHost, 'X-Forwarded-Host': publicHost, 'X-Forwarded-Proto': 'https' });
     return { posts: (body.posts || []).map(toCard) };
