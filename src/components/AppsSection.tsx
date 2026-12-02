@@ -27,7 +27,7 @@ const APPS = [
     domain: 'myaeon.acuity.institute',
     icon: '/apps/myaeon-icon.png',
     cta: 'Open myAeon',
-    screen: { src: '/images/apps/myaeon-screen', width: 780, height: 1418, statusBar: '#0a0b22', alt: 'myAeon on iPhone: the Observatory, an interactive solar system showing the planets on a chosen sky date' },
+    screen: { src: '/images/apps/myaeon-screen', width: 780, height: 1418, statusBar: '#0a0b22', objectPosition: '22% top', alt: 'myAeon on iPhone: the Observatory, an interactive solar system showing the planets on a chosen sky date' },
     // Deep celestial navy with a faint orbital glow, after the myAeon palette.
     background:
       'radial-gradient(circle at 80% 15%, rgba(96,140,220,0.10) 0%, transparent 45%), radial-gradient(circle at 15% 90%, rgba(212,168,67,0.06) 0%, transparent 50%), linear-gradient(180deg, rgba(5,6,22,0.6) 0%, rgba(9,9,15,0.2) 100%)',
@@ -72,7 +72,7 @@ export default function AppsSection() {
             >
               <div className="flex-1 flow-root">
               <div aria-hidden className="app-card-phone-space" />
-              <div className="flex items-center gap-5 app-card-head">
+              <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-5 app-card-head">
                 <img
                   src={app.icon}
                   alt=""
@@ -82,7 +82,7 @@ export default function AppsSection() {
                   className="w-16 h-16 rounded-2xl border border-white/10 shadow-[0_0_30px_rgba(212,168,67,0.15)]"
                 />
                 <div>
-                  <h3 className="font-display text-[34px] leading-none text-starlight">{app.name}</h3>
+                  <h3 className="font-display text-[30px] sm:text-[34px] leading-none text-starlight">{app.name}</h3>
                   <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.2em] text-gold/70">
                     {app.tagline}
                   </p>

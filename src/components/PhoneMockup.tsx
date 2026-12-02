@@ -10,6 +10,8 @@ type Props = {
   /** Colour behind the status bar, matched to the app's own background. */
   statusBar?: string;
   className?: string;
+  /** Which part of the shot to keep when the aspect ratio differs from the screen (default: top centre). */
+  objectPosition?: string;
 };
 
 /**
@@ -18,7 +20,7 @@ type Props = {
  * The screenshot fills the screen below the status bar with object-fit: cover, top-aligned,
  * so slightly different aspect ratios crop at the edges rather than distort.
  */
-export default function PhoneMockup({ src, alt, width, height, statusBar = '#0b0b12', className = '' }: Props) {
+export default function PhoneMockup({ src, alt, width, height, statusBar = '#0b0b12', className = '', objectPosition = 'top center' }: Props) {
   return (
     <div className={'phone-mockup ' + className}>
       <div className="phone-tilt">
@@ -38,7 +40,7 @@ export default function PhoneMockup({ src, alt, width, height, statusBar = '#0b0
             </div>
             <picture>
               <source type="image/webp" srcSet={src + '.webp'} />
-              <img src={src + '.jpg'} alt={alt} width={width} height={height} loading="lazy" decoding="async" className="phone-shot" />
+              <img src={src + '.jpg'} alt={alt} width={width} height={height} loading="lazy" decoding="async" className="phone-shot" style={{ objectPosition }} />
             </picture>
             <span className="phone-home" aria-hidden />
             <span className="phone-glare" aria-hidden />
