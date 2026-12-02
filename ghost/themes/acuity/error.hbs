@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>{{statusCode}} | Acuity Institute Updates</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&family=JetBrains+Mono&family=Cormorant+Garamond:ital,wght@0,300;1,300&display=swap">
+    <link rel="stylesheet" href="{{asset "css/screen.css"}}">
+</head>
+<body class="error-template">
+    <main id="main" class="ac-main">
+        <section class="ac-error ac-wrap-narrow">
+            <div class="ac-hero-glow" aria-hidden="true"></div>
+            <p class="ac-label"><span>{{statusCode}}</span><i aria-hidden="true"></i><span>Beyond the horizon</span></p>
+            <h1 class="ac-display">{{#match statusCode "404"}}This page could not <em>be found.</em>{{else}}Something went <em>astray.</em>{{/match}}</h1>
+            <p class="ac-lead">{{message}}</p>
+            <div class="ac-cta-actions">
+                <a class="ac-button" href="{{@site.url}}/">Back to Updates <span aria-hidden="true">↗</span></a>
+                <a class="ac-text-link" href="/library/">Browse the Library <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

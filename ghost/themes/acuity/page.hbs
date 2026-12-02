@@ -1,0 +1,22 @@
+{{!< default}}
+{{#post}}
+<article class="ac-article {{post_class}}">
+    <header class="ac-article-head ac-wrap-narrow">
+        <div class="ac-hero-glow" aria-hidden="true"></div>
+        {{#match @page.show_title_and_feature_image}}
+        <h1 class="ac-display ac-article-title">{{title}}</h1>
+        {{#if custom_excerpt}}<p class="ac-article-dek">{{custom_excerpt}}</p>{{/if}}
+        {{/match}}
+    </header>
+    {{#match @page.show_title_and_feature_image}}
+    {{#if feature_image}}
+    <figure class="ac-article-image ac-wrap-wide">
+        <img src="{{img_url feature_image size="l"}}" alt="{{#if feature_image_alt}}{{feature_image_alt}}{{else}}{{title}}{{/if}}" decoding="async">
+    </figure>
+    {{/if}}
+    {{/match}}
+    <div class="ac-content gh-content">
+        {{content}}
+    </div>
+</article>
+{{/post}}

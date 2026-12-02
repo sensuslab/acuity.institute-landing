@@ -1,0 +1,29 @@
+<article class="ac-card {{post_class}}{{#if featured_card}} ac-card--lead{{/if}}">
+    <a class="ac-card-link" href="{{url}}">
+        <div class="ac-card-media">
+            {{#if feature_image}}
+            <img
+                srcset="{{img_url feature_image size="s"}} 480w, {{img_url feature_image size="m"}} 800w, {{img_url feature_image size="l"}} 1200w"
+                sizes="{{#if featured_card}}(min-width: 1000px) 620px, 100vw{{else}}(min-width: 1000px) 380px, (min-width: 640px) 50vw, 100vw{{/if}}"
+                src="{{img_url feature_image size="m"}}"
+                alt="{{#if feature_image_alt}}{{feature_image_alt}}{{else}}{{title}}{{/if}}"
+                loading="{{#if featured_card}}eager{{else}}lazy{{/if}}" decoding="async">
+            {{else}}
+            <div class="ac-card-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 240 150" fill="none"><g stroke="#d4a843" stroke-opacity=".5" stroke-width=".8"><polygon points="120,18 168,45 168,101 120,128 72,101 72,45"/><path d="M104 118 V76 a16 16 0 0 1 32 0 V118" stroke-opacity=".9" stroke-width="1.6"/></g><circle cx="120" cy="18" r="3.5" fill="#fff6d8"/></svg>
+            </div>
+            {{/if}}
+        </div>
+        <div class="ac-card-body">
+            <div class="ac-card-meta">
+                {{#primary_tag}}<span class="ac-pill">{{name}}</span>{{/primary_tag}}
+                <time datetime="{{date format="YYYY-MM-DD"}}">{{date format="D MMM YYYY"}}</time>
+                <span aria-hidden="true">·</span>
+                <span>{{reading_time minute="1 min read" minutes="% min read"}}</span>
+            </div>
+            <h2 class="ac-card-title">{{title}}</h2>
+            {{#if custom_excerpt}}<p class="ac-card-excerpt">{{custom_excerpt}}</p>{{else}}<p class="ac-card-excerpt">{{excerpt words="32"}}</p>{{/if}}
+            <span class="ac-card-more">Read the update <span aria-hidden="true">↗</span></span>
+        </div>
+    </a>
+</article>

@@ -1,0 +1,27 @@
+<header class="ac-nav" aria-label="Main navigation">
+    <div class="ac-nav-bar">
+        <a class="ac-nav-brand" href="/" aria-label="Acuity Institute home">
+            {{> icon-hexagon size="19"}}
+            <span>ACUITY<span>.INSTITUTE</span></span>
+        </a>
+        <nav class="ac-nav-links" aria-label="Site">
+            <a href="/tools/">The Tools</a>
+            <a href="/library/">Library</a>
+            <a href="{{@site.url}}/" class="is-current" aria-current="page">Updates</a>
+            <a href="/#manifesto">Philosophy</a>
+            <a href="/#contact">Contact</a>
+        </nav>
+        <details class="ac-nav-mobile">
+            <summary aria-label="Open navigation">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </summary>
+            <div class="ac-nav-panel">
+                <a href="/tools/">The Tools <span>Explore all ↗</span></a>
+                <a href="/library/">Enter the Library</a>
+                <a href="{{@site.url}}/" aria-current="page">Updates</a>
+                <a href="/#manifesto">Philosophy</a>
+                <a href="/#contact">Contact</a>
+            </div>
+        </details>
+    </div>
+</header>

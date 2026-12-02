@@ -1,0 +1,74 @@
+{{!< default}}
+{{#post}}
+<article class="ac-article {{post_class}}">
+    <header class="ac-article-head ac-wrap-narrow">
+        <div class="ac-hero-glow" aria-hidden="true"></div>
+        <nav class="ac-crumbs" aria-label="Breadcrumb">
+            <a href="/">Acuity.Institute</a><span aria-hidden="true">/</span><a href="{{@site.url}}/">Updates</a>{{#primary_tag}}<span aria-hidden="true">/</span><a href="{{url}}">{{name}}</a>{{/primary_tag}}
+        </nav>
+        <h1 class="ac-display ac-article-title">{{title}}</h1>
+        {{#if custom_excerpt}}<p class="ac-article-dek">{{custom_excerpt}}</p>{{/if}}
+        <div class="ac-article-meta">
+            {{#if primary_author}}<span>By {{#primary_author}}<a href="{{url}}">{{name}}</a>{{/primary_author}}</span><span aria-hidden="true">·</span>{{/if}}
+            <time datetime="{{date format="YYYY-MM-DD"}}">{{date format="D MMMM YYYY"}}</time>
+            <span aria-hidden="true">·</span>
+            <span>{{reading_time minute="1 min read" minutes="% min read"}}</span>
+        </div>
+    </header>
+
+    {{#if feature_image}}
+    <figure class="ac-article-image ac-wrap-wide">
+        <img
+            srcset="{{img_url feature_image size="m"}} 800w, {{img_url feature_image size="l"}} 1200w, {{img_url feature_image size="xl"}} 1800w"
+            sizes="(min-width: 1180px) 1100px, 100vw"
+            src="{{img_url feature_image size="l"}}"
+            alt="{{#if feature_image_alt}}{{feature_image_alt}}{{else}}{{title}}{{/if}}"
+            fetchpriority="high" decoding="async">
+        {{#if feature_image_caption}}<figcaption>{{feature_image_caption}}</figcaption>{{/if}}
+    </figure>
+    {{/if}}
+
+    <div class="ac-content gh-content">
+        {{content}}
+    </div>
+
+    <footer class="ac-article-foot ac-wrap-narrow">
+        {{#if tags}}
+        <div class="ac-article-tags" aria-label="Topics">
+            {{#foreach tags}}<a class="ac-pill" href="{{url}}">{{name}}</a>{{/foreach}}
+        </div>
+        {{/if}}
+        <div class="ac-share" aria-label="Share this update">
+            <span class="ac-eyebrow">Share</span>
+            <button type="button" class="ac-share-btn" data-copy-link="{{url absolute="true"}}">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+                <span data-copy-label>Copy link</span>
+            </button>
+            <a class="ac-share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url={{encode (url absolute="true")}}" target="_blank" rel="noopener noreferrer">LinkedIn <span class="ac-sr">(opens in a new tab)</span></a>
+            <a class="ac-share-btn" href="https://x.com/intent/post?url={{encode (url absolute="true")}}&text={{encode title}}" target="_blank" rel="noopener noreferrer">X <span class="ac-sr">(opens in a new tab)</span></a>
+            <span class="ac-sr" role="status" aria-live="polite" data-copy-status></span>
+        </div>
+
+        <nav class="ac-prevnext" aria-label="More updates">
+            {{#prev_post}}<a class="ac-prevnext-item" href="{{url}}"><span class="ac-eyebrow">← Previous</span><span class="ac-prevnext-title">{{title}}</span></a>{{else}}<span></span>{{/prev_post}}
+            {{#next_post}}<a class="ac-prevnext-item ac-prevnext-next" href="{{url}}"><span class="ac-eyebrow">Next →</span><span class="ac-prevnext-title">{{title}}</span></a>{{/next_post}}
+        </nav>
+    </footer>
+</article>
+
+{{#if primary_tag}}
+{{#get "posts" filter="tags:{{primary_tag.slug}}+id:-{{id}}" limit="3" include="tags" as |related|}}
+{{#if related}}
+<section class="ac-related ac-wrap" aria-labelledby="ac-related-title">
+    <p class="ac-label"><span>✦</span><i aria-hidden="true"></i><span>Related</span></p>
+    <h2 id="ac-related-title" class="ac-section-title">Further <em>reading</em></h2>
+    <div class="ac-feed ac-feed--three">
+        {{#foreach related}}{{> post-card}}{{/foreach}}
+    </div>
+</section>
+{{/if}}
+{{/get}}
+{{/if}}
+
+<div class="ac-wrap-narrow">{{> cta}}</div>
+{{/post}}

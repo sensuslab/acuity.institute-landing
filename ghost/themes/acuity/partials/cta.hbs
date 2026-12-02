@@ -1,0 +1,16 @@
+{{#match @custom.closing_cta "!=" "None"}}
+<aside class="ac-cta" aria-label="Continue exploring">
+    <div class="ac-cta-arch" aria-hidden="true">
+        <svg viewBox="0 0 120 150" fill="none"><g stroke="#d4a843" stroke-opacity=".45" stroke-width=".8"><polygon points="60,10 104,35 104,95 60,120 16,95 16,35"/></g><path d="M46 118 V70 a14 14 0 0 1 28 0 V118" stroke="#e8c96a" stroke-width="1.8"/><circle cx="60" cy="10" r="4" fill="#fff6d8"/></svg>
+    </div>
+    <div>
+        <p class="ac-eyebrow">Continue the inquiry</p>
+        <h2>Return to <em>the sources.</em></h2>
+        <p>The Library is open to everyone: scripture, philosophy and esoteric literature in reading editions, with the provenance kept beside every text.</p>
+        <div class="ac-cta-actions">
+            <a class="ac-button" href="/library/">Enter the Library <span aria-hidden="true">↗</span></a>
+            {{#match @custom.closing_cta "Library and Tools"}}<a class="ac-text-link" href="/tools/">Explore the Instruments of Clarity <span aria-hidden="true">↗</span></a>{{/match}}
+        </div>
+    </div>
+</aside>
+{{/match}}
