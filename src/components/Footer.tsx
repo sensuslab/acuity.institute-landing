@@ -32,7 +32,7 @@ export default function Footer() {
           </span>
         </div>
 
-        <p className="text-center text-sm font-light text-starlight/30 mb-12 max-w-sm mx-auto">
+        <p className="text-center text-sm font-light text-starlight/55 mb-12 max-w-sm mx-auto">
           Beyond the Horizon of Knowledge.
         </p>
 
@@ -41,14 +41,14 @@ export default function Footer() {
             <a
               key={link.label}
               href={link.href}
-              className="font-mono text-[10px] uppercase tracking-[0.15em] text-starlight/30 gold-underline pb-0.5 transition-colors duration-300 hover:text-starlight/60"
+              className="font-mono text-[10px] uppercase tracking-[0.15em] text-starlight/55 gold-underline pb-0.5 transition-colors duration-300 hover:text-starlight/80"
             >
               {link.label}
             </a>
           ))}
         </div>
 
-        <p className="text-center font-mono text-[10px] uppercase tracking-[0.2em] text-starlight/15">
+        <p className="text-center font-mono text-[10px] uppercase tracking-[0.2em] text-starlight/45">
           &copy; 2026 Acuity Institute
         </p>
       </div>
