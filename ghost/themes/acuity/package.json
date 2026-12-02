@@ -4,27 +4,63 @@
   "version": "1.0.0",
   "private": true,
   "license": "UNLICENSED",
-  "author": { "name": "Acuity Institute", "email": "ethan@sensusinvista.ltd", "url": "https://acuity.institute" },
-  "keywords": ["ghost-theme"],
-  "engines": { "ghost": ">=5.0.0" },
+  "author": {
+    "name": "Acuity Institute",
+    "email": "ethan@sensusinvista.ltd",
+    "url": "https://acuity.institute"
+  },
+  "keywords": [
+    "ghost-theme"
+  ],
+  "engines": {
+    "ghost": ">=5.0.0"
+  },
   "config": {
     "posts_per_page": 12,
     "image_sizes": {
-      "s": { "width": 480 },
-      "m": { "width": 800 },
-      "l": { "width": 1200 },
-      "xl": { "width": 1800 }
+      "s": {
+        "width": 480
+      },
+      "m": {
+        "width": 800
+      },
+      "l": {
+        "width": 1200
+      },
+      "xl": {
+        "width": 1800
+      }
     },
     "card_assets": true,
     "custom": {
-      "index_eyebrow": { "type": "text", "default": "Acuity Institute · Updates", "group": "homepage" },
-      "index_title": { "type": "text", "default": "News from the Institute", "group": "homepage" },
-      "index_intro": { "type": "text", "default": "Notes on the Library, the Instruments of Clarity and the work in progress: what is new, what is being built, and what we are reading.", "group": "homepage" },
-      "closing_cta": { "type": "select", "options": ["Library and Tools", "Library only", "None"], "default": "Library and Tools", "group": "post" }
+      "index_eyebrow": {
+        "type": "text",
+        "default": "Acuity Institute \u00b7 Updates",
+        "group": "homepage"
+      },
+      "index_title": {
+        "type": "text",
+        "default": "News from the Institute",
+        "group": "homepage"
+      },
+      "index_intro": {
+        "type": "text",
+        "default": "Notes on the Library, the Instruments of Clarity and the work in progress: what is new, what is being built, and what we are reading.",
+        "group": "homepage"
+      },
+      "closing_cta": {
+        "type": "select",
+        "options": [
+          "Library and Tools",
+          "Library only",
+          "None"
+        ],
+        "default": "Library and Tools",
+        "group": "post"
+      }
     }
   },
   "scripts": {
-    "zip": "node ../../scripts/zip-theme.mjs",
-    "test": "npx gscan@latest . --fatal --verbose"
+    "test": "npx -y gscan@latest . --fatal"
   }
 }
