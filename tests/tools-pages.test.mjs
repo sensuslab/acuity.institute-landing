@@ -48,8 +48,11 @@ test('Direct tool-page requests serve full branded content with their own metada
     assert.ok(html.includes('href="https://acuity.institute' + route + '"'), route);
     assert.ok(html.includes(content), route + ' must contain rendered content before JavaScript');
     assert.ok(html.includes('Coming soon') || html.includes('coming soon'), route);
-    assert.ok(!html.includes('20,000'), 'Unrelated homepage structured data must not leak into tools');
     const graphs = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match => JSON.parse(match[1]));
+    // The Agent page now hosts the Acuity.Agent feature (moved from the homepage), so check the
+    // structured data itself rather than the whole document for homepage leakage.
+    assert.ok(!JSON.stringify(graphs).includes('20,000'), 'Unrelated homepage structured data must not leak into tools');
+    if (slug !== 'agent/') assert.ok(!html.includes('20,000'), route);
     assert.equal(graphs.length, 1);
     assert.equal(graphs[0].url, 'https://acuity.institute' + route);
     assert.equal((await fetch(origin + route, { method: 'HEAD' })).status, 200);

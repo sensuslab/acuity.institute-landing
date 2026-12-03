@@ -1,0 +1,58 @@
+/* Instruments of Clarity: the four tools around the arch, with the horizon row beneath. */
+.instruments-orbit { position: relative; display: grid; gap: 24px; grid-template-columns: 1fr; }
+.instruments-centre { order: -1; max-width: 220px; width: 60%; margin: 0 auto 4px; }
+.instruments-col { display: grid; gap: 24px; grid-template-columns: 1fr; }
+.instruments-connectors { display: none; }
+@media (min-width: 640px) {
+  .instruments-col { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 1024px) {
+  .instruments-orbit { grid-template-columns: minmax(0, 1fr) minmax(240px, 300px) minmax(0, 1fr); align-items: center; gap: 36px; }
+  .instruments-centre { order: 0; max-width: none; width: 100%; margin: 0; }
+  .instruments-col { grid-template-columns: 1fr; gap: 28px; }
+  .instruments-connectors { display: block; position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .instruments-connector { stroke-dasharray: 3 7; animation: instrumentsFlow 14s linear infinite; }
+}
+@keyframes instrumentsFlow { to { stroke-dashoffset: -200; } }
+
+.instrument-node { position: relative; display: flex; flex-direction: column; border-radius: 20px; padding: 22px 22px 20px; text-align: left; }
+.instrument-node-head { display: flex; align-items: center; gap: 14px; }
+/* One frame for every mark: identical size, blend and glow for PNG brand marks and SVG marks. */
+.instrument-mark { flex-shrink: 0; width: 56px; height: 56px; display: grid; place-items: center; border-radius: 14px; background: radial-gradient(circle at 50% 45%, rgba(232,201,106,0.12), rgba(9,9,15,0) 70%); filter: drop-shadow(0 0 10px rgba(212,168,67,0.28)); }
+.instrument-mark .tool-brand-mark { width: 56px; height: 56px; }
+.instrument-mark .horizon-mark { width: 56px; height: 56px; color: #e3be6a; }
+.horizon-mark-orb { filter: drop-shadow(0 0 4px rgba(255,236,170,0.9)); }
+.instrument-name { font-size: 19px; line-height: 1.15; letter-spacing: -0.01em; color: #fafafa; font-weight: 400; }
+.instrument-role { margin-top: 4px; font: 9px "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: 0.22em; color: rgba(232,201,106,0.75); }
+.instrument-status { margin-left: auto; align-self: flex-start; white-space: nowrap; padding: 4px 9px; border: 1px solid rgba(212,168,67,0.35); border-radius: 999px; font: 8px "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: 0.16em; color: #d9c08a; }
+.instrument-status.is-live { color: #c4d8bd; border-color: rgba(184,203,178,0.5); box-shadow: 0 0 10px rgba(184,203,178,0.15); }
+.instrument-text { margin-top: 14px; font-size: 13.5px; line-height: 1.7; font-weight: 300; color: rgba(250,250,250,0.62); }
+.instrument-more { margin-top: 16px; display: inline-flex; align-items: center; gap: 6px; font: 9.5px "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: 0.2em; color: rgba(212,168,67,0.85); }
+.instrument-more.is-quiet { color: rgba(250,250,250,0.5); }
+/* The heading link stretches over the whole card, so the card is one target with a concise name. */
+.instrument-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.instrument-link:focus-visible { outline: none; }
+.instrument-node:has(.instrument-link:focus-visible) { outline: 2px solid #efd18c; outline-offset: 4px; }
+@media (hover: hover) and (pointer: fine) {
+  .instrument-node:has(.instrument-link):hover { transform: translateY(-2px); }
+  .instrument-node:has(.instrument-link):hover .instrument-more { color: #e8c96a; }
+}
+.instrument-node { transition: transform .4s ease, border-color .4s ease, box-shadow .4s ease; }
+.instrument-node.is-static:hover { transform: none; }
+
+.codex-satellites { margin-top: 16px; padding-top: 14px; border-top: 1px dashed rgba(212,168,67,0.22); }
+.codex-satellites-label { font: 8.5px "JetBrains Mono", monospace; text-transform: uppercase; letter-spacing: 0.22em; color: rgba(250,250,250,0.55); }
+.codex-satellites ul { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+.codex-satellites li { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; border: 1px solid rgba(212,168,67,0.28); background: rgba(212,168,67,0.05); font-size: 11.5px; color: rgba(250,250,250,0.78); }
+.codex-satellites li svg { color: #d4a843; }
+
+.instruments-horizon-head { display: flex; align-items: center; gap: 18px; }
+.instruments-horizon { margin-top: 28px; display: grid; gap: 22px; grid-template-columns: 1fr; }
+@media (min-width: 768px) { .instruments-horizon { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.instruments-horizon > li { display: flex; }
+.instruments-horizon .instrument-node { width: 100%; background: linear-gradient(180deg, rgba(255,255,255,0.025) 0%, rgba(255,255,255,0.005) 100%); border-style: dashed; }
+
+@media (prefers-reduced-motion: reduce) {
+  .instruments-connector { animation: none; }
+  .instrument-node:hover { transform: none !important; }
+}

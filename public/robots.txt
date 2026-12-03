@@ -24,3 +24,4 @@ User-agent: cohere-ai
 Allow: /
 
 Sitemap: https://acuity.institute/sitemap.xml
+Sitemap: https://acuity.institute/blog/sitemap.xml

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/build-library-catalogue.mjs && vite",
-    "build": "node scripts/build-library-catalogue.mjs && vite build && node scripts/build-library-pages.mjs && node scripts/build-tools-pages.mjs",
+    "build": "node scripts/build-library-catalogue.mjs && vite build && node scripts/build-library-pages.mjs && node scripts/build-tools-pages.mjs && node scripts/zip-theme.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit -p tsconfig.app.json",
@@ -13,7 +13,9 @@
     "test": "node scripts/build-library-catalogue.mjs && node --test tests/*.test.mjs",
     "catalogue:sync": "node scripts/build-library-catalogue.mjs",
     "library:fetch": "node scripts/fetch-library-imports.mjs",
-    "library:convert": "node scripts/convert-presentations.mjs"
+    "library:convert": "node scripts/convert-presentations.mjs",
+    "ghost:theme:zip": "node scripts/zip-theme.mjs",
+    "ghost:theme:check": "npx -y gscan@latest ghost/themes/acuity --fatal"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.57.4",

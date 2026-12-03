@@ -2,12 +2,15 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { blogConfig, createLatestHandler, isBlogPath, NOINDEX_ROBOTS, proxyToGhost } from './server-blog.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT) || 8080;
 const DIST = path.join(__dirname, 'dist');
 const libraryRedirects = new Map(Object.entries(fs.existsSync(path.join(DIST,'library/redirects.json')) ? JSON.parse(fs.readFileSync(path.join(DIST,'library/redirects.json'),'utf8')) : {}).map(([source,target]) => [decodeURIComponent(source),target]));
 const SHORTS_DIR = process.env.SHORTS_DIR || '/data/shorts';
+const BLOG = blogConfig();
+const handleLatestPosts = createLatestHandler(BLOG);
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.mjs': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
@@ -60,6 +63,14 @@ const server = http.createServer((req, res) => {
     pathname = decodeURIComponent(new URL(req.url || '/', 'http://localhost').pathname);
     if (pathname.includes('\0') || pathname.includes('\\') || pathname.split('/').includes('..')) throw new Error('Invalid path');
   } catch { res.writeHead(400).end('Bad request'); return; }
+  // Staging and preview deployments must never be indexed.
+  if (BLOG.noindex) res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+  // Acuity Updates (Ghost) owns /blog/*, including its admin, API, images and assets.
+  if (isBlogPath(pathname) && BLOG.upstream) { proxyToGhost(req, res, BLOG); return; }
+  if (pathname === '/api/blog/latest' && ['GET', 'HEAD'].includes(req.method)) { handleLatestPosts(req, res); return; }
+  if (pathname === '/robots.txt' && BLOG.noindex && ['GET', 'HEAD'].includes(req.method)) {
+    res.writeHead(200, {'Content-Type':'text/plain; charset=utf-8', 'Cache-Control':'public, max-age=300'}).end(req.method === 'HEAD' ? undefined : NOINDEX_ROBOTS); return;
+  }
   if (req.method === 'OPTIONS') {
     res.writeHead(204, {'Access-Control-Allow-Origin':'*', 'Access-Control-Allow-Methods':'GET,HEAD,OPTIONS', 'Access-Control-Allow-Headers':'Range'}).end(); return;
   }
@@ -92,5 +103,5 @@ const server = http.createServer((req, res) => {
     res.writeHead(404, {'Content-Type':'text/html; charset=utf-8'}).end(req.method === 'HEAD' ? undefined : '<!doctype html><title>Not found | Acuity Institute</title><h1>Page not found</h1><p><a href="/library/">Browse the Acuity Library</a></p>');
   });
 });
-server.listen(PORT, '0.0.0.0', () => console.log(`acuity-landing listening on ${PORT}; shorts from ${SHORTS_DIR}`));
+server.listen(PORT, '0.0.0.0', () => console.log(`acuity-landing listening on ${PORT}; shorts from ${SHORTS_DIR}; blog ${BLOG.upstream ? 'proxied to ' + BLOG.upstream.host : 'not configured'}`));
 

@@ -1,0 +1,30 @@
+{{!< default}}
+<section class="ac-hero ac-wrap" aria-labelledby="ac-index-title">
+    <div class="ac-hero-glow" aria-hidden="true"></div>
+    <p class="ac-label"><span>01</span><i aria-hidden="true"></i><span>{{@custom.index_eyebrow}}</span></p>
+    <h1 id="ac-index-title" class="ac-display">{{@custom.index_title}}</h1>
+    <p class="ac-lead">{{@custom.index_intro}}</p>
+    {{#get "tags" limit="8" filter="visibility:public" order="count.posts desc" include="count.posts"}}
+    {{#if tags}}
+    <nav class="ac-tags" aria-label="Browse by topic">
+        <a class="ac-pill ac-pill--active" href="{{@site.url}}/" aria-current="page">All updates</a>
+        {{#foreach tags}}{{#if count.posts}}<a class="ac-pill" href="{{url}}">{{name}}</a>{{/if}}{{/foreach}}
+    </nav>
+    {{/if}}
+    {{/get}}
+</section>
+
+<section class="ac-wrap ac-feed" aria-label="Latest updates">
+    {{#foreach posts}}
+        {{#if @first}}{{#is "paged"}}{{> post-card}}{{else}}{{> post-card featured_card=true}}{{/is}}{{else}}{{> post-card}}{{/if}}
+    {{else}}
+        <div class="ac-empty">
+            <p class="ac-eyebrow">Nothing published yet</p>
+            <h2>Updates are <em>coming soon.</em></h2>
+            <p>In the meantime, the Library is open.</p>
+            <a class="ac-button" href="/library/">Enter the Library <span aria-hidden="true">↗</span></a>
+        </div>
+    {{/foreach}}
+</section>
+
+{{pagination}}

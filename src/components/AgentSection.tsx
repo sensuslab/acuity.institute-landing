@@ -48,7 +48,8 @@ const STEPS = [
   { title: 'Clarify limits', text: 'Separates quotation from interpretation, and says plainly when evidence cannot be found.' },
 ];
 
-export default function AgentSection() {
+/** Acuity.Agent product feature and waitlist. Lives on /tools/agent since the homepage now leads with the Instruments of Clarity. */
+export default function AgentSection({ index = '04' }: { index?: string }) {
   const { ref, isVisible } = useScrollReveal(0.05);
   const [open, setOpen] = useState(false);
   const fade = (d = 0) => ({
@@ -73,7 +74,7 @@ export default function AgentSection() {
         {/* Product hero */}
         <div className="text-center">
           <div {...fade(0)}>
-            <SectionLabel index="02">Acuity.Agent · Waitlist open</SectionLabel>
+            <SectionLabel index={index}>Acuity.Agent · Waitlist open</SectionLabel>
           </div>
           <h2
             id="agent-title"

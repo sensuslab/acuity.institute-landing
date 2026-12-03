@@ -7,7 +7,7 @@ import HeroSection from './components/HeroSection';
 import ManifestoSection from './components/ManifestoSection';
 import LibrarySection from './components/LibrarySection';
 import PillarsGrid from './components/PillarsGrid';
-import AgentSection from './components/AgentSection';
+import LatestUpdates from './components/LatestUpdates';
 import AppsSection from './components/AppsSection';
 import { GoldDivider } from './components/SectionChrome';
 import TrustConstellation from './components/TrustConstellation';
@@ -55,12 +55,11 @@ function HomePage() {
         <GoldDivider />
         <LibrarySection />
         <GoldDivider />
-        <AgentSection />
-        <GoldDivider />
         <PillarsGrid />
         <GoldDivider />
         <AppsSection />
         <GoldDivider />
+        <LatestUpdates />
         <TrustConstellation />
         <FaqSection />
         <Contact />

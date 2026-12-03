@@ -1,0 +1,19 @@
+{{!< default}}
+{{#author}}
+<section class="ac-hero ac-wrap" aria-labelledby="ac-author-title">
+    <div class="ac-hero-glow" aria-hidden="true"></div>
+    <nav class="ac-crumbs" aria-label="Breadcrumb"><a href="/">Acuity.Institute</a><span aria-hidden="true">/</span><a href="{{@site.url}}/">Updates</a></nav>
+    <div class="ac-author">
+        {{#if profile_image}}<img class="ac-author-img" src="{{img_url profile_image size="s"}}" alt="{{name}}" width="88" height="88">{{/if}}
+        <div>
+            <p class="ac-label"><span>✦</span><i aria-hidden="true"></i><span>Author</span></p>
+            <h1 id="ac-author-title" class="ac-display">{{name}}</h1>
+            {{#if bio}}<p class="ac-lead">{{bio}}</p>{{/if}}
+        </div>
+    </div>
+</section>
+{{/author}}
+<section class="ac-wrap ac-feed" aria-label="Updates by this author">
+    {{#foreach posts}}{{> post-card}}{{/foreach}}
+</section>
+{{pagination}}

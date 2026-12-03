@@ -1,6 +1,7 @@
 import { BookOpen, Compass, FileSearch, GitCompare, Library, MessageCircle, Quote, Route, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import ScrollFilm from '../components/ScrollFilm';
+import AgentSection from '../components/AgentSection';
 import { InquiryPreview } from '../components/tools/ToolDemos';
 import { FeatureGrid, Journey, OutcomeStrip, SectionHeading, SourcePrinciple, ToolClosing, ToolFaq, ToolHero, ToolPage } from '../components/tools/ToolPrimitives';
 
@@ -48,6 +49,6 @@ export default function AgentPage() {
       { question: 'Does a comparison mean the traditions say the same thing?', answer: 'No. A comparison can illuminate related themes while preserving different meanings, historical settings and interpretations. You can ask the Agent to examine those differences explicitly.' },
       { question: 'How does Agent differ from Codex?', answer: 'Agent is a conversational way into the available knowledge. Codex is a personal research environment for selecting and organising sources, developing notes, asking questions within a chosen scope and producing study material.' },
       { question: 'When can I use it?', answer: 'Acuity.Agent is coming soon as part of Acuity.One. The Library is live now, so you can begin exploring and reading the source material today.' },
-    ]} /><ToolClosing current="agent" />
+    ]} /><AgentSection index="04" /><ToolClosing current="agent" />
   </ToolPage>;
 }

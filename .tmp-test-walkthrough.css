@@ -1,0 +1,741 @@
+/* src/components/libraryWalkthrough.css */
+.library-intro-meta .library-help-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  color: #ead098;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: #c5a4658c;
+  font: 13px/1 "Inter", sans-serif;
+}
+.library-intro-meta .library-help-link:hover {
+  color: #fff3d9;
+}
+body:has(.library-walkthrough[open]) {
+  overflow: hidden;
+}
+.library-walkthrough {
+  --guide-gold: #d4b56b;
+  --guide-cream: #eeece7;
+  --guide-muted: #a5a3ae;
+  --guide-line: rgba(225, 213, 190, .15);
+  position: fixed;
+  inset: 0;
+  width: min(920px, calc(100% - 40px));
+  max-width: none;
+  max-height: min(780px, calc(100dvh - 40px));
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #b9954c5e;
+  border-radius: 14px;
+  background: #111019;
+  color: var(--guide-cream);
+  box-shadow: 0 32px 110px #000a, 0 2px 16px #0008;
+  font: 14px/1.5 "Inter", sans-serif;
+}
+.library-walkthrough[open] {
+  animation: walkthrough-enter .22s ease-out;
+}
+.library-walkthrough::backdrop {
+  background: #09080de0;
+  backdrop-filter: blur(5px);
+}
+@keyframes walkthrough-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.walkthrough-layout {
+  display: flex;
+  flex-direction: column;
+  max-height: inherit;
+}
+.walkthrough-header,
+.walkthrough-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-shrink: 0;
+  padding-inline: 30px;
+}
+.walkthrough-header {
+  min-height: 68px;
+  border-bottom: 1px solid var(--guide-line);
+}
+.walkthrough-header > div,
+.walkthrough-preview-heading,
+.walkthrough-reader-toolbar > span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.walkthrough-header > div > svg {
+  color: var(--guide-gold);
+  flex-shrink: 0;
+}
+.walkthrough-header h2 {
+  font-size: 16px;
+  font-weight: 550;
+}
+.walkthrough-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+}
+.walkthrough-icon:not(:disabled):hover,
+.walkthrough-back:hover {
+  background: #f7e8c411;
+  color: #fff2cf;
+}
+.walkthrough-icon:disabled {
+  opacity: .34;
+  cursor: default;
+}
+.library-walkthrough :is(button, input, select, a):focus-visible,
+.library-shell .library-help-link:focus-visible {
+  outline: 2px solid #ebc980;
+  outline-offset: 3px;
+}
+.walkthrough-steps {
+  padding-inline: 24px;
+  border-bottom: 1px solid var(--guide-line);
+  flex-shrink: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.walkthrough-steps::-webkit-scrollbar {
+  display: none;
+}
+.walkthrough-steps ol {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(112px, 1fr));
+}
+.walkthrough-steps button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 54px;
+  padding: 5px;
+  border-bottom: 2px solid transparent;
+  color: var(--guide-muted);
+  font-weight: 500;
+}
+.walkthrough-steps button:hover {
+  background: #f7e8c407;
+}
+.walkthrough-steps button[aria-current=step] {
+  color: var(--guide-gold);
+  border-color: var(--guide-gold);
+}
+.walkthrough-steps button span {
+  display: grid;
+  place-items: center;
+  width: 23px;
+  height: 23px;
+  border: 1px solid #a28c646b;
+  border-radius: 50%;
+  font-size: 11px;
+}
+.walkthrough-steps button[aria-current=step] span {
+  background: var(--guide-gold);
+  color: #221a10;
+  border-color: transparent;
+}
+.walkthrough-body {
+  display: grid;
+  grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr);
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: #8b7757 #191714;
+}
+.walkthrough-copy {
+  padding: 43px 30px 38px;
+  align-self: center;
+}
+.walkthrough-copy h3 {
+  max-width: 13ch;
+  margin: 0 0 16px;
+  outline: 0;
+  font:
+    500 clamp(36px, 4.2vw, 54px)/.98 "Cormorant Garamond",
+    Georgia,
+    serif;
+  letter-spacing: -.025em;
+}
+.library-walkthrough .walkthrough-copy h3:focus {
+  outline: none;
+}
+.walkthrough-copy p {
+  color: var(--guide-cream);
+  line-height: 1.6;
+}
+.walkthrough-copy p + p {
+  margin-top: 14px;
+  color: var(--guide-muted);
+}
+.walkthrough-practice {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  margin-top: 10px;
+  color: var(--guide-gold);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.walkthrough-practice:hover {
+  color: #fff2cf;
+}
+.walkthrough-stage {
+  display: grid;
+  align-items: center;
+  min-height: 385px;
+  padding: 24px;
+  border-left: 1px solid var(--guide-line);
+  background:
+    radial-gradient(
+      ellipse at 52% 15%,
+      #59452950,
+      transparent 78%),
+    #16141f;
+}
+.walkthrough-preview {
+  min-width: 0;
+  border: 1px solid #b9954c55;
+  border-radius: 11px;
+  background: #111019;
+  box-shadow: 0 14px 28px #08070c88;
+}
+.walkthrough-preview-heading,
+.walkthrough-reader-toolbar {
+  min-height: 49px;
+  padding: 6px 15px;
+  color: var(--guide-gold);
+  border-bottom: 1px solid var(--guide-line);
+  font-weight: 500;
+}
+.walkthrough-search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  padding: 12px 12px 5px;
+}
+.walkthrough-preview :is(input, select) {
+  min-width: 0;
+  min-height: 44px;
+  border: 1px solid #a28c6463;
+  border-radius: 5px;
+  padding-inline: 9px;
+  background: #211d17;
+  color: var(--guide-cream);
+  font-size: 13px;
+  color-scheme: dark;
+}
+.walkthrough-preview input::placeholder {
+  color: var(--guide-muted);
+  opacity: 1;
+}
+.walkthrough-results {
+  padding-inline: 12px;
+  min-height: 132px;
+}
+.walkthrough-results li,
+.walkthrough-bookmark-card {
+  min-height: 50px;
+  padding: 6px 3px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 1px solid var(--guide-line);
+}
+.walkthrough-results li > span:first-child,
+.walkthrough-bookmark-card strong {
+  font:
+    600 18px/1.12 "Cormorant Garamond",
+    Georgia,
+    serif;
+}
+.walkthrough-results li > span:last-child {
+  flex-shrink: 0;
+  font-size: 10px;
+  color: var(--guide-gold);
+}
+.walkthrough-preview small {
+  display: block;
+  color: var(--guide-muted);
+  font: 11px/1.35 "Inter", sans-serif;
+  margin-top: 2px;
+}
+.walkthrough-status {
+  padding: 9px 15px 11px;
+  color: var(--guide-muted);
+  font-size: 12px;
+}
+.walkthrough-reader-toolbar,
+.walkthrough-pagination,
+.walkthrough-reader-settings {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.walkthrough-reader-toolbar {
+  padding-right: 7px;
+}
+.walkthrough-reader-settings {
+  padding: 4px 10px;
+  flex-wrap: wrap;
+}
+.walkthrough-reader-settings[hidden] {
+  display: none;
+}
+.walkthrough-reader-settings label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+}
+.walkthrough-reader-settings button,
+.walkthrough-bookmark-card button {
+  min-height: 44px;
+  border: 1px solid var(--guide-line);
+  border-radius: 5px;
+  color: var(--guide-gold);
+}
+.walkthrough-reader-settings button {
+  padding-inline: 8px;
+  font-size: 12px;
+}
+.walkthrough-reader-settings button[aria-pressed=true],
+.walkthrough-bookmark-card button[aria-pressed=true] {
+  background: #d4b56b26;
+}
+.walkthrough-paper {
+  min-height: 144px;
+  padding: 17px 24px 16px;
+  border-inline-start: 6px solid #9f80522e;
+  color: #2b2118;
+  font: 17px/1.4 Georgia, serif;
+}
+.walkthrough-paper h4 {
+  margin-bottom: 7px;
+  font:
+    600 28px/1 "Cormorant Garamond",
+    Georgia,
+    serif;
+}
+.walkthrough-paper-large {
+  font-size: 21px;
+}
+.walkthrough-pagination {
+  padding-inline: 7px;
+  color: var(--guide-muted);
+  font-size: 12px;
+}
+.walkthrough-bookmark-card {
+  margin: 10px 12px 0;
+  gap: 12px;
+}
+.walkthrough-reading-list {
+  margin: 12px;
+  padding: 10px 12px;
+  border-radius: 5px;
+  background: #e6c9820c;
+}
+.walkthrough-reading-list h4 {
+  color: var(--guide-gold);
+  font-size: 13px;
+  font-weight: 600;
+}
+.walkthrough-reading-list p {
+  margin-top: 4px;
+  color: var(--guide-muted);
+  font-size: 13px;
+}
+.walkthrough-companion-card {
+  padding: 14px 15px;
+  border-bottom: 1px solid var(--guide-line);
+}
+.walkthrough-companion-eyebrow {
+  display: block;
+  font: 500 10px/1.3 "JetBrains Mono", monospace;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--guide-gold);
+}
+.walkthrough-companion-card strong {
+  display: block;
+  margin-top: 5px;
+  font:
+    500 24px/1.08 "Cormorant Garamond",
+    Georgia,
+    serif;
+  color: var(--guide-cream);
+}
+.walkthrough-companion-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.walkthrough-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.walkthrough-badge-audio {
+  border-color: #9dc0aa55;
+  background: #89b29a14;
+  color: #cde3d3;
+}
+.walkthrough-badge-audio[aria-pressed=true] {
+  border-color: #9dc0aa;
+  background: #89b29a28;
+  color: #fff;
+}
+.walkthrough-badge-overview {
+  border-color: #bda06955;
+  background: #d6b77a0d;
+  color: #ddc797;
+}
+.walkthrough-badge-overview[aria-pressed=true] {
+  border-color: #e6cf9d;
+  background: #d6b77a24;
+  color: #fff;
+}
+.walkthrough-companion-detail {
+  padding: 14px 15px;
+}
+.walkthrough-companion-detail p {
+  margin-top: 10px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--guide-muted);
+}
+.walkthrough-mini-player {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 12px;
+  border: 1px solid #9dc0aa40;
+  border-radius: 8px;
+  background: #89b29a10;
+  color: #cde3d3;
+}
+.walkthrough-mini-overview {
+  border-color: #bda06944;
+  background: #d6b77a0e;
+  color: #ddc797;
+}
+.walkthrough-mini-player svg {
+  flex: none;
+}
+.walkthrough-mini-player strong {
+  display: block;
+  font-size: 13px;
+  color: var(--guide-cream);
+  font-weight: 500;
+}
+.walkthrough-mini-player span {
+  display: block;
+  margin-top: 2px;
+  font: 400 11px/1.3 "JetBrains Mono", monospace;
+  color: var(--guide-muted);
+}
+.walkthrough-time-preview .walkthrough-preview-heading {
+  min-height: 42px;
+  padding: 4px 12px;
+}
+.walkthrough-time-stage {
+  display: grid;
+  gap: 8px;
+  padding: 10px 12px 0;
+}
+.walkthrough-time-shot {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 16 / 9.2;
+  max-height: 235px;
+  border: 1px solid #d4b56b44;
+  border-radius: 8px;
+  background: #0a1210;
+  box-shadow: inset 0 1px 0 #ffffff14, 0 10px 24px #04070699;
+}
+.walkthrough-time-shot-experiential {
+  border-color: #9dc0aa44;
+}
+.walkthrough-time-shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform .35s ease;
+}
+.walkthrough-time-shot:hover img {
+  transform: scale(1.025);
+}
+.walkthrough-time-shot-overlay {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 20px 10px 7px;
+  background:
+    linear-gradient(
+      180deg,
+      transparent 0%,
+      #080a0cef 80%);
+}
+.walkthrough-time-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 500 10px/1.3 "JetBrains Mono", monospace;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--guide-gold);
+}
+.walkthrough-time-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border: 1px solid #d4b56b66;
+  border-radius: 999px;
+  background: #141219cc;
+  color: #f6e7c4;
+  font-size: 11px;
+  font-weight: 500;
+}
+.walkthrough-time-thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.walkthrough-time-thumbs button {
+  display: grid;
+  gap: 5px;
+  padding: 4px;
+  border: 1px solid var(--guide-line);
+  border-radius: 7px;
+  background: #171521;
+  color: var(--guide-muted);
+  text-align: left;
+  transition:
+    border-color .18s ease,
+    background-color .18s ease,
+    color .18s ease;
+}
+.walkthrough-time-thumbs button:hover {
+  border-color: #d4b56b66;
+  color: var(--guide-cream);
+}
+.walkthrough-time-thumbs button[aria-selected=true] {
+  border-color: #e8c987;
+  background: #d4a8431c;
+  color: #f4dfac;
+}
+.walkthrough-time-thumb-frame {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  border-radius: 4px;
+  background: #0a1210;
+}
+.walkthrough-time-thumb-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+.walkthrough-time-thumb-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  padding: 0 2px 1px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+.walkthrough-time-thumb-label svg {
+  flex: none;
+  color: var(--guide-gold);
+}
+.walkthrough-time-thumb-label span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.walkthrough-time-card {
+  padding: 10px 12px 12px;
+}
+.walkthrough-time-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+.walkthrough-time-card h4 {
+  font:
+    500 22px/1.05 "Cormorant Garamond",
+    Georgia,
+    serif;
+  color: var(--guide-cream);
+}
+.walkthrough-time-card p {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--guide-muted);
+}
+.walkthrough-time-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 5px 11px;
+  border: 1px solid #d4b56b66;
+  border-radius: 5px;
+  background: #d4a84314;
+  color: #f0d9a1;
+  font-size: 11.5px;
+  font-weight: 500;
+}
+.walkthrough-time-link:hover {
+  border-color: #e8c96a;
+  background: #d4a84326;
+  color: #fff;
+}
+.walkthrough-footer {
+  min-height: 68px;
+  border-top: 1px solid var(--guide-line);
+}
+.walkthrough-back,
+.walkthrough-next {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+.walkthrough-back {
+  color: var(--guide-muted);
+  text-align: left;
+}
+.walkthrough-next {
+  background: var(--guide-gold);
+  color: #251c0e;
+  font-weight: 600;
+}
+.walkthrough-next:hover {
+  background: #f5deb0;
+}
+@media (max-width: 640px) {
+  .library-walkthrough {
+    width: calc(100% - 20px);
+    max-height: calc(100dvh - 20px);
+    border-radius: 12px;
+  }
+  .walkthrough-header,
+  .walkthrough-footer {
+    min-height: 54px;
+    padding-inline: 14px;
+  }
+  .walkthrough-steps {
+    padding-inline: 12px;
+  }
+  .walkthrough-steps button {
+    min-height: 46px;
+    font-size: 12.5px;
+  }
+  .walkthrough-time-thumbs {
+    gap: 6px;
+  }
+  .walkthrough-time-thumb-label {
+    font-size: 10px;
+  }
+  .walkthrough-body {
+    display: block;
+  }
+  .walkthrough-copy {
+    padding: 16px 16px 12px;
+  }
+  .walkthrough-copy h3 {
+    max-width: 20ch;
+    margin-bottom: 8px;
+    font-size: 36px;
+  }
+  .walkthrough-copy p + p {
+    margin-top: 7px;
+  }
+  .walkthrough-stage {
+    min-height: 0;
+    padding: 6px 16px 12px;
+    border-left: 0;
+    background: none;
+  }
+  .walkthrough-results {
+    min-height: 105px;
+  }
+  .walkthrough-results li {
+    min-height: 40px;
+  }
+}
+@media (max-width: 370px) {
+  .walkthrough-search {
+    grid-template-columns: 1fr;
+  }
+  .walkthrough-footer {
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+  .walkthrough-back,
+  .walkthrough-next {
+    padding-inline: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .library-walkthrough[open] {
+    animation: none;
+  }
+  .walkthrough-time-shot img,
+  .walkthrough-time-thumbs button {
+    transition: none;
+  }
+  .walkthrough-time-shot:hover img {
+    transform: none;
+  }
+}
