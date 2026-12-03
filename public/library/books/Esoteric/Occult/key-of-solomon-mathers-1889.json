@@ -1,0 +1,37 @@
+{
+  "id": "key-of-solomon-mathers-1889",
+  "title": "The Key of Solomon the King (Clavicula Salomonis)",
+  "author": "Traditional · Solomonic",
+  "language": "English",
+  "period": "1889",
+  "description": "The Key of Solomon the King (Clavicula Salomonis), translated and edited by S. L. MacGregor Mathers in 1889 from seven Hebrew and Latin manuscripts. This is the most complete and influential grimoire of the Solomonic tradition, describing the preparation of the magician, the construction of the magic circle, the consecration of instruments, the invocation of spirits, and the construction of pentacles. Unlike the Goetia (Lesser Key), the Greater Key focuses on the preparation and purification of the operator and the construction of planetary pentacles for various purposes. It is a foundational text for understanding medieval and Renaissance ceremonial magic.",
+  "editionNote": "1889 (S. L. MacGregor Mathers English edition, London; Wellcome Library scan)",
+  "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+  "sourceUrl": "https://archive.org/details/b24884431",
+  "tags": [
+    "Occult",
+    "grimoire",
+    "Solomon",
+    "Mathers",
+    "ceremonial magic"
+  ],
+  "accent": "gold",
+  "sourceMetadata": {
+    "tradition": "occult",
+    "provenance": {
+      "publication_year": 1889
+    }
+  },
+  "rightsMetadata": {
+    "status": "public_domain",
+    "jurisdiction": "US",
+    "notes": "Historical edition dated 1889. Digitization credits and notices are retained.",
+    "training_use": "allowed",
+    "full_text": "allowed",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "shortDescription": "The Key of Solomon the King (Clavicula Salomonis), translated and edited by S. L. MacGregor Mathers in 1889 from seven Hebrew and Latin manuscripts. This is the most complete and influential grimoire …",
+  "translator": "S. L. MacGregor Mathers",
+  "collection": "Occult",
+  "pages": 166
+}

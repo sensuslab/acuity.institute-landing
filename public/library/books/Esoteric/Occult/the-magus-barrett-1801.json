@@ -1,0 +1,36 @@
+{
+  "id": "the-magus-barrett-1801",
+  "title": "The Magus, or Celestial Intelligencer (Natural Magic excerpt)",
+  "author": "Francis Barrett",
+  "language": "English",
+  "period": "1801",
+  "description": "This 1801 excerpt from Francis Barrett’s The Magus reproduces the introductory material and Natural Magic section. Barrett compiles material on the elements and their properties alongside discussions of minerals, plants and animals.",
+  "editionNote": "Excerpt from the 1801 London edition, ending with the Natural Magic section. University of Glasgow Library scan via Wellcome Collection.",
+  "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+  "sourceUrl": "https://archive.org/details/b24926735",
+  "tags": [
+    "Occult",
+    "magic",
+    "Barrett",
+    "astrology",
+    "talismans",
+    "Kabbalah"
+  ],
+  "accent": "gold",
+  "sourceMetadata": {
+    "tradition": "occult",
+    "provenance": {
+      "publication_year": 1801
+    }
+  },
+  "rightsMetadata": {
+    "status": "public_domain",
+    "jurisdiction": "US",
+    "notes": "Historical edition dated 1801. Digitization credits and notices are retained.",
+    "training_use": "allowed",
+    "full_text": "allowed"
+  },
+  "subtitle": "Being a Complete System of Occult Philosophy",
+  "collection": "Occult",
+  "pages": 72
+}

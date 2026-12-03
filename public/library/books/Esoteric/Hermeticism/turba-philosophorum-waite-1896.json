@@ -1,0 +1,36 @@
+{
+  "id": "turba-philosophorum-waite-1896",
+  "title": "The Turba Philosophorum, or Assembly of the Sages",
+  "author": "Traditional · Alchemical",
+  "language": "English",
+  "period": "1896",
+  "description": "The Turba Philosophorum (Assembly of the Sages), one of the oldest and most influential Latin alchemical texts, translated by A. E. Waite in 1896. Originally composed in Arabic around the 9th–10th century and attributed to a council of ancient philosophers, it presents alchemical doctrine through a series of speeches by sages including Pythagoras, Plato, Aristotle and Hermes. The text describes the nature of the philosopher's stone, the prima materia, the stages of the great work (nigredo, albedo, rubedo), and the spiritual transformation of the operator. It is a foundational source for understanding medieval Islamic and Latin alchemy and its relationship to Hermetic philosophy.",
+  "editionNote": "1896 (A. E. Waite English edition, London; Cornell University Library scan)",
+  "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+  "sourceUrl": "https://archive.org/details/cu31924012366088",
+  "tags": [
+    "Hermeticism",
+    "alchemy",
+    "A. E. Waite",
+    "medieval"
+  ],
+  "accent": "gold",
+  "sourceMetadata": {
+    "tradition": "hermetic",
+    "provenance": {
+      "publication_year": 1896
+    }
+  },
+  "rightsMetadata": {
+    "status": "public_domain",
+    "jurisdiction": "US",
+    "notes": "Historical edition dated 1896. Digitization credits and notices are retained.",
+    "training_use": "allowed",
+    "full_text": "allowed"
+  },
+  "shortDescription": "The Turba Philosophorum (Assembly of the Sages), one of the oldest and most influential Latin alchemical texts, translated by A. E. Waite in 1896. Originally composed in Arabic around the 9th–10th cen…",
+  "subtitle": "Called also the Book of Truth",
+  "translator": "A. E. Waite",
+  "collection": "Hermeticism",
+  "pages": 232
+}

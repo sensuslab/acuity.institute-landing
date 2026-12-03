@@ -1,0 +1,37 @@
+{
+  "id": "atalanta-fugiens-maier-1618",
+  "title": "Atalanta Fugiens",
+  "author": "Michael Maier",
+  "language": "Latin",
+  "period": "1618",
+  "description": "Atalanta Fugiens (1618) by Michael Maier, the most elaborate and multimedia alchemical emblem book ever produced. It contains 50 emblems, each accompanied by a Latin epigram, a prose discourse, and a three-voice musical fugue (the earliest known example of multimedia art). The emblems depict the alchemical process through the myth of Atalanta, Hippomenes and the golden apples, encoding the stages of the philosopher's stone in visual, verbal and musical form. Maier, physician to Emperor Rudolf II, synthesises Hermetic philosophy, Paracelsian alchemy and Rosicrucian symbolism into a unified artistic and spiritual programme. It is a masterpiece of Baroque esoteric art and a key source for understanding the relationship between alchemy, music and visual symbolism.",
+  "editionNote": "1618 (Michael Maier, Oppenheim; Internet Archive scan)",
+  "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+  "sourceUrl": "https://archive.org/details/atalantafugiensh00maie",
+  "tags": [
+    "Hermeticism",
+    "alchemy",
+    "Maier",
+    "emblems",
+    "music",
+    "17th century"
+  ],
+  "accent": "gold",
+  "sourceMetadata": {
+    "tradition": "hermetic",
+    "provenance": {
+      "publication_year": 1618
+    }
+  },
+  "rightsMetadata": {
+    "status": "public_domain",
+    "jurisdiction": "US",
+    "notes": "Historical edition dated 1618. Digitization credits and notices are retained.",
+    "training_use": "allowed",
+    "full_text": "allowed"
+  },
+  "shortDescription": "Atalanta Fugiens (1618) by Michael Maier, the most elaborate and multimedia alchemical emblem book ever produced. It contains 50 emblems, each accompanied by a Latin epigram, a prose discourse, and a …",
+  "subtitle": "Hoc est, Emblemata Nova de Secretis Naturae Chymica",
+  "collection": "Hermeticism",
+  "pages": 230
+}

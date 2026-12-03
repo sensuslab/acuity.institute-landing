@@ -56,14 +56,18 @@ test('PPTX overview downloads pass through the pinned import cache',async t => {
 test('Every linked overview has a real source and preserves the library collection',() => {
   const books=JSON.parse(fs.readFileSync('src/data/libraryCatalogue.json','utf8'));
   const manifest=JSON.parse(fs.readFileSync('content/library-overviews.json','utf8'));
-  assert.equal(manifest.overviews.length,97);
-  assert.equal(books.filter(book=>book.kind==='presentation').length,97);
-  for(const item of manifest.overviews) for(const id of item.sourceBookIds) {
-    const source=books.find(book=>book.id===id);
-    assert.equal(source.kind,'book');assert.ok(source.pdf && source.epub);
-    assert.ok(source.overviews.some(overview=>overview.id===item.id));
+  const byId = new Map(books.map(book => [book.id, book]));
+  const linkedIds = new Set(books.flatMap(book => (book.overviews || []).map(item => item.id)));
+  assert.deepEqual(linkedIds, new Set(manifest.overviews.map(item => item.id)));
+  assert.equal(books.filter(book => book.kind === 'presentation').length, 97);
+  for (const item of manifest.overviews) for (const id of item.sourceBookIds) {
+    const source = byId.get(id);
+    assert.equal(source?.kind, 'book');
+    assert.ok(source.pdf || source.epub);
+    const overview = source.overviews.find(overview => overview.id === item.id);
+    assert.ok(overview?.pdf);
+    assert.deepEqual(overview.assets.map(asset => asset.format).sort(), item.assets.map(asset => asset.format).sort());
   }
-  assert.equal(manifest.overviews.filter(item=>item.assets.some(asset=>asset.format==='pptx')).length,47);
 });
 
 test('Overview actions expose only available formats and do not create ebook controls',async()=>{

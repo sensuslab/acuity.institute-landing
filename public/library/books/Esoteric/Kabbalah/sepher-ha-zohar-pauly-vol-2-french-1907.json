@@ -1,0 +1,37 @@
+{
+  "id": "sepher-ha-zohar-pauly-vol-2-french-1907",
+  "title": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 2",
+  "author": "Moses de Leon",
+  "language": "French",
+  "period": "1907",
+  "description": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 2, translated into French by Jean de Pauly (1907). The second volume of the complete French translation of the Zohar, continuing the mystical commentary on the Torah. This volume covers the later portions of Genesis and the beginning of Exodus, exploring the mysteries of creation, the patriarchs, the exile in Egypt and the revelation at Sinai through the lens of Kabbalistic theosophy.",
+  "editionNote": "1907 French translation by Jean de Pauly, volume 2, Ernest Leroux, Paris. Published under the care of Émile Lafuma-Giraud.",
+  "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+  "sourceUrl": "https://archive.org/details/SepherHaZoharLeLivre2",
+  "tags": [
+    "Kabbalah",
+    "Zohar",
+    "French",
+    "Jean de Pauly",
+    "mysticism"
+  ],
+  "accent": "gold",
+  "sourceMetadata": {
+    "tradition": "kabbalah",
+    "provenance": {
+      "publication_year": 1907
+    }
+  },
+  "rightsMetadata": {
+    "status": "public_domain",
+    "jurisdiction": "US",
+    "notes": "Historical edition dated 1907. Digitization credits and notices are retained.",
+    "training_use": "allowed",
+    "full_text": "allowed"
+  },
+  "shortDescription": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 2, translated into French by Jean de Pauly (1907). The second volume of the complete French translation of the Zohar, continuing the mystical commentar…",
+  "subtitle": "Doctrine ésotérique des Israélites",
+  "translator": "Jean de Pauly",
+  "collection": "Kabbalah",
+  "pages": 760
+}

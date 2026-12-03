@@ -1,0 +1,41 @@
+{
+  "id": "mathnawi-nicholson-vol-2-1926",
+  "title": "The Mathnawi of Jalalu'ddin Rumi, Vol. 2",
+  "author": "Jalal al-Din Rumi",
+  "language": "English",
+  "period": "1926",
+  "description": "Reynold A. Nicholson’s English translation of Books I and II of Rumi’s Mathnawi, the long Persian poem that combines stories, commentary and teachings on the Sufi path. The digital edition derives from the 1926 volume II scan.",
+  "editionNote": "1926 Cambridge University Press and Luzac edition, volume II. Reynold A. Nicholson’s English translation of Books I and II. Internet Archive OCR EPUB of the Digital Library of India scan.",
+  "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+  "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.70297",
+  "tags": [
+    "Sufism",
+    "Rumi",
+    "Mathnawi",
+    "Nicholson",
+    "Persian",
+    "poetry"
+  ],
+  "accent": "gold",
+  "sourceMetadata": {
+    "tradition": "sufism",
+    "provenance": {
+      "publication_year": 1926
+    }
+  },
+  "rightsMetadata": {
+    "status": "public_domain",
+    "jurisdiction": "US",
+    "notes": "Historical edition dated 1926. Digitization credits and notices are retained.",
+    "training_use": "allowed",
+    "full_text": "allowed"
+  },
+  "translator": "Reynold A. Nicholson",
+  "collection": "Sufism",
+  "primaryFormat": "epub",
+  "relatedEditionIds": [
+    "mathnawi-nicholson-vol-4-1930",
+    "mathnawi-nicholson-v3-1929",
+    "the-mathnawi-of-jalaluddin-rumi-vol-1"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "mystics-of-the-church-underhill-1925",
+  "title": "The Mystics of the Church",
+  "author": "Evelyn Underhill",
+  "language": "English",
+  "period": "1925",
+  "description": "The Mystics of the Church (1925) by Evelyn Underhill, a companion volume to her classic Mysticism (1911). Underhill surveys the lives and teachings of the great Christian mystics from the early Church through the medieval period to the modern era, including Paul, Augustine, Dionysius, Bernard, Francis, Bonaventure, Eckhart, Tauler, Suso, Ruysbroeck, Catherine of Siena, Teresa of Avila, John of the Cross and many others. She analyses the common patterns of the mystical life — awakening, purgation, illumination, dark night and union — and argues for the centrality of mysticism to the Christian tradition. It is an accessible and deeply learned introduction to the history of Christian contemplative spirituality.",
+  "editionNote": "1925 (Evelyn Underhill, London; Internet Archive scan)",
+  "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+  "sourceUrl": "https://archive.org/details/mysticsofchurch0000unde",
+  "tags": [
+    "Christian Mysticism",
+    "Underhill",
+    "history",
+    "saints",
+    "contemplation"
+  ],
+  "accent": "gold",
+  "sourceMetadata": {
+    "tradition": "christian_mysticism",
+    "provenance": {
+      "publication_year": 1925
+    }
+  },
+  "rightsMetadata": {
+    "status": "public_domain",
+    "jurisdiction": "US",
+    "notes": "Historical edition dated 1925. Digitization credits and notices are retained.",
+    "training_use": "allowed",
+    "full_text": "allowed"
+  },
+  "shortDescription": "The Mystics of the Church (1925) by Evelyn Underhill, a companion volume to her classic Mysticism (1911). Underhill surveys the lives and teachings of the great Christian mystics from the early Church…",
+  "collection": "Christian Mysticism",
+  "pages": 270
+}

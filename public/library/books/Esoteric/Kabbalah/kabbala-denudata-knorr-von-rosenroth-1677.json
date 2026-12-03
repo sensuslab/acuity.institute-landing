@@ -1,0 +1,35 @@
+{
+  "id": "kabbala-denudata-knorr-von-rosenroth-1677",
+  "title": "Kabbala Denudata, Vol. 1, Part 2",
+  "author": "Christian Knorr von Rosenroth",
+  "language": "Latin",
+  "period": "1677",
+  "description": "This scan reproduces part 2 of volume I of Christian Knorr von Rosenroth’s Kabbala Denudata. The Latin compilation collects material on Jewish Kabbalah for an early modern European readership.",
+  "editionNote": "1677 Sulzbach printing, volume I, part 2. Digitized Bayerische Staatsbibliothek copy.",
+  "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+  "sourceUrl": "https://archive.org/details/bub_gb_Dbxj6jhuieoC",
+  "tags": [
+    "Kabbalah",
+    "Latin",
+    "Christian Kabbalah",
+    "Knorr von Rosenroth",
+    "Zohar"
+  ],
+  "accent": "gold",
+  "sourceMetadata": {
+    "tradition": "kabbalah",
+    "provenance": {
+      "publication_year": 1677
+    }
+  },
+  "rightsMetadata": {
+    "status": "public_domain",
+    "jurisdiction": "US",
+    "notes": "Historical edition dated 1677. Digitization credits and notices are retained.",
+    "training_use": "allowed",
+    "full_text": "allowed"
+  },
+  "subtitle": "Seu Doctrina Hebraeorum Transcendentalis et Metaphysica atque Theologica",
+  "collection": "Kabbalah",
+  "pages": 433
+}
