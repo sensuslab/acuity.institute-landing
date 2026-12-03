@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "sourceCommit": "d2d865a60966d973e70a2931446aaadc8e705192",
+  "sourceCommit": "bd694e77ffc592f7ce5d96f1d3699c7f83ef25df",
   "bucket": "acuity",
   "baseUrl": "https://assets.acuity.institute",
   "assets": [
@@ -25044,11 +25044,2971 @@
       "status": "verified",
       "verifiedAt": "2026-12-02T10:00:54.502128+00:00",
       "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "1aeb4cc3d8292ce7043db8f2bd7343442f730a8915913830bb68fc72b8a2d8a1",
+      "bytes": 15535647,
+      "key": "library/assets/1aeb4cc3d8292ce7043db8f2bd7343442f730a8915913830bb68fc72b8a2d8a1.pdf",
+      "url": "https://assets.acuity.institute/library/assets/1aeb4cc3d8292ce7043db8f2bd7343442f730a8915913830bb68fc72b8a2d8a1.pdf",
+      "legacyUrl": "/library/overviews/james-suggestion-about-mysticism-1910-from-epub/1aeb4cc3d829.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-james-suggestion-about-mysticism-1910-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:17.262298+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "bfa6710031637418758ff2534f4ce5723aacf969865d3776d78848d5d774aec3",
+      "bytes": 16557035,
+      "key": "library/assets/bfa6710031637418758ff2534f4ce5723aacf969865d3776d78848d5d774aec3.pptx",
+      "url": "https://assets.acuity.institute/library/assets/bfa6710031637418758ff2534f4ce5723aacf969865d3776d78848d5d774aec3.pptx",
+      "legacyUrl": "/library/overviews/james-suggestion-about-mysticism-1910-from-epub/bfa671003163.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-james-suggestion-about-mysticism-1910-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:36:13.603953+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "5cefafdfabeb5fd462ad9306355ba34698f5dc741694a4c4a93ca8809153ab38",
+      "bytes": 17160030,
+      "key": "library/assets/5cefafdfabeb5fd462ad9306355ba34698f5dc741694a4c4a93ca8809153ab38.pdf",
+      "url": "https://assets.acuity.institute/library/assets/5cefafdfabeb5fd462ad9306355ba34698f5dc741694a4c4a93ca8809153ab38.pdf",
+      "legacyUrl": "/library/overviews/james-suggestion-about-mysticism-1910-from-pdf/5cefafdfabeb.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-james-suggestion-about-mysticism-1910-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:38:33.855194+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "2c86f00d87e9c004f860371329c9f871adbb17a036bc882baa24b38ecc5e8ade",
+      "bytes": 18624972,
+      "key": "library/assets/2c86f00d87e9c004f860371329c9f871adbb17a036bc882baa24b38ecc5e8ade.pptx",
+      "url": "https://assets.acuity.institute/library/assets/2c86f00d87e9c004f860371329c9f871adbb17a036bc882baa24b38ecc5e8ade.pptx",
+      "legacyUrl": "/library/overviews/james-suggestion-about-mysticism-1910-from-pdf/2c86f00d87e9.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-james-suggestion-about-mysticism-1910-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:43:23.640813+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "060f11f07bd473d4660aabdb1554ec4a1357987db6f3d02de9cccdd5d6297cfc",
+      "bytes": 18480204,
+      "key": "library/assets/060f11f07bd473d4660aabdb1554ec4a1357987db6f3d02de9cccdd5d6297cfc.pdf",
+      "url": "https://assets.acuity.institute/library/assets/060f11f07bd473d4660aabdb1554ec4a1357987db6f3d02de9cccdd5d6297cfc.pdf",
+      "legacyUrl": "/library/overviews/mead-apollonius-of-tyana-1901-from-epub/060f11f07bd4.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-mead-apollonius-of-tyana-1901-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:43:33.117820+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "ba28ac8f552a805ee3c89039ceb035dd5f5a818e3b4ab8d0adea5ca5052de57a",
+      "bytes": 19848833,
+      "key": "library/assets/ba28ac8f552a805ee3c89039ceb035dd5f5a818e3b4ab8d0adea5ca5052de57a.pptx",
+      "url": "https://assets.acuity.institute/library/assets/ba28ac8f552a805ee3c89039ceb035dd5f5a818e3b4ab8d0adea5ca5052de57a.pptx",
+      "legacyUrl": "/library/overviews/mead-apollonius-of-tyana-1901-from-epub/ba28ac8f552a.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-mead-apollonius-of-tyana-1901-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:47:01.910699+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "a647089119f190b019d4ce71b3e6afc1a5ecfbc8bf15b0bd15d826725ceb8150",
+      "bytes": 15696055,
+      "key": "library/assets/a647089119f190b019d4ce71b3e6afc1a5ecfbc8bf15b0bd15d826725ceb8150.pdf",
+      "url": "https://assets.acuity.institute/library/assets/a647089119f190b019d4ce71b3e6afc1a5ecfbc8bf15b0bd15d826725ceb8150.pdf",
+      "legacyUrl": "/library/overviews/mead-apollonius-of-tyana-1901-from-pdf/a647089119f1.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-mead-apollonius-of-tyana-1901-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:39.670125+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "eb0c6a5d1559094a301987141c983aa527f5ddae2b95801769f3de389966aae3",
+      "bytes": 16998570,
+      "key": "library/assets/eb0c6a5d1559094a301987141c983aa527f5ddae2b95801769f3de389966aae3.pptx",
+      "url": "https://assets.acuity.institute/library/assets/eb0c6a5d1559094a301987141c983aa527f5ddae2b95801769f3de389966aae3.pptx",
+      "legacyUrl": "/library/overviews/mead-apollonius-of-tyana-1901-from-pdf/eb0c6a5d1559.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-mead-apollonius-of-tyana-1901-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:37:33.213222+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "110f1beeae155aebd5a1ff24cbc400e93a02eeb86e37bc8363b7fb206d912fe5",
+      "bytes": 16740461,
+      "key": "library/assets/110f1beeae155aebd5a1ff24cbc400e93a02eeb86e37bc8363b7fb206d912fe5.pdf",
+      "url": "https://assets.acuity.institute/library/assets/110f1beeae155aebd5a1ff24cbc400e93a02eeb86e37bc8363b7fb206d912fe5.pdf",
+      "legacyUrl": "/library/overviews/aristotle-metaphysics-ross-vol-1-1924/110f1beeae15.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-aristotle-metaphysics-ross-vol-1-1924"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:36:40.723160+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "ab18055e0cbc4ee874f4c88c670ddaa52f559d16746572a103c1f4b7e5cb5050",
+      "bytes": 18140266,
+      "key": "library/assets/ab18055e0cbc4ee874f4c88c670ddaa52f559d16746572a103c1f4b7e5cb5050.pptx",
+      "url": "https://assets.acuity.institute/library/assets/ab18055e0cbc4ee874f4c88c670ddaa52f559d16746572a103c1f4b7e5cb5050.pptx",
+      "legacyUrl": "/library/overviews/aristotle-metaphysics-ross-vol-1-1924/ab18055e0cbc.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-aristotle-metaphysics-ross-vol-1-1924"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:39:25.293467+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "82db53ab36820d17398847f00442278588a84809d63e26881fb51f6e35443267",
+      "bytes": 14710924,
+      "key": "library/assets/82db53ab36820d17398847f00442278588a84809d63e26881fb51f6e35443267.pdf",
+      "url": "https://assets.acuity.institute/library/assets/82db53ab36820d17398847f00442278588a84809d63e26881fb51f6e35443267.pdf",
+      "legacyUrl": "/library/overviews/asvaghosha-awakening-of-faith-suzuki-1900/82db53ab3682.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-asvaghosha-awakening-of-faith-suzuki-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:31:36.975571+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "1245036036771957671d543f40a07f8e5a8548f22262e6a979e89f544d7e9f4f",
+      "bytes": 16029818,
+      "key": "library/assets/1245036036771957671d543f40a07f8e5a8548f22262e6a979e89f544d7e9f4f.pptx",
+      "url": "https://assets.acuity.institute/library/assets/1245036036771957671d543f40a07f8e5a8548f22262e6a979e89f544d7e9f4f.pptx",
+      "legacyUrl": "/library/overviews/asvaghosha-awakening-of-faith-suzuki-1900/124503603677.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-asvaghosha-awakening-of-faith-suzuki-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:35.933989+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "744c9de7fdf9baf9acc162533eb882d17e06f27009c9724eea23a85014ef3a3f",
+      "bytes": 16107045,
+      "key": "library/assets/744c9de7fdf9baf9acc162533eb882d17e06f27009c9724eea23a85014ef3a3f.pdf",
+      "url": "https://assets.acuity.institute/library/assets/744c9de7fdf9baf9acc162533eb882d17e06f27009c9724eea23a85014ef3a3f.pdf",
+      "legacyUrl": "/library/overviews/hopkins-earliest-alchemy-1918/744c9de7fdf9.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hopkins-earliest-alchemy-1918"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:52.151759+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "0cdd2547eba7ae8d2ddbc5ce5c5ded7a16615aa19549ccf8a52196eae51e62b1",
+      "bytes": 17547206,
+      "key": "library/assets/0cdd2547eba7ae8d2ddbc5ce5c5ded7a16615aa19549ccf8a52196eae51e62b1.pptx",
+      "url": "https://assets.acuity.institute/library/assets/0cdd2547eba7ae8d2ddbc5ce5c5ded7a16615aa19549ccf8a52196eae51e62b1.pptx",
+      "legacyUrl": "/library/overviews/hopkins-earliest-alchemy-1918/0cdd2547eba7.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hopkins-earliest-alchemy-1918"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:39:37.264086+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "b233cc47971bc8383e8d12ddde0f3a13ce3250edb84936945ce10654a3c01102",
+      "bytes": 19114591,
+      "key": "library/assets/b233cc47971bc8383e8d12ddde0f3a13ce3250edb84936945ce10654a3c01102.pdf",
+      "url": "https://assets.acuity.institute/library/assets/b233cc47971bc8383e8d12ddde0f3a13ce3250edb84936945ce10654a3c01102.pdf",
+      "legacyUrl": "/library/overviews/burnet-early-greek-philosophy-1920/b233cc47971b.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-burnet-early-greek-philosophy-1920"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:43:07.919248+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "47ac007b9a19f496a9c17db32d13886b0e46885f5cd88dea27e24a2eb9d01d9f",
+      "bytes": 20870067,
+      "key": "library/assets/47ac007b9a19f496a9c17db32d13886b0e46885f5cd88dea27e24a2eb9d01d9f.pptx",
+      "url": "https://assets.acuity.institute/library/assets/47ac007b9a19f496a9c17db32d13886b0e46885f5cd88dea27e24a2eb9d01d9f.pptx",
+      "legacyUrl": "/library/overviews/burnet-early-greek-philosophy-1920/47ac007b9a19.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-burnet-early-greek-philosophy-1920"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:49:02.134089+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "ae9c836480041816bb12a0883806bf702abe75313d3457c6ca925a5488ff8562",
+      "bytes": 15547646,
+      "key": "library/assets/ae9c836480041816bb12a0883806bf702abe75313d3457c6ca925a5488ff8562.pdf",
+      "url": "https://assets.acuity.institute/library/assets/ae9c836480041816bb12a0883806bf702abe75313d3457c6ca925a5488ff8562.pdf",
+      "legacyUrl": "/library/overviews/emerson-essays-first-and-second-series-1883/ae9c83648004.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-emerson-essays-first-and-second-series-1883"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:29.476778+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "d4282f6d9405173c1139566735863df065a098e30e1c797193cb1a82c8ee5071",
+      "bytes": 16700191,
+      "key": "library/assets/d4282f6d9405173c1139566735863df065a098e30e1c797193cb1a82c8ee5071.pptx",
+      "url": "https://assets.acuity.institute/library/assets/d4282f6d9405173c1139566735863df065a098e30e1c797193cb1a82c8ee5071.pptx",
+      "legacyUrl": "/library/overviews/emerson-essays-first-and-second-series-1883/d4282f6d9405.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-emerson-essays-first-and-second-series-1883"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:35:51.023733+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "ce79879953cdd76fb7cec5877d8988850c7faf08eaad7322087c0ffd157c1176",
+      "bytes": 15400650,
+      "key": "library/assets/ce79879953cdd76fb7cec5877d8988850c7faf08eaad7322087c0ffd157c1176.pdf",
+      "url": "https://assets.acuity.institute/library/assets/ce79879953cdd76fb7cec5877d8988850c7faf08eaad7322087c0ffd157c1176.pdf",
+      "legacyUrl": "/library/overviews/bentwich-philo-to-plotinus-jqr-1913/ce79879953cd.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bentwich-philo-to-plotinus-jqr-1913"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:32.508661+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "d2c8c725798cc732e4fdbc1a60039e02fd3b338c895bbebf6e305a4b5a210b60",
+      "bytes": 16493503,
+      "key": "library/assets/d2c8c725798cc732e4fdbc1a60039e02fd3b338c895bbebf6e305a4b5a210b60.pptx",
+      "url": "https://assets.acuity.institute/library/assets/d2c8c725798cc732e4fdbc1a60039e02fd3b338c895bbebf6e305a4b5a210b60.pptx",
+      "legacyUrl": "/library/overviews/bentwich-philo-to-plotinus-jqr-1913/d2c8c725798c.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bentwich-philo-to-plotinus-jqr-1913"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:35:17.495197+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "e587998785696eaec96c8b79b85334629d743e8bcac40af742c370a2294e8762",
+      "bytes": 25018848,
+      "key": "library/assets/e587998785696eaec96c8b79b85334629d743e8bcac40af742c370a2294e8762.pdf",
+      "url": "https://assets.acuity.institute/library/assets/e587998785696eaec96c8b79b85334629d743e8bcac40af742c370a2294e8762.pdf",
+      "legacyUrl": "/library/overviews/vivekananda-jnana-yoga-1899/e58799878569.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-vivekananda-jnana-yoga-1899"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:57:38.372293+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "67156930464867475c556f3b6f794b07e8340bb5dbe62e2dbacea261e2a33b45",
+      "bytes": 26968553,
+      "key": "library/assets/67156930464867475c556f3b6f794b07e8340bb5dbe62e2dbacea261e2a33b45.pptx",
+      "url": "https://assets.acuity.institute/library/assets/67156930464867475c556f3b6f794b07e8340bb5dbe62e2dbacea261e2a33b45.pptx",
+      "legacyUrl": "/library/overviews/vivekananda-jnana-yoga-1899/671569304648.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-vivekananda-jnana-yoga-1899"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:58:22.008719+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d8e49ceb1f3363dd604bb8843f0cbac0de1c4ec41d38566514a0e2a9e0a407e7",
+      "bytes": 22022104,
+      "key": "library/assets/d8e49ceb1f3363dd604bb8843f0cbac0de1c4ec41d38566514a0e2a9e0a407e7.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d8e49ceb1f3363dd604bb8843f0cbac0de1c4ec41d38566514a0e2a9e0a407e7.pdf",
+      "legacyUrl": "/library/overviews/halevi-kuzari-hirschfeld-1905/d8e49ceb1f33.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-halevi-kuzari-hirschfeld-1905"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:51:36.430342+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "82f1fa0c64cd41adbde0ada65a65b7fae3611f14bfcf845ddf5e3324ca557c54",
+      "bytes": 24012621,
+      "key": "library/assets/82f1fa0c64cd41adbde0ada65a65b7fae3611f14bfcf845ddf5e3324ca557c54.pptx",
+      "url": "https://assets.acuity.institute/library/assets/82f1fa0c64cd41adbde0ada65a65b7fae3611f14bfcf845ddf5e3324ca557c54.pptx",
+      "legacyUrl": "/library/overviews/halevi-kuzari-hirschfeld-1905/82f1fa0c64cd.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-halevi-kuzari-hirschfeld-1905"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:55:24.428802+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "c34a53cb7399ac52a63029d051764ca8897006f999f70cf69d7b1608bc9383b0",
+      "bytes": 16271826,
+      "key": "library/assets/c34a53cb7399ac52a63029d051764ca8897006f999f70cf69d7b1608bc9383b0.pdf",
+      "url": "https://assets.acuity.institute/library/assets/c34a53cb7399ac52a63029d051764ca8897006f999f70cf69d7b1608bc9383b0.pdf",
+      "legacyUrl": "/library/overviews/jami-lawaih-whinfield-1906-from-epub/c34a53cb7399.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-jami-lawaih-whinfield-1906-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:35:22.524877+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "9b38d3208b299e887f906e8f930d71853455cc526e56e623d6705e7ee20a25ea",
+      "bytes": 17478187,
+      "key": "library/assets/9b38d3208b299e887f906e8f930d71853455cc526e56e623d6705e7ee20a25ea.pptx",
+      "url": "https://assets.acuity.institute/library/assets/9b38d3208b299e887f906e8f930d71853455cc526e56e623d6705e7ee20a25ea.pptx",
+      "legacyUrl": "/library/overviews/jami-lawaih-whinfield-1906-from-epub/9b38d3208b29.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-jami-lawaih-whinfield-1906-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:39:21.050000+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "77beda3e69845fecc42b8990db7d29bb5787e97759e0abec83c68e4d1df82658",
+      "bytes": 23190268,
+      "key": "library/assets/77beda3e69845fecc42b8990db7d29bb5787e97759e0abec83c68e4d1df82658.pdf",
+      "url": "https://assets.acuity.institute/library/assets/77beda3e69845fecc42b8990db7d29bb5787e97759e0abec83c68e4d1df82658.pdf",
+      "legacyUrl": "/library/overviews/jami-lawaih-whinfield-1906-from-pdf/77beda3e6984.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-jami-lawaih-whinfield-1906-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:58:13.121343+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "c4f29e493481469aa0902a2b86ff49822cb99ed42fe8bd8681c02feb4822b08e",
+      "bytes": 25097847,
+      "key": "library/assets/c4f29e493481469aa0902a2b86ff49822cb99ed42fe8bd8681c02feb4822b08e.pptx",
+      "url": "https://assets.acuity.institute/library/assets/c4f29e493481469aa0902a2b86ff49822cb99ed42fe8bd8681c02feb4822b08e.pptx",
+      "legacyUrl": "/library/overviews/jami-lawaih-whinfield-1906-from-pdf/c4f29e493481.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-jami-lawaih-whinfield-1906-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T15:00:12.100649+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "9c516042c2d74fe2a8e5e77e63f8ca61167e9cb01c806ba56c2afaffdf4baf09",
+      "bytes": 19929824,
+      "key": "library/assets/9c516042c2d74fe2a8e5e77e63f8ca61167e9cb01c806ba56c2afaffdf4baf09.pdf",
+      "url": "https://assets.acuity.institute/library/assets/9c516042c2d74fe2a8e5e77e63f8ca61167e9cb01c806ba56c2afaffdf4baf09.pdf",
+      "legacyUrl": "/library/overviews/bernard-on-loving-god-patmore-1881-from-epub/9c516042c2d7.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bernard-on-loving-god-patmore-1881-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:48:54.153049+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "d7cd8bd6fc0cce2a0985e9beb5b99c30fa2d47c3e2657ca01f8624b8e59fc903",
+      "bytes": 21628716,
+      "key": "library/assets/d7cd8bd6fc0cce2a0985e9beb5b99c30fa2d47c3e2657ca01f8624b8e59fc903.pptx",
+      "url": "https://assets.acuity.institute/library/assets/d7cd8bd6fc0cce2a0985e9beb5b99c30fa2d47c3e2657ca01f8624b8e59fc903.pptx",
+      "legacyUrl": "/library/overviews/bernard-on-loving-god-patmore-1881-from-epub/d7cd8bd6fc0c.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bernard-on-loving-god-patmore-1881-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:52:29.156659+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "e10f7ca238f63c2b2a982c771cd78083b5abb2959b3b248f8cea8d916ece9a62",
+      "bytes": 17921424,
+      "key": "library/assets/e10f7ca238f63c2b2a982c771cd78083b5abb2959b3b248f8cea8d916ece9a62.pdf",
+      "url": "https://assets.acuity.institute/library/assets/e10f7ca238f63c2b2a982c771cd78083b5abb2959b3b248f8cea8d916ece9a62.pdf",
+      "legacyUrl": "/library/overviews/bernard-on-loving-god-patmore-1881-from-pdf/e10f7ca238f6.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bernard-on-loving-god-patmore-1881-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:41:32.862311+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "e467bea83f2e6510431b51bc9456b9d6e92cbc09bbbc9a8a2c74bdfd1a0b7911",
+      "bytes": 19546788,
+      "key": "library/assets/e467bea83f2e6510431b51bc9456b9d6e92cbc09bbbc9a8a2c74bdfd1a0b7911.pptx",
+      "url": "https://assets.acuity.institute/library/assets/e467bea83f2e6510431b51bc9456b9d6e92cbc09bbbc9a8a2c74bdfd1a0b7911.pptx",
+      "legacyUrl": "/library/overviews/bernard-on-loving-god-patmore-1881-from-pdf/e467bea83f2e.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bernard-on-loving-god-patmore-1881-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:46:43.573860+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d7b4ee5f4a9a01c3850ba1de3e76adf67b5d3f9cb6e5eb3b424909590bbac6f7",
+      "bytes": 16347355,
+      "key": "library/assets/d7b4ee5f4a9a01c3850ba1de3e76adf67b5d3f9cb6e5eb3b424909590bbac6f7.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d7b4ee5f4a9a01c3850ba1de3e76adf67b5d3f9cb6e5eb3b424909590bbac6f7.pdf",
+      "legacyUrl": "/library/overviews/suzuki-outlines-of-mahayana-buddhism-1907/d7b4ee5f4a9a.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-suzuki-outlines-of-mahayana-buddhism-1907"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:36:34.252890+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "2f820b85d2235ab4fc664f7a84c8302771577d8bf4cc3df3ea29af71deb5ddcc",
+      "bytes": 17675592,
+      "key": "library/assets/2f820b85d2235ab4fc664f7a84c8302771577d8bf4cc3df3ea29af71deb5ddcc.pptx",
+      "url": "https://assets.acuity.institute/library/assets/2f820b85d2235ab4fc664f7a84c8302771577d8bf4cc3df3ea29af71deb5ddcc.pptx",
+      "legacyUrl": "/library/overviews/suzuki-outlines-of-mahayana-buddhism-1907/2f820b85d223.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-suzuki-outlines-of-mahayana-buddhism-1907"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:38:37.271478+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "af374c5c420bc575aa8676a579b6d71765ef5b8204791e06c21a8890e4e7e064",
+      "bytes": 25051497,
+      "key": "library/assets/af374c5c420bc575aa8676a579b6d71765ef5b8204791e06c21a8890e4e7e064.pdf",
+      "url": "https://assets.acuity.institute/library/assets/af374c5c420bc575aa8676a579b6d71765ef5b8204791e06c21a8890e4e7e064.pdf",
+      "legacyUrl": "/library/overviews/west-pahlavi-texts-part-2-sbe-18-1882/af374c5c420b.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-west-pahlavi-texts-part-2-sbe-18-1882"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:57:29.181286+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "eb0146e573d45d254e92785337c07ac72400b005095f5ef4bf7ffa86b76b177e",
+      "bytes": 27212568,
+      "key": "library/assets/eb0146e573d45d254e92785337c07ac72400b005095f5ef4bf7ffa86b76b177e.pptx",
+      "url": "https://assets.acuity.institute/library/assets/eb0146e573d45d254e92785337c07ac72400b005095f5ef4bf7ffa86b76b177e.pptx",
+      "legacyUrl": "/library/overviews/west-pahlavi-texts-part-2-sbe-18-1882/eb0146e573d4.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-west-pahlavi-texts-part-2-sbe-18-1882"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:59:17.944057+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "c32fe366cb5da6623e5b6ab6d7098e5aa473f4aa13928edd6b4e7d0cab20afbb",
+      "bytes": 16875896,
+      "key": "library/assets/c32fe366cb5da6623e5b6ab6d7098e5aa473f4aa13928edd6b4e7d0cab20afbb.pdf",
+      "url": "https://assets.acuity.institute/library/assets/c32fe366cb5da6623e5b6ab6d7098e5aa473f4aa13928edd6b4e7d0cab20afbb.pdf",
+      "legacyUrl": "/library/overviews/rumi-divani-shamsi-tabriz-nicholson-1898-from-epub/c32fe366cb5d.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-rumi-divani-shamsi-tabriz-nicholson-1898-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:37:46.213554+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "1ff46452b49fd5b2eacddb97d58e99cca7eb87dc8c5febc648c54f7099b74f9f",
+      "bytes": 18287919,
+      "key": "library/assets/1ff46452b49fd5b2eacddb97d58e99cca7eb87dc8c5febc648c54f7099b74f9f.pptx",
+      "url": "https://assets.acuity.institute/library/assets/1ff46452b49fd5b2eacddb97d58e99cca7eb87dc8c5febc648c54f7099b74f9f.pptx",
+      "legacyUrl": "/library/overviews/rumi-divani-shamsi-tabriz-nicholson-1898-from-epub/1ff46452b49f.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-rumi-divani-shamsi-tabriz-nicholson-1898-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:43:09.088370+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "da5966f5b38a440591fe707e227e00c5845792e96e3b3e29e956bd6dd168d96f",
+      "bytes": 12366979,
+      "key": "library/assets/da5966f5b38a440591fe707e227e00c5845792e96e3b3e29e956bd6dd168d96f.pdf",
+      "url": "https://assets.acuity.institute/library/assets/da5966f5b38a440591fe707e227e00c5845792e96e3b3e29e956bd6dd168d96f.pdf",
+      "legacyUrl": "/library/overviews/rumi-divani-shamsi-tabriz-nicholson-1898-from-pdf/da5966f5b38a.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-rumi-divani-shamsi-tabriz-nicholson-1898-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:39.480637+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "136c81ea249d6606a17cd2436839615df17d123017a17d5a691409d68e0630bf",
+      "bytes": 13539969,
+      "key": "library/assets/136c81ea249d6606a17cd2436839615df17d123017a17d5a691409d68e0630bf.pptx",
+      "url": "https://assets.acuity.institute/library/assets/136c81ea249d6606a17cd2436839615df17d123017a17d5a691409d68e0630bf.pptx",
+      "legacyUrl": "/library/overviews/rumi-divani-shamsi-tabriz-nicholson-1898-from-pdf/136c81ea249d.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-rumi-divani-shamsi-tabriz-nicholson-1898-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:30.938008+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d30534887c72b6d0ffd4964b45336d44b030eb87e17c426bd9805b2da257a8a4",
+      "bytes": 21286303,
+      "key": "library/assets/d30534887c72b6d0ffd4964b45336d44b030eb87e17c426bd9805b2da257a8a4.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d30534887c72b6d0ffd4964b45336d44b030eb87e17c426bd9805b2da257a8a4.pdf",
+      "legacyUrl": "/library/overviews/kabir-songs-tagore-1915-supreme-weaver/d30534887c72.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-kabir-songs-tagore-1915-supreme-weaver"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:49:29.066501+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "af897af4203469a78957b645b94f9a09ae4ffb81b1fe94864ae219a8312f034d",
+      "bytes": 23020015,
+      "key": "library/assets/af897af4203469a78957b645b94f9a09ae4ffb81b1fe94864ae219a8312f034d.pptx",
+      "url": "https://assets.acuity.institute/library/assets/af897af4203469a78957b645b94f9a09ae4ffb81b1fe94864ae219a8312f034d.pptx",
+      "legacyUrl": "/library/overviews/kabir-songs-tagore-1915-supreme-weaver/af897af42034.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-kabir-songs-tagore-1915-supreme-weaver"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:53:12.214640+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "a51edfca8f9e20791bb6d032ad244b2cc3fb0619b1bd8cceb155c3668dc83c90",
+      "bytes": 20849980,
+      "key": "library/assets/a51edfca8f9e20791bb6d032ad244b2cc3fb0619b1bd8cceb155c3668dc83c90.pdf",
+      "url": "https://assets.acuity.institute/library/assets/a51edfca8f9e20791bb6d032ad244b2cc3fb0619b1bd8cceb155c3668dc83c90.pdf",
+      "legacyUrl": "/library/overviews/kabir-songs-tagore-1915-synthetic-vision/a51edfca8f9e.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-kabir-songs-tagore-1915-synthetic-vision"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:48:15.518719+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "b0cd3d3de65011001e761d6f598970ae0c000111b02c1b6e33efe6655a024160",
+      "bytes": 22726941,
+      "key": "library/assets/b0cd3d3de65011001e761d6f598970ae0c000111b02c1b6e33efe6655a024160.pptx",
+      "url": "https://assets.acuity.institute/library/assets/b0cd3d3de65011001e761d6f598970ae0c000111b02c1b6e33efe6655a024160.pptx",
+      "legacyUrl": "/library/overviews/kabir-songs-tagore-1915-synthetic-vision/b0cd3d3de650.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-kabir-songs-tagore-1915-synthetic-vision"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:54:46.932554+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "8af98adc8a2b4834bfca7e7d506b924efe16e31538c84284a6891223ec10f821",
+      "bytes": 19829480,
+      "key": "library/assets/8af98adc8a2b4834bfca7e7d506b924efe16e31538c84284a6891223ec10f821.pdf",
+      "url": "https://assets.acuity.institute/library/assets/8af98adc8a2b4834bfca7e7d506b924efe16e31538c84284a6891223ec10f821.pdf",
+      "legacyUrl": "/library/overviews/ruska-tabula-smaragdina-1926/8af98adc8a2b.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-ruska-tabula-smaragdina-1926"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:47:25.041259+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "0e623883d51784100cdfff29e05c146ff05661d047528413ab0a16e268ad53a1",
+      "bytes": 21606578,
+      "key": "library/assets/0e623883d51784100cdfff29e05c146ff05661d047528413ab0a16e268ad53a1.pptx",
+      "url": "https://assets.acuity.institute/library/assets/0e623883d51784100cdfff29e05c146ff05661d047528413ab0a16e268ad53a1.pptx",
+      "legacyUrl": "/library/overviews/ruska-tabula-smaragdina-1926/0e623883d517.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-ruska-tabula-smaragdina-1926"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:52:10.050682+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "4bc9d507d2f3ccb304012a3d209ebba7e5a4b77280b699e9c03acda4a8680c02",
+      "bytes": 20181630,
+      "key": "library/assets/4bc9d507d2f3ccb304012a3d209ebba7e5a4b77280b699e9c03acda4a8680c02.pdf",
+      "url": "https://assets.acuity.institute/library/assets/4bc9d507d2f3ccb304012a3d209ebba7e5a4b77280b699e9c03acda4a8680c02.pdf",
+      "legacyUrl": "/library/overviews/lieh-tzu-taoist-teachings-giles-1912/4bc9d507d2f3.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-lieh-tzu-taoist-teachings-giles-1912"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:46:03.257934+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "cf6e0e431543bbbc4a94ff4d93dee96bc87a19d84fbbdc838992c91d925481c7",
+      "bytes": 21553120,
+      "key": "library/assets/cf6e0e431543bbbc4a94ff4d93dee96bc87a19d84fbbdc838992c91d925481c7.pptx",
+      "url": "https://assets.acuity.institute/library/assets/cf6e0e431543bbbc4a94ff4d93dee96bc87a19d84fbbdc838992c91d925481c7.pptx",
+      "legacyUrl": "/library/overviews/lieh-tzu-taoist-teachings-giles-1912/cf6e0e431543.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-lieh-tzu-taoist-teachings-giles-1912"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:51:38.261508+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "21cd8bb04d5b1ed4c17655cbfd4b479e667c4037ae42c6d6500bb06a134f9952",
+      "bytes": 18933448,
+      "key": "library/assets/21cd8bb04d5b1ed4c17655cbfd4b479e667c4037ae42c6d6500bb06a134f9952.pdf",
+      "url": "https://assets.acuity.institute/library/assets/21cd8bb04d5b1ed4c17655cbfd4b479e667c4037ae42c6d6500bb06a134f9952.pdf",
+      "legacyUrl": "/library/overviews/john-of-the-cross-ascent-of-mount-carmel-1922-from-epub/21cd8bb04d5b.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-john-of-the-cross-ascent-of-mount-carmel-1922-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:43:25.436558+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "2c8de9531496c7c06a8c9f804c331ba3cc8e211c96f8a61608af71c4f860920a",
+      "bytes": 20426450,
+      "key": "library/assets/2c8de9531496c7c06a8c9f804c331ba3cc8e211c96f8a61608af71c4f860920a.pptx",
+      "url": "https://assets.acuity.institute/library/assets/2c8de9531496c7c06a8c9f804c331ba3cc8e211c96f8a61608af71c4f860920a.pptx",
+      "legacyUrl": "/library/overviews/john-of-the-cross-ascent-of-mount-carmel-1922-from-epub/2c8de9531496.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-john-of-the-cross-ascent-of-mount-carmel-1922-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:49:22.051016+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "5eb0a4f3000cea7230ae04a7a5eed491cf4640903af0987dd1e5d53e0443e862",
+      "bytes": 14656123,
+      "key": "library/assets/5eb0a4f3000cea7230ae04a7a5eed491cf4640903af0987dd1e5d53e0443e862.pdf",
+      "url": "https://assets.acuity.institute/library/assets/5eb0a4f3000cea7230ae04a7a5eed491cf4640903af0987dd1e5d53e0443e862.pdf",
+      "legacyUrl": "/library/overviews/john-of-the-cross-ascent-of-mount-carmel-1922-from-pdf/5eb0a4f3000c.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-john-of-the-cross-ascent-of-mount-carmel-1922-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:54.073408+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "df97d860f93e81ec1225c450adcbaf7af9a5f2c434f930d54af4e8d3322b8e7e",
+      "bytes": 15565353,
+      "key": "library/assets/df97d860f93e81ec1225c450adcbaf7af9a5f2c434f930d54af4e8d3322b8e7e.pptx",
+      "url": "https://assets.acuity.institute/library/assets/df97d860f93e81ec1225c450adcbaf7af9a5f2c434f930d54af4e8d3322b8e7e.pptx",
+      "legacyUrl": "/library/overviews/john-of-the-cross-ascent-of-mount-carmel-1922-from-pdf/df97d860f93e.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-john-of-the-cross-ascent-of-mount-carmel-1922-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:34.516607+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "82e8450addafc06cdf75d9f63a5340cbcbb75c5caf0a514d2fb6f5a4307bac60",
+      "bytes": 14708404,
+      "key": "library/assets/82e8450addafc06cdf75d9f63a5340cbcbb75c5caf0a514d2fb6f5a4307bac60.pdf",
+      "url": "https://assets.acuity.institute/library/assets/82e8450addafc06cdf75d9f63a5340cbcbb75c5caf0a514d2fb6f5a4307bac60.pdf",
+      "legacyUrl": "/library/overviews/neubauer-bahir-and-the-zohar-jqr-1892-from-epub/82e8450addaf.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-neubauer-bahir-and-the-zohar-jqr-1892-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:01.184878+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "680589f1a0801714ca7e762671d91ae381b9b6037269465b2673b2d0fd6d0037",
+      "bytes": 15936847,
+      "key": "library/assets/680589f1a0801714ca7e762671d91ae381b9b6037269465b2673b2d0fd6d0037.pptx",
+      "url": "https://assets.acuity.institute/library/assets/680589f1a0801714ca7e762671d91ae381b9b6037269465b2673b2d0fd6d0037.pptx",
+      "legacyUrl": "/library/overviews/neubauer-bahir-and-the-zohar-jqr-1892-from-epub/680589f1a080.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-neubauer-bahir-and-the-zohar-jqr-1892-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:46.579914+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "93ef0af3e7637eba19ff5255b3a06582d9e727b315d79a463532ab68ed124dce",
+      "bytes": 16480143,
+      "key": "library/assets/93ef0af3e7637eba19ff5255b3a06582d9e727b315d79a463532ab68ed124dce.pdf",
+      "url": "https://assets.acuity.institute/library/assets/93ef0af3e7637eba19ff5255b3a06582d9e727b315d79a463532ab68ed124dce.pdf",
+      "legacyUrl": "/library/overviews/neubauer-bahir-and-the-zohar-jqr-1892-from-pdf/93ef0af3e763.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-neubauer-bahir-and-the-zohar-jqr-1892-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:35:53.139920+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "b542ef9a13f91c3174d40914de86b0ef631545cc8fc1ed5b1913408ae8951985",
+      "bytes": 17860084,
+      "key": "library/assets/b542ef9a13f91c3174d40914de86b0ef631545cc8fc1ed5b1913408ae8951985.pptx",
+      "url": "https://assets.acuity.institute/library/assets/b542ef9a13f91c3174d40914de86b0ef631545cc8fc1ed5b1913408ae8951985.pptx",
+      "legacyUrl": "/library/overviews/neubauer-bahir-and-the-zohar-jqr-1892-from-pdf/b542ef9a13f9.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-neubauer-bahir-and-the-zohar-jqr-1892-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:41:31.412091+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "a7306b951ced830d1dc948926c261f0325d6eeda3d103ea09f318a2acc68b1bc",
+      "bytes": 19382918,
+      "key": "library/assets/a7306b951ced830d1dc948926c261f0325d6eeda3d103ea09f318a2acc68b1bc.pdf",
+      "url": "https://assets.acuity.institute/library/assets/a7306b951ced830d1dc948926c261f0325d6eeda3d103ea09f318a2acc68b1bc.pdf",
+      "legacyUrl": "/library/overviews/bhagavad-gita-sankara-sastri-1901/a7306b951ced.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bhagavad-gita-sankara-sastri-1901"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:47:25.741463+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "fecf488b5ae20d3604edb4ccb8f160ac2f247d942e241dfd9a47fd930b86489a",
+      "bytes": 21016831,
+      "key": "library/assets/fecf488b5ae20d3604edb4ccb8f160ac2f247d942e241dfd9a47fd930b86489a.pptx",
+      "url": "https://assets.acuity.institute/library/assets/fecf488b5ae20d3604edb4ccb8f160ac2f247d942e241dfd9a47fd930b86489a.pptx",
+      "legacyUrl": "/library/overviews/bhagavad-gita-sankara-sastri-1901/fecf488b5ae2.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bhagavad-gita-sankara-sastri-1901"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:49:46.898367+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "07c9ec2abcbe2e0e991c034d245b2ecb7781d95c56c6f6437fec6aed48839a42",
+      "bytes": 17521357,
+      "key": "library/assets/07c9ec2abcbe2e0e991c034d245b2ecb7781d95c56c6f6437fec6aed48839a42.pdf",
+      "url": "https://assets.acuity.institute/library/assets/07c9ec2abcbe2e0e991c034d245b2ecb7781d95c56c6f6437fec6aed48839a42.pdf",
+      "legacyUrl": "/library/overviews/llull-book-of-the-lover-and-the-beloved-1923-from-epub/07c9ec2abcbe.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-llull-book-of-the-lover-and-the-beloved-1923-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:39:30.055792+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "1fc97b2326c2d8e957ba04c77b737448972b37f0dc3ba8b0e19006de22a93a4a",
+      "bytes": 19061167,
+      "key": "library/assets/1fc97b2326c2d8e957ba04c77b737448972b37f0dc3ba8b0e19006de22a93a4a.pptx",
+      "url": "https://assets.acuity.institute/library/assets/1fc97b2326c2d8e957ba04c77b737448972b37f0dc3ba8b0e19006de22a93a4a.pptx",
+      "legacyUrl": "/library/overviews/llull-book-of-the-lover-and-the-beloved-1923-from-epub/1fc97b2326c2.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-llull-book-of-the-lover-and-the-beloved-1923-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:44:43.095211+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "10735ce56b3f2494f279f03ac85236f31c4ed76d5238c039f4e052477d3bad7f",
+      "bytes": 17624479,
+      "key": "library/assets/10735ce56b3f2494f279f03ac85236f31c4ed76d5238c039f4e052477d3bad7f.pdf",
+      "url": "https://assets.acuity.institute/library/assets/10735ce56b3f2494f279f03ac85236f31c4ed76d5238c039f4e052477d3bad7f.pdf",
+      "legacyUrl": "/library/overviews/llull-book-of-the-lover-and-the-beloved-1923-from-pdf/10735ce56b3f.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-llull-book-of-the-lover-and-the-beloved-1923-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:39:32.938152+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "477ff1424d82d8a417e7370612e3def75dd22b4205e158f1094eb70642489fad",
+      "bytes": 19194844,
+      "key": "library/assets/477ff1424d82d8a417e7370612e3def75dd22b4205e158f1094eb70642489fad.pptx",
+      "url": "https://assets.acuity.institute/library/assets/477ff1424d82d8a417e7370612e3def75dd22b4205e158f1094eb70642489fad.pptx",
+      "legacyUrl": "/library/overviews/llull-book-of-the-lover-and-the-beloved-1923-from-pdf/477ff1424d82.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-llull-book-of-the-lover-and-the-beloved-1923-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:45:44.219556+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "b52e26fd9f1d2028942fd3693cf096977f5ea046e56f247fc2fa71fafb52ddb8",
+      "bytes": 18433258,
+      "key": "library/assets/b52e26fd9f1d2028942fd3693cf096977f5ea046e56f247fc2fa71fafb52ddb8.pdf",
+      "url": "https://assets.acuity.institute/library/assets/b52e26fd9f1d2028942fd3693cf096977f5ea046e56f247fc2fa71fafb52ddb8.pdf",
+      "legacyUrl": "/library/overviews/spinoza-chief-works-elwes-ttp-1891/b52e26fd9f1d.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-spinoza-chief-works-elwes-ttp-1891"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:41:10.022962+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "e67a11311d6ff1322c1d84d62319d8bd034d71d3a681ce220d3da442d3797310",
+      "bytes": 19908539,
+      "key": "library/assets/e67a11311d6ff1322c1d84d62319d8bd034d71d3a681ce220d3da442d3797310.pptx",
+      "url": "https://assets.acuity.institute/library/assets/e67a11311d6ff1322c1d84d62319d8bd034d71d3a681ce220d3da442d3797310.pptx",
+      "legacyUrl": "/library/overviews/spinoza-chief-works-elwes-ttp-1891/e67a11311d6f.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-spinoza-chief-works-elwes-ttp-1891"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:44:33.530823+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "e0c37419aa9fe49ea9deebb995874dd49f499dfe9c6c66053ed1c1f0c757b63c",
+      "bytes": 23104822,
+      "key": "library/assets/e0c37419aa9fe49ea9deebb995874dd49f499dfe9c6c66053ed1c1f0c757b63c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/e0c37419aa9fe49ea9deebb995874dd49f499dfe9c6c66053ed1c1f0c757b63c.pdf",
+      "legacyUrl": "/library/overviews/boethius-consolation-of-philosophy-james-1897/e0c37419aa9f.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-boethius-consolation-of-philosophy-james-1897"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:53:53.745525+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "33ba96b8194b07d6714b52091fc5782699e00463ba0d25447517bd2fea24d9ff",
+      "bytes": 25185741,
+      "key": "library/assets/33ba96b8194b07d6714b52091fc5782699e00463ba0d25447517bd2fea24d9ff.pptx",
+      "url": "https://assets.acuity.institute/library/assets/33ba96b8194b07d6714b52091fc5782699e00463ba0d25447517bd2fea24d9ff.pptx",
+      "legacyUrl": "/library/overviews/boethius-consolation-of-philosophy-james-1897/33ba96b8194b.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-boethius-consolation-of-philosophy-james-1897"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:57:59.482231+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "2e897abfae00042632ef834b721e54501d709e21d2714e2afff5a4c2b1812f4c",
+      "bytes": 13300994,
+      "key": "library/assets/2e897abfae00042632ef834b721e54501d709e21d2714e2afff5a4c2b1812f4c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/2e897abfae00042632ef834b721e54501d709e21d2714e2afff5a4c2b1812f4c.pdf",
+      "legacyUrl": "/library/overviews/coomaraswamy-dance-of-siva-1918/2e897abfae00.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-coomaraswamy-dance-of-siva-1918"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:40.015335+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "9cc7654c20396fc495deedce50f7b4218e2c826ac298ce4a4035ccf3b25a64f4",
+      "bytes": 14337168,
+      "key": "library/assets/9cc7654c20396fc495deedce50f7b4218e2c826ac298ce4a4035ccf3b25a64f4.pptx",
+      "url": "https://assets.acuity.institute/library/assets/9cc7654c20396fc495deedce50f7b4218e2c826ac298ce4a4035ccf3b25a64f4.pptx",
+      "legacyUrl": "/library/overviews/coomaraswamy-dance-of-siva-1918/9cc7654c2039.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-coomaraswamy-dance-of-siva-1918"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:48.392987+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "ffe23ab2667690facfd24bc2b366a43e001acb68caa9f9b0530cad51ed25ff1c",
+      "bytes": 15607142,
+      "key": "library/assets/ffe23ab2667690facfd24bc2b366a43e001acb68caa9f9b0530cad51ed25ff1c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/ffe23ab2667690facfd24bc2b366a43e001acb68caa9f9b0530cad51ed25ff1c.pdf",
+      "legacyUrl": "/library/overviews/plato-dialogues-jowett-vol-1-1875/ffe23ab26676.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-plato-dialogues-jowett-vol-1-1875"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:51.816946+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "92cbf991e7b03e518f29a4b3124a8409b79d86332301ad75c5a06932e7d20989",
+      "bytes": 16988263,
+      "key": "library/assets/92cbf991e7b03e518f29a4b3124a8409b79d86332301ad75c5a06932e7d20989.pptx",
+      "url": "https://assets.acuity.institute/library/assets/92cbf991e7b03e518f29a4b3124a8409b79d86332301ad75c5a06932e7d20989.pptx",
+      "legacyUrl": "/library/overviews/plato-dialogues-jowett-vol-1-1875/92cbf991e7b0.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-plato-dialogues-jowett-vol-1-1875"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:37:44.768376+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "fcf64c4082c7c7128b3b5079a4cbbabcc69da76e3bcffb68186bc4d7aa6c5e3b",
+      "bytes": 15583725,
+      "key": "library/assets/fcf64c4082c7c7128b3b5079a4cbbabcc69da76e3bcffb68186bc4d7aa6c5e3b.pdf",
+      "url": "https://assets.acuity.institute/library/assets/fcf64c4082c7c7128b3b5079a4cbbabcc69da76e3bcffb68186bc4d7aa6c5e3b.pdf",
+      "legacyUrl": "/library/overviews/hermes-divine-pymander-everard-1650-from-epub/fcf64c4082c7.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hermes-divine-pymander-everard-1650-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:25.544601+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "55e030605ef7d5d207382cb6e442af6145f6a1cd5e9231c92902d06eaccf0442",
+      "bytes": 16876023,
+      "key": "library/assets/55e030605ef7d5d207382cb6e442af6145f6a1cd5e9231c92902d06eaccf0442.pptx",
+      "url": "https://assets.acuity.institute/library/assets/55e030605ef7d5d207382cb6e442af6145f6a1cd5e9231c92902d06eaccf0442.pptx",
+      "legacyUrl": "/library/overviews/hermes-divine-pymander-everard-1650-from-epub/55e030605ef7.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hermes-divine-pymander-everard-1650-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:37:41.446509+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "44807817a3cab742c4145520bde509476c994c7141e0472a01fafa5812657786",
+      "bytes": 13682276,
+      "key": "library/assets/44807817a3cab742c4145520bde509476c994c7141e0472a01fafa5812657786.pdf",
+      "url": "https://assets.acuity.institute/library/assets/44807817a3cab742c4145520bde509476c994c7141e0472a01fafa5812657786.pdf",
+      "legacyUrl": "/library/overviews/hermes-divine-pymander-everard-1650-from-pdf/44807817a3ca.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hermes-divine-pymander-everard-1650-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:33.459879+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "0bdc31c6d8edbd5369a86523f17ec5b161299775dfb7e3a827503f65ffe7a8dc",
+      "bytes": 14891207,
+      "key": "library/assets/0bdc31c6d8edbd5369a86523f17ec5b161299775dfb7e3a827503f65ffe7a8dc.pptx",
+      "url": "https://assets.acuity.institute/library/assets/0bdc31c6d8edbd5369a86523f17ec5b161299775dfb7e3a827503f65ffe7a8dc.pptx",
+      "legacyUrl": "/library/overviews/hermes-divine-pymander-everard-1650-from-pdf/0bdc31c6d8ed.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hermes-divine-pymander-everard-1650-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:13.562759+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "51ebe2cd47cb8c837935f1f87d6c3482627aff82a1d2d3e12c519b65819acf6c",
+      "bytes": 16635325,
+      "key": "library/assets/51ebe2cd47cb8c837935f1f87d6c3482627aff82a1d2d3e12c519b65819acf6c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/51ebe2cd47cb8c837935f1f87d6c3482627aff82a1d2d3e12c519b65819acf6c.pdf",
+      "legacyUrl": "/library/overviews/margoliouth-ether-in-the-kabbalah-jqr-1908-from-epub/51ebe2cd47cb.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-margoliouth-ether-in-the-kabbalah-jqr-1908-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:36:59.335325+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "0ff79d9af60289321db5f5f3d5485a84ef97dcab17f4317c272a70f822b46e04",
+      "bytes": 18197075,
+      "key": "library/assets/0ff79d9af60289321db5f5f3d5485a84ef97dcab17f4317c272a70f822b46e04.pptx",
+      "url": "https://assets.acuity.institute/library/assets/0ff79d9af60289321db5f5f3d5485a84ef97dcab17f4317c272a70f822b46e04.pptx",
+      "legacyUrl": "/library/overviews/margoliouth-ether-in-the-kabbalah-jqr-1908-from-epub/0ff79d9af602.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-margoliouth-ether-in-the-kabbalah-jqr-1908-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:41:19.891105+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d04662c4f93f9b25a1012b3d091aaa4857e7b48ee21fce254c66664ed638e14d",
+      "bytes": 13904022,
+      "key": "library/assets/d04662c4f93f9b25a1012b3d091aaa4857e7b48ee21fce254c66664ed638e14d.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d04662c4f93f9b25a1012b3d091aaa4857e7b48ee21fce254c66664ed638e14d.pdf",
+      "legacyUrl": "/library/overviews/margoliouth-ether-in-the-kabbalah-jqr-1908-from-pdf/d04662c4f93f.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-margoliouth-ether-in-the-kabbalah-jqr-1908-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:49.497243+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "595f2f0dc96e863caf5c1256b088e72075b5f64bf1a6cecc228bc3e18e94004a",
+      "bytes": 14966270,
+      "key": "library/assets/595f2f0dc96e863caf5c1256b088e72075b5f64bf1a6cecc228bc3e18e94004a.pptx",
+      "url": "https://assets.acuity.institute/library/assets/595f2f0dc96e863caf5c1256b088e72075b5f64bf1a6cecc228bc3e18e94004a.pptx",
+      "legacyUrl": "/library/overviews/margoliouth-ether-in-the-kabbalah-jqr-1908-from-pdf/595f2f0dc96e.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-margoliouth-ether-in-the-kabbalah-jqr-1908-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:08.134788+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "2eb1ef9deb3d6850bc2d34c3b0fa832033074f15f2e0356e3d01d6705c4ad18e",
+      "bytes": 20217744,
+      "key": "library/assets/2eb1ef9deb3d6850bc2d34c3b0fa832033074f15f2e0356e3d01d6705c4ad18e.pdf",
+      "url": "https://assets.acuity.institute/library/assets/2eb1ef9deb3d6850bc2d34c3b0fa832033074f15f2e0356e3d01d6705c4ad18e.pdf",
+      "legacyUrl": "/library/overviews/mead-doctrine-of-the-subtle-body-1919-from-epub/2eb1ef9deb3d.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-mead-doctrine-of-the-subtle-body-1919-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:48:59.033172+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "af1eb968b5aa8d512c5276600bf7ccf19984b2b17d300f94dc747ed0b63362a4",
+      "bytes": 21667733,
+      "key": "library/assets/af1eb968b5aa8d512c5276600bf7ccf19984b2b17d300f94dc747ed0b63362a4.pptx",
+      "url": "https://assets.acuity.institute/library/assets/af1eb968b5aa8d512c5276600bf7ccf19984b2b17d300f94dc747ed0b63362a4.pptx",
+      "legacyUrl": "/library/overviews/mead-doctrine-of-the-subtle-body-1919-from-epub/af1eb968b5aa.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-mead-doctrine-of-the-subtle-body-1919-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:52:51.777847+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "cf3d42bc0dca3091e95f0835e22aa31d585f2a7d39dd811df4b0531e2285118e",
+      "bytes": 14847625,
+      "key": "library/assets/cf3d42bc0dca3091e95f0835e22aa31d585f2a7d39dd811df4b0531e2285118e.pdf",
+      "url": "https://assets.acuity.institute/library/assets/cf3d42bc0dca3091e95f0835e22aa31d585f2a7d39dd811df4b0531e2285118e.pdf",
+      "legacyUrl": "/library/overviews/mead-doctrine-of-the-subtle-body-1919-from-pdf/cf3d42bc0dca.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-mead-doctrine-of-the-subtle-body-1919-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:08.786125+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "73da15ecbe564aed0b0dc6513cfc223634b1213e5dbb2502e286211194cf940a",
+      "bytes": 15911644,
+      "key": "library/assets/73da15ecbe564aed0b0dc6513cfc223634b1213e5dbb2502e286211194cf940a.pptx",
+      "url": "https://assets.acuity.institute/library/assets/73da15ecbe564aed0b0dc6513cfc223634b1213e5dbb2502e286211194cf940a.pptx",
+      "legacyUrl": "/library/overviews/mead-doctrine-of-the-subtle-body-1919-from-pdf/73da15ecbe56.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-mead-doctrine-of-the-subtle-body-1919-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:42.836888+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "559396ec1c6dc33a97df68e7b7e60a8be081b5739ff2711e8ea37e991de72f31",
+      "bytes": 19360871,
+      "key": "library/assets/559396ec1c6dc33a97df68e7b7e60a8be081b5739ff2711e8ea37e991de72f31.pdf",
+      "url": "https://assets.acuity.institute/library/assets/559396ec1c6dc33a97df68e7b7e60a8be081b5739ff2711e8ea37e991de72f31.pdf",
+      "legacyUrl": "/library/overviews/bahya-duties-of-the-heart-collins-1905-from-epub/559396ec1c6d.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bahya-duties-of-the-heart-collins-1905-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:45:25.156784+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "699f4e02152951fd001c3cabb48a7ed6199a0af28783d4ddc13e66700fedde43",
+      "bytes": 20942576,
+      "key": "library/assets/699f4e02152951fd001c3cabb48a7ed6199a0af28783d4ddc13e66700fedde43.pptx",
+      "url": "https://assets.acuity.institute/library/assets/699f4e02152951fd001c3cabb48a7ed6199a0af28783d4ddc13e66700fedde43.pptx",
+      "legacyUrl": "/library/overviews/bahya-duties-of-the-heart-collins-1905-from-epub/699f4e021529.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bahya-duties-of-the-heart-collins-1905-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:50:12.686026+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "63eb685bc2af3955083a689d53fbf15d797a3ca21083f5330a7d62d64e9b4635",
+      "bytes": 10506661,
+      "key": "library/assets/63eb685bc2af3955083a689d53fbf15d797a3ca21083f5330a7d62d64e9b4635.pdf",
+      "url": "https://assets.acuity.institute/library/assets/63eb685bc2af3955083a689d53fbf15d797a3ca21083f5330a7d62d64e9b4635.pdf",
+      "legacyUrl": "/library/overviews/bahya-duties-of-the-heart-collins-1905-from-pdf/63eb685bc2af.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bahya-duties-of-the-heart-collins-1905-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:32.573402+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "bc14312b0344125b4a87af4fb10123d128174310b87441226eed1cd878d43734",
+      "bytes": 11294662,
+      "key": "library/assets/bc14312b0344125b4a87af4fb10123d128174310b87441226eed1cd878d43734.pptx",
+      "url": "https://assets.acuity.institute/library/assets/bc14312b0344125b4a87af4fb10123d128174310b87441226eed1cd878d43734.pptx",
+      "legacyUrl": "/library/overviews/bahya-duties-of-the-heart-collins-1905-from-pdf/bc14312b0344.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bahya-duties-of-the-heart-collins-1905-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:18.471803+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "37f6bfd57076ac93db408cc957a312eb51b9b0b83a1a84e0da9404fdd15840dd",
+      "bytes": 8985803,
+      "key": "library/assets/37f6bfd57076ac93db408cc957a312eb51b9b0b83a1a84e0da9404fdd15840dd.pdf",
+      "url": "https://assets.acuity.institute/library/assets/37f6bfd57076ac93db408cc957a312eb51b9b0b83a1a84e0da9404fdd15840dd.pdf",
+      "legacyUrl": "/library/overviews/budge-egyptian-heaven-and-hell-vol-2-1905/37f6bfd57076.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-budge-egyptian-heaven-and-hell-vol-2-1905"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:31:28.719772+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "29a87de58548231989d04974c4af48bd125018159ced0e550c2cc77d4283c4cc",
+      "bytes": 18015172,
+      "key": "library/assets/29a87de58548231989d04974c4af48bd125018159ced0e550c2cc77d4283c4cc.pdf",
+      "url": "https://assets.acuity.institute/library/assets/29a87de58548231989d04974c4af48bd125018159ced0e550c2cc77d4283c4cc.pdf",
+      "legacyUrl": "/library/overviews/taylor-eleusinian-and-bacchic-mysteries-1891-from-epub/29a87de58548.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-taylor-eleusinian-and-bacchic-mysteries-1891-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:41:21.624756+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "750e5e51ef14a52db59becf382bc5e5046823dab868bfd7f7fa8945129688824",
+      "bytes": 19354723,
+      "key": "library/assets/750e5e51ef14a52db59becf382bc5e5046823dab868bfd7f7fa8945129688824.pptx",
+      "url": "https://assets.acuity.institute/library/assets/750e5e51ef14a52db59becf382bc5e5046823dab868bfd7f7fa8945129688824.pptx",
+      "legacyUrl": "/library/overviews/taylor-eleusinian-and-bacchic-mysteries-1891-from-epub/750e5e51ef14.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-taylor-eleusinian-and-bacchic-mysteries-1891-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:45:18.696573+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "309eb1e11449dae4861b3fa9b2cd8efc0b3fc2ab7d3d0f37ae2f8afa3e43c368",
+      "bytes": 17675154,
+      "key": "library/assets/309eb1e11449dae4861b3fa9b2cd8efc0b3fc2ab7d3d0f37ae2f8afa3e43c368.pdf",
+      "url": "https://assets.acuity.institute/library/assets/309eb1e11449dae4861b3fa9b2cd8efc0b3fc2ab7d3d0f37ae2f8afa3e43c368.pdf",
+      "legacyUrl": "/library/overviews/taylor-eleusinian-and-bacchic-mysteries-1891-from-pdf/309eb1e11449.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-taylor-eleusinian-and-bacchic-mysteries-1891-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:41:17.864931+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "7628d9874e527db677f12459f24a62d1e131ca9fbd0ab179089c32c31e4cbaaf",
+      "bytes": 18945096,
+      "key": "library/assets/7628d9874e527db677f12459f24a62d1e131ca9fbd0ab179089c32c31e4cbaaf.pptx",
+      "url": "https://assets.acuity.institute/library/assets/7628d9874e527db677f12459f24a62d1e131ca9fbd0ab179089c32c31e4cbaaf.pptx",
+      "legacyUrl": "/library/overviews/taylor-eleusinian-and-bacchic-mysteries-1891-from-pdf/7628d9874e52.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-taylor-eleusinian-and-bacchic-mysteries-1891-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:43:19.186953+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "6c0a878edb311dd97e657228b90f107c313eee63738bb800ed7463d3573cffc5",
+      "bytes": 15008585,
+      "key": "library/assets/6c0a878edb311dd97e657228b90f107c313eee63738bb800ed7463d3573cffc5.pdf",
+      "url": "https://assets.acuity.institute/library/assets/6c0a878edb311dd97e657228b90f107c313eee63738bb800ed7463d3573cffc5.pdf",
+      "legacyUrl": "/library/overviews/enneads-mackenna-page-vol-5-1930/6c0a878edb31.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-enneads-mackenna-page-vol-5-1930"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:20.406758+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "9664d1a42b96512451ee4d3797c6acda7ec877c98c58fa87f37e96d0e43bc8a2",
+      "bytes": 16093549,
+      "key": "library/assets/9664d1a42b96512451ee4d3797c6acda7ec877c98c58fa87f37e96d0e43bc8a2.pptx",
+      "url": "https://assets.acuity.institute/library/assets/9664d1a42b96512451ee4d3797c6acda7ec877c98c58fa87f37e96d0e43bc8a2.pptx",
+      "legacyUrl": "/library/overviews/enneads-mackenna-page-vol-5-1930/9664d1a42b96.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-enneads-mackenna-page-vol-5-1930"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:56.699276+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "1e0ac6d46dc4245f3a93943f471ccd46f8fac9af518e1df47b40dfb43d112b99",
+      "bytes": 19525849,
+      "key": "library/assets/1e0ac6d46dc4245f3a93943f471ccd46f8fac9af518e1df47b40dfb43d112b99.pdf",
+      "url": "https://assets.acuity.institute/library/assets/1e0ac6d46dc4245f3a93943f471ccd46f8fac9af518e1df47b40dfb43d112b99.pdf",
+      "legacyUrl": "/library/overviews/rolle-fire-of-love-comper-1920-from-epub/1e0ac6d46dc4.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-rolle-fire-of-love-comper-1920-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:45:50.124325+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "f082d110317d9fd4fa7a4f43c8301c6d92421b002d2fd547f8f4f677afad1e27",
+      "bytes": 21056098,
+      "key": "library/assets/f082d110317d9fd4fa7a4f43c8301c6d92421b002d2fd547f8f4f677afad1e27.pptx",
+      "url": "https://assets.acuity.institute/library/assets/f082d110317d9fd4fa7a4f43c8301c6d92421b002d2fd547f8f4f677afad1e27.pptx",
+      "legacyUrl": "/library/overviews/rolle-fire-of-love-comper-1920-from-epub/f082d110317d.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-rolle-fire-of-love-comper-1920-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:51:24.657551+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "724564c6015bc03edc5c19692ec93becaa78933acfcc35abed1a11bfb8a9dfa0",
+      "bytes": 13612929,
+      "key": "library/assets/724564c6015bc03edc5c19692ec93becaa78933acfcc35abed1a11bfb8a9dfa0.pdf",
+      "url": "https://assets.acuity.institute/library/assets/724564c6015bc03edc5c19692ec93becaa78933acfcc35abed1a11bfb8a9dfa0.pdf",
+      "legacyUrl": "/library/overviews/rolle-fire-of-love-comper-1920-from-pdf/724564c6015b.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-rolle-fire-of-love-comper-1920-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:23.893624+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "d99b99cb369b1155ea39e7b05cd12f4ec70fe15d5df722c7ecbd41d41d7b18c7",
+      "bytes": 14691926,
+      "key": "library/assets/d99b99cb369b1155ea39e7b05cd12f4ec70fe15d5df722c7ecbd41d41d7b18c7.pptx",
+      "url": "https://assets.acuity.institute/library/assets/d99b99cb369b1155ea39e7b05cd12f4ec70fe15d5df722c7ecbd41d41d7b18c7.pptx",
+      "legacyUrl": "/library/overviews/rolle-fire-of-love-comper-1920-from-pdf/d99b99cb369b.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-rolle-fire-of-love-comper-1920-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:56.581606+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "c04babcba0caf4d89040a3e948b04fe83d51e7528d5e14437c6db81a6d125c6f",
+      "bytes": 19622626,
+      "key": "library/assets/c04babcba0caf4d89040a3e948b04fe83d51e7528d5e14437c6db81a6d125c6f.pdf",
+      "url": "https://assets.acuity.institute/library/assets/c04babcba0caf4d89040a3e948b04fe83d51e7528d5e14437c6db81a6d125c6f.pdf",
+      "legacyUrl": "/library/overviews/maimonides-guide-for-the-perplexed-friedlander-1904/c04babcba0ca.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-maimonides-guide-for-the-perplexed-friedlander-1904"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:44:16.019857+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "a8002d07e1142de944323667794f47e29ae178451b3ddca73a901f74a8eb9aba",
+      "bytes": 21483566,
+      "key": "library/assets/a8002d07e1142de944323667794f47e29ae178451b3ddca73a901f74a8eb9aba.pptx",
+      "url": "https://assets.acuity.institute/library/assets/a8002d07e1142de944323667794f47e29ae178451b3ddca73a901f74a8eb9aba.pptx",
+      "legacyUrl": "/library/overviews/maimonides-guide-for-the-perplexed-friedlander-1904/a8002d07e114.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-maimonides-guide-for-the-perplexed-friedlander-1904"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:50:44.893447+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "abb4247e006a88107056efba888ffe4a85eebf17dd4f1041284397747e29ba5f",
+      "bytes": 19158881,
+      "key": "library/assets/abb4247e006a88107056efba888ffe4a85eebf17dd4f1041284397747e29ba5f.pdf",
+      "url": "https://assets.acuity.institute/library/assets/abb4247e006a88107056efba888ffe4a85eebf17dd4f1041284397747e29ba5f.pdf",
+      "legacyUrl": "/library/overviews/paracelsus-hermetic-writings-waite-vol-1-1894-from-epub/abb4247e006a.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-paracelsus-hermetic-writings-waite-vol-1-1894-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:44:46.239018+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "ef4af9087b77ce24c6f23046c68739b30265bcfde0f94767a8b6971c58ee90ce",
+      "bytes": 20664208,
+      "key": "library/assets/ef4af9087b77ce24c6f23046c68739b30265bcfde0f94767a8b6971c58ee90ce.pptx",
+      "url": "https://assets.acuity.institute/library/assets/ef4af9087b77ce24c6f23046c68739b30265bcfde0f94767a8b6971c58ee90ce.pptx",
+      "legacyUrl": "/library/overviews/paracelsus-hermetic-writings-waite-vol-1-1894-from-epub/ef4af9087b77.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-paracelsus-hermetic-writings-waite-vol-1-1894-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:49:50.040819+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "e7792a410a418a9df0ef2c1c51fd5c2c5742ce57b7ce28818b21b4942e2238a0",
+      "bytes": 19790128,
+      "key": "library/assets/e7792a410a418a9df0ef2c1c51fd5c2c5742ce57b7ce28818b21b4942e2238a0.pdf",
+      "url": "https://assets.acuity.institute/library/assets/e7792a410a418a9df0ef2c1c51fd5c2c5742ce57b7ce28818b21b4942e2238a0.pdf",
+      "legacyUrl": "/library/overviews/paracelsus-hermetic-writings-waite-vol-1-1894-from-pdf/e7792a410a41.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-paracelsus-hermetic-writings-waite-vol-1-1894-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:47:10.986247+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "2eec02e355a804218831cf13f522d6c63fb8b1bfc9a7918bc21cd373129dffc8",
+      "bytes": 21564959,
+      "key": "library/assets/2eec02e355a804218831cf13f522d6c63fb8b1bfc9a7918bc21cd373129dffc8.pptx",
+      "url": "https://assets.acuity.institute/library/assets/2eec02e355a804218831cf13f522d6c63fb8b1bfc9a7918bc21cd373129dffc8.pptx",
+      "legacyUrl": "/library/overviews/paracelsus-hermetic-writings-waite-vol-1-1894-from-pdf/2eec02e355a8.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-paracelsus-hermetic-writings-waite-vol-1-1894-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:52:04.511637+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "70aa4426b0aa6dfc2c60a6c60683aaf205aff8c8aad6e12c53cad5acaa057765",
+      "bytes": 17667561,
+      "key": "library/assets/70aa4426b0aa6dfc2c60a6c60683aaf205aff8c8aad6e12c53cad5acaa057765.pdf",
+      "url": "https://assets.acuity.institute/library/assets/70aa4426b0aa6dfc2c60a6c60683aaf205aff8c8aad6e12c53cad5acaa057765.pdf",
+      "legacyUrl": "/library/overviews/hermetic-museum-waite-vol-1-1893-from-epub/70aa4426b0aa.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hermetic-museum-waite-vol-1-1893-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:40:15.855571+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "366607d93384d92b0e98e78b6f031cd64c4a1b8ba6dbd319e1f7f11e8b4e46f3",
+      "bytes": 19026843,
+      "key": "library/assets/366607d93384d92b0e98e78b6f031cd64c4a1b8ba6dbd319e1f7f11e8b4e46f3.pptx",
+      "url": "https://assets.acuity.institute/library/assets/366607d93384d92b0e98e78b6f031cd64c4a1b8ba6dbd319e1f7f11e8b4e46f3.pptx",
+      "legacyUrl": "/library/overviews/hermetic-museum-waite-vol-1-1893-from-epub/366607d93384.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hermetic-museum-waite-vol-1-1893-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:42:48.144589+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d48c22eb8e92cd0ee097cb693ea70383ba7eec36b2e498b332e56884954c5050",
+      "bytes": 19910045,
+      "key": "library/assets/d48c22eb8e92cd0ee097cb693ea70383ba7eec36b2e498b332e56884954c5050.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d48c22eb8e92cd0ee097cb693ea70383ba7eec36b2e498b332e56884954c5050.pdf",
+      "legacyUrl": "/library/overviews/hermetic-museum-waite-vol-1-1893-from-pdf/d48c22eb8e92.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hermetic-museum-waite-vol-1-1893-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:47:50.730947+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "4bb588df014174604e6e1839a1e358417a462c7a7bae46c351be707386889ca3",
+      "bytes": 21691250,
+      "key": "library/assets/4bb588df014174604e6e1839a1e358417a462c7a7bae46c351be707386889ca3.pptx",
+      "url": "https://assets.acuity.institute/library/assets/4bb588df014174604e6e1839a1e358417a462c7a7bae46c351be707386889ca3.pptx",
+      "legacyUrl": "/library/overviews/hermetic-museum-waite-vol-1-1893-from-pdf/4bb588df0141.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hermetic-museum-waite-vol-1-1893-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:53:25.574567+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d1829b177078973fcf685665305995eccce85cc8975547c2aaa7e6bc0eab1d17",
+      "bytes": 26374910,
+      "key": "library/assets/d1829b177078973fcf685665305995eccce85cc8975547c2aaa7e6bc0eab1d17.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d1829b177078973fcf685665305995eccce85cc8975547c2aaa7e6bc0eab1d17.pdf",
+      "legacyUrl": "/library/overviews/hermetic-museum-waite-vol-2-1893-from-epub/d1829b177078.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hermetic-museum-waite-vol-2-1893-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T15:00:11.963947+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "ad4a59f7a7325e4a7790d9036644affc46eaaca26b4638dbd1e8c755d948ed8b",
+      "bytes": 28950742,
+      "key": "library/assets/ad4a59f7a7325e4a7790d9036644affc46eaaca26b4638dbd1e8c755d948ed8b.pptx",
+      "url": "https://assets.acuity.institute/library/assets/ad4a59f7a7325e4a7790d9036644affc46eaaca26b4638dbd1e8c755d948ed8b.pptx",
+      "legacyUrl": "/library/overviews/hermetic-museum-waite-vol-2-1893-from-epub/ad4a59f7a732.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hermetic-museum-waite-vol-2-1893-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T15:00:50.215632+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d370dda8fb1132d25536a27ec8c023ba0d9d3f364e873186d7d1f20ce3f6cb8b",
+      "bytes": 22499164,
+      "key": "library/assets/d370dda8fb1132d25536a27ec8c023ba0d9d3f364e873186d7d1f20ce3f6cb8b.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d370dda8fb1132d25536a27ec8c023ba0d9d3f364e873186d7d1f20ce3f6cb8b.pdf",
+      "legacyUrl": "/library/overviews/hermetic-museum-waite-vol-2-1893-from-pdf/d370dda8fb11.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hermetic-museum-waite-vol-2-1893-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:56:22.278808+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "7ef0affad2ae26ed893ac1ad70430655bd4f6c22ed120348cf206a18d16981cf",
+      "bytes": 24384077,
+      "key": "library/assets/7ef0affad2ae26ed893ac1ad70430655bd4f6c22ed120348cf206a18d16981cf.pptx",
+      "url": "https://assets.acuity.institute/library/assets/7ef0affad2ae26ed893ac1ad70430655bd4f6c22ed120348cf206a18d16981cf.pptx",
+      "legacyUrl": "/library/overviews/hermetic-museum-waite-vol-2-1893-from-pdf/7ef0affad2ae.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hermetic-museum-waite-vol-2-1893-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:58:52.316496+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "4894472278fea13148f26b4e2c276c8ba09a40b116d3afb7644ce15e18868e50",
+      "bytes": 15030570,
+      "key": "library/assets/4894472278fea13148f26b4e2c276c8ba09a40b116d3afb7644ce15e18868e50.pdf",
+      "url": "https://assets.acuity.institute/library/assets/4894472278fea13148f26b4e2c276c8ba09a40b116d3afb7644ce15e18868e50.pdf",
+      "legacyUrl": "/library/overviews/bruno-heroic-enthusiasts-williams-1887-from-epub/4894472278fe.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bruno-heroic-enthusiasts-williams-1887-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:11.051450+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "4331db9e1b76e69f40fabfad838d74a7f85f8cad73455508b952bfdbf1e10ffd",
+      "bytes": 16182902,
+      "key": "library/assets/4331db9e1b76e69f40fabfad838d74a7f85f8cad73455508b952bfdbf1e10ffd.pptx",
+      "url": "https://assets.acuity.institute/library/assets/4331db9e1b76e69f40fabfad838d74a7f85f8cad73455508b952bfdbf1e10ffd.pptx",
+      "legacyUrl": "/library/overviews/bruno-heroic-enthusiasts-williams-1887-from-epub/4331db9e1b76.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bruno-heroic-enthusiasts-williams-1887-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:35:22.995177+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "aac6aae2d735044c1cd4a2a277571ee76a612c567b1e4fa9c534b5c458c94dbc",
+      "bytes": 15957341,
+      "key": "library/assets/aac6aae2d735044c1cd4a2a277571ee76a612c567b1e4fa9c534b5c458c94dbc.pdf",
+      "url": "https://assets.acuity.institute/library/assets/aac6aae2d735044c1cd4a2a277571ee76a612c567b1e4fa9c534b5c458c94dbc.pdf",
+      "legacyUrl": "/library/overviews/bruno-heroic-enthusiasts-williams-1887-from-pdf/aac6aae2d735.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bruno-heroic-enthusiasts-williams-1887-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:53.452381+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "6f22ff2e83c41eb5b951d2b6773e58d160c3943f9878cf4de420b63643d7330b",
+      "bytes": 17159051,
+      "key": "library/assets/6f22ff2e83c41eb5b951d2b6773e58d160c3943f9878cf4de420b63643d7330b.pptx",
+      "url": "https://assets.acuity.institute/library/assets/6f22ff2e83c41eb5b951d2b6773e58d160c3943f9878cf4de420b63643d7330b.pptx",
+      "legacyUrl": "/library/overviews/bruno-heroic-enthusiasts-williams-1887-from-pdf/6f22ff2e83c4.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-bruno-heroic-enthusiasts-williams-1887-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:38:12.504104+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "049ae4b5038477ec34ecfd4d7dfb045bb0e06b8114306d6ce3f476120f4dfb55",
+      "bytes": 23838660,
+      "key": "library/assets/049ae4b5038477ec34ecfd4d7dfb045bb0e06b8114306d6ce3f476120f4dfb55.pdf",
+      "url": "https://assets.acuity.institute/library/assets/049ae4b5038477ec34ecfd4d7dfb045bb0e06b8114306d6ce3f476120f4dfb55.pdf",
+      "legacyUrl": "/library/overviews/de-boer-history-of-philosophy-in-islam-1903/049ae4b50384.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-de-boer-history-of-philosophy-in-islam-1903"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:54:20.125924+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "16f97a52e271219db4a3ac6c0de64a2c133170c455a38512a5a416308ff00c55",
+      "bytes": 25574846,
+      "key": "library/assets/16f97a52e271219db4a3ac6c0de64a2c133170c455a38512a5a416308ff00c55.pptx",
+      "url": "https://assets.acuity.institute/library/assets/16f97a52e271219db4a3ac6c0de64a2c133170c455a38512a5a416308ff00c55.pptx",
+      "legacyUrl": "/library/overviews/de-boer-history-of-philosophy-in-islam-1903/16f97a52e271.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-de-boer-history-of-philosophy-in-islam-1903"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:58:15.445820+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "0a9f8a9ea4810246b9bfba68e5af9326769a26952b9c5733a102df22b6237c0e",
+      "bytes": 22450941,
+      "key": "library/assets/0a9f8a9ea4810246b9bfba68e5af9326769a26952b9c5733a102df22b6237c0e.pdf",
+      "url": "https://assets.acuity.institute/library/assets/0a9f8a9ea4810246b9bfba68e5af9326769a26952b9c5733a102df22b6237c0e.pdf",
+      "legacyUrl": "/library/overviews/griffith-atharva-veda-vol-1-1916/0a9f8a9ea481.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-griffith-atharva-veda-vol-1-1916"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:52:06.698023+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "dacc4cf3c121685d21912da6fc47926b4b68baabece76cbd9269ed3cd024a084",
+      "bytes": 24254150,
+      "key": "library/assets/dacc4cf3c121685d21912da6fc47926b4b68baabece76cbd9269ed3cd024a084.pptx",
+      "url": "https://assets.acuity.institute/library/assets/dacc4cf3c121685d21912da6fc47926b4b68baabece76cbd9269ed3cd024a084.pptx",
+      "legacyUrl": "/library/overviews/griffith-atharva-veda-vol-1-1916/dacc4cf3c121.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-griffith-atharva-veda-vol-1-1916"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:57:02.877357+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "bfa46aaf444df2792deb6487f70d08fb12f436ae5cc491db0516c7785f86552d",
+      "bytes": 16256935,
+      "key": "library/assets/bfa46aaf444df2792deb6487f70d08fb12f436ae5cc491db0516c7785f86552d.pdf",
+      "url": "https://assets.acuity.institute/library/assets/bfa46aaf444df2792deb6487f70d08fb12f436ae5cc491db0516c7785f86552d.pdf",
+      "legacyUrl": "/library/overviews/ibn-tufayl-hayy-ibn-yaqzan-ockley-1708/bfa46aaf444d.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-ibn-tufayl-hayy-ibn-yaqzan-ockley-1708"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:35:51.322123+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "1af13a6afa9dc428438a661b6265b723221faee6ac4d0391f57fa94bfeb7fea4",
+      "bytes": 17428862,
+      "key": "library/assets/1af13a6afa9dc428438a661b6265b723221faee6ac4d0391f57fa94bfeb7fea4.pptx",
+      "url": "https://assets.acuity.institute/library/assets/1af13a6afa9dc428438a661b6265b723221faee6ac4d0391f57fa94bfeb7fea4.pptx",
+      "legacyUrl": "/library/overviews/ibn-tufayl-hayy-ibn-yaqzan-ockley-1708/1af13a6afa9d.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-ibn-tufayl-hayy-ibn-yaqzan-ockley-1708"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:41:16.411068+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "dc550473cffdfda7a82457a266f7408d9b88a9743f66575648a9d1b9e4ad5bdb",
+      "bytes": 15640774,
+      "key": "library/assets/dc550473cffdfda7a82457a266f7408d9b88a9743f66575648a9d1b9e4ad5bdb.pdf",
+      "url": "https://assets.acuity.institute/library/assets/dc550473cffdfda7a82457a266f7408d9b88a9743f66575648a9d1b9e4ad5bdb.pdf",
+      "legacyUrl": "/library/overviews/tauler-inner-way-hutton-1900-from-epub/dc550473cffd.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-tauler-inner-way-hutton-1900-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:31.220000+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "5bcae1aad5af787fa7d18ec08b71085aac634dd83110d28003df652ad17accf4",
+      "bytes": 16376643,
+      "key": "library/assets/5bcae1aad5af787fa7d18ec08b71085aac634dd83110d28003df652ad17accf4.pptx",
+      "url": "https://assets.acuity.institute/library/assets/5bcae1aad5af787fa7d18ec08b71085aac634dd83110d28003df652ad17accf4.pptx",
+      "legacyUrl": "/library/overviews/tauler-inner-way-hutton-1900-from-epub/5bcae1aad5af.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-tauler-inner-way-hutton-1900-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:35:48.204747+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d845502f3d142f3bbb2df528f5f9e1c3939952e4904c2f406867a42e0a5ef677",
+      "bytes": 15457845,
+      "key": "library/assets/d845502f3d142f3bbb2df528f5f9e1c3939952e4904c2f406867a42e0a5ef677.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d845502f3d142f3bbb2df528f5f9e1c3939952e4904c2f406867a42e0a5ef677.pdf",
+      "legacyUrl": "/library/overviews/tauler-inner-way-hutton-1900-from-pdf/d845502f3d14.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-tauler-inner-way-hutton-1900-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:21.563017+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "170cea765018b816c7f1cbe1d20a9517b43f1d0b2c59fbc6e78de99f93ecccf5",
+      "bytes": 16884229,
+      "key": "library/assets/170cea765018b816c7f1cbe1d20a9517b43f1d0b2c59fbc6e78de99f93ecccf5.pptx",
+      "url": "https://assets.acuity.institute/library/assets/170cea765018b816c7f1cbe1d20a9517b43f1d0b2c59fbc6e78de99f93ecccf5.pptx",
+      "legacyUrl": "/library/overviews/tauler-inner-way-hutton-1900-from-pdf/170cea765018.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-tauler-inner-way-hutton-1900-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:37:41.526236+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "1668f93a04bcb0488079636305776f34dbd24a973209888076b73683cce28bc3",
+      "bytes": 15234516,
+      "key": "library/assets/1668f93a04bcb0488079636305776f34dbd24a973209888076b73683cce28bc3.pdf",
+      "url": "https://assets.acuity.institute/library/assets/1668f93a04bcb0488079636305776f34dbd24a973209888076b73683cce28bc3.pdf",
+      "legacyUrl": "/library/overviews/gunn-instruction-of-ptah-hotep-1912/1668f93a04bc.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-gunn-instruction-of-ptah-hotep-1912"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:31:39.412203+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "389c71231deb6aca997db55716fd186ccd6d72b02980c607dd60ecb05a4446f8",
+      "bytes": 16334825,
+      "key": "library/assets/389c71231deb6aca997db55716fd186ccd6d72b02980c607dd60ecb05a4446f8.pptx",
+      "url": "https://assets.acuity.institute/library/assets/389c71231deb6aca997db55716fd186ccd6d72b02980c607dd60ecb05a4446f8.pptx",
+      "legacyUrl": "/library/overviews/gunn-instruction-of-ptah-hotep-1912/389c71231deb.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-gunn-instruction-of-ptah-hotep-1912"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:34:37.636869+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "e0265dba43662aa469eb967dba9596b2d80d766444e5bf26ad1c441edde3fd4e",
+      "bytes": 20504731,
+      "key": "library/assets/e0265dba43662aa469eb967dba9596b2d80d766444e5bf26ad1c441edde3fd4e.pdf",
+      "url": "https://assets.acuity.institute/library/assets/e0265dba43662aa469eb967dba9596b2d80d766444e5bf26ad1c441edde3fd4e.pdf",
+      "legacyUrl": "/library/overviews/hujwiri-kashf-al-mahjub-nicholson-1911-from-epub/e0265dba4366.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hujwiri-kashf-al-mahjub-nicholson-1911-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:50:18.844515+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "c3a002b582c88f448875c9cd0e26542b0ff5ecfff550426d0b451459225e254a",
+      "bytes": 22347627,
+      "key": "library/assets/c3a002b582c88f448875c9cd0e26542b0ff5ecfff550426d0b451459225e254a.pptx",
+      "url": "https://assets.acuity.institute/library/assets/c3a002b582c88f448875c9cd0e26542b0ff5ecfff550426d0b451459225e254a.pptx",
+      "legacyUrl": "/library/overviews/hujwiri-kashf-al-mahjub-nicholson-1911-from-epub/c3a002b582c8.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hujwiri-kashf-al-mahjub-nicholson-1911-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:57:45.711041+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "8ff1ddf2ed67102863dc0226b723dc6cf659bd276647a4e709bc268dd744ec49",
+      "bytes": 13499943,
+      "key": "library/assets/8ff1ddf2ed67102863dc0226b723dc6cf659bd276647a4e709bc268dd744ec49.pdf",
+      "url": "https://assets.acuity.institute/library/assets/8ff1ddf2ed67102863dc0226b723dc6cf659bd276647a4e709bc268dd744ec49.pdf",
+      "legacyUrl": "/library/overviews/hujwiri-kashf-al-mahjub-nicholson-1911-from-pdf/8ff1ddf2ed67.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hujwiri-kashf-al-mahjub-nicholson-1911-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:44.661346+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "ca4b798b12b8eaed8a6c1da110c7d65a7bd35083a60740dc1969906f91fff326",
+      "bytes": 14481188,
+      "key": "library/assets/ca4b798b12b8eaed8a6c1da110c7d65a7bd35083a60740dc1969906f91fff326.pptx",
+      "url": "https://assets.acuity.institute/library/assets/ca4b798b12b8eaed8a6c1da110c7d65a7bd35083a60740dc1969906f91fff326.pptx",
+      "legacyUrl": "/library/overviews/hujwiri-kashf-al-mahjub-nicholson-1911-from-pdf/ca4b798b12b8.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-hujwiri-kashf-al-mahjub-nicholson-1911-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:48.895439+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "4ea95c82851f65dfa5198af20ec9fa3569f245ddca3bf5dee92474c985b1ab23",
+      "bytes": 21999520,
+      "key": "library/assets/4ea95c82851f65dfa5198af20ec9fa3569f245ddca3bf5dee92474c985b1ab23.pdf",
+      "url": "https://assets.acuity.institute/library/assets/4ea95c82851f65dfa5198af20ec9fa3569f245ddca3bf5dee92474c985b1ab23.pdf",
+      "legacyUrl": "/library/overviews/ginzberg-legends-of-the-jews-vol-2-1910-from-epub/4ea95c82851f.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-ginzberg-legends-of-the-jews-vol-2-1910-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:53:59.897972+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "4981f5f9b89a9e9c6cd7731c2d5a8b7e27d49a1d259abd163f74b3fac12bb2b4",
+      "bytes": 23873527,
+      "key": "library/assets/4981f5f9b89a9e9c6cd7731c2d5a8b7e27d49a1d259abd163f74b3fac12bb2b4.pptx",
+      "url": "https://assets.acuity.institute/library/assets/4981f5f9b89a9e9c6cd7731c2d5a8b7e27d49a1d259abd163f74b3fac12bb2b4.pptx",
+      "legacyUrl": "/library/overviews/ginzberg-legends-of-the-jews-vol-2-1910-from-epub/4981f5f9b89a.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-ginzberg-legends-of-the-jews-vol-2-1910-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:58:26.556929+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "3bafff94479d382945b64526a9ef6bd0da10b934c078de1781c7b1e7ccaf7ca6",
+      "bytes": 19905972,
+      "key": "library/assets/3bafff94479d382945b64526a9ef6bd0da10b934c078de1781c7b1e7ccaf7ca6.pdf",
+      "url": "https://assets.acuity.institute/library/assets/3bafff94479d382945b64526a9ef6bd0da10b934c078de1781c7b1e7ccaf7ca6.pdf",
+      "legacyUrl": "/library/overviews/ginzberg-legends-of-the-jews-vol-2-1910-from-pdf/3bafff94479d.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-ginzberg-legends-of-the-jews-vol-2-1910-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:47:59.407858+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "ba24584ec29bb581ba1c39c1887c137732a59cca642d90c5f14c21630fdd0f76",
+      "bytes": 21764823,
+      "key": "library/assets/ba24584ec29bb581ba1c39c1887c137732a59cca642d90c5f14c21630fdd0f76.pptx",
+      "url": "https://assets.acuity.institute/library/assets/ba24584ec29bb581ba1c39c1887c137732a59cca642d90c5f14c21630fdd0f76.pptx",
+      "legacyUrl": "/library/overviews/ginzberg-legends-of-the-jews-vol-2-1910-from-pdf/ba24584ec29b.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-ginzberg-legends-of-the-jews-vol-2-1910-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:53:30.634112+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "6a82aa84f2a382de371d4d5cab953219d1500d6f7c6c9ad8733e43ee6557f9ff",
+      "bytes": 13781945,
+      "key": "library/assets/6a82aa84f2a382de371d4d5cab953219d1500d6f7c6c9ad8733e43ee6557f9ff.pdf",
+      "url": "https://assets.acuity.institute/library/assets/6a82aa84f2a382de371d4d5cab953219d1500d6f7c6c9ad8733e43ee6557f9ff.pdf",
+      "legacyUrl": "/library/overviews/suso-life-knox-1865-from-epub/6a82aa84f2a3.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-suso-life-knox-1865-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:38.636429+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "12ce6e96266fffc82d84ad2f600381d0e406c6f3d3df1ceb865aefaae1c00678",
+      "bytes": 14950746,
+      "key": "library/assets/12ce6e96266fffc82d84ad2f600381d0e406c6f3d3df1ceb865aefaae1c00678.pptx",
+      "url": "https://assets.acuity.institute/library/assets/12ce6e96266fffc82d84ad2f600381d0e406c6f3d3df1ceb865aefaae1c00678.pptx",
+      "legacyUrl": "/library/overviews/suso-life-knox-1865-from-epub/12ce6e96266f.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-suso-life-knox-1865-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:05.319551+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "409c16b763a11ec26f6243d7c7526b5e3c37b206c6ce315445bcccc7d7e565fb",
+      "bytes": 21403316,
+      "key": "library/assets/409c16b763a11ec26f6243d7c7526b5e3c37b206c6ce315445bcccc7d7e565fb.pdf",
+      "url": "https://assets.acuity.institute/library/assets/409c16b763a11ec26f6243d7c7526b5e3c37b206c6ce315445bcccc7d7e565fb.pdf",
+      "legacyUrl": "/library/overviews/suso-life-knox-1865-from-pdf/409c16b763a1.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-suso-life-knox-1865-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:51:25.581720+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "69859d61f0c9c053f30ee0faac33618078457be676655f458fc7e7f44bda618e",
+      "bytes": 23129198,
+      "key": "library/assets/69859d61f0c9c053f30ee0faac33618078457be676655f458fc7e7f44bda618e.pptx",
+      "url": "https://assets.acuity.institute/library/assets/69859d61f0c9c053f30ee0faac33618078457be676655f458fc7e7f44bda618e.pptx",
+      "legacyUrl": "/library/overviews/suso-life-knox-1865-from-pdf/69859d61f0c9.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-suso-life-knox-1865-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:56:46.000280+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "7a0acce9ab3989a0c7f8cd93b3aa4834cf339b14493cb32f314833dba8401f60",
+      "bytes": 19783678,
+      "key": "library/assets/7a0acce9ab3989a0c7f8cd93b3aa4834cf339b14493cb32f314833dba8401f60.pdf",
+      "url": "https://assets.acuity.institute/library/assets/7a0acce9ab3989a0c7f8cd93b3aa4834cf339b14493cb32f314833dba8401f60.pdf",
+      "legacyUrl": "/library/overviews/leibniz-monadology-latta-1925/7a0acce9ab39.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-leibniz-monadology-latta-1925"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:48:55.098840+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "8a1183dad1e65d1de95e4e47fd4874b74769db9e478df4e6514a3f50a0d95469",
+      "bytes": 21473636,
+      "key": "library/assets/8a1183dad1e65d1de95e4e47fd4874b74769db9e478df4e6514a3f50a0d95469.pptx",
+      "url": "https://assets.acuity.institute/library/assets/8a1183dad1e65d1de95e4e47fd4874b74769db9e478df4e6514a3f50a0d95469.pptx",
+      "legacyUrl": "/library/overviews/leibniz-monadology-latta-1925/8a1183dad1e6.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-leibniz-monadology-latta-1925"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:54:07.757500+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "27d5419651b4d044c4db4074423595b939453c0d6aeaf6ac0eff6faf5ac76ba3",
+      "bytes": 16634724,
+      "key": "library/assets/27d5419651b4d044c4db4074423595b939453c0d6aeaf6ac0eff6faf5ac76ba3.pdf",
+      "url": "https://assets.acuity.institute/library/assets/27d5419651b4d044c4db4074423595b939453c0d6aeaf6ac0eff6faf5ac76ba3.pdf",
+      "legacyUrl": "/library/overviews/orphic-hymns-taylor-1824-from-epub/27d5419651b4.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-orphic-hymns-taylor-1824-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:36:48.487529+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "d01d73b64c649f51359b00169a1a19eac23b4c8de6f6aeb34322154a40a0a0b4",
+      "bytes": 17878280,
+      "key": "library/assets/d01d73b64c649f51359b00169a1a19eac23b4c8de6f6aeb34322154a40a0a0b4.pptx",
+      "url": "https://assets.acuity.institute/library/assets/d01d73b64c649f51359b00169a1a19eac23b4c8de6f6aeb34322154a40a0a0b4.pptx",
+      "legacyUrl": "/library/overviews/orphic-hymns-taylor-1824-from-epub/d01d73b64c64.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-orphic-hymns-taylor-1824-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:41:17.750886+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d0cade2414ffb359734bd0425b14eb0331692544419e8ce660d069566692443b",
+      "bytes": 15101914,
+      "key": "library/assets/d0cade2414ffb359734bd0425b14eb0331692544419e8ce660d069566692443b.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d0cade2414ffb359734bd0425b14eb0331692544419e8ce660d069566692443b.pdf",
+      "legacyUrl": "/library/overviews/orphic-hymns-taylor-1824-from-pdf/d0cade2414ff.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-orphic-hymns-taylor-1824-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:11.376227+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "24bfb18df3eaf132ff564894e74d01c356323ce697f1cbdf911a43107a79fba9",
+      "bytes": 16416172,
+      "key": "library/assets/24bfb18df3eaf132ff564894e74d01c356323ce697f1cbdf911a43107a79fba9.pptx",
+      "url": "https://assets.acuity.institute/library/assets/24bfb18df3eaf132ff564894e74d01c356323ce697f1cbdf911a43107a79fba9.pptx",
+      "legacyUrl": "/library/overviews/orphic-hymns-taylor-1824-from-pdf/24bfb18df3ea.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-orphic-hymns-taylor-1824-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:35:52.017552+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "6b4057ee2be279657cb3fe1eb88545074efea11184b9ebd53b031c853216beb8",
+      "bytes": 20334664,
+      "key": "library/assets/6b4057ee2be279657cb3fe1eb88545074efea11184b9ebd53b031c853216beb8.pdf",
+      "url": "https://assets.acuity.institute/library/assets/6b4057ee2be279657cb3fe1eb88545074efea11184b9ebd53b031c853216beb8.pdf",
+      "legacyUrl": "/library/overviews/aristotle-nicomachean-ethics-peters-1886/6b4057ee2be2.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-aristotle-nicomachean-ethics-peters-1886"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:46:35.823415+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "9aed52abccf35071d84a78d09efe2bd604a76e66dc676e389bf291c10ca5fd7d",
+      "bytes": 22263423,
+      "key": "library/assets/9aed52abccf35071d84a78d09efe2bd604a76e66dc676e389bf291c10ca5fd7d.pptx",
+      "url": "https://assets.acuity.institute/library/assets/9aed52abccf35071d84a78d09efe2bd604a76e66dc676e389bf291c10ca5fd7d.pptx",
+      "legacyUrl": "/library/overviews/aristotle-nicomachean-ethics-peters-1886/9aed52abccf3.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-aristotle-nicomachean-ethics-peters-1886"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:55:39.730543+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "e353431e0f457c6764c2ba83a998d96fc3bc4148f7b9a2634f184ef115a02a7c",
+      "bytes": 15602599,
+      "key": "library/assets/e353431e0f457c6764c2ba83a998d96fc3bc4148f7b9a2634f184ef115a02a7c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/e353431e0f457c6764c2ba83a998d96fc3bc4148f7b9a2634f184ef115a02a7c.pdf",
+      "legacyUrl": "/library/overviews/liu-origin-of-taoism-monist-1917/e353431e0f45.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-liu-origin-of-taoism-monist-1917"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:22.142878+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "9a8e8a18f8c8a13d5868b03986bb508990c18e4702f424dfc9550057d9363d54",
+      "bytes": 16865386,
+      "key": "library/assets/9a8e8a18f8c8a13d5868b03986bb508990c18e4702f424dfc9550057d9363d54.pptx",
+      "url": "https://assets.acuity.institute/library/assets/9a8e8a18f8c8a13d5868b03986bb508990c18e4702f424dfc9550057d9363d54.pptx",
+      "legacyUrl": "/library/overviews/liu-origin-of-taoism-monist-1917/9a8e8a18f8c8.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-liu-origin-of-taoism-monist-1917"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:36:44.426702+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "a7cfb8db999bfaa5456e40d609a0a4f03621bc3d32a4586b1632cbdc4efb8c08",
+      "bytes": 18278532,
+      "key": "library/assets/a7cfb8db999bfaa5456e40d609a0a4f03621bc3d32a4586b1632cbdc4efb8c08.pdf",
+      "url": "https://assets.acuity.institute/library/assets/a7cfb8db999bfaa5456e40d609a0a4f03621bc3d32a4586b1632cbdc4efb8c08.pdf",
+      "legacyUrl": "/library/overviews/inge-neoplatonism-upon-christianity-ajt-1900/a7cfb8db999b.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-inge-neoplatonism-upon-christianity-ajt-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:40:27.406839+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "fca6e52e0ea8decf82e68fedb5cf20302cb85d103db15d726fa0f78efc28aac5",
+      "bytes": 19794910,
+      "key": "library/assets/fca6e52e0ea8decf82e68fedb5cf20302cb85d103db15d726fa0f78efc28aac5.pptx",
+      "url": "https://assets.acuity.institute/library/assets/fca6e52e0ea8decf82e68fedb5cf20302cb85d103db15d726fa0f78efc28aac5.pptx",
+      "legacyUrl": "/library/overviews/inge-neoplatonism-upon-christianity-ajt-1900/fca6e52e0ea8.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-inge-neoplatonism-upon-christianity-ajt-1900"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:45:01.068261+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "510a1247885dee5f6f19cafc151b4ff3b6771b228938e14b0401502f9745e922",
+      "bytes": 18726235,
+      "key": "library/assets/510a1247885dee5f6f19cafc151b4ff3b6771b228938e14b0401502f9745e922.pdf",
+      "url": "https://assets.acuity.institute/library/assets/510a1247885dee5f6f19cafc151b4ff3b6771b228938e14b0401502f9745e922.pdf",
+      "legacyUrl": "/library/overviews/wang-yang-ming-philosophy-henke-1916/510a1247885d.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-wang-yang-ming-philosophy-henke-1916"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:42:10.382759+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "8100a1afd36a11c4ab958cfd60de5bdc2b16bf18d3d58106b2fbb729f0e2440d",
+      "bytes": 20283399,
+      "key": "library/assets/8100a1afd36a11c4ab958cfd60de5bdc2b16bf18d3d58106b2fbb729f0e2440d.pptx",
+      "url": "https://assets.acuity.institute/library/assets/8100a1afd36a11c4ab958cfd60de5bdc2b16bf18d3d58106b2fbb729f0e2440d.pptx",
+      "legacyUrl": "/library/overviews/wang-yang-ming-philosophy-henke-1916/8100a1afd36a.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-wang-yang-ming-philosophy-henke-1916"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:46:23.470351+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "d751df64522a6abe01ae4a57e9e2372a8574abab8b5645588beb393babe4e23d",
+      "bytes": 22364691,
+      "key": "library/assets/d751df64522a6abe01ae4a57e9e2372a8574abab8b5645588beb393babe4e23d.pdf",
+      "url": "https://assets.acuity.institute/library/assets/d751df64522a6abe01ae4a57e9e2372a8574abab8b5645588beb393babe4e23d.pdf",
+      "legacyUrl": "/library/overviews/waite-pictorial-key-to-the-tarot-1911-from-epub/d751df64522a.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-waite-pictorial-key-to-the-tarot-1911-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:55:18.654470+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "00b9ca27a9ad4297a8a485b583947baea39910957b587d40798e1c8d45acf75c",
+      "bytes": 24265612,
+      "key": "library/assets/00b9ca27a9ad4297a8a485b583947baea39910957b587d40798e1c8d45acf75c.pptx",
+      "url": "https://assets.acuity.institute/library/assets/00b9ca27a9ad4297a8a485b583947baea39910957b587d40798e1c8d45acf75c.pptx",
+      "legacyUrl": "/library/overviews/waite-pictorial-key-to-the-tarot-1911-from-epub/00b9ca27a9ad.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-waite-pictorial-key-to-the-tarot-1911-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:59:25.909442+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "9244d2738de641de198d38c96b42726ee09ba7e62b0b233f01bdeb86c24ba00c",
+      "bytes": 22479356,
+      "key": "library/assets/9244d2738de641de198d38c96b42726ee09ba7e62b0b233f01bdeb86c24ba00c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/9244d2738de641de198d38c96b42726ee09ba7e62b0b233f01bdeb86c24ba00c.pdf",
+      "legacyUrl": "/library/overviews/waite-pictorial-key-to-the-tarot-1911-from-pdf/9244d2738de6.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-waite-pictorial-key-to-the-tarot-1911-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:56:15.794300+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "c815a006ec125a38ad373468171a7faa1b5c7acd0bbf62b708e110d2388b24d3",
+      "bytes": 24514394,
+      "key": "library/assets/c815a006ec125a38ad373468171a7faa1b5c7acd0bbf62b708e110d2388b24d3.pptx",
+      "url": "https://assets.acuity.institute/library/assets/c815a006ec125a38ad373468171a7faa1b5c7acd0bbf62b708e110d2388b24d3.pptx",
+      "legacyUrl": "/library/overviews/waite-pictorial-key-to-the-tarot-1911-from-pdf/c815a006ec12.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-waite-pictorial-key-to-the-tarot-1911-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:59:44.367745+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "897e985d2eeaadba94dc806bd066fb4a50fef251c78c5289d6cbbcee279d3d90",
+      "bytes": 22093013,
+      "key": "library/assets/897e985d2eeaadba94dc806bd066fb4a50fef251c78c5289d6cbbcee279d3d90.pdf",
+      "url": "https://assets.acuity.institute/library/assets/897e985d2eeaadba94dc806bd066fb4a50fef251c78c5289d6cbbcee279d3d90.pdf",
+      "legacyUrl": "/library/overviews/browne-theophrastos-sacred-art-1920/897e985d2eea.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-browne-theophrastos-sacred-art-1920"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:54:13.170216+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "99e6784486c6b77adf283efdfc343595276160dc01d89648f7d386937c05a7c4",
+      "bytes": 23992411,
+      "key": "library/assets/99e6784486c6b77adf283efdfc343595276160dc01d89648f7d386937c05a7c4.pptx",
+      "url": "https://assets.acuity.institute/library/assets/99e6784486c6b77adf283efdfc343595276160dc01d89648f7d386937c05a7c4.pptx",
+      "legacyUrl": "/library/overviews/browne-theophrastos-sacred-art-1920/99e6784486c6.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-browne-theophrastos-sacred-art-1920"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:58:31.469749+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "881a47600880d5a3af738e134c3cb25834bdac0368828667348982e720a88d59",
+      "bytes": 17710301,
+      "key": "library/assets/881a47600880d5a3af738e134c3cb25834bdac0368828667348982e720a88d59.pdf",
+      "url": "https://assets.acuity.institute/library/assets/881a47600880d5a3af738e134c3cb25834bdac0368828667348982e720a88d59.pdf",
+      "legacyUrl": "/library/overviews/nukariya-religion-of-the-samurai-1913/881a47600880.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-nukariya-religion-of-the-samurai-1913"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:38:39.791605+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "f9228bcd3d219ac60ba5c892f67ac6a85f6d44278331f5e2c5eac150e92511df",
+      "bytes": 19207643,
+      "key": "library/assets/f9228bcd3d219ac60ba5c892f67ac6a85f6d44278331f5e2c5eac150e92511df.pptx",
+      "url": "https://assets.acuity.institute/library/assets/f9228bcd3d219ac60ba5c892f67ac6a85f6d44278331f5e2c5eac150e92511df.pptx",
+      "legacyUrl": "/library/overviews/nukariya-religion-of-the-samurai-1913/f9228bcd3d21.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-nukariya-religion-of-the-samurai-1913"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:43:13.112340+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "426f06fc883fadc0680bf30fb5482eebe0964f2b188c82e6a226c280ad8b0e9e",
+      "bytes": 16142180,
+      "key": "library/assets/426f06fc883fadc0680bf30fb5482eebe0964f2b188c82e6a226c280ad8b0e9e.pdf",
+      "url": "https://assets.acuity.institute/library/assets/426f06fc883fadc0680bf30fb5482eebe0964f2b188c82e6a226c280ad8b0e9e.pdf",
+      "legacyUrl": "/library/overviews/kirk-secret-commonwealth-lang-1893-from-epub/426f06fc883f.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-kirk-secret-commonwealth-lang-1893-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:56.322707+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "e5f0b772daa4a586618f5ad0bdb240ad8c5fde26532cd6d803a4da1a63682f69",
+      "bytes": 17395818,
+      "key": "library/assets/e5f0b772daa4a586618f5ad0bdb240ad8c5fde26532cd6d803a4da1a63682f69.pptx",
+      "url": "https://assets.acuity.institute/library/assets/e5f0b772daa4a586618f5ad0bdb240ad8c5fde26532cd6d803a4da1a63682f69.pptx",
+      "legacyUrl": "/library/overviews/kirk-secret-commonwealth-lang-1893-from-epub/e5f0b772daa4.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-kirk-secret-commonwealth-lang-1893-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:39:19.591818+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "570f7e2f2cee2191128eb48e1f67281dc855409d581f883df856630df7b81ac5",
+      "bytes": 25664215,
+      "key": "library/assets/570f7e2f2cee2191128eb48e1f67281dc855409d581f883df856630df7b81ac5.pdf",
+      "url": "https://assets.acuity.institute/library/assets/570f7e2f2cee2191128eb48e1f67281dc855409d581f883df856630df7b81ac5.pdf",
+      "legacyUrl": "/library/overviews/kirk-secret-commonwealth-lang-1893-from-pdf/570f7e2f2cee.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-kirk-secret-commonwealth-lang-1893-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T15:00:33.065662+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "2005451583b04fb6e0afacc908f6d18a7e9bee7ac8c0b016f2027e8d6e209776",
+      "bytes": 27495747,
+      "key": "library/assets/2005451583b04fb6e0afacc908f6d18a7e9bee7ac8c0b016f2027e8d6e209776.pptx",
+      "url": "https://assets.acuity.institute/library/assets/2005451583b04fb6e0afacc908f6d18a7e9bee7ac8c0b016f2027e8d6e209776.pptx",
+      "legacyUrl": "/library/overviews/kirk-secret-commonwealth-lang-1893-from-pdf/2005451583b0.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-kirk-secret-commonwealth-lang-1893-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T15:01:06.199712+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "c7663a6808147c3772b70c40b149edf10d637e4524aaa8ace2f8fb0c7be3d85d",
+      "bytes": 19060946,
+      "key": "library/assets/c7663a6808147c3772b70c40b149edf10d637e4524aaa8ace2f8fb0c7be3d85d.pdf",
+      "url": "https://assets.acuity.institute/library/assets/c7663a6808147c3772b70c40b149edf10d637e4524aaa8ace2f8fb0c7be3d85d.pdf",
+      "legacyUrl": "/library/overviews/king-seven-tablets-of-creation-vol-1-1902/c7663a680814.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-king-seven-tablets-of-creation-vol-1-1902"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:42:16.546342+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "c667243c4d4b3b34fc49995b68dd63e1f3c696a7ae01f364466f753d31e6611a",
+      "bytes": 20794525,
+      "key": "library/assets/c667243c4d4b3b34fc49995b68dd63e1f3c696a7ae01f364466f753d31e6611a.pptx",
+      "url": "https://assets.acuity.institute/library/assets/c667243c4d4b3b34fc49995b68dd63e1f3c696a7ae01f364466f753d31e6611a.pptx",
+      "legacyUrl": "/library/overviews/king-seven-tablets-of-creation-vol-1-1902/c667243c4d4b.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-king-seven-tablets-of-creation-vol-1-1902"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:48:18.276011+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "b91fcd3ed5fdc5664bea1eca3f51f71577cda4ec28533fa500386e98ea559de8",
+      "bytes": 17405604,
+      "key": "library/assets/b91fcd3ed5fdc5664bea1eca3f51f71577cda4ec28533fa500386e98ea559de8.pdf",
+      "url": "https://assets.acuity.institute/library/assets/b91fcd3ed5fdc5664bea1eca3f51f71577cda4ec28533fa500386e98ea559de8.pdf",
+      "legacyUrl": "/library/overviews/macauliffe-sikh-religion-vol-2-1909/b91fcd3ed5fd.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-macauliffe-sikh-religion-vol-2-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:37:57.276108+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "2a928eaf2349aa6124d41eba92047407183d94bd6d3c5477f5618dcdf5240ca1",
+      "bytes": 17950232,
+      "key": "library/assets/2a928eaf2349aa6124d41eba92047407183d94bd6d3c5477f5618dcdf5240ca1.pdf",
+      "url": "https://assets.acuity.institute/library/assets/2a928eaf2349aa6124d41eba92047407183d94bd6d3c5477f5618dcdf5240ca1.pdf",
+      "legacyUrl": "/library/overviews/muller-six-systems-of-indian-philosophy-1899/2a928eaf2349.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-muller-six-systems-of-indian-philosophy-1899"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:39:16.697959+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "74f9dee708735acc691e016ae0ed8511ddd418697a1f34ada59f158a626b0105",
+      "bytes": 19293324,
+      "key": "library/assets/74f9dee708735acc691e016ae0ed8511ddd418697a1f34ada59f158a626b0105.pptx",
+      "url": "https://assets.acuity.institute/library/assets/74f9dee708735acc691e016ae0ed8511ddd418697a1f34ada59f158a626b0105.pptx",
+      "legacyUrl": "/library/overviews/muller-six-systems-of-indian-philosophy-1899/74f9dee70873.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-muller-six-systems-of-indian-philosophy-1899"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:43:28.365499+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "829681ba1047b5850d2bebf48c0661f64d3498e55ec7d948e1356e15a221ea8f",
+      "bytes": 14188859,
+      "key": "library/assets/829681ba1047b5850d2bebf48c0661f64d3498e55ec7d948e1356e15a221ea8f.pdf",
+      "url": "https://assets.acuity.institute/library/assets/829681ba1047b5850d2bebf48c0661f64d3498e55ec7d948e1356e15a221ea8f.pdf",
+      "legacyUrl": "/library/overviews/ibn-arabi-tarjuman-al-ashwaq-nicholson-1911-from-epub/829681ba1047.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-ibn-arabi-tarjuman-al-ashwaq-nicholson-1911-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:34:01.596533+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "565d7bce27a0843b400a0470cb2e99d35c7e6daa74d0bdd6494db4e403865591",
+      "bytes": 15294702,
+      "key": "library/assets/565d7bce27a0843b400a0470cb2e99d35c7e6daa74d0bdd6494db4e403865591.pptx",
+      "url": "https://assets.acuity.institute/library/assets/565d7bce27a0843b400a0470cb2e99d35c7e6daa74d0bdd6494db4e403865591.pptx",
+      "legacyUrl": "/library/overviews/ibn-arabi-tarjuman-al-ashwaq-nicholson-1911-from-epub/565d7bce27a0.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-ibn-arabi-tarjuman-al-ashwaq-nicholson-1911-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:34:38.819669+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "4ab56c29abb3c087af30222fd0e861b6ae00a39077c3aadc585d5c32356cb66e",
+      "bytes": 14700058,
+      "key": "library/assets/4ab56c29abb3c087af30222fd0e861b6ae00a39077c3aadc585d5c32356cb66e.pdf",
+      "url": "https://assets.acuity.institute/library/assets/4ab56c29abb3c087af30222fd0e861b6ae00a39077c3aadc585d5c32356cb66e.pdf",
+      "legacyUrl": "/library/overviews/ibn-arabi-tarjuman-al-ashwaq-nicholson-1911-from-pdf/4ab56c29abb3.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-ibn-arabi-tarjuman-al-ashwaq-nicholson-1911-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:56.543374+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "b1219a02ce576a324755cd6a9bfdbc4880d4c73d42bfefbe406d75a69a78b4bb",
+      "bytes": 15850290,
+      "key": "library/assets/b1219a02ce576a324755cd6a9bfdbc4880d4c73d42bfefbe406d75a69a78b4bb.pptx",
+      "url": "https://assets.acuity.institute/library/assets/b1219a02ce576a324755cd6a9bfdbc4880d4c73d42bfefbe406d75a69a78b4bb.pptx",
+      "legacyUrl": "/library/overviews/ibn-arabi-tarjuman-al-ashwaq-nicholson-1911-from-pdf/b1219a02ce57.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-ibn-arabi-tarjuman-al-ashwaq-nicholson-1911-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:48.602636+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "e2af91db28de20d7a7e2820e53f7d775d3aeafe363e697498f61c0ac6e3e13fc",
+      "bytes": 22613399,
+      "key": "library/assets/e2af91db28de20d7a7e2820e53f7d775d3aeafe363e697498f61c0ac6e3e13fc.pdf",
+      "url": "https://assets.acuity.institute/library/assets/e2af91db28de20d7a7e2820e53f7d775d3aeafe363e697498f61c0ac6e3e13fc.pdf",
+      "legacyUrl": "/library/overviews/basil-valentine-triumphal-chariot-waite-1893-from-epub/e2af91db28de.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-basil-valentine-triumphal-chariot-waite-1893-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:56:58.080503+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "355562a6de7376e41d25768fdd536f1fa8fc39b02249a33fa6140f144a1d5598",
+      "bytes": 24435678,
+      "key": "library/assets/355562a6de7376e41d25768fdd536f1fa8fc39b02249a33fa6140f144a1d5598.pptx",
+      "url": "https://assets.acuity.institute/library/assets/355562a6de7376e41d25768fdd536f1fa8fc39b02249a33fa6140f144a1d5598.pptx",
+      "legacyUrl": "/library/overviews/basil-valentine-triumphal-chariot-waite-1893-from-epub/355562a6de73.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-basil-valentine-triumphal-chariot-waite-1893-from-epub"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:59:50.489258+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "c52fc21d69665b50fd14e483dcf608ef62b4c56f14c34a5169859aa6ab2f1dd3",
+      "bytes": 14060578,
+      "key": "library/assets/c52fc21d69665b50fd14e483dcf608ef62b4c56f14c34a5169859aa6ab2f1dd3.pdf",
+      "url": "https://assets.acuity.institute/library/assets/c52fc21d69665b50fd14e483dcf608ef62b4c56f14c34a5169859aa6ab2f1dd3.pdf",
+      "legacyUrl": "/library/overviews/basil-valentine-triumphal-chariot-waite-1893-from-pdf/c52fc21d6966.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-basil-valentine-triumphal-chariot-waite-1893-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:50.113973+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "e342c5dae4471d9851a9f9d1ee1d6954317b1ebc636483a41e0e03f7bd3731c3",
+      "bytes": 15105805,
+      "key": "library/assets/e342c5dae4471d9851a9f9d1ee1d6954317b1ebc636483a41e0e03f7bd3731c3.pptx",
+      "url": "https://assets.acuity.institute/library/assets/e342c5dae4471d9851a9f9d1ee1d6954317b1ebc636483a41e0e03f7bd3731c3.pptx",
+      "legacyUrl": "/library/overviews/basil-valentine-triumphal-chariot-waite-1893-from-pdf/e342c5dae447.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-basil-valentine-triumphal-chariot-waite-1893-from-pdf"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:33:17.364905+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "261f6d367c0116229e43fd13471e55cf4d2b61889cb60821c9aa4f2d71564062",
+      "bytes": 17716824,
+      "key": "library/assets/261f6d367c0116229e43fd13471e55cf4d2b61889cb60821c9aa4f2d71564062.pdf",
+      "url": "https://assets.acuity.institute/library/assets/261f6d367c0116229e43fd13471e55cf4d2b61889cb60821c9aa4f2d71564062.pdf",
+      "legacyUrl": "/library/overviews/radhakrishnan-vedanta-and-maya-ije-1914/261f6d367c01.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-radhakrishnan-vedanta-and-maya-ije-1914"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:42:30.798507+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "25bd1768660380fda3adb4431f888b2417e4785b7e3b542be7fa5078557804f7",
+      "bytes": 19385875,
+      "key": "library/assets/25bd1768660380fda3adb4431f888b2417e4785b7e3b542be7fa5078557804f7.pptx",
+      "url": "https://assets.acuity.institute/library/assets/25bd1768660380fda3adb4431f888b2417e4785b7e3b542be7fa5078557804f7.pptx",
+      "legacyUrl": "/library/overviews/radhakrishnan-vedanta-and-maya-ije-1914/25bd17686603.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-radhakrishnan-vedanta-and-maya-ije-1914"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:47:30.398039+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "de8d613e59e15654d9fe2c41e0b1dfcd95f11380ec9d2eb26fe78ae05b8b1930",
+      "bytes": 15276065,
+      "key": "library/assets/de8d613e59e15654d9fe2c41e0b1dfcd95f11380ec9d2eb26fe78ae05b8b1930.pdf",
+      "url": "https://assets.acuity.institute/library/assets/de8d613e59e15654d9fe2c41e0b1dfcd95f11380ec9d2eb26fe78ae05b8b1930.pdf",
+      "legacyUrl": "/library/overviews/vedanta-sutras-sankara-thibaut-sbe-34-1890/de8d613e59e1.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-vedanta-sutras-sankara-thibaut-sbe-34-1890"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:32:14.710414+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "fdaa67e2c3c9c9c1a691d1402c3614b5a8546ba3a125a21934348c09dfd5bedd",
+      "bytes": 16663728,
+      "key": "library/assets/fdaa67e2c3c9c9c1a691d1402c3614b5a8546ba3a125a21934348c09dfd5bedd.pptx",
+      "url": "https://assets.acuity.institute/library/assets/fdaa67e2c3c9c9c1a691d1402c3614b5a8546ba3a125a21934348c09dfd5bedd.pptx",
+      "legacyUrl": "/library/overviews/vedanta-sutras-sankara-thibaut-sbe-34-1890/fdaa67e2c3c9.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-vedanta-sutras-sankara-thibaut-sbe-34-1890"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:35:46.135758+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "99651a665539ab0c61df2c86913df93ea533df97e9ea0baa11765edd254a1651",
+      "bytes": 18500572,
+      "key": "library/assets/99651a665539ab0c61df2c86913df93ea533df97e9ea0baa11765edd254a1651.pdf",
+      "url": "https://assets.acuity.institute/library/assets/99651a665539ab0c61df2c86913df93ea533df97e9ea0baa11765edd254a1651.pdf",
+      "legacyUrl": "/library/overviews/schopenhauer-world-as-will-and-idea-vol-1-1909/99651a665539.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-schopenhauer-world-as-will-and-idea-vol-1-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:40:57.236730+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "2498a5d38e2f3d620bbe00f17f359cd0621941c9377fdffc7bb6e957a2285b09",
+      "bytes": 16981668,
+      "key": "library/assets/2498a5d38e2f3d620bbe00f17f359cd0621941c9377fdffc7bb6e957a2285b09.pdf",
+      "url": "https://assets.acuity.institute/library/assets/2498a5d38e2f3d620bbe00f17f359cd0621941c9377fdffc7bb6e957a2285b09.pdf",
+      "legacyUrl": "/library/overviews/thrice-greatest-hermes-vol-3-mead-1906/2498a5d38e2f.pdf",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-thrice-greatest-hermes-vol-3-mead-1906"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:37:41.672284+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pptx",
+      "sha256": "2a474275b2f633125818d2aa7f1d2bc08c304f6d6c04f5601a9ccdd438809a79",
+      "bytes": 18358464,
+      "key": "library/assets/2a474275b2f633125818d2aa7f1d2bc08c304f6d6c04f5601a9ccdd438809a79.pptx",
+      "url": "https://assets.acuity.institute/library/assets/2a474275b2f633125818d2aa7f1d2bc08c304f6d6c04f5601a9ccdd438809a79.pptx",
+      "legacyUrl": "/library/overviews/thrice-greatest-hermes-vol-3-mead-1906/2a474275b2f6.pptx",
+      "visibility": "public",
+      "role": "visual-overview",
+      "recordIds": [
+        "overview-thrice-greatest-hermes-vol-3-mead-1906"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T14:40:13.595877+00:00",
+      "verification": "independent GET byte count and SHA-256"
     }
   ],
-  "release": "2026-12-03-r2-v7",
+  "release": "2026-12-03-r2-v8",
   "publication": {
-    "confirmedAt": "2026-11-30T12:00:00Z",
-    "scope": "Added 155 independently verified expansion assets. All previously public keys remain public."
+    "confirmedAt": "2026-12-03T15:01:06.199712+00:00",
+    "scope": "Added 185 independently verified companion assets for 94 visual overviews."
   }
 }

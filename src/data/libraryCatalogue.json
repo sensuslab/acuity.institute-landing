@@ -14798,7 +14798,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-james-suggestion-about-mysticism-1910-from-epub",
+        "title": "A Suggestion About Mysticism (article, JPPSM 1910) — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "james-suggestion-about-mysticism-1910"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/1aeb4cc3d8292ce7043db8f2bd7343442f730a8915913830bb68fc72b8a2d8a1.pdf",
+            "bytes": 15535647,
+            "sha256": "1aeb4cc3d8292ce7043db8f2bd7343442f730a8915913830bb68fc72b8a2d8a1"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/bfa6710031637418758ff2534f4ce5723aacf969865d3776d78848d5d774aec3.pptx",
+            "bytes": 16557035,
+            "sha256": "bfa6710031637418758ff2534f4ce5723aacf969865d3776d78848d5d774aec3"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/1aeb4cc3d8292ce7043db8f2bd7343442f730a8915913830bb68fc72b8a2d8a1.pdf",
+        "pdfBytes": 15535647,
+        "pptx": "https://assets.acuity.institute/library/assets/bfa6710031637418758ff2534f4ce5723aacf969865d3776d78848d5d774aec3.pptx"
+      },
+      {
+        "id": "overview-james-suggestion-about-mysticism-1910-from-pdf",
+        "title": "A Suggestion About Mysticism (article, JPPSM 1910) — visual overview (PDF source)",
+        "sourceBookIds": [
+          "james-suggestion-about-mysticism-1910"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/5cefafdfabeb5fd462ad9306355ba34698f5dc741694a4c4a93ca8809153ab38.pdf",
+            "bytes": 17160030,
+            "sha256": "5cefafdfabeb5fd462ad9306355ba34698f5dc741694a4c4a93ca8809153ab38"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/2c86f00d87e9c004f860371329c9f871adbb17a036bc882baa24b38ecc5e8ade.pptx",
+            "bytes": 18624972,
+            "sha256": "2c86f00d87e9c004f860371329c9f871adbb17a036bc882baa24b38ecc5e8ade"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/5cefafdfabeb5fd462ad9306355ba34698f5dc741694a4c4a93ca8809153ab38.pdf",
+        "pdfBytes": 17160030,
+        "pptx": "https://assets.acuity.institute/library/assets/2c86f00d87e9c004f860371329c9f871adbb17a036bc882baa24b38ecc5e8ade.pptx"
+      }
+    ]
   },
   {
     "id": "atwood-suggestive-inquiry-hermetic-1850",
@@ -15312,7 +15367,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-mead-apollonius-of-tyana-1901-from-epub",
+        "title": "Apollonius of Tyana, the Philosopher-Reformer of the First Century A.D. — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "mead-apollonius-of-tyana-1901"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/060f11f07bd473d4660aabdb1554ec4a1357987db6f3d02de9cccdd5d6297cfc.pdf",
+            "bytes": 18480204,
+            "sha256": "060f11f07bd473d4660aabdb1554ec4a1357987db6f3d02de9cccdd5d6297cfc"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/ba28ac8f552a805ee3c89039ceb035dd5f5a818e3b4ab8d0adea5ca5052de57a.pptx",
+            "bytes": 19848833,
+            "sha256": "ba28ac8f552a805ee3c89039ceb035dd5f5a818e3b4ab8d0adea5ca5052de57a"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/060f11f07bd473d4660aabdb1554ec4a1357987db6f3d02de9cccdd5d6297cfc.pdf",
+        "pdfBytes": 18480204,
+        "pptx": "https://assets.acuity.institute/library/assets/ba28ac8f552a805ee3c89039ceb035dd5f5a818e3b4ab8d0adea5ca5052de57a.pptx"
+      },
+      {
+        "id": "overview-mead-apollonius-of-tyana-1901-from-pdf",
+        "title": "Apollonius of Tyana, the Philosopher-Reformer of the First Century A.D. — visual overview (PDF source)",
+        "sourceBookIds": [
+          "mead-apollonius-of-tyana-1901"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/a647089119f190b019d4ce71b3e6afc1a5ecfbc8bf15b0bd15d826725ceb8150.pdf",
+            "bytes": 15696055,
+            "sha256": "a647089119f190b019d4ce71b3e6afc1a5ecfbc8bf15b0bd15d826725ceb8150"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/eb0c6a5d1559094a301987141c983aa527f5ddae2b95801769f3de389966aae3.pptx",
+            "bytes": 16998570,
+            "sha256": "eb0c6a5d1559094a301987141c983aa527f5ddae2b95801769f3de389966aae3"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/a647089119f190b019d4ce71b3e6afc1a5ecfbc8bf15b0bd15d826725ceb8150.pdf",
+        "pdfBytes": 15696055,
+        "pptx": "https://assets.acuity.institute/library/assets/eb0c6a5d1559094a301987141c983aa527f5ddae2b95801769f3de389966aae3.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=OLjk7F322Rg",
@@ -15371,7 +15481,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-aristotle-metaphysics-ross-vol-1-1924",
+        "title": "Aristotle's Metaphysics, Vol. I — visual overview",
+        "sourceBookIds": [
+          "aristotle-metaphysics-ross-vol-1-1924"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/110f1beeae155aebd5a1ff24cbc400e93a02eeb86e37bc8363b7fb206d912fe5.pdf",
+            "bytes": 16740461,
+            "sha256": "110f1beeae155aebd5a1ff24cbc400e93a02eeb86e37bc8363b7fb206d912fe5"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/ab18055e0cbc4ee874f4c88c670ddaa52f559d16746572a103c1f4b7e5cb5050.pptx",
+            "bytes": 18140266,
+            "sha256": "ab18055e0cbc4ee874f4c88c670ddaa52f559d16746572a103c1f4b7e5cb5050"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/110f1beeae155aebd5a1ff24cbc400e93a02eeb86e37bc8363b7fb206d912fe5.pdf",
+        "pdfBytes": 16740461,
+        "pptx": "https://assets.acuity.institute/library/assets/ab18055e0cbc4ee874f4c88c670ddaa52f559d16746572a103c1f4b7e5cb5050.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=9IbM16QBzxo",
@@ -15430,7 +15568,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-asvaghosha-awakening-of-faith-suzuki-1900",
+        "title": "Asvaghosha's Discourse on the Awakening of Faith in the Mahayana — visual overview",
+        "sourceBookIds": [
+          "asvaghosha-awakening-of-faith-suzuki-1900"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/82db53ab36820d17398847f00442278588a84809d63e26881fb51f6e35443267.pdf",
+            "bytes": 14710924,
+            "sha256": "82db53ab36820d17398847f00442278588a84809d63e26881fb51f6e35443267"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/1245036036771957671d543f40a07f8e5a8548f22262e6a979e89f544d7e9f4f.pptx",
+            "bytes": 16029818,
+            "sha256": "1245036036771957671d543f40a07f8e5a8548f22262e6a979e89f544d7e9f4f"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/82db53ab36820d17398847f00442278588a84809d63e26881fb51f6e35443267.pdf",
+        "pdfBytes": 14710924,
+        "pptx": "https://assets.acuity.institute/library/assets/1245036036771957671d543f40a07f8e5a8548f22262e6a979e89f544d7e9f4f.pptx"
+      }
+    ]
   },
   {
     "id": "atalanta-fugiens-maier-1618",
@@ -16148,7 +16314,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-hopkins-earliest-alchemy-1918",
+        "title": "Earliest Alchemy (article, Scientific Monthly 1918) — visual overview",
+        "sourceBookIds": [
+          "hopkins-earliest-alchemy-1918"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/744c9de7fdf9baf9acc162533eb882d17e06f27009c9724eea23a85014ef3a3f.pdf",
+            "bytes": 16107045,
+            "sha256": "744c9de7fdf9baf9acc162533eb882d17e06f27009c9724eea23a85014ef3a3f"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/0cdd2547eba7ae8d2ddbc5ce5c5ded7a16615aa19549ccf8a52196eae51e62b1.pptx",
+            "bytes": 17547206,
+            "sha256": "0cdd2547eba7ae8d2ddbc5ce5c5ded7a16615aa19549ccf8a52196eae51e62b1"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/744c9de7fdf9baf9acc162533eb882d17e06f27009c9724eea23a85014ef3a3f.pdf",
+        "pdfBytes": 16107045,
+        "pptx": "https://assets.acuity.institute/library/assets/0cdd2547eba7ae8d2ddbc5ce5c5ded7a16615aa19549ccf8a52196eae51e62b1.pptx"
+      }
+    ]
   },
   {
     "id": "burnet-early-greek-philosophy-1920",
@@ -16197,7 +16391,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-burnet-early-greek-philosophy-1920",
+        "title": "Early Greek Philosophy — visual overview",
+        "sourceBookIds": [
+          "burnet-early-greek-philosophy-1920"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/b233cc47971bc8383e8d12ddde0f3a13ce3250edb84936945ce10654a3c01102.pdf",
+            "bytes": 19114591,
+            "sha256": "b233cc47971bc8383e8d12ddde0f3a13ce3250edb84936945ce10654a3c01102"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/47ac007b9a19f496a9c17db32d13886b0e46885f5cd88dea27e24a2eb9d01d9f.pptx",
+            "bytes": 20870067,
+            "sha256": "47ac007b9a19f496a9c17db32d13886b0e46885f5cd88dea27e24a2eb9d01d9f"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/b233cc47971bc8383e8d12ddde0f3a13ce3250edb84936945ce10654a3c01102.pdf",
+        "pdfBytes": 19114591,
+        "pptx": "https://assets.acuity.institute/library/assets/47ac007b9a19f496a9c17db32d13886b0e46885f5cd88dea27e24a2eb9d01d9f.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=OjKX91pGCWo",
@@ -16354,7 +16576,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-emerson-essays-first-and-second-series-1883",
+        "title": "Essays: First and Second Series — visual overview",
+        "sourceBookIds": [
+          "emerson-essays-first-and-second-series-1883"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/ae9c836480041816bb12a0883806bf702abe75313d3457c6ca925a5488ff8562.pdf",
+            "bytes": 15547646,
+            "sha256": "ae9c836480041816bb12a0883806bf702abe75313d3457c6ca925a5488ff8562"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/d4282f6d9405173c1139566735863df065a098e30e1c797193cb1a82c8ee5071.pptx",
+            "bytes": 16700191,
+            "sha256": "d4282f6d9405173c1139566735863df065a098e30e1c797193cb1a82c8ee5071"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/ae9c836480041816bb12a0883806bf702abe75313d3457c6ca925a5488ff8562.pdf",
+        "pdfBytes": 15547646,
+        "pptx": "https://assets.acuity.institute/library/assets/d4282f6d9405173c1139566735863df065a098e30e1c797193cb1a82c8ee5071.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=7EBSPAL0C4I",
@@ -16484,7 +16734,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-bentwich-philo-to-plotinus-jqr-1913",
+        "title": "From Philo to Plotinus (article, JQR 1913) — visual overview",
+        "sourceBookIds": [
+          "bentwich-philo-to-plotinus-jqr-1913"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/ce79879953cdd76fb7cec5877d8988850c7faf08eaad7322087c0ffd157c1176.pdf",
+            "bytes": 15400650,
+            "sha256": "ce79879953cdd76fb7cec5877d8988850c7faf08eaad7322087c0ffd157c1176"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/d2c8c725798cc732e4fdbc1a60039e02fd3b338c895bbebf6e305a4b5a210b60.pptx",
+            "bytes": 16493503,
+            "sha256": "d2c8c725798cc732e4fdbc1a60039e02fd3b338c895bbebf6e305a4b5a210b60"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/ce79879953cdd76fb7cec5877d8988850c7faf08eaad7322087c0ffd157c1176.pdf",
+        "pdfBytes": 15400650,
+        "pptx": "https://assets.acuity.institute/library/assets/d2c8c725798cc732e4fdbc1a60039e02fd3b338c895bbebf6e305a4b5a210b60.pptx"
+      }
+    ]
   },
   {
     "id": "gitanjali-tagore-1913",
@@ -16768,7 +17046,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-vivekananda-jnana-yoga-1899",
+        "title": "Jnana-Yoga — visual overview",
+        "sourceBookIds": [
+          "vivekananda-jnana-yoga-1899"
+        ],
+        "language": "English",
+        "pages": 21,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/e587998785696eaec96c8b79b85334629d743e8bcac40af742c370a2294e8762.pdf",
+            "bytes": 25018848,
+            "sha256": "e587998785696eaec96c8b79b85334629d743e8bcac40af742c370a2294e8762"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/67156930464867475c556f3b6f794b07e8340bb5dbe62e2dbacea261e2a33b45.pptx",
+            "bytes": 26968553,
+            "sha256": "67156930464867475c556f3b6f794b07e8340bb5dbe62e2dbacea261e2a33b45"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/e587998785696eaec96c8b79b85334629d743e8bcac40af742c370a2294e8762.pdf",
+        "pdfBytes": 25018848,
+        "pptx": "https://assets.acuity.institute/library/assets/67156930464867475c556f3b6f794b07e8340bb5dbe62e2dbacea261e2a33b45.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=CqA8Uxc-wkI",
@@ -16886,7 +17192,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-halevi-kuzari-hirschfeld-1905",
+        "title": "Kitab al-Khazari (The Kuzari) — visual overview",
+        "sourceBookIds": [
+          "halevi-kuzari-hirschfeld-1905"
+        ],
+        "language": "English",
+        "pages": 17,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/d8e49ceb1f3363dd604bb8843f0cbac0de1c4ec41d38566514a0e2a9e0a407e7.pdf",
+            "bytes": 22022104,
+            "sha256": "d8e49ceb1f3363dd604bb8843f0cbac0de1c4ec41d38566514a0e2a9e0a407e7"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/82f1fa0c64cd41adbde0ada65a65b7fae3611f14bfcf845ddf5e3324ca557c54.pptx",
+            "bytes": 24012621,
+            "sha256": "82f1fa0c64cd41adbde0ada65a65b7fae3611f14bfcf845ddf5e3324ca557c54"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/d8e49ceb1f3363dd604bb8843f0cbac0de1c4ec41d38566514a0e2a9e0a407e7.pdf",
+        "pdfBytes": 22022104,
+        "pptx": "https://assets.acuity.institute/library/assets/82f1fa0c64cd41adbde0ada65a65b7fae3611f14bfcf845ddf5e3324ca557c54.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=cgh-GTpeS9g",
@@ -16945,7 +17279,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-jami-lawaih-whinfield-1906-from-epub",
+        "title": "Lawa'ih: A Treatise on Sufism — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "jami-lawaih-whinfield-1906"
+        ],
+        "language": "English",
+        "pages": 17,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/c34a53cb7399ac52a63029d051764ca8897006f999f70cf69d7b1608bc9383b0.pdf",
+            "bytes": 16271826,
+            "sha256": "c34a53cb7399ac52a63029d051764ca8897006f999f70cf69d7b1608bc9383b0"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/9b38d3208b299e887f906e8f930d71853455cc526e56e623d6705e7ee20a25ea.pptx",
+            "bytes": 17478187,
+            "sha256": "9b38d3208b299e887f906e8f930d71853455cc526e56e623d6705e7ee20a25ea"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/c34a53cb7399ac52a63029d051764ca8897006f999f70cf69d7b1608bc9383b0.pdf",
+        "pdfBytes": 16271826,
+        "pptx": "https://assets.acuity.institute/library/assets/9b38d3208b299e887f906e8f930d71853455cc526e56e623d6705e7ee20a25ea.pptx"
+      },
+      {
+        "id": "overview-jami-lawaih-whinfield-1906-from-pdf",
+        "title": "Lawa'ih: A Treatise on Sufism — visual overview (PDF source)",
+        "sourceBookIds": [
+          "jami-lawaih-whinfield-1906"
+        ],
+        "language": "English",
+        "pages": 20,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/77beda3e69845fecc42b8990db7d29bb5787e97759e0abec83c68e4d1df82658.pdf",
+            "bytes": 23190268,
+            "sha256": "77beda3e69845fecc42b8990db7d29bb5787e97759e0abec83c68e4d1df82658"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/c4f29e493481469aa0902a2b86ff49822cb99ed42fe8bd8681c02feb4822b08e.pptx",
+            "bytes": 25097847,
+            "sha256": "c4f29e493481469aa0902a2b86ff49822cb99ed42fe8bd8681c02feb4822b08e"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/77beda3e69845fecc42b8990db7d29bb5787e97759e0abec83c68e4d1df82658.pdf",
+        "pdfBytes": 23190268,
+        "pptx": "https://assets.acuity.institute/library/assets/c4f29e493481469aa0902a2b86ff49822cb99ed42fe8bd8681c02feb4822b08e.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=G3575aoFwEM",
@@ -17473,7 +17862,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-bernard-on-loving-god-patmore-1881-from-epub",
+        "title": "On Loving God (De Diligendo Deo) — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "bernard-on-loving-god-patmore-1881"
+        ],
+        "language": "English",
+        "pages": 17,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/9c516042c2d74fe2a8e5e77e63f8ca61167e9cb01c806ba56c2afaffdf4baf09.pdf",
+            "bytes": 19929824,
+            "sha256": "9c516042c2d74fe2a8e5e77e63f8ca61167e9cb01c806ba56c2afaffdf4baf09"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/d7cd8bd6fc0cce2a0985e9beb5b99c30fa2d47c3e2657ca01f8624b8e59fc903.pptx",
+            "bytes": 21628716,
+            "sha256": "d7cd8bd6fc0cce2a0985e9beb5b99c30fa2d47c3e2657ca01f8624b8e59fc903"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/9c516042c2d74fe2a8e5e77e63f8ca61167e9cb01c806ba56c2afaffdf4baf09.pdf",
+        "pdfBytes": 19929824,
+        "pptx": "https://assets.acuity.institute/library/assets/d7cd8bd6fc0cce2a0985e9beb5b99c30fa2d47c3e2657ca01f8624b8e59fc903.pptx"
+      },
+      {
+        "id": "overview-bernard-on-loving-god-patmore-1881-from-pdf",
+        "title": "On Loving God (De Diligendo Deo) — visual overview (PDF source)",
+        "sourceBookIds": [
+          "bernard-on-loving-god-patmore-1881"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/e10f7ca238f63c2b2a982c771cd78083b5abb2959b3b248f8cea8d916ece9a62.pdf",
+            "bytes": 17921424,
+            "sha256": "e10f7ca238f63c2b2a982c771cd78083b5abb2959b3b248f8cea8d916ece9a62"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/e467bea83f2e6510431b51bc9456b9d6e92cbc09bbbc9a8a2c74bdfd1a0b7911.pptx",
+            "bytes": 19546788,
+            "sha256": "e467bea83f2e6510431b51bc9456b9d6e92cbc09bbbc9a8a2c74bdfd1a0b7911"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/e10f7ca238f63c2b2a982c771cd78083b5abb2959b3b248f8cea8d916ece9a62.pdf",
+        "pdfBytes": 17921424,
+        "pptx": "https://assets.acuity.institute/library/assets/e467bea83f2e6510431b51bc9456b9d6e92cbc09bbbc9a8a2c74bdfd1a0b7911.pptx"
+      }
+    ]
   },
   {
     "id": "on-the-cave-of-the-nymphs-porphyry-taylor-1917",
@@ -17600,7 +18044,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-suzuki-outlines-of-mahayana-buddhism-1907",
+        "title": "Outlines of Mahayana Buddhism — visual overview",
+        "sourceBookIds": [
+          "suzuki-outlines-of-mahayana-buddhism-1907"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/d7b4ee5f4a9a01c3850ba1de3e76adf67b5d3f9cb6e5eb3b424909590bbac6f7.pdf",
+            "bytes": 16347355,
+            "sha256": "d7b4ee5f4a9a01c3850ba1de3e76adf67b5d3f9cb6e5eb3b424909590bbac6f7"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/2f820b85d2235ab4fc664f7a84c8302771577d8bf4cc3df3ea29af71deb5ddcc.pptx",
+            "bytes": 17675592,
+            "sha256": "2f820b85d2235ab4fc664f7a84c8302771577d8bf4cc3df3ea29af71deb5ddcc"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/d7b4ee5f4a9a01c3850ba1de3e76adf67b5d3f9cb6e5eb3b424909590bbac6f7.pdf",
+        "pdfBytes": 16347355,
+        "pptx": "https://assets.acuity.institute/library/assets/2f820b85d2235ab4fc664f7a84c8302771577d8bf4cc3df3ea29af71deb5ddcc.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=KopHl5r8jjM",
@@ -17652,7 +18124,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-west-pahlavi-texts-part-2-sbe-18-1882",
+        "title": "Pahlavi Texts, Part II: The Dadistan-i Dinik and the Epistles of Manuskihar (Sacred Books of the East, Vol. 18) — visual overview",
+        "sourceBookIds": [
+          "west-pahlavi-texts-part-2-sbe-18-1882"
+        ],
+        "language": "English",
+        "pages": 20,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/af374c5c420bc575aa8676a579b6d71765ef5b8204791e06c21a8890e4e7e064.pdf",
+            "bytes": 25051497,
+            "sha256": "af374c5c420bc575aa8676a579b6d71765ef5b8204791e06c21a8890e4e7e064"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/eb0146e573d45d254e92785337c07ac72400b005095f5ef4bf7ffa86b76b177e.pptx",
+            "bytes": 27212568,
+            "sha256": "eb0146e573d45d254e92785337c07ac72400b005095f5ef4bf7ffa86b76b177e"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/af374c5c420bc575aa8676a579b6d71765ef5b8204791e06c21a8890e4e7e064.pdf",
+        "pdfBytes": 25051497,
+        "pptx": "https://assets.acuity.institute/library/assets/eb0146e573d45d254e92785337c07ac72400b005095f5ef4bf7ffa86b76b177e.pptx"
+      }
+    ]
   },
   {
     "id": "philippians-web-classic",
@@ -17970,7 +18470,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-rumi-divani-shamsi-tabriz-nicholson-1898-from-epub",
+        "title": "Selected Poems from the Divani Shamsi Tabriz — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "rumi-divani-shamsi-tabriz-nicholson-1898"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/c32fe366cb5da6623e5b6ab6d7098e5aa473f4aa13928edd6b4e7d0cab20afbb.pdf",
+            "bytes": 16875896,
+            "sha256": "c32fe366cb5da6623e5b6ab6d7098e5aa473f4aa13928edd6b4e7d0cab20afbb"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/1ff46452b49fd5b2eacddb97d58e99cca7eb87dc8c5febc648c54f7099b74f9f.pptx",
+            "bytes": 18287919,
+            "sha256": "1ff46452b49fd5b2eacddb97d58e99cca7eb87dc8c5febc648c54f7099b74f9f"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/c32fe366cb5da6623e5b6ab6d7098e5aa473f4aa13928edd6b4e7d0cab20afbb.pdf",
+        "pdfBytes": 16875896,
+        "pptx": "https://assets.acuity.institute/library/assets/1ff46452b49fd5b2eacddb97d58e99cca7eb87dc8c5febc648c54f7099b74f9f.pptx"
+      },
+      {
+        "id": "overview-rumi-divani-shamsi-tabriz-nicholson-1898-from-pdf",
+        "title": "Selected Poems from the Divani Shamsi Tabriz — visual overview (PDF source)",
+        "sourceBookIds": [
+          "rumi-divani-shamsi-tabriz-nicholson-1898"
+        ],
+        "language": "English",
+        "pages": 10,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/da5966f5b38a440591fe707e227e00c5845792e96e3b3e29e956bd6dd168d96f.pdf",
+            "bytes": 12366979,
+            "sha256": "da5966f5b38a440591fe707e227e00c5845792e96e3b3e29e956bd6dd168d96f"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/136c81ea249d6606a17cd2436839615df17d123017a17d5a691409d68e0630bf.pptx",
+            "bytes": 13539969,
+            "sha256": "136c81ea249d6606a17cd2436839615df17d123017a17d5a691409d68e0630bf"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/da5966f5b38a440591fe707e227e00c5845792e96e3b3e29e956bd6dd168d96f.pdf",
+        "pdfBytes": 12366979,
+        "pptx": "https://assets.acuity.institute/library/assets/136c81ea249d6606a17cd2436839615df17d123017a17d5a691409d68e0630bf.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "explainer_overview",
       "youtubeUrl": "https://www.youtube.com/watch?v=6ROLw7jdEEU",
@@ -18364,7 +18919,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-kabir-songs-tagore-1915-supreme-weaver",
+        "title": "Songs of Kabir — Mystical Poetry of the Supreme Weaver (visual overview)",
+        "sourceBookIds": [
+          "kabir-songs-tagore-1915"
+        ],
+        "language": "English",
+        "pages": 18,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/d30534887c72b6d0ffd4964b45336d44b030eb87e17c426bd9805b2da257a8a4.pdf",
+            "bytes": 21286303,
+            "sha256": "d30534887c72b6d0ffd4964b45336d44b030eb87e17c426bd9805b2da257a8a4"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/af897af4203469a78957b645b94f9a09ae4ffb81b1fe94864ae219a8312f034d.pptx",
+            "bytes": 23020015,
+            "sha256": "af897af4203469a78957b645b94f9a09ae4ffb81b1fe94864ae219a8312f034d"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/d30534887c72b6d0ffd4964b45336d44b030eb87e17c426bd9805b2da257a8a4.pdf",
+        "pdfBytes": 21286303,
+        "pptx": "https://assets.acuity.institute/library/assets/af897af4203469a78957b645b94f9a09ae4ffb81b1fe94864ae219a8312f034d.pptx"
+      },
+      {
+        "id": "overview-kabir-songs-tagore-1915-synthetic-vision",
+        "title": "Songs of Kabir — Synthetic Vision (visual overview)",
+        "sourceBookIds": [
+          "kabir-songs-tagore-1915"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/a51edfca8f9e20791bb6d032ad244b2cc3fb0619b1bd8cceb155c3668dc83c90.pdf",
+            "bytes": 20849980,
+            "sha256": "a51edfca8f9e20791bb6d032ad244b2cc3fb0619b1bd8cceb155c3668dc83c90"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/b0cd3d3de65011001e761d6f598970ae0c000111b02c1b6e33efe6655a024160.pptx",
+            "bytes": 22726941,
+            "sha256": "b0cd3d3de65011001e761d6f598970ae0c000111b02c1b6e33efe6655a024160"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/a51edfca8f9e20791bb6d032ad244b2cc3fb0619b1bd8cceb155c3668dc83c90.pdf",
+        "pdfBytes": 20849980,
+        "pptx": "https://assets.acuity.institute/library/assets/b0cd3d3de65011001e761d6f598970ae0c000111b02c1b6e33efe6655a024160.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=zpNHfnd4Dqg",
@@ -18513,7 +19123,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-ruska-tabula-smaragdina-1926",
+        "title": "Tabula Smaragdina: Ein Beitrag zur Geschichte der hermetischen Literatur (German, 1926) — visual overview",
+        "sourceBookIds": [
+          "ruska-tabula-smaragdina-1926"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/8af98adc8a2b4834bfca7e7d506b924efe16e31538c84284a6891223ec10f821.pdf",
+            "bytes": 19829480,
+            "sha256": "8af98adc8a2b4834bfca7e7d506b924efe16e31538c84284a6891223ec10f821"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/0e623883d51784100cdfff29e05c146ff05661d047528413ab0a16e268ad53a1.pptx",
+            "bytes": 21606578,
+            "sha256": "0e623883d51784100cdfff29e05c146ff05661d047528413ab0a16e268ad53a1"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/8af98adc8a2b4834bfca7e7d506b924efe16e31538c84284a6891223ec10f821.pdf",
+        "pdfBytes": 19829480,
+        "pptx": "https://assets.acuity.institute/library/assets/0e623883d51784100cdfff29e05c146ff05661d047528413ab0a16e268ad53a1.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=XOwFLveIFno",
@@ -18631,7 +19269,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-lieh-tzu-taoist-teachings-giles-1912",
+        "title": "Taoist Teachings from the Book of Lieh-Tzu — visual overview",
+        "sourceBookIds": [
+          "lieh-tzu-taoist-teachings-giles-1912"
+        ],
+        "language": "English",
+        "pages": 20,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/4bc9d507d2f3ccb304012a3d209ebba7e5a4b77280b699e9c03acda4a8680c02.pdf",
+            "bytes": 20181630,
+            "sha256": "4bc9d507d2f3ccb304012a3d209ebba7e5a4b77280b699e9c03acda4a8680c02"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/cf6e0e431543bbbc4a94ff4d93dee96bc87a19d84fbbdc838992c91d925481c7.pptx",
+            "bytes": 21553120,
+            "sha256": "cf6e0e431543bbbc4a94ff4d93dee96bc87a19d84fbbdc838992c91d925481c7"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/4bc9d507d2f3ccb304012a3d209ebba7e5a4b77280b699e9c03acda4a8680c02.pdf",
+        "pdfBytes": 20181630,
+        "pptx": "https://assets.acuity.institute/library/assets/cf6e0e431543bbbc4a94ff4d93dee96bc87a19d84fbbdc838992c91d925481c7.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=NyM8FNWLbiM",
@@ -18860,7 +19526,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-john-of-the-cross-ascent-of-mount-carmel-1922-from-epub",
+        "title": "The Ascent of Mount Carmel — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "john-of-the-cross-ascent-of-mount-carmel-1922"
+        ],
+        "language": "English",
+        "pages": 17,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/21cd8bb04d5b1ed4c17655cbfd4b479e667c4037ae42c6d6500bb06a134f9952.pdf",
+            "bytes": 18933448,
+            "sha256": "21cd8bb04d5b1ed4c17655cbfd4b479e667c4037ae42c6d6500bb06a134f9952"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/2c8de9531496c7c06a8c9f804c331ba3cc8e211c96f8a61608af71c4f860920a.pptx",
+            "bytes": 20426450,
+            "sha256": "2c8de9531496c7c06a8c9f804c331ba3cc8e211c96f8a61608af71c4f860920a"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/21cd8bb04d5b1ed4c17655cbfd4b479e667c4037ae42c6d6500bb06a134f9952.pdf",
+        "pdfBytes": 18933448,
+        "pptx": "https://assets.acuity.institute/library/assets/2c8de9531496c7c06a8c9f804c331ba3cc8e211c96f8a61608af71c4f860920a.pptx"
+      },
+      {
+        "id": "overview-john-of-the-cross-ascent-of-mount-carmel-1922-from-pdf",
+        "title": "The Ascent of Mount Carmel — visual overview (PDF source)",
+        "sourceBookIds": [
+          "john-of-the-cross-ascent-of-mount-carmel-1922"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/5eb0a4f3000cea7230ae04a7a5eed491cf4640903af0987dd1e5d53e0443e862.pdf",
+            "bytes": 14656123,
+            "sha256": "5eb0a4f3000cea7230ae04a7a5eed491cf4640903af0987dd1e5d53e0443e862"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/df97d860f93e81ec1225c450adcbaf7af9a5f2c434f930d54af4e8d3322b8e7e.pptx",
+            "bytes": 15565353,
+            "sha256": "df97d860f93e81ec1225c450adcbaf7af9a5f2c434f930d54af4e8d3322b8e7e"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/5eb0a4f3000cea7230ae04a7a5eed491cf4640903af0987dd1e5d53e0443e862.pdf",
+        "pdfBytes": 14656123,
+        "pptx": "https://assets.acuity.institute/library/assets/df97d860f93e81ec1225c450adcbaf7af9a5f2c434f930d54af4e8d3322b8e7e.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=8cVXug7kFWU",
@@ -18996,7 +19717,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-neubauer-bahir-and-the-zohar-jqr-1892-from-epub",
+        "title": "The Bahir and the Zohar (article, JQR 1892) — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "neubauer-bahir-and-the-zohar-jqr-1892"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/82e8450addafc06cdf75d9f63a5340cbcbb75c5caf0a514d2fb6f5a4307bac60.pdf",
+            "bytes": 14708404,
+            "sha256": "82e8450addafc06cdf75d9f63a5340cbcbb75c5caf0a514d2fb6f5a4307bac60"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/680589f1a0801714ca7e762671d91ae381b9b6037269465b2673b2d0fd6d0037.pptx",
+            "bytes": 15936847,
+            "sha256": "680589f1a0801714ca7e762671d91ae381b9b6037269465b2673b2d0fd6d0037"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/82e8450addafc06cdf75d9f63a5340cbcbb75c5caf0a514d2fb6f5a4307bac60.pdf",
+        "pdfBytes": 14708404,
+        "pptx": "https://assets.acuity.institute/library/assets/680589f1a0801714ca7e762671d91ae381b9b6037269465b2673b2d0fd6d0037.pptx"
+      },
+      {
+        "id": "overview-neubauer-bahir-and-the-zohar-jqr-1892-from-pdf",
+        "title": "The Bahir and the Zohar (article, JQR 1892) — visual overview (PDF source)",
+        "sourceBookIds": [
+          "neubauer-bahir-and-the-zohar-jqr-1892"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/93ef0af3e7637eba19ff5255b3a06582d9e727b315d79a463532ab68ed124dce.pdf",
+            "bytes": 16480143,
+            "sha256": "93ef0af3e7637eba19ff5255b3a06582d9e727b315d79a463532ab68ed124dce"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/b542ef9a13f91c3174d40914de86b0ef631545cc8fc1ed5b1913408ae8951985.pptx",
+            "bytes": 17860084,
+            "sha256": "b542ef9a13f91c3174d40914de86b0ef631545cc8fc1ed5b1913408ae8951985"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/93ef0af3e7637eba19ff5255b3a06582d9e727b315d79a463532ab68ed124dce.pdf",
+        "pdfBytes": 16480143,
+        "pptx": "https://assets.acuity.institute/library/assets/b542ef9a13f91c3174d40914de86b0ef631545cc8fc1ed5b1913408ae8951985.pptx"
+      }
+    ]
   },
   {
     "id": "bhagavad-gita-sankara-sastri-1901",
@@ -19045,7 +19821,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-bhagavad-gita-sankara-sastri-1901",
+        "title": "The Bhagavad-Gita, with the Commentary of Sri Sankaracharya — visual overview",
+        "sourceBookIds": [
+          "bhagavad-gita-sankara-sastri-1901"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/a7306b951ced830d1dc948926c261f0325d6eeda3d103ea09f318a2acc68b1bc.pdf",
+            "bytes": 19382918,
+            "sha256": "a7306b951ced830d1dc948926c261f0325d6eeda3d103ea09f318a2acc68b1bc"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/fecf488b5ae20d3604edb4ccb8f160ac2f247d942e241dfd9a47fd930b86489a.pptx",
+            "bytes": 21016831,
+            "sha256": "fecf488b5ae20d3604edb4ccb8f160ac2f247d942e241dfd9a47fd930b86489a"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/a7306b951ced830d1dc948926c261f0325d6eeda3d103ea09f318a2acc68b1bc.pdf",
+        "pdfBytes": 19382918,
+        "pptx": "https://assets.acuity.institute/library/assets/fecf488b5ae20d3604edb4ccb8f160ac2f247d942e241dfd9a47fd930b86489a.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=yJbGgMbcXag",
@@ -19104,7 +19908,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-llull-book-of-the-lover-and-the-beloved-1923-from-epub",
+        "title": "The Book of the Lover and the Beloved — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "llull-book-of-the-lover-and-the-beloved-1923"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/07c9ec2abcbe2e0e991c034d245b2ecb7781d95c56c6f6437fec6aed48839a42.pdf",
+            "bytes": 17521357,
+            "sha256": "07c9ec2abcbe2e0e991c034d245b2ecb7781d95c56c6f6437fec6aed48839a42"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/1fc97b2326c2d8e957ba04c77b737448972b37f0dc3ba8b0e19006de22a93a4a.pptx",
+            "bytes": 19061167,
+            "sha256": "1fc97b2326c2d8e957ba04c77b737448972b37f0dc3ba8b0e19006de22a93a4a"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/07c9ec2abcbe2e0e991c034d245b2ecb7781d95c56c6f6437fec6aed48839a42.pdf",
+        "pdfBytes": 17521357,
+        "pptx": "https://assets.acuity.institute/library/assets/1fc97b2326c2d8e957ba04c77b737448972b37f0dc3ba8b0e19006de22a93a4a.pptx"
+      },
+      {
+        "id": "overview-llull-book-of-the-lover-and-the-beloved-1923-from-pdf",
+        "title": "The Book of the Lover and the Beloved — visual overview (PDF source)",
+        "sourceBookIds": [
+          "llull-book-of-the-lover-and-the-beloved-1923"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/10735ce56b3f2494f279f03ac85236f31c4ed76d5238c039f4e052477d3bad7f.pdf",
+            "bytes": 17624479,
+            "sha256": "10735ce56b3f2494f279f03ac85236f31c4ed76d5238c039f4e052477d3bad7f"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/477ff1424d82d8a417e7370612e3def75dd22b4205e158f1094eb70642489fad.pptx",
+            "bytes": 19194844,
+            "sha256": "477ff1424d82d8a417e7370612e3def75dd22b4205e158f1094eb70642489fad"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/10735ce56b3f2494f279f03ac85236f31c4ed76d5238c039f4e052477d3bad7f.pdf",
+        "pdfBytes": 17624479,
+        "pptx": "https://assets.acuity.institute/library/assets/477ff1424d82d8a417e7370612e3def75dd22b4205e158f1094eb70642489fad.pptx"
+      }
+    ]
   },
   {
     "id": "book-of-sacred-magic-abramelin-mathers-1898",
@@ -19283,7 +20142,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-spinoza-chief-works-elwes-ttp-1891",
+        "title": "The Chief Works of Benedict de Spinoza, Vol. 1 (Tractatus Theologico-Politicus; Tractatus Politicus) — visual overview",
+        "sourceBookIds": [
+          "spinoza-chief-works-elwes-ttp-1891"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/b52e26fd9f1d2028942fd3693cf096977f5ea046e56f247fc2fa71fafb52ddb8.pdf",
+            "bytes": 18433258,
+            "sha256": "b52e26fd9f1d2028942fd3693cf096977f5ea046e56f247fc2fa71fafb52ddb8"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/e67a11311d6ff1322c1d84d62319d8bd034d71d3a681ce220d3da442d3797310.pptx",
+            "bytes": 19908539,
+            "sha256": "e67a11311d6ff1322c1d84d62319d8bd034d71d3a681ce220d3da442d3797310"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/b52e26fd9f1d2028942fd3693cf096977f5ea046e56f247fc2fa71fafb52ddb8.pdf",
+        "pdfBytes": 18433258,
+        "pptx": "https://assets.acuity.institute/library/assets/e67a11311d6ff1322c1d84d62319d8bd034d71d3a681ce220d3da442d3797310.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=-ovpJ4G-fUw",
@@ -19455,7 +20342,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-boethius-consolation-of-philosophy-james-1897",
+        "title": "The Consolation of Philosophy — visual overview",
+        "sourceBookIds": [
+          "boethius-consolation-of-philosophy-james-1897"
+        ],
+        "language": "English",
+        "pages": 18,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/e0c37419aa9fe49ea9deebb995874dd49f499dfe9c6c66053ed1c1f0c757b63c.pdf",
+            "bytes": 23104822,
+            "sha256": "e0c37419aa9fe49ea9deebb995874dd49f499dfe9c6c66053ed1c1f0c757b63c"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/33ba96b8194b07d6714b52091fc5782699e00463ba0d25447517bd2fea24d9ff.pptx",
+            "bytes": 25185741,
+            "sha256": "33ba96b8194b07d6714b52091fc5782699e00463ba0d25447517bd2fea24d9ff"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/e0c37419aa9fe49ea9deebb995874dd49f499dfe9c6c66053ed1c1f0c757b63c.pdf",
+        "pdfBytes": 23104822,
+        "pptx": "https://assets.acuity.institute/library/assets/33ba96b8194b07d6714b52091fc5782699e00463ba0d25447517bd2fea24d9ff.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=W526MVF7fzU",
@@ -19514,7 +20429,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-coomaraswamy-dance-of-siva-1918",
+        "title": "The Dance of Siva: Fourteen Indian Essays — visual overview",
+        "sourceBookIds": [
+          "coomaraswamy-dance-of-siva-1918"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/2e897abfae00042632ef834b721e54501d709e21d2714e2afff5a4c2b1812f4c.pdf",
+            "bytes": 13300994,
+            "sha256": "2e897abfae00042632ef834b721e54501d709e21d2714e2afff5a4c2b1812f4c"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/9cc7654c20396fc495deedce50f7b4218e2c826ac298ce4a4035ccf3b25a64f4.pptx",
+            "bytes": 14337168,
+            "sha256": "9cc7654c20396fc495deedce50f7b4218e2c826ac298ce4a4035ccf3b25a64f4"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/2e897abfae00042632ef834b721e54501d709e21d2714e2afff5a4c2b1812f4c.pdf",
+        "pdfBytes": 13300994,
+        "pptx": "https://assets.acuity.institute/library/assets/9cc7654c20396fc495deedce50f7b4218e2c826ac298ce4a4035ccf3b25a64f4.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=JyUTvEpx5Nw",
@@ -19620,7 +20563,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-plato-dialogues-jowett-vol-1-1875",
+        "title": "The Dialogues of Plato, Vol. 1 (Charmides, Lysis, Laches, Protagoras, Euthydemus, Ion, Meno, Euthyphro, Apology, Crito, Phaedo) — visual overview",
+        "sourceBookIds": [
+          "plato-dialogues-jowett-vol-1-1875"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/ffe23ab2667690facfd24bc2b366a43e001acb68caa9f9b0530cad51ed25ff1c.pdf",
+            "bytes": 15607142,
+            "sha256": "ffe23ab2667690facfd24bc2b366a43e001acb68caa9f9b0530cad51ed25ff1c"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/92cbf991e7b03e518f29a4b3124a8409b79d86332301ad75c5a06932e7d20989.pptx",
+            "bytes": 16988263,
+            "sha256": "92cbf991e7b03e518f29a4b3124a8409b79d86332301ad75c5a06932e7d20989"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/ffe23ab2667690facfd24bc2b366a43e001acb68caa9f9b0530cad51ed25ff1c.pdf",
+        "pdfBytes": 15607142,
+        "pptx": "https://assets.acuity.institute/library/assets/92cbf991e7b03e518f29a4b3124a8409b79d86332301ad75c5a06932e7d20989.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=Q6Ozl8oY3MU",
@@ -19870,7 +20841,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-hermes-divine-pymander-everard-1650-from-epub",
+        "title": "The Divine Pymander of Hermes Mercurius Trismegistus, in XVII. Books — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "hermes-divine-pymander-everard-1650"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/fcf64c4082c7c7128b3b5079a4cbbabcc69da76e3bcffb68186bc4d7aa6c5e3b.pdf",
+            "bytes": 15583725,
+            "sha256": "fcf64c4082c7c7128b3b5079a4cbbabcc69da76e3bcffb68186bc4d7aa6c5e3b"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/55e030605ef7d5d207382cb6e442af6145f6a1cd5e9231c92902d06eaccf0442.pptx",
+            "bytes": 16876023,
+            "sha256": "55e030605ef7d5d207382cb6e442af6145f6a1cd5e9231c92902d06eaccf0442"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/fcf64c4082c7c7128b3b5079a4cbbabcc69da76e3bcffb68186bc4d7aa6c5e3b.pdf",
+        "pdfBytes": 15583725,
+        "pptx": "https://assets.acuity.institute/library/assets/55e030605ef7d5d207382cb6e442af6145f6a1cd5e9231c92902d06eaccf0442.pptx"
+      },
+      {
+        "id": "overview-hermes-divine-pymander-everard-1650-from-pdf",
+        "title": "The Divine Pymander of Hermes Mercurius Trismegistus, in XVII. Books — visual overview (PDF source)",
+        "sourceBookIds": [
+          "hermes-divine-pymander-everard-1650"
+        ],
+        "language": "English",
+        "pages": 11,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/44807817a3cab742c4145520bde509476c994c7141e0472a01fafa5812657786.pdf",
+            "bytes": 13682276,
+            "sha256": "44807817a3cab742c4145520bde509476c994c7141e0472a01fafa5812657786"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/0bdc31c6d8edbd5369a86523f17ec5b161299775dfb7e3a827503f65ffe7a8dc.pptx",
+            "bytes": 14891207,
+            "sha256": "0bdc31c6d8edbd5369a86523f17ec5b161299775dfb7e3a827503f65ffe7a8dc"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/44807817a3cab742c4145520bde509476c994c7141e0472a01fafa5812657786.pdf",
+        "pdfBytes": 13682276,
+        "pptx": "https://assets.acuity.institute/library/assets/0bdc31c6d8edbd5369a86523f17ec5b161299775dfb7e3a827503f65ffe7a8dc.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=a7afy9fnVnc",
@@ -19929,7 +20955,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-margoliouth-ether-in-the-kabbalah-jqr-1908-from-epub",
+        "title": "The Doctrine of the Ether in the Kabbalah (article, JQR 1908) — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "margoliouth-ether-in-the-kabbalah-jqr-1908"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/51ebe2cd47cb8c837935f1f87d6c3482627aff82a1d2d3e12c519b65819acf6c.pdf",
+            "bytes": 16635325,
+            "sha256": "51ebe2cd47cb8c837935f1f87d6c3482627aff82a1d2d3e12c519b65819acf6c"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/0ff79d9af60289321db5f5f3d5485a84ef97dcab17f4317c272a70f822b46e04.pptx",
+            "bytes": 18197075,
+            "sha256": "0ff79d9af60289321db5f5f3d5485a84ef97dcab17f4317c272a70f822b46e04"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/51ebe2cd47cb8c837935f1f87d6c3482627aff82a1d2d3e12c519b65819acf6c.pdf",
+        "pdfBytes": 16635325,
+        "pptx": "https://assets.acuity.institute/library/assets/0ff79d9af60289321db5f5f3d5485a84ef97dcab17f4317c272a70f822b46e04.pptx"
+      },
+      {
+        "id": "overview-margoliouth-ether-in-the-kabbalah-jqr-1908-from-pdf",
+        "title": "The Doctrine of the Ether in the Kabbalah (article, JQR 1908) — visual overview (PDF source)",
+        "sourceBookIds": [
+          "margoliouth-ether-in-the-kabbalah-jqr-1908"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/d04662c4f93f9b25a1012b3d091aaa4857e7b48ee21fce254c66664ed638e14d.pdf",
+            "bytes": 13904022,
+            "sha256": "d04662c4f93f9b25a1012b3d091aaa4857e7b48ee21fce254c66664ed638e14d"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/595f2f0dc96e863caf5c1256b088e72075b5f64bf1a6cecc228bc3e18e94004a.pptx",
+            "bytes": 14966270,
+            "sha256": "595f2f0dc96e863caf5c1256b088e72075b5f64bf1a6cecc228bc3e18e94004a"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/d04662c4f93f9b25a1012b3d091aaa4857e7b48ee21fce254c66664ed638e14d.pdf",
+        "pdfBytes": 13904022,
+        "pptx": "https://assets.acuity.institute/library/assets/595f2f0dc96e863caf5c1256b088e72075b5f64bf1a6cecc228bc3e18e94004a.pptx"
+      }
+    ]
   },
   {
     "id": "mead-doctrine-of-the-subtle-body-1919",
@@ -19978,7 +21059,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-mead-doctrine-of-the-subtle-body-1919-from-epub",
+        "title": "The Doctrine of the Subtle Body in Western Tradition — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "mead-doctrine-of-the-subtle-body-1919"
+        ],
+        "language": "English",
+        "pages": 18,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/2eb1ef9deb3d6850bc2d34c3b0fa832033074f15f2e0356e3d01d6705c4ad18e.pdf",
+            "bytes": 20217744,
+            "sha256": "2eb1ef9deb3d6850bc2d34c3b0fa832033074f15f2e0356e3d01d6705c4ad18e"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/af1eb968b5aa8d512c5276600bf7ccf19984b2b17d300f94dc747ed0b63362a4.pptx",
+            "bytes": 21667733,
+            "sha256": "af1eb968b5aa8d512c5276600bf7ccf19984b2b17d300f94dc747ed0b63362a4"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/2eb1ef9deb3d6850bc2d34c3b0fa832033074f15f2e0356e3d01d6705c4ad18e.pdf",
+        "pdfBytes": 20217744,
+        "pptx": "https://assets.acuity.institute/library/assets/af1eb968b5aa8d512c5276600bf7ccf19984b2b17d300f94dc747ed0b63362a4.pptx"
+      },
+      {
+        "id": "overview-mead-doctrine-of-the-subtle-body-1919-from-pdf",
+        "title": "The Doctrine of the Subtle Body in Western Tradition — visual overview (PDF source)",
+        "sourceBookIds": [
+          "mead-doctrine-of-the-subtle-body-1919"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/cf3d42bc0dca3091e95f0835e22aa31d585f2a7d39dd811df4b0531e2285118e.pdf",
+            "bytes": 14847625,
+            "sha256": "cf3d42bc0dca3091e95f0835e22aa31d585f2a7d39dd811df4b0531e2285118e"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/73da15ecbe564aed0b0dc6513cfc223634b1213e5dbb2502e286211194cf940a.pptx",
+            "bytes": 15911644,
+            "sha256": "73da15ecbe564aed0b0dc6513cfc223634b1213e5dbb2502e286211194cf940a"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/cf3d42bc0dca3091e95f0835e22aa31d585f2a7d39dd811df4b0531e2285118e.pdf",
+        "pdfBytes": 14847625,
+        "pptx": "https://assets.acuity.institute/library/assets/73da15ecbe564aed0b0dc6513cfc223634b1213e5dbb2502e286211194cf940a.pptx"
+      }
+    ]
   },
   {
     "id": "bahya-duties-of-the-heart-collins-1905",
@@ -20027,7 +21163,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-bahya-duties-of-the-heart-collins-1905-from-epub",
+        "title": "The Duties of the Heart (Chovot HaLevavot) — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "bahya-duties-of-the-heart-collins-1905"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/559396ec1c6dc33a97df68e7b7e60a8be081b5739ff2711e8ea37e991de72f31.pdf",
+            "bytes": 19360871,
+            "sha256": "559396ec1c6dc33a97df68e7b7e60a8be081b5739ff2711e8ea37e991de72f31"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/699f4e02152951fd001c3cabb48a7ed6199a0af28783d4ddc13e66700fedde43.pptx",
+            "bytes": 20942576,
+            "sha256": "699f4e02152951fd001c3cabb48a7ed6199a0af28783d4ddc13e66700fedde43"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/559396ec1c6dc33a97df68e7b7e60a8be081b5739ff2711e8ea37e991de72f31.pdf",
+        "pdfBytes": 19360871,
+        "pptx": "https://assets.acuity.institute/library/assets/699f4e02152951fd001c3cabb48a7ed6199a0af28783d4ddc13e66700fedde43.pptx"
+      },
+      {
+        "id": "overview-bahya-duties-of-the-heart-collins-1905-from-pdf",
+        "title": "The Duties of the Heart (Chovot HaLevavot) — visual overview (PDF source)",
+        "sourceBookIds": [
+          "bahya-duties-of-the-heart-collins-1905"
+        ],
+        "language": "English",
+        "pages": 10,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/63eb685bc2af3955083a689d53fbf15d797a3ca21083f5330a7d62d64e9b4635.pdf",
+            "bytes": 10506661,
+            "sha256": "63eb685bc2af3955083a689d53fbf15d797a3ca21083f5330a7d62d64e9b4635"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/bc14312b0344125b4a87af4fb10123d128174310b87441226eed1cd878d43734.pptx",
+            "bytes": 11294662,
+            "sha256": "bc14312b0344125b4a87af4fb10123d128174310b87441226eed1cd878d43734"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/63eb685bc2af3955083a689d53fbf15d797a3ca21083f5330a7d62d64e9b4635.pdf",
+        "pdfBytes": 10506661,
+        "pptx": "https://assets.acuity.institute/library/assets/bc14312b0344125b4a87af4fb10123d128174310b87441226eed1cd878d43734.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "explainer_overview",
       "youtubeUrl": "https://www.youtube.com/watch?v=jtEk6K3gchY",
@@ -20079,7 +21270,28 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-budge-egyptian-heaven-and-hell-vol-2-1905",
+        "title": "The Egyptian Heaven and Hell, Volume II: The Short Form of the Book Am-Tuat and the Book of Gates — visual overview",
+        "sourceBookIds": [
+          "budge-egyptian-heaven-and-hell-vol-2-1905"
+        ],
+        "language": "English",
+        "pages": 10,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/37f6bfd57076ac93db408cc957a312eb51b9b0b83a1a84e0da9404fdd15840dd.pdf",
+            "bytes": 8985803,
+            "sha256": "37f6bfd57076ac93db408cc957a312eb51b9b0b83a1a84e0da9404fdd15840dd"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/37f6bfd57076ac93db408cc957a312eb51b9b0b83a1a84e0da9404fdd15840dd.pdf",
+        "pdfBytes": 8985803
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=WH3H6IqEdZM",
@@ -20138,7 +21350,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-taylor-eleusinian-and-bacchic-mysteries-1891-from-epub",
+        "title": "The Eleusinian and Bacchic Mysteries: A Dissertation — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "taylor-eleusinian-and-bacchic-mysteries-1891"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/29a87de58548231989d04974c4af48bd125018159ced0e550c2cc77d4283c4cc.pdf",
+            "bytes": 18015172,
+            "sha256": "29a87de58548231989d04974c4af48bd125018159ced0e550c2cc77d4283c4cc"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/750e5e51ef14a52db59becf382bc5e5046823dab868bfd7f7fa8945129688824.pptx",
+            "bytes": 19354723,
+            "sha256": "750e5e51ef14a52db59becf382bc5e5046823dab868bfd7f7fa8945129688824"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/29a87de58548231989d04974c4af48bd125018159ced0e550c2cc77d4283c4cc.pdf",
+        "pdfBytes": 18015172,
+        "pptx": "https://assets.acuity.institute/library/assets/750e5e51ef14a52db59becf382bc5e5046823dab868bfd7f7fa8945129688824.pptx"
+      },
+      {
+        "id": "overview-taylor-eleusinian-and-bacchic-mysteries-1891-from-pdf",
+        "title": "The Eleusinian and Bacchic Mysteries: A Dissertation — visual overview (PDF source)",
+        "sourceBookIds": [
+          "taylor-eleusinian-and-bacchic-mysteries-1891"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/309eb1e11449dae4861b3fa9b2cd8efc0b3fc2ab7d3d0f37ae2f8afa3e43c368.pdf",
+            "bytes": 17675154,
+            "sha256": "309eb1e11449dae4861b3fa9b2cd8efc0b3fc2ab7d3d0f37ae2f8afa3e43c368"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/7628d9874e527db677f12459f24a62d1e131ca9fbd0ab179089c32c31e4cbaaf.pptx",
+            "bytes": 18945096,
+            "sha256": "7628d9874e527db677f12459f24a62d1e131ca9fbd0ab179089c32c31e4cbaaf"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/309eb1e11449dae4861b3fa9b2cd8efc0b3fc2ab7d3d0f37ae2f8afa3e43c368.pdf",
+        "pdfBytes": 17675154,
+        "pptx": "https://assets.acuity.institute/library/assets/7628d9874e527db677f12459f24a62d1e131ca9fbd0ab179089c32c31e4cbaaf.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=C0WtKnKl7ME",
@@ -20376,7 +21643,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-enneads-mackenna-page-vol-5-1930",
+        "title": "The Enneads, Vol. 5 (On the One and Good: The Sixth Ennead) — visual overview",
+        "sourceBookIds": [
+          "enneads-mackenna-page-vol-5-1930"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/6c0a878edb311dd97e657228b90f107c313eee63738bb800ed7463d3573cffc5.pdf",
+            "bytes": 15008585,
+            "sha256": "6c0a878edb311dd97e657228b90f107c313eee63738bb800ed7463d3573cffc5"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/9664d1a42b96512451ee4d3797c6acda7ec877c98c58fa87f37e96d0e43bc8a2.pptx",
+            "bytes": 16093549,
+            "sha256": "9664d1a42b96512451ee4d3797c6acda7ec877c98c58fa87f37e96d0e43bc8a2"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/6c0a878edb311dd97e657228b90f107c313eee63738bb800ed7463d3573cffc5.pdf",
+        "pdfBytes": 15008585,
+        "pptx": "https://assets.acuity.institute/library/assets/9664d1a42b96512451ee4d3797c6acda7ec877c98c58fa87f37e96d0e43bc8a2.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=TKnFqeEb-q8",
@@ -20539,7 +21834,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-rolle-fire-of-love-comper-1920-from-epub",
+        "title": "The Fire of Love (Incendium Amoris) and The Mending of Life — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "rolle-fire-of-love-comper-1920"
+        ],
+        "language": "English",
+        "pages": 17,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/1e0ac6d46dc4245f3a93943f471ccd46f8fac9af518e1df47b40dfb43d112b99.pdf",
+            "bytes": 19525849,
+            "sha256": "1e0ac6d46dc4245f3a93943f471ccd46f8fac9af518e1df47b40dfb43d112b99"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/f082d110317d9fd4fa7a4f43c8301c6d92421b002d2fd547f8f4f677afad1e27.pptx",
+            "bytes": 21056098,
+            "sha256": "f082d110317d9fd4fa7a4f43c8301c6d92421b002d2fd547f8f4f677afad1e27"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/1e0ac6d46dc4245f3a93943f471ccd46f8fac9af518e1df47b40dfb43d112b99.pdf",
+        "pdfBytes": 19525849,
+        "pptx": "https://assets.acuity.institute/library/assets/f082d110317d9fd4fa7a4f43c8301c6d92421b002d2fd547f8f4f677afad1e27.pptx"
+      },
+      {
+        "id": "overview-rolle-fire-of-love-comper-1920-from-pdf",
+        "title": "The Fire of Love (Incendium Amoris) and The Mending of Life — visual overview (PDF source)",
+        "sourceBookIds": [
+          "rolle-fire-of-love-comper-1920"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/724564c6015bc03edc5c19692ec93becaa78933acfcc35abed1a11bfb8a9dfa0.pdf",
+            "bytes": 13612929,
+            "sha256": "724564c6015bc03edc5c19692ec93becaa78933acfcc35abed1a11bfb8a9dfa0"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/d99b99cb369b1155ea39e7b05cd12f4ec70fe15d5df722c7ecbd41d41d7b18c7.pptx",
+            "bytes": 14691926,
+            "sha256": "d99b99cb369b1155ea39e7b05cd12f4ec70fe15d5df722c7ecbd41d41d7b18c7"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/724564c6015bc03edc5c19692ec93becaa78933acfcc35abed1a11bfb8a9dfa0.pdf",
+        "pdfBytes": 13612929,
+        "pptx": "https://assets.acuity.institute/library/assets/d99b99cb369b1155ea39e7b05cd12f4ec70fe15d5df722c7ecbd41d41d7b18c7.pptx"
+      }
+    ]
   },
   {
     "id": "gospel-of-john-web-classic",
@@ -20642,7 +21992,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-maimonides-guide-for-the-perplexed-friedlander-1904",
+        "title": "The Guide for the Perplexed — visual overview",
+        "sourceBookIds": [
+          "maimonides-guide-for-the-perplexed-friedlander-1904"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/c04babcba0caf4d89040a3e948b04fe83d51e7528d5e14437c6db81a6d125c6f.pdf",
+            "bytes": 19622626,
+            "sha256": "c04babcba0caf4d89040a3e948b04fe83d51e7528d5e14437c6db81a6d125c6f"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/a8002d07e1142de944323667794f47e29ae178451b3ddca73a901f74a8eb9aba.pptx",
+            "bytes": 21483566,
+            "sha256": "a8002d07e1142de944323667794f47e29ae178451b3ddca73a901f74a8eb9aba"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/c04babcba0caf4d89040a3e948b04fe83d51e7528d5e14437c6db81a6d125c6f.pdf",
+        "pdfBytes": 19622626,
+        "pptx": "https://assets.acuity.institute/library/assets/a8002d07e1142de944323667794f47e29ae178451b3ddca73a901f74a8eb9aba.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=gvEaFbnFttg",
@@ -20701,7 +22079,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-paracelsus-hermetic-writings-waite-vol-1-1894-from-epub",
+        "title": "The Hermetic and Alchemical Writings of Paracelsus the Great, Vol. 1 — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "paracelsus-hermetic-writings-waite-vol-1-1894"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/abb4247e006a88107056efba888ffe4a85eebf17dd4f1041284397747e29ba5f.pdf",
+            "bytes": 19158881,
+            "sha256": "abb4247e006a88107056efba888ffe4a85eebf17dd4f1041284397747e29ba5f"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/ef4af9087b77ce24c6f23046c68739b30265bcfde0f94767a8b6971c58ee90ce.pptx",
+            "bytes": 20664208,
+            "sha256": "ef4af9087b77ce24c6f23046c68739b30265bcfde0f94767a8b6971c58ee90ce"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/abb4247e006a88107056efba888ffe4a85eebf17dd4f1041284397747e29ba5f.pdf",
+        "pdfBytes": 19158881,
+        "pptx": "https://assets.acuity.institute/library/assets/ef4af9087b77ce24c6f23046c68739b30265bcfde0f94767a8b6971c58ee90ce.pptx"
+      },
+      {
+        "id": "overview-paracelsus-hermetic-writings-waite-vol-1-1894-from-pdf",
+        "title": "The Hermetic and Alchemical Writings of Paracelsus the Great, Vol. 1 — visual overview (PDF source)",
+        "sourceBookIds": [
+          "paracelsus-hermetic-writings-waite-vol-1-1894"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/e7792a410a418a9df0ef2c1c51fd5c2c5742ce57b7ce28818b21b4942e2238a0.pdf",
+            "bytes": 19790128,
+            "sha256": "e7792a410a418a9df0ef2c1c51fd5c2c5742ce57b7ce28818b21b4942e2238a0"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/2eec02e355a804218831cf13f522d6c63fb8b1bfc9a7918bc21cd373129dffc8.pptx",
+            "bytes": 21564959,
+            "sha256": "2eec02e355a804218831cf13f522d6c63fb8b1bfc9a7918bc21cd373129dffc8"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/e7792a410a418a9df0ef2c1c51fd5c2c5742ce57b7ce28818b21b4942e2238a0.pdf",
+        "pdfBytes": 19790128,
+        "pptx": "https://assets.acuity.institute/library/assets/2eec02e355a804218831cf13f522d6c63fb8b1bfc9a7918bc21cd373129dffc8.pptx"
+      }
+    ]
   },
   {
     "id": "hermetic-museum-waite-vol-1-1893",
@@ -20750,7 +22183,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-hermetic-museum-waite-vol-1-1893-from-epub",
+        "title": "The Hermetic Museum, Restored and Enlarged, Vol. 1 — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "hermetic-museum-waite-vol-1-1893"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/70aa4426b0aa6dfc2c60a6c60683aaf205aff8c8aad6e12c53cad5acaa057765.pdf",
+            "bytes": 17667561,
+            "sha256": "70aa4426b0aa6dfc2c60a6c60683aaf205aff8c8aad6e12c53cad5acaa057765"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/366607d93384d92b0e98e78b6f031cd64c4a1b8ba6dbd319e1f7f11e8b4e46f3.pptx",
+            "bytes": 19026843,
+            "sha256": "366607d93384d92b0e98e78b6f031cd64c4a1b8ba6dbd319e1f7f11e8b4e46f3"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/70aa4426b0aa6dfc2c60a6c60683aaf205aff8c8aad6e12c53cad5acaa057765.pdf",
+        "pdfBytes": 17667561,
+        "pptx": "https://assets.acuity.institute/library/assets/366607d93384d92b0e98e78b6f031cd64c4a1b8ba6dbd319e1f7f11e8b4e46f3.pptx"
+      },
+      {
+        "id": "overview-hermetic-museum-waite-vol-1-1893-from-pdf",
+        "title": "The Hermetic Museum, Restored and Enlarged, Vol. 1 — visual overview (PDF source)",
+        "sourceBookIds": [
+          "hermetic-museum-waite-vol-1-1893"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/d48c22eb8e92cd0ee097cb693ea70383ba7eec36b2e498b332e56884954c5050.pdf",
+            "bytes": 19910045,
+            "sha256": "d48c22eb8e92cd0ee097cb693ea70383ba7eec36b2e498b332e56884954c5050"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/4bb588df014174604e6e1839a1e358417a462c7a7bae46c351be707386889ca3.pptx",
+            "bytes": 21691250,
+            "sha256": "4bb588df014174604e6e1839a1e358417a462c7a7bae46c351be707386889ca3"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/d48c22eb8e92cd0ee097cb693ea70383ba7eec36b2e498b332e56884954c5050.pdf",
+        "pdfBytes": 19910045,
+        "pptx": "https://assets.acuity.institute/library/assets/4bb588df014174604e6e1839a1e358417a462c7a7bae46c351be707386889ca3.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=IlR6gOMOr2M",
@@ -20809,7 +22297,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-hermetic-museum-waite-vol-2-1893-from-epub",
+        "title": "The Hermetic Museum, Restored and Enlarged, Vol. 2 — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "hermetic-museum-waite-vol-2-1893"
+        ],
+        "language": "English",
+        "pages": 20,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/d1829b177078973fcf685665305995eccce85cc8975547c2aaa7e6bc0eab1d17.pdf",
+            "bytes": 26374910,
+            "sha256": "d1829b177078973fcf685665305995eccce85cc8975547c2aaa7e6bc0eab1d17"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/ad4a59f7a7325e4a7790d9036644affc46eaaca26b4638dbd1e8c755d948ed8b.pptx",
+            "bytes": 28950742,
+            "sha256": "ad4a59f7a7325e4a7790d9036644affc46eaaca26b4638dbd1e8c755d948ed8b"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/d1829b177078973fcf685665305995eccce85cc8975547c2aaa7e6bc0eab1d17.pdf",
+        "pdfBytes": 26374910,
+        "pptx": "https://assets.acuity.institute/library/assets/ad4a59f7a7325e4a7790d9036644affc46eaaca26b4638dbd1e8c755d948ed8b.pptx"
+      },
+      {
+        "id": "overview-hermetic-museum-waite-vol-2-1893-from-pdf",
+        "title": "The Hermetic Museum, Restored and Enlarged, Vol. 2 — visual overview (PDF source)",
+        "sourceBookIds": [
+          "hermetic-museum-waite-vol-2-1893"
+        ],
+        "language": "English",
+        "pages": 18,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/d370dda8fb1132d25536a27ec8c023ba0d9d3f364e873186d7d1f20ce3f6cb8b.pdf",
+            "bytes": 22499164,
+            "sha256": "d370dda8fb1132d25536a27ec8c023ba0d9d3f364e873186d7d1f20ce3f6cb8b"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/7ef0affad2ae26ed893ac1ad70430655bd4f6c22ed120348cf206a18d16981cf.pptx",
+            "bytes": 24384077,
+            "sha256": "7ef0affad2ae26ed893ac1ad70430655bd4f6c22ed120348cf206a18d16981cf"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/d370dda8fb1132d25536a27ec8c023ba0d9d3f364e873186d7d1f20ce3f6cb8b.pdf",
+        "pdfBytes": 22499164,
+        "pptx": "https://assets.acuity.institute/library/assets/7ef0affad2ae26ed893ac1ad70430655bd4f6c22ed120348cf206a18d16981cf.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=IlR6gOMOr2M",
@@ -20928,7 +22471,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-bruno-heroic-enthusiasts-williams-1887-from-epub",
+        "title": "The Heroic Enthusiasts (Gli Eroici Furori) — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "bruno-heroic-enthusiasts-williams-1887"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/4894472278fea13148f26b4e2c276c8ba09a40b116d3afb7644ce15e18868e50.pdf",
+            "bytes": 15030570,
+            "sha256": "4894472278fea13148f26b4e2c276c8ba09a40b116d3afb7644ce15e18868e50"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/4331db9e1b76e69f40fabfad838d74a7f85f8cad73455508b952bfdbf1e10ffd.pptx",
+            "bytes": 16182902,
+            "sha256": "4331db9e1b76e69f40fabfad838d74a7f85f8cad73455508b952bfdbf1e10ffd"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/4894472278fea13148f26b4e2c276c8ba09a40b116d3afb7644ce15e18868e50.pdf",
+        "pdfBytes": 15030570,
+        "pptx": "https://assets.acuity.institute/library/assets/4331db9e1b76e69f40fabfad838d74a7f85f8cad73455508b952bfdbf1e10ffd.pptx"
+      },
+      {
+        "id": "overview-bruno-heroic-enthusiasts-williams-1887-from-pdf",
+        "title": "The Heroic Enthusiasts (Gli Eroici Furori) — visual overview (PDF source)",
+        "sourceBookIds": [
+          "bruno-heroic-enthusiasts-williams-1887"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/aac6aae2d735044c1cd4a2a277571ee76a612c567b1e4fa9c534b5c458c94dbc.pdf",
+            "bytes": 15957341,
+            "sha256": "aac6aae2d735044c1cd4a2a277571ee76a612c567b1e4fa9c534b5c458c94dbc"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/6f22ff2e83c41eb5b951d2b6773e58d160c3943f9878cf4de420b63643d7330b.pptx",
+            "bytes": 17159051,
+            "sha256": "6f22ff2e83c41eb5b951d2b6773e58d160c3943f9878cf4de420b63643d7330b"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/aac6aae2d735044c1cd4a2a277571ee76a612c567b1e4fa9c534b5c458c94dbc.pdf",
+        "pdfBytes": 15957341,
+        "pptx": "https://assets.acuity.institute/library/assets/6f22ff2e83c41eb5b951d2b6773e58d160c3943f9878cf4de420b63643d7330b.pptx"
+      }
+    ]
   },
   {
     "id": "de-boer-history-of-philosophy-in-islam-1903",
@@ -20970,7 +22568,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-de-boer-history-of-philosophy-in-islam-1903",
+        "title": "The History of Philosophy in Islam — visual overview",
+        "sourceBookIds": [
+          "de-boer-history-of-philosophy-in-islam-1903"
+        ],
+        "language": "English",
+        "pages": 17,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/049ae4b5038477ec34ecfd4d7dfb045bb0e06b8114306d6ce3f476120f4dfb55.pdf",
+            "bytes": 23838660,
+            "sha256": "049ae4b5038477ec34ecfd4d7dfb045bb0e06b8114306d6ce3f476120f4dfb55"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/16f97a52e271219db4a3ac6c0de64a2c133170c455a38512a5a416308ff00c55.pptx",
+            "bytes": 25574846,
+            "sha256": "16f97a52e271219db4a3ac6c0de64a2c133170c455a38512a5a416308ff00c55"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/049ae4b5038477ec34ecfd4d7dfb045bb0e06b8114306d6ce3f476120f4dfb55.pdf",
+        "pdfBytes": 23838660,
+        "pptx": "https://assets.acuity.institute/library/assets/16f97a52e271219db4a3ac6c0de64a2c133170c455a38512a5a416308ff00c55.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=x8FYocqSDcA",
@@ -21083,7 +22709,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-griffith-atharva-veda-vol-1-1916",
+        "title": "The Hymns of the Atharva-Veda, Vol. I — visual overview",
+        "sourceBookIds": [
+          "griffith-atharva-veda-vol-1-1916"
+        ],
+        "language": "English",
+        "pages": 18,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/0a9f8a9ea4810246b9bfba68e5af9326769a26952b9c5733a102df22b6237c0e.pdf",
+            "bytes": 22450941,
+            "sha256": "0a9f8a9ea4810246b9bfba68e5af9326769a26952b9c5733a102df22b6237c0e"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/dacc4cf3c121685d21912da6fc47926b4b68baabece76cbd9269ed3cd024a084.pptx",
+            "bytes": 24254150,
+            "sha256": "dacc4cf3c121685d21912da6fc47926b4b68baabece76cbd9269ed3cd024a084"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/0a9f8a9ea4810246b9bfba68e5af9326769a26952b9c5733a102df22b6237c0e.pdf",
+        "pdfBytes": 22450941,
+        "pptx": "https://assets.acuity.institute/library/assets/dacc4cf3c121685d21912da6fc47926b4b68baabece76cbd9269ed3cd024a084.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=JgRmW2JeDqY",
@@ -21202,7 +22856,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-ibn-tufayl-hayy-ibn-yaqzan-ockley-1708",
+        "title": "The Improvement of Human Reason, Exhibited in the Life of Hai Ebn Yokdhan (Hayy ibn Yaqzan) — visual overview",
+        "sourceBookIds": [
+          "ibn-tufayl-hayy-ibn-yaqzan-ockley-1708"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/bfa46aaf444df2792deb6487f70d08fb12f436ae5cc491db0516c7785f86552d.pdf",
+            "bytes": 16256935,
+            "sha256": "bfa46aaf444df2792deb6487f70d08fb12f436ae5cc491db0516c7785f86552d"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/1af13a6afa9dc428438a661b6265b723221faee6ac4d0391f57fa94bfeb7fea4.pptx",
+            "bytes": 17428862,
+            "sha256": "1af13a6afa9dc428438a661b6265b723221faee6ac4d0391f57fa94bfeb7fea4"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/bfa46aaf444df2792deb6487f70d08fb12f436ae5cc491db0516c7785f86552d.pdf",
+        "pdfBytes": 16256935,
+        "pptx": "https://assets.acuity.institute/library/assets/1af13a6afa9dc428438a661b6265b723221faee6ac4d0391f57fa94bfeb7fea4.pptx"
+      }
+    ]
   },
   {
     "id": "tauler-inner-way-hutton-1900",
@@ -21251,7 +22933,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-tauler-inner-way-hutton-1900-from-epub",
+        "title": "The Inner Way: Being Thirty-Six Sermons for Festivals — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "tauler-inner-way-hutton-1900"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/dc550473cffdfda7a82457a266f7408d9b88a9743f66575648a9d1b9e4ad5bdb.pdf",
+            "bytes": 15640774,
+            "sha256": "dc550473cffdfda7a82457a266f7408d9b88a9743f66575648a9d1b9e4ad5bdb"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/5bcae1aad5af787fa7d18ec08b71085aac634dd83110d28003df652ad17accf4.pptx",
+            "bytes": 16376643,
+            "sha256": "5bcae1aad5af787fa7d18ec08b71085aac634dd83110d28003df652ad17accf4"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/dc550473cffdfda7a82457a266f7408d9b88a9743f66575648a9d1b9e4ad5bdb.pdf",
+        "pdfBytes": 15640774,
+        "pptx": "https://assets.acuity.institute/library/assets/5bcae1aad5af787fa7d18ec08b71085aac634dd83110d28003df652ad17accf4.pptx"
+      },
+      {
+        "id": "overview-tauler-inner-way-hutton-1900-from-pdf",
+        "title": "The Inner Way: Being Thirty-Six Sermons for Festivals — visual overview (PDF source)",
+        "sourceBookIds": [
+          "tauler-inner-way-hutton-1900"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/d845502f3d142f3bbb2df528f5f9e1c3939952e4904c2f406867a42e0a5ef677.pdf",
+            "bytes": 15457845,
+            "sha256": "d845502f3d142f3bbb2df528f5f9e1c3939952e4904c2f406867a42e0a5ef677"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/170cea765018b816c7f1cbe1d20a9517b43f1d0b2c59fbc6e78de99f93ecccf5.pptx",
+            "bytes": 16884229,
+            "sha256": "170cea765018b816c7f1cbe1d20a9517b43f1d0b2c59fbc6e78de99f93ecccf5"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/d845502f3d142f3bbb2df528f5f9e1c3939952e4904c2f406867a42e0a5ef677.pdf",
+        "pdfBytes": 15457845,
+        "pptx": "https://assets.acuity.institute/library/assets/170cea765018b816c7f1cbe1d20a9517b43f1d0b2c59fbc6e78de99f93ecccf5.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=9z-QqVMb048",
@@ -21310,7 +23047,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-gunn-instruction-of-ptah-hotep-1912",
+        "title": "The Instruction of Ptah-Hotep and the Instruction of Ke'gemni: The Oldest Books in the World — visual overview",
+        "sourceBookIds": [
+          "gunn-instruction-of-ptah-hotep-1912"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/1668f93a04bcb0488079636305776f34dbd24a973209888076b73683cce28bc3.pdf",
+            "bytes": 15234516,
+            "sha256": "1668f93a04bcb0488079636305776f34dbd24a973209888076b73683cce28bc3"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/389c71231deb6aca997db55716fd186ccd6d72b02980c607dd60ecb05a4446f8.pptx",
+            "bytes": 16334825,
+            "sha256": "389c71231deb6aca997db55716fd186ccd6d72b02980c607dd60ecb05a4446f8"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/1668f93a04bcb0488079636305776f34dbd24a973209888076b73683cce28bc3.pdf",
+        "pdfBytes": 15234516,
+        "pptx": "https://assets.acuity.institute/library/assets/389c71231deb6aca997db55716fd186ccd6d72b02980c607dd60ecb05a4446f8.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=_xVA0DKo168",
@@ -21611,7 +23376,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-hujwiri-kashf-al-mahjub-nicholson-1911-from-epub",
+        "title": "The Kashf al-Mahjub: The Oldest Persian Treatise on Sufism — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "hujwiri-kashf-al-mahjub-nicholson-1911"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/e0265dba43662aa469eb967dba9596b2d80d766444e5bf26ad1c441edde3fd4e.pdf",
+            "bytes": 20504731,
+            "sha256": "e0265dba43662aa469eb967dba9596b2d80d766444e5bf26ad1c441edde3fd4e"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/c3a002b582c88f448875c9cd0e26542b0ff5ecfff550426d0b451459225e254a.pptx",
+            "bytes": 22347627,
+            "sha256": "c3a002b582c88f448875c9cd0e26542b0ff5ecfff550426d0b451459225e254a"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/e0265dba43662aa469eb967dba9596b2d80d766444e5bf26ad1c441edde3fd4e.pdf",
+        "pdfBytes": 20504731,
+        "pptx": "https://assets.acuity.institute/library/assets/c3a002b582c88f448875c9cd0e26542b0ff5ecfff550426d0b451459225e254a.pptx"
+      },
+      {
+        "id": "overview-hujwiri-kashf-al-mahjub-nicholson-1911-from-pdf",
+        "title": "The Kashf al-Mahjub: The Oldest Persian Treatise on Sufism — visual overview (PDF source)",
+        "sourceBookIds": [
+          "hujwiri-kashf-al-mahjub-nicholson-1911"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/8ff1ddf2ed67102863dc0226b723dc6cf659bd276647a4e709bc268dd744ec49.pdf",
+            "bytes": 13499943,
+            "sha256": "8ff1ddf2ed67102863dc0226b723dc6cf659bd276647a4e709bc268dd744ec49"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/ca4b798b12b8eaed8a6c1da110c7d65a7bd35083a60740dc1969906f91fff326.pptx",
+            "bytes": 14481188,
+            "sha256": "ca4b798b12b8eaed8a6c1da110c7d65a7bd35083a60740dc1969906f91fff326"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/8ff1ddf2ed67102863dc0226b723dc6cf659bd276647a4e709bc268dd744ec49.pdf",
+        "pdfBytes": 13499943,
+        "pptx": "https://assets.acuity.institute/library/assets/ca4b798b12b8eaed8a6c1da110c7d65a7bd35083a60740dc1969906f91fff326.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=bfO77IqkD9A",
@@ -21807,7 +23627,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-ginzberg-legends-of-the-jews-vol-2-1910-from-epub",
+        "title": "The Legends of the Jews, Vol. 2 (Bible Times and Characters from Joseph to the Exodus) — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "ginzberg-legends-of-the-jews-vol-2-1910"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/4ea95c82851f65dfa5198af20ec9fa3569f245ddca3bf5dee92474c985b1ab23.pdf",
+            "bytes": 21999520,
+            "sha256": "4ea95c82851f65dfa5198af20ec9fa3569f245ddca3bf5dee92474c985b1ab23"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/4981f5f9b89a9e9c6cd7731c2d5a8b7e27d49a1d259abd163f74b3fac12bb2b4.pptx",
+            "bytes": 23873527,
+            "sha256": "4981f5f9b89a9e9c6cd7731c2d5a8b7e27d49a1d259abd163f74b3fac12bb2b4"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/4ea95c82851f65dfa5198af20ec9fa3569f245ddca3bf5dee92474c985b1ab23.pdf",
+        "pdfBytes": 21999520,
+        "pptx": "https://assets.acuity.institute/library/assets/4981f5f9b89a9e9c6cd7731c2d5a8b7e27d49a1d259abd163f74b3fac12bb2b4.pptx"
+      },
+      {
+        "id": "overview-ginzberg-legends-of-the-jews-vol-2-1910-from-pdf",
+        "title": "The Legends of the Jews, Vol. 2 (Bible Times and Characters from Joseph to the Exodus) — visual overview (PDF source)",
+        "sourceBookIds": [
+          "ginzberg-legends-of-the-jews-vol-2-1910"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/3bafff94479d382945b64526a9ef6bd0da10b934c078de1781c7b1e7ccaf7ca6.pdf",
+            "bytes": 19905972,
+            "sha256": "3bafff94479d382945b64526a9ef6bd0da10b934c078de1781c7b1e7ccaf7ca6"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/ba24584ec29bb581ba1c39c1887c137732a59cca642d90c5f14c21630fdd0f76.pptx",
+            "bytes": 21764823,
+            "sha256": "ba24584ec29bb581ba1c39c1887c137732a59cca642d90c5f14c21630fdd0f76"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/3bafff94479d382945b64526a9ef6bd0da10b934c078de1781c7b1e7ccaf7ca6.pdf",
+        "pdfBytes": 19905972,
+        "pptx": "https://assets.acuity.institute/library/assets/ba24584ec29bb581ba1c39c1887c137732a59cca642d90c5f14c21630fdd0f76.pptx"
+      }
+    ]
   },
   {
     "id": "suso-life-knox-1865",
@@ -21856,7 +23731,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-suso-life-knox-1865-from-epub",
+        "title": "The Life of Blessed Henry Suso by Himself — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "suso-life-knox-1865"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/6a82aa84f2a382de371d4d5cab953219d1500d6f7c6c9ad8733e43ee6557f9ff.pdf",
+            "bytes": 13781945,
+            "sha256": "6a82aa84f2a382de371d4d5cab953219d1500d6f7c6c9ad8733e43ee6557f9ff"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/12ce6e96266fffc82d84ad2f600381d0e406c6f3d3df1ceb865aefaae1c00678.pptx",
+            "bytes": 14950746,
+            "sha256": "12ce6e96266fffc82d84ad2f600381d0e406c6f3d3df1ceb865aefaae1c00678"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/6a82aa84f2a382de371d4d5cab953219d1500d6f7c6c9ad8733e43ee6557f9ff.pdf",
+        "pdfBytes": 13781945,
+        "pptx": "https://assets.acuity.institute/library/assets/12ce6e96266fffc82d84ad2f600381d0e406c6f3d3df1ceb865aefaae1c00678.pptx"
+      },
+      {
+        "id": "overview-suso-life-knox-1865-from-pdf",
+        "title": "The Life of Blessed Henry Suso by Himself — visual overview (PDF source)",
+        "sourceBookIds": [
+          "suso-life-knox-1865"
+        ],
+        "language": "English",
+        "pages": 18,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/409c16b763a11ec26f6243d7c7526b5e3c37b206c6ce315445bcccc7d7e565fb.pdf",
+            "bytes": 21403316,
+            "sha256": "409c16b763a11ec26f6243d7c7526b5e3c37b206c6ce315445bcccc7d7e565fb"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/69859d61f0c9c053f30ee0faac33618078457be676655f458fc7e7f44bda618e.pptx",
+            "bytes": 23129198,
+            "sha256": "69859d61f0c9c053f30ee0faac33618078457be676655f458fc7e7f44bda618e"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/409c16b763a11ec26f6243d7c7526b5e3c37b206c6ce315445bcccc7d7e565fb.pdf",
+        "pdfBytes": 21403316,
+        "pptx": "https://assets.acuity.institute/library/assets/69859d61f0c9c053f30ee0faac33618078457be676655f458fc7e7f44bda618e.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=o4t46nfdIks",
@@ -22246,7 +24176,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-leibniz-monadology-latta-1925",
+        "title": "The Monadology and Other Philosophical Writings — visual overview",
+        "sourceBookIds": [
+          "leibniz-monadology-latta-1925"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/7a0acce9ab3989a0c7f8cd93b3aa4834cf339b14493cb32f314833dba8401f60.pdf",
+            "bytes": 19783678,
+            "sha256": "7a0acce9ab3989a0c7f8cd93b3aa4834cf339b14493cb32f314833dba8401f60"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/8a1183dad1e65d1de95e4e47fd4874b74769db9e478df4e6514a3f50a0d95469.pptx",
+            "bytes": 21473636,
+            "sha256": "8a1183dad1e65d1de95e4e47fd4874b74769db9e478df4e6514a3f50a0d95469"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/7a0acce9ab3989a0c7f8cd93b3aa4834cf339b14493cb32f314833dba8401f60.pdf",
+        "pdfBytes": 19783678,
+        "pptx": "https://assets.acuity.institute/library/assets/8a1183dad1e65d1de95e4e47fd4874b74769db9e478df4e6514a3f50a0d95469.pptx"
+      }
+    ]
   },
   {
     "id": "orphic-hymns-taylor-1824",
@@ -22295,7 +24253,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-orphic-hymns-taylor-1824-from-epub",
+        "title": "The Mystical Hymns of Orpheus — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "orphic-hymns-taylor-1824"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/27d5419651b4d044c4db4074423595b939453c0d6aeaf6ac0eff6faf5ac76ba3.pdf",
+            "bytes": 16634724,
+            "sha256": "27d5419651b4d044c4db4074423595b939453c0d6aeaf6ac0eff6faf5ac76ba3"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/d01d73b64c649f51359b00169a1a19eac23b4c8de6f6aeb34322154a40a0a0b4.pptx",
+            "bytes": 17878280,
+            "sha256": "d01d73b64c649f51359b00169a1a19eac23b4c8de6f6aeb34322154a40a0a0b4"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/27d5419651b4d044c4db4074423595b939453c0d6aeaf6ac0eff6faf5ac76ba3.pdf",
+        "pdfBytes": 16634724,
+        "pptx": "https://assets.acuity.institute/library/assets/d01d73b64c649f51359b00169a1a19eac23b4c8de6f6aeb34322154a40a0a0b4.pptx"
+      },
+      {
+        "id": "overview-orphic-hymns-taylor-1824-from-pdf",
+        "title": "The Mystical Hymns of Orpheus — visual overview (PDF source)",
+        "sourceBookIds": [
+          "orphic-hymns-taylor-1824"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/d0cade2414ffb359734bd0425b14eb0331692544419e8ce660d069566692443b.pdf",
+            "bytes": 15101914,
+            "sha256": "d0cade2414ffb359734bd0425b14eb0331692544419e8ce660d069566692443b"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/24bfb18df3eaf132ff564894e74d01c356323ce697f1cbdf911a43107a79fba9.pptx",
+            "bytes": 16416172,
+            "sha256": "24bfb18df3eaf132ff564894e74d01c356323ce697f1cbdf911a43107a79fba9"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/d0cade2414ffb359734bd0425b14eb0331692544419e8ce660d069566692443b.pdf",
+        "pdfBytes": 15101914,
+        "pptx": "https://assets.acuity.institute/library/assets/24bfb18df3eaf132ff564894e74d01c356323ce697f1cbdf911a43107a79fba9.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=kjzHb5HBfuk",
@@ -22481,7 +24494,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-aristotle-nicomachean-ethics-peters-1886",
+        "title": "The Nicomachean Ethics of Aristotle — visual overview",
+        "sourceBookIds": [
+          "aristotle-nicomachean-ethics-peters-1886"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/6b4057ee2be279657cb3fe1eb88545074efea11184b9ebd53b031c853216beb8.pdf",
+            "bytes": 20334664,
+            "sha256": "6b4057ee2be279657cb3fe1eb88545074efea11184b9ebd53b031c853216beb8"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/9aed52abccf35071d84a78d09efe2bd604a76e66dc676e389bf291c10ca5fd7d.pptx",
+            "bytes": 22263423,
+            "sha256": "9aed52abccf35071d84a78d09efe2bd604a76e66dc676e389bf291c10ca5fd7d"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/6b4057ee2be279657cb3fe1eb88545074efea11184b9ebd53b031c853216beb8.pdf",
+        "pdfBytes": 20334664,
+        "pptx": "https://assets.acuity.institute/library/assets/9aed52abccf35071d84a78d09efe2bd604a76e66dc676e389bf291c10ca5fd7d.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=s11sEBenlPI",
@@ -22610,7 +24651,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-liu-origin-of-taoism-monist-1917",
+        "title": "The Origin of Taoism (article, The Monist 1917) — visual overview",
+        "sourceBookIds": [
+          "liu-origin-of-taoism-monist-1917"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/e353431e0f457c6764c2ba83a998d96fc3bc4148f7b9a2634f184ef115a02a7c.pdf",
+            "bytes": 15602599,
+            "sha256": "e353431e0f457c6764c2ba83a998d96fc3bc4148f7b9a2634f184ef115a02a7c"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/9a8e8a18f8c8a13d5868b03986bb508990c18e4702f424dfc9550057d9363d54.pptx",
+            "bytes": 16865386,
+            "sha256": "9a8e8a18f8c8a13d5868b03986bb508990c18e4702f424dfc9550057d9363d54"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/e353431e0f457c6764c2ba83a998d96fc3bc4148f7b9a2634f184ef115a02a7c.pdf",
+        "pdfBytes": 15602599,
+        "pptx": "https://assets.acuity.institute/library/assets/9a8e8a18f8c8a13d5868b03986bb508990c18e4702f424dfc9550057d9363d54.pptx"
+      }
+    ]
   },
   {
     "id": "budge-paradise-holy-fathers-1907-v1",
@@ -22819,7 +24888,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-inge-neoplatonism-upon-christianity-ajt-1900",
+        "title": "The Permanent Influence of Neoplatonism upon Christianity (article, AJT 1900) — visual overview",
+        "sourceBookIds": [
+          "inge-neoplatonism-upon-christianity-ajt-1900"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/a7cfb8db999bfaa5456e40d609a0a4f03621bc3d32a4586b1632cbdc4efb8c08.pdf",
+            "bytes": 18278532,
+            "sha256": "a7cfb8db999bfaa5456e40d609a0a4f03621bc3d32a4586b1632cbdc4efb8c08"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/fca6e52e0ea8decf82e68fedb5cf20302cb85d103db15d726fa0f78efc28aac5.pptx",
+            "bytes": 19794910,
+            "sha256": "fca6e52e0ea8decf82e68fedb5cf20302cb85d103db15d726fa0f78efc28aac5"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/a7cfb8db999bfaa5456e40d609a0a4f03621bc3d32a4586b1632cbdc4efb8c08.pdf",
+        "pdfBytes": 18278532,
+        "pptx": "https://assets.acuity.institute/library/assets/fca6e52e0ea8decf82e68fedb5cf20302cb85d103db15d726fa0f78efc28aac5.pptx"
+      }
+    ]
   },
   {
     "id": "wang-yang-ming-philosophy-henke-1916",
@@ -22868,7 +24965,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-wang-yang-ming-philosophy-henke-1916",
+        "title": "The Philosophy of Wang Yang-Ming — visual overview",
+        "sourceBookIds": [
+          "wang-yang-ming-philosophy-henke-1916"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/510a1247885dee5f6f19cafc151b4ff3b6771b228938e14b0401502f9745e922.pdf",
+            "bytes": 18726235,
+            "sha256": "510a1247885dee5f6f19cafc151b4ff3b6771b228938e14b0401502f9745e922"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/8100a1afd36a11c4ab958cfd60de5bdc2b16bf18d3d58106b2fbb729f0e2440d.pptx",
+            "bytes": 20283399,
+            "sha256": "8100a1afd36a11c4ab958cfd60de5bdc2b16bf18d3d58106b2fbb729f0e2440d"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/510a1247885dee5f6f19cafc151b4ff3b6771b228938e14b0401502f9745e922.pdf",
+        "pdfBytes": 18726235,
+        "pptx": "https://assets.acuity.institute/library/assets/8100a1afd36a11c4ab958cfd60de5bdc2b16bf18d3d58106b2fbb729f0e2440d.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=3gGPvnYvRU0",
@@ -22927,7 +25052,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-waite-pictorial-key-to-the-tarot-1911-from-epub",
+        "title": "The Pictorial Key to the Tarot — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "waite-pictorial-key-to-the-tarot-1911"
+        ],
+        "language": "English",
+        "pages": 18,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/d751df64522a6abe01ae4a57e9e2372a8574abab8b5645588beb393babe4e23d.pdf",
+            "bytes": 22364691,
+            "sha256": "d751df64522a6abe01ae4a57e9e2372a8574abab8b5645588beb393babe4e23d"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/00b9ca27a9ad4297a8a485b583947baea39910957b587d40798e1c8d45acf75c.pptx",
+            "bytes": 24265612,
+            "sha256": "00b9ca27a9ad4297a8a485b583947baea39910957b587d40798e1c8d45acf75c"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/d751df64522a6abe01ae4a57e9e2372a8574abab8b5645588beb393babe4e23d.pdf",
+        "pdfBytes": 22364691,
+        "pptx": "https://assets.acuity.institute/library/assets/00b9ca27a9ad4297a8a485b583947baea39910957b587d40798e1c8d45acf75c.pptx"
+      },
+      {
+        "id": "overview-waite-pictorial-key-to-the-tarot-1911-from-pdf",
+        "title": "The Pictorial Key to the Tarot — visual overview (PDF source)",
+        "sourceBookIds": [
+          "waite-pictorial-key-to-the-tarot-1911"
+        ],
+        "language": "English",
+        "pages": 17,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/9244d2738de641de198d38c96b42726ee09ba7e62b0b233f01bdeb86c24ba00c.pdf",
+            "bytes": 22479356,
+            "sha256": "9244d2738de641de198d38c96b42726ee09ba7e62b0b233f01bdeb86c24ba00c"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/c815a006ec125a38ad373468171a7faa1b5c7acd0bbf62b708e110d2388b24d3.pptx",
+            "bytes": 24514394,
+            "sha256": "c815a006ec125a38ad373468171a7faa1b5c7acd0bbf62b708e110d2388b24d3"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/9244d2738de641de198d38c96b42726ee09ba7e62b0b233f01bdeb86c24ba00c.pdf",
+        "pdfBytes": 22479356,
+        "pptx": "https://assets.acuity.institute/library/assets/c815a006ec125a38ad373468171a7faa1b5c7acd0bbf62b708e110d2388b24d3.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=pjeI5N1RYx4",
@@ -22979,7 +25159,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-browne-theophrastos-sacred-art-1920",
+        "title": "The Poem of the Philosopher Theophrastos upon the Sacred Art (article, Scientific Monthly 1920) — visual overview",
+        "sourceBookIds": [
+          "browne-theophrastos-sacred-art-1920"
+        ],
+        "language": "English",
+        "pages": 17,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/897e985d2eeaadba94dc806bd066fb4a50fef251c78c5289d6cbbcee279d3d90.pdf",
+            "bytes": 22093013,
+            "sha256": "897e985d2eeaadba94dc806bd066fb4a50fef251c78c5289d6cbbcee279d3d90"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/99e6784486c6b77adf283efdfc343595276160dc01d89648f7d386937c05a7c4.pptx",
+            "bytes": 23992411,
+            "sha256": "99e6784486c6b77adf283efdfc343595276160dc01d89648f7d386937c05a7c4"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/897e985d2eeaadba94dc806bd066fb4a50fef251c78c5289d6cbbcee279d3d90.pdf",
+        "pdfBytes": 22093013,
+        "pptx": "https://assets.acuity.institute/library/assets/99e6784486c6b77adf283efdfc343595276160dc01d89648f7d386937c05a7c4.pptx"
+      }
+    ]
   },
   {
     "id": "brother-lawrence-practice-presence-1906",
@@ -23210,7 +25418,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-nukariya-religion-of-the-samurai-1913",
+        "title": "The Religion of the Samurai: A Study of Zen Philosophy and Discipline in China and Japan — visual overview",
+        "sourceBookIds": [
+          "nukariya-religion-of-the-samurai-1913"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/881a47600880d5a3af738e134c3cb25834bdac0368828667348982e720a88d59.pdf",
+            "bytes": 17710301,
+            "sha256": "881a47600880d5a3af738e134c3cb25834bdac0368828667348982e720a88d59"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/f9228bcd3d219ac60ba5c892f67ac6a85f6d44278331f5e2c5eac150e92511df.pptx",
+            "bytes": 19207643,
+            "sha256": "f9228bcd3d219ac60ba5c892f67ac6a85f6d44278331f5e2c5eac150e92511df"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/881a47600880d5a3af738e134c3cb25834bdac0368828667348982e720a88d59.pdf",
+        "pdfBytes": 17710301,
+        "pptx": "https://assets.acuity.institute/library/assets/f9228bcd3d219ac60ba5c892f67ac6a85f6d44278331f5e2c5eac150e92511df.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=9SdvvYMGec0",
@@ -23371,7 +25607,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-kirk-secret-commonwealth-lang-1893-from-epub",
+        "title": "The Secret Commonwealth of Elves, Fauns and Fairies — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "kirk-secret-commonwealth-lang-1893"
+        ],
+        "language": "English",
+        "pages": 17,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/426f06fc883fadc0680bf30fb5482eebe0964f2b188c82e6a226c280ad8b0e9e.pdf",
+            "bytes": 16142180,
+            "sha256": "426f06fc883fadc0680bf30fb5482eebe0964f2b188c82e6a226c280ad8b0e9e"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/e5f0b772daa4a586618f5ad0bdb240ad8c5fde26532cd6d803a4da1a63682f69.pptx",
+            "bytes": 17395818,
+            "sha256": "e5f0b772daa4a586618f5ad0bdb240ad8c5fde26532cd6d803a4da1a63682f69"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/426f06fc883fadc0680bf30fb5482eebe0964f2b188c82e6a226c280ad8b0e9e.pdf",
+        "pdfBytes": 16142180,
+        "pptx": "https://assets.acuity.institute/library/assets/e5f0b772daa4a586618f5ad0bdb240ad8c5fde26532cd6d803a4da1a63682f69.pptx"
+      },
+      {
+        "id": "overview-kirk-secret-commonwealth-lang-1893-from-pdf",
+        "title": "The Secret Commonwealth of Elves, Fauns and Fairies — visual overview (PDF source)",
+        "sourceBookIds": [
+          "kirk-secret-commonwealth-lang-1893"
+        ],
+        "language": "English",
+        "pages": 20,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/570f7e2f2cee2191128eb48e1f67281dc855409d581f883df856630df7b81ac5.pdf",
+            "bytes": 25664215,
+            "sha256": "570f7e2f2cee2191128eb48e1f67281dc855409d581f883df856630df7b81ac5"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/2005451583b04fb6e0afacc908f6d18a7e9bee7ac8c0b016f2027e8d6e209776.pptx",
+            "bytes": 27495747,
+            "sha256": "2005451583b04fb6e0afacc908f6d18a7e9bee7ac8c0b016f2027e8d6e209776"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/570f7e2f2cee2191128eb48e1f67281dc855409d581f883df856630df7b81ac5.pdf",
+        "pdfBytes": 25664215,
+        "pptx": "https://assets.acuity.institute/library/assets/2005451583b04fb6e0afacc908f6d18a7e9bee7ac8c0b016f2027e8d6e209776.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=aC4ocrIfRas",
@@ -23430,7 +25721,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-king-seven-tablets-of-creation-vol-1-1902",
+        "title": "The Seven Tablets of Creation (Enuma Elish), Vol. I — visual overview",
+        "sourceBookIds": [
+          "king-seven-tablets-of-creation-vol-1-1902"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/c7663a6808147c3772b70c40b149edf10d637e4524aaa8ace2f8fb0c7be3d85d.pdf",
+            "bytes": 19060946,
+            "sha256": "c7663a6808147c3772b70c40b149edf10d637e4524aaa8ace2f8fb0c7be3d85d"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/c667243c4d4b3b34fc49995b68dd63e1f3c696a7ae01f364466f753d31e6611a.pptx",
+            "bytes": 20794525,
+            "sha256": "c667243c4d4b3b34fc49995b68dd63e1f3c696a7ae01f364466f753d31e6611a"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/c7663a6808147c3772b70c40b149edf10d637e4524aaa8ace2f8fb0c7be3d85d.pdf",
+        "pdfBytes": 19060946,
+        "pptx": "https://assets.acuity.institute/library/assets/c667243c4d4b3b34fc49995b68dd63e1f3c696a7ae01f364466f753d31e6611a.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=gtwOxR7Uu8w",
@@ -23489,7 +25808,28 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-macauliffe-sikh-religion-vol-2-1909",
+        "title": "The Sikh Religion: Its Gurus, Sacred Writings and Authors, Vol. II — visual overview",
+        "sourceBookIds": [
+          "macauliffe-sikh-religion-vol-2-1909"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/b91fcd3ed5fdc5664bea1eca3f51f71577cda4ec28533fa500386e98ea559de8.pdf",
+            "bytes": 17405604,
+            "sha256": "b91fcd3ed5fdc5664bea1eca3f51f71577cda4ec28533fa500386e98ea559de8"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/b91fcd3ed5fdc5664bea1eca3f51f71577cda4ec28533fa500386e98ea559de8.pdf",
+        "pdfBytes": 17405604
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=mgOAnSE_hTg",
@@ -23548,7 +25888,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-muller-six-systems-of-indian-philosophy-1899",
+        "title": "The Six Systems of Indian Philosophy — visual overview",
+        "sourceBookIds": [
+          "muller-six-systems-of-indian-philosophy-1899"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/2a928eaf2349aa6124d41eba92047407183d94bd6d3c5477f5618dcdf5240ca1.pdf",
+            "bytes": 17950232,
+            "sha256": "2a928eaf2349aa6124d41eba92047407183d94bd6d3c5477f5618dcdf5240ca1"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/74f9dee708735acc691e016ae0ed8511ddd418697a1f34ada59f158a626b0105.pptx",
+            "bytes": 19293324,
+            "sha256": "74f9dee708735acc691e016ae0ed8511ddd418697a1f34ada59f158a626b0105"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/2a928eaf2349aa6124d41eba92047407183d94bd6d3c5477f5618dcdf5240ca1.pdf",
+        "pdfBytes": 17950232,
+        "pptx": "https://assets.acuity.institute/library/assets/74f9dee708735acc691e016ae0ed8511ddd418697a1f34ada59f158a626b0105.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "explainer_overview",
       "youtubeUrl": "https://www.youtube.com/watch?v=WIAMHM-1UQs",
@@ -23720,7 +26088,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-ibn-arabi-tarjuman-al-ashwaq-nicholson-1911-from-epub",
+        "title": "The Tarjuman al-Ashwaq: A Collection of Mystical Odes — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "ibn-arabi-tarjuman-al-ashwaq-nicholson-1911"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/829681ba1047b5850d2bebf48c0661f64d3498e55ec7d948e1356e15a221ea8f.pdf",
+            "bytes": 14188859,
+            "sha256": "829681ba1047b5850d2bebf48c0661f64d3498e55ec7d948e1356e15a221ea8f"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/565d7bce27a0843b400a0470cb2e99d35c7e6daa74d0bdd6494db4e403865591.pptx",
+            "bytes": 15294702,
+            "sha256": "565d7bce27a0843b400a0470cb2e99d35c7e6daa74d0bdd6494db4e403865591"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/829681ba1047b5850d2bebf48c0661f64d3498e55ec7d948e1356e15a221ea8f.pdf",
+        "pdfBytes": 14188859,
+        "pptx": "https://assets.acuity.institute/library/assets/565d7bce27a0843b400a0470cb2e99d35c7e6daa74d0bdd6494db4e403865591.pptx"
+      },
+      {
+        "id": "overview-ibn-arabi-tarjuman-al-ashwaq-nicholson-1911-from-pdf",
+        "title": "The Tarjuman al-Ashwaq: A Collection of Mystical Odes — visual overview (PDF source)",
+        "sourceBookIds": [
+          "ibn-arabi-tarjuman-al-ashwaq-nicholson-1911"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/4ab56c29abb3c087af30222fd0e861b6ae00a39077c3aadc585d5c32356cb66e.pdf",
+            "bytes": 14700058,
+            "sha256": "4ab56c29abb3c087af30222fd0e861b6ae00a39077c3aadc585d5c32356cb66e"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/b1219a02ce576a324755cd6a9bfdbc4880d4c73d42bfefbe406d75a69a78b4bb.pptx",
+            "bytes": 15850290,
+            "sha256": "b1219a02ce576a324755cd6a9bfdbc4880d4c73d42bfefbe406d75a69a78b4bb"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/4ab56c29abb3c087af30222fd0e861b6ae00a39077c3aadc585d5c32356cb66e.pdf",
+        "pdfBytes": 14700058,
+        "pptx": "https://assets.acuity.institute/library/assets/b1219a02ce576a324755cd6a9bfdbc4880d4c73d42bfefbe406d75a69a78b4bb.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=f4Xnr_XLGDQ",
@@ -23838,7 +26261,62 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-basil-valentine-triumphal-chariot-waite-1893-from-epub",
+        "title": "The Triumphal Chariot of Antimony — visual overview (EPUB source)",
+        "sourceBookIds": [
+          "basil-valentine-triumphal-chariot-waite-1893"
+        ],
+        "language": "English",
+        "pages": 18,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/e2af91db28de20d7a7e2820e53f7d775d3aeafe363e697498f61c0ac6e3e13fc.pdf",
+            "bytes": 22613399,
+            "sha256": "e2af91db28de20d7a7e2820e53f7d775d3aeafe363e697498f61c0ac6e3e13fc"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/355562a6de7376e41d25768fdd536f1fa8fc39b02249a33fa6140f144a1d5598.pptx",
+            "bytes": 24435678,
+            "sha256": "355562a6de7376e41d25768fdd536f1fa8fc39b02249a33fa6140f144a1d5598"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/e2af91db28de20d7a7e2820e53f7d775d3aeafe363e697498f61c0ac6e3e13fc.pdf",
+        "pdfBytes": 22613399,
+        "pptx": "https://assets.acuity.institute/library/assets/355562a6de7376e41d25768fdd536f1fa8fc39b02249a33fa6140f144a1d5598.pptx"
+      },
+      {
+        "id": "overview-basil-valentine-triumphal-chariot-waite-1893-from-pdf",
+        "title": "The Triumphal Chariot of Antimony — visual overview (PDF source)",
+        "sourceBookIds": [
+          "basil-valentine-triumphal-chariot-waite-1893"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/c52fc21d69665b50fd14e483dcf608ef62b4c56f14c34a5169859aa6ab2f1dd3.pdf",
+            "bytes": 14060578,
+            "sha256": "c52fc21d69665b50fd14e483dcf608ef62b4c56f14c34a5169859aa6ab2f1dd3"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/e342c5dae4471d9851a9f9d1ee1d6954317b1ebc636483a41e0e03f7bd3731c3.pptx",
+            "bytes": 15105805,
+            "sha256": "e342c5dae4471d9851a9f9d1ee1d6954317b1ebc636483a41e0e03f7bd3731c3"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/c52fc21d69665b50fd14e483dcf608ef62b4c56f14c34a5169859aa6ab2f1dd3.pdf",
+        "pdfBytes": 14060578,
+        "pptx": "https://assets.acuity.institute/library/assets/e342c5dae4471d9851a9f9d1ee1d6954317b1ebc636483a41e0e03f7bd3731c3.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=rjqk3SLSfmA",
@@ -24068,7 +26546,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-radhakrishnan-vedanta-and-maya-ije-1914",
+        "title": "The Vedanta Philosophy and the Doctrine of Maya (article, IJE 1914) — visual overview",
+        "sourceBookIds": [
+          "radhakrishnan-vedanta-and-maya-ije-1914"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/261f6d367c0116229e43fd13471e55cf4d2b61889cb60821c9aa4f2d71564062.pdf",
+            "bytes": 17716824,
+            "sha256": "261f6d367c0116229e43fd13471e55cf4d2b61889cb60821c9aa4f2d71564062"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/25bd1768660380fda3adb4431f888b2417e4785b7e3b542be7fa5078557804f7.pptx",
+            "bytes": 19385875,
+            "sha256": "25bd1768660380fda3adb4431f888b2417e4785b7e3b542be7fa5078557804f7"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/261f6d367c0116229e43fd13471e55cf4d2b61889cb60821c9aa4f2d71564062.pdf",
+        "pdfBytes": 17716824,
+        "pptx": "https://assets.acuity.institute/library/assets/25bd1768660380fda3adb4431f888b2417e4785b7e3b542be7fa5078557804f7.pptx"
+      }
+    ]
   },
   {
     "id": "vedanta-sutras-sankara-thibaut-sbe-34-1890",
@@ -24117,7 +26623,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-vedanta-sutras-sankara-thibaut-sbe-34-1890",
+        "title": "The Vedanta-Sutras with the Commentary by Sankaracarya, Part I (Sacred Books of the East, Vol. 34) — visual overview",
+        "sourceBookIds": [
+          "vedanta-sutras-sankara-thibaut-sbe-34-1890"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/de8d613e59e15654d9fe2c41e0b1dfcd95f11380ec9d2eb26fe78ae05b8b1930.pdf",
+            "bytes": 15276065,
+            "sha256": "de8d613e59e15654d9fe2c41e0b1dfcd95f11380ec9d2eb26fe78ae05b8b1930"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/fdaa67e2c3c9c9c1a691d1402c3614b5a8546ba3a125a21934348c09dfd5bedd.pptx",
+            "bytes": 16663728,
+            "sha256": "fdaa67e2c3c9c9c1a691d1402c3614b5a8546ba3a125a21934348c09dfd5bedd"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/de8d613e59e15654d9fe2c41e0b1dfcd95f11380ec9d2eb26fe78ae05b8b1930.pdf",
+        "pdfBytes": 15276065,
+        "pptx": "https://assets.acuity.institute/library/assets/fdaa67e2c3c9c9c1a691d1402c3614b5a8546ba3a125a21934348c09dfd5bedd.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=y28FZE9wq2I",
@@ -24584,7 +27118,28 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-schopenhauer-world-as-will-and-idea-vol-1-1909",
+        "title": "The World as Will and Idea, Vol. 1 — visual overview",
+        "sourceBookIds": [
+          "schopenhauer-world-as-will-and-idea-vol-1-1909"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/99651a665539ab0c61df2c86913df93ea533df97e9ea0baa11765edd254a1651.pdf",
+            "bytes": 18500572,
+            "sha256": "99651a665539ab0c61df2c86913df93ea533df97e9ea0baa11765edd254a1651"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/99651a665539ab0c61df2c86913df93ea533df97e9ea0baa11765edd254a1651.pdf",
+        "pdfBytes": 18500572
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=jHOHcIE-38Y",
@@ -24823,7 +27378,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-thrice-greatest-hermes-vol-3-mead-1906",
+        "title": "Thrice-Greatest Hermes, Vol. III: Excerpts and Fragments — visual overview",
+        "sourceBookIds": [
+          "thrice-greatest-hermes-vol-3-mead-1906"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/2498a5d38e2f3d620bbe00f17f359cd0621941c9377fdffc7bb6e957a2285b09.pdf",
+            "bytes": 16981668,
+            "sha256": "2498a5d38e2f3d620bbe00f17f359cd0621941c9377fdffc7bb6e957a2285b09"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/2a474275b2f633125818d2aa7f1d2bc08c304f6d6c04f5601a9ccdd438809a79.pptx",
+            "bytes": 18358464,
+            "sha256": "2a474275b2f633125818d2aa7f1d2bc08c304f6d6c04f5601a9ccdd438809a79"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/2498a5d38e2f3d620bbe00f17f359cd0621941c9377fdffc7bb6e957a2285b09.pdf",
+        "pdfBytes": 16981668,
+        "pptx": "https://assets.acuity.institute/library/assets/2a474275b2f633125818d2aa7f1d2bc08c304f6d6c04f5601a9ccdd438809a79.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=htx24PCdgqE",
