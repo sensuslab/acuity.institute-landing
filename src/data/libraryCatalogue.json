@@ -15308,7 +15308,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-schaff-ante-nicene-fathers-vol-1-1885",
+        "title": "Ante-Nicene Fathers, Vol. I: The Apostolic Fathers, Justin Martyr, and Irenaeus (Against Heresies) — visual overview",
+        "sourceBookIds": [
+          "schaff-ante-nicene-fathers-vol-1-1885"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/f01687a91e75a939f52a9e9d753f08de275e913a50abb744a0d00145e20da650.pdf",
+            "bytes": 12685812,
+            "sha256": "f01687a91e75a939f52a9e9d753f08de275e913a50abb744a0d00145e20da650"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/94bff0d5fb3551c61c636ce9e38458968a0bed0b3311769b4aa80349ec4f238f.pptx",
+            "bytes": 13687151,
+            "sha256": "94bff0d5fb3551c61c636ce9e38458968a0bed0b3311769b4aa80349ec4f238f"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/f01687a91e75a939f52a9e9d753f08de275e913a50abb744a0d00145e20da650.pdf",
+        "pdfBytes": 12685812,
+        "pptx": "https://assets.acuity.institute/library/assets/94bff0d5fb3551c61c636ce9e38458968a0bed0b3311769b4aa80349ec4f238f.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=ywK0Cw2vi-0",
@@ -15777,7 +15805,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-carmina-gadelica-carmichael-vol-2-1900",
+        "title": "Carmina Gadelica, Volume II — visual overview",
+        "sourceBookIds": [
+          "carmina-gadelica-carmichael-vol-2-1900"
+        ],
+        "language": "English",
+        "pages": 10,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/fd7b3d8df6f33ddf92b4e332d82d7fb143cddb3cfe125c2d9f13c958927b0f40.pdf",
+            "bytes": 13645638,
+            "sha256": "fd7b3d8df6f33ddf92b4e332d82d7fb143cddb3cfe125c2d9f13c958927b0f40"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/a4499697f95cff142325223dee3ef1ea1f3de5a49089e126018f3382824f42d4.pptx",
+            "bytes": 14734794,
+            "sha256": "a4499697f95cff142325223dee3ef1ea1f3de5a49089e126018f3382824f42d4"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/fd7b3d8df6f33ddf92b4e332d82d7fb143cddb3cfe125c2d9f13c958927b0f40.pdf",
+        "pdfBytes": 13645638,
+        "pptx": "https://assets.acuity.institute/library/assets/a4499697f95cff142325223dee3ef1ea1f3de5a49089e126018f3382824f42d4.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "explainer_overview",
       "youtubeUrl": "https://www.youtube.com/watch?v=7thvmO0Up7g",
@@ -16262,7 +16318,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-rhys-davids-digha-nikaya-part-1-1899",
+        "title": "Dialogues of the Buddha (Digha Nikaya), Part I — visual overview",
+        "sourceBookIds": [
+          "rhys-davids-digha-nikaya-part-1-1899"
+        ],
+        "language": "English",
+        "pages": 14,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/6571a25c6206feff650d96b6839598fa99189a59531f89069831bee96b211558.pdf",
+            "bytes": 17112957,
+            "sha256": "6571a25c6206feff650d96b6839598fa99189a59531f89069831bee96b211558"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/05d1e590f8094fde07a34afd68d44f820ce987306f820da375868ba73bd97c7c.pptx",
+            "bytes": 18765859,
+            "sha256": "05d1e590f8094fde07a34afd68d44f820ce987306f820da375868ba73bd97c7c"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/6571a25c6206feff650d96b6839598fa99189a59531f89069831bee96b211558.pdf",
+        "pdfBytes": 17112957,
+        "pptx": "https://assets.acuity.institute/library/assets/05d1e590f8094fde07a34afd68d44f820ce987306f820da375868ba73bd97c7c.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=BzuQEA3uZcg",
@@ -17715,7 +17799,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-schaff-npnf-augustine-city-of-god-1887",
+        "title": "Nicene and Post-Nicene Fathers, First Series, Vol. II: St. Augustine's City of God and Christian Doctrine — visual overview",
+        "sourceBookIds": [
+          "schaff-npnf-augustine-city-of-god-1887"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/90d4ac257a124400a33ecc7b6685971667e7d21f997022f145c153a006785292.pdf",
+            "bytes": 18702585,
+            "sha256": "90d4ac257a124400a33ecc7b6685971667e7d21f997022f145c153a006785292"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/f4f61ef5264ec50cc8301016462ef959bcc59fff85b914f8fc321f9eee10b291.pptx",
+            "bytes": 20083114,
+            "sha256": "f4f61ef5264ec50cc8301016462ef959bcc59fff85b914f8fc321f9eee10b291"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/90d4ac257a124400a33ecc7b6685971667e7d21f997022f145c153a006785292.pdf",
+        "pdfBytes": 18702585,
+        "pptx": "https://assets.acuity.institute/library/assets/f4f61ef5264ec50cc8301016462ef959bcc59fff85b914f8fc321f9eee10b291.pptx"
+      }
+    ]
   },
   {
     "id": "nicene-post-nicene-fathers-second-series-vol-11",
@@ -17803,7 +17915,35 @@
       "present": false
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-sujato-numbered-discourses-anguttara-nikaya-2026",
+        "title": "Numbered Discourses (Anguttara Nikaya, SuttaCentral Edition) — visual overview",
+        "sourceBookIds": [
+          "sujato-numbered-discourses-anguttara-nikaya-2026"
+        ],
+        "language": "English",
+        "pages": 20,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/89ef55b738e9e076471ccb1a0b5babcd9798e6f85bc6b789f1e0d7466c81ed9d.pdf",
+            "bytes": 23558298,
+            "sha256": "89ef55b738e9e076471ccb1a0b5babcd9798e6f85bc6b789f1e0d7466c81ed9d"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/83208ada5849e377a3e7de6a3decefd6682940c8c01a990c20f7e2074e71f6ae.pptx",
+            "bytes": 25549538,
+            "sha256": "83208ada5849e377a3e7de6a3decefd6682940c8c01a990c20f7e2074e71f6ae"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/89ef55b738e9e076471ccb1a0b5babcd9798e6f85bc6b789f1e0d7466c81ed9d.pdf",
+        "pdfBytes": 23558298,
+        "pptx": "https://assets.acuity.institute/library/assets/83208ada5849e377a3e7de6a3decefd6682940c8c01a990c20f7e2074e71f6ae.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "explainer_overview",
       "youtubeUrl": "https://www.youtube.com/watch?v=DP2ossycC_g",
@@ -18362,7 +18502,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-rhys-davids-therigatha-1909",
+        "title": "Psalms of the Early Buddhists, I: Psalms of the Sisters (Therigatha) — visual overview",
+        "sourceBookIds": [
+          "rhys-davids-therigatha-1909"
+        ],
+        "language": "English",
+        "pages": 17,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/63ecbd311543a042df10f80ad1264dbae6cb9dcf30c822da5f14c9c058893cad.pdf",
+            "bytes": 19128799,
+            "sha256": "63ecbd311543a042df10f80ad1264dbae6cb9dcf30c822da5f14c9c058893cad"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/b921d633210d25415146a71c285dde4590669ff193d180dee23871d0748112ca.pptx",
+            "bytes": 20902996,
+            "sha256": "b921d633210d25415146a71c285dde4590669ff193d180dee23871d0748112ca"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/63ecbd311543a042df10f80ad1264dbae6cb9dcf30c822da5f14c9c058893cad.pdf",
+        "pdfBytes": 19128799,
+        "pptx": "https://assets.acuity.institute/library/assets/b921d633210d25415146a71c285dde4590669ff193d180dee23871d0748112ca.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=cX5XDanjaQI",
@@ -18421,7 +18589,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-taylor-pirqe-aboth-1897",
+        "title": "Sayings of the Jewish Fathers (Pirqe Aboth) — visual overview",
+        "sourceBookIds": [
+          "taylor-pirqe-aboth-1897"
+        ],
+        "language": "English",
+        "pages": 16,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/95d52b17028939c297e409578080828c3ef7c89c59d358b5be779e1158ebf31b.pdf",
+            "bytes": 19060493,
+            "sha256": "95d52b17028939c297e409578080828c3ef7c89c59d358b5be779e1158ebf31b"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/42b7b7f5f2c6eb91a6ab1472ad8d7ce45276b5bd9d902aedc4297cebfb024512.pptx",
+            "bytes": 20470427,
+            "sha256": "42b7b7f5f2c6eb91a6ab1472ad8d7ce45276b5bd9d902aedc4297cebfb024512"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/95d52b17028939c297e409578080828c3ef7c89c59d358b5be779e1158ebf31b.pdf",
+        "pdfBytes": 19060493,
+        "pptx": "https://assets.acuity.institute/library/assets/42b7b7f5f2c6eb91a6ab1472ad8d7ce45276b5bd9d902aedc4297cebfb024512.pptx"
+      }
+    ]
   },
   {
     "id": "rumi-divani-shamsi-tabriz-nicholson-1898",
@@ -19210,7 +19406,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-woodroffe-mahanirvana-tantra-1913",
+        "title": "Tantra of the Great Liberation (Mahanirvana Tantra) — visual overview",
+        "sourceBookIds": [
+          "woodroffe-mahanirvana-tantra-1913"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/8091612596ddc5c470e11528aa00ae4506f9dd27e0f974f3c6a92aa0b6401e15.pdf",
+            "bytes": 16867874,
+            "sha256": "8091612596ddc5c470e11528aa00ae4506f9dd27e0f974f3c6a92aa0b6401e15"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/1be7e8c478bb8b564756435085f3a92379ad19a1ac9de96074f33ca455e1a345.pptx",
+            "bytes": 18310736,
+            "sha256": "1be7e8c478bb8b564756435085f3a92379ad19a1ac9de96074f33ca455e1a345"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/8091612596ddc5c470e11528aa00ae4506f9dd27e0f974f3c6a92aa0b6401e15.pdf",
+        "pdfBytes": 16867874,
+        "pptx": "https://assets.acuity.institute/library/assets/1be7e8c478bb8b564756435085f3a92379ad19a1ac9de96074f33ca455e1a345.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=cS3HB2rnj3k",
@@ -19356,7 +19580,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-charles-apocalypse-of-baruch-1896",
+        "title": "The Apocalypse of Baruch (2 Baruch) — visual overview",
+        "sourceBookIds": [
+          "charles-apocalypse-of-baruch-1896"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/ec56c559728d4a0c78c665dd923820e9532ff1f79bce106d0f8f4e7e1016818a.pdf",
+            "bytes": 16868967,
+            "sha256": "ec56c559728d4a0c78c665dd923820e9532ff1f79bce106d0f8f4e7e1016818a"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/40ce647fc83e300bc0cc601f85df484d02ae2f4248c894713e73fc32aec7821d.pptx",
+            "bytes": 18033595,
+            "sha256": "40ce647fc83e300bc0cc601f85df484d02ae2f4248c894713e73fc32aec7821d"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/ec56c559728d4a0c78c665dd923820e9532ff1f79bce106d0f8f4e7e1016818a.pdf",
+        "pdfBytes": 16868967,
+        "pptx": "https://assets.acuity.institute/library/assets/40ce647fc83e300bc0cc601f85df484d02ae2f4248c894713e73fc32aec7821d.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=V_nVrkaWCJU",
@@ -19408,7 +19660,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-james-apocryphal-new-testament-1924",
+        "title": "The Apocryphal New Testament — visual overview",
+        "sourceBookIds": [
+          "james-apocryphal-new-testament-1924"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/7fffb6808ef2503e2c74ee70097cab5f3332ca396b1360b3746753938b9a77fe.pdf",
+            "bytes": 14039778,
+            "sha256": "7fffb6808ef2503e2c74ee70097cab5f3332ca396b1360b3746753938b9a77fe"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/3362cbd4cf8677f3ad8596a09a9e5ca9d6b26f824340d23f91bbd2c0c1776814.pptx",
+            "bytes": 15241011,
+            "sha256": "3362cbd4cf8677f3ad8596a09a9e5ca9d6b26f824340d23f91bbd2c0c1776814"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/7fffb6808ef2503e2c74ee70097cab5f3332ca396b1360b3746753938b9a77fe.pdf",
+        "pdfBytes": 14039778,
+        "pptx": "https://assets.acuity.institute/library/assets/3362cbd4cf8677f3ad8596a09a9e5ca9d6b26f824340d23f91bbd2c0c1776814.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=QlHW5mRza08",
@@ -19467,7 +19747,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-charles-ascension-of-isaiah-1900",
+        "title": "The Ascension of Isaiah — visual overview",
+        "sourceBookIds": [
+          "charles-ascension-of-isaiah-1900"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/4b3b93ec6960d95f7bdf5990921cc779cfaa9eec4b2cedf0c45341761726d148.pdf",
+            "bytes": 15068077,
+            "sha256": "4b3b93ec6960d95f7bdf5990921cc779cfaa9eec4b2cedf0c45341761726d148"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/2a44febe139a79b1bf452facfbc672ec34bc7e4170b15f54edb6a703569caafc.pptx",
+            "bytes": 16321638,
+            "sha256": "2a44febe139a79b1bf452facfbc672ec34bc7e4170b15f54edb6a703569caafc"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/4b3b93ec6960d95f7bdf5990921cc779cfaa9eec4b2cedf0c45341761726d148.pdf",
+        "pdfBytes": 15068077,
+        "pptx": "https://assets.acuity.institute/library/assets/2a44febe139a79b1bf452facfbc672ec34bc7e4170b15f54edb6a703569caafc.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=13rCLtGiuh4",
@@ -20283,7 +20591,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-augustine-confessions-pusey-1909",
+        "title": "The Confessions of St. Augustine — visual overview",
+        "sourceBookIds": [
+          "augustine-confessions-pusey-1909"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/dfbe603ae7f70c675a7a8f9a89cb9323dcadb406013854dcd0ae728ea86fe83c.pdf",
+            "bytes": 16234677,
+            "sha256": "dfbe603ae7f70c675a7a8f9a89cb9323dcadb406013854dcd0ae728ea86fe83c"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/f76ed008a5959d33a408d56a5ea9d38d99a1c1930bbe87ee6099aae0b69f9a97.pptx",
+            "bytes": 17726638,
+            "sha256": "f76ed008a5959d33a408d56a5ea9d38d99a1c1930bbe87ee6099aae0b69f9a97"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/dfbe603ae7f70c675a7a8f9a89cb9323dcadb406013854dcd0ae728ea86fe83c.pdf",
+        "pdfBytes": 16234677,
+        "pptx": "https://assets.acuity.institute/library/assets/f76ed008a5959d33a408d56a5ea9d38d99a1c1930bbe87ee6099aae0b69f9a97.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=KiPJq7-5lH4",
@@ -23187,7 +23523,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-cowell-jataka-vol-2-rouse-1895",
+        "title": "The Jataka; or, Stories of the Buddha's Former Births, Vol. II — visual overview",
+        "sourceBookIds": [
+          "cowell-jataka-vol-2-rouse-1895"
+        ],
+        "language": "English",
+        "pages": 15,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/3e5c3e237c7599e17827e1fabd40498f775db97f4b7ab9289c6bff92e694917b.pdf",
+            "bytes": 19054372,
+            "sha256": "3e5c3e237c7599e17827e1fabd40498f775db97f4b7ab9289c6bff92e694917b"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/a6a5d2a620a863c3fefe7b97e4a431604e3e12fa141af744c4623ef0c8b6be3e.pptx",
+            "bytes": 20834747,
+            "sha256": "a6a5d2a620a863c3fefe7b97e4a431604e3e12fa141af744c4623ef0c8b6be3e"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/3e5c3e237c7599e17827e1fabd40498f775db97f4b7ab9289c6bff92e694917b.pdf",
+        "pdfBytes": 19054372,
+        "pptx": "https://assets.acuity.institute/library/assets/a6a5d2a620a863c3fefe7b97e4a431604e3e12fa141af744c4623ef0c8b6be3e.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=hGjnV7M83Mo",
@@ -23568,7 +23932,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-palladius-lausiac-history-clarke-1918",
+        "title": "The Lausiac History of Palladius — visual overview",
+        "sourceBookIds": [
+          "palladius-lausiac-history-clarke-1918"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/203fbb0662bd06ada208b1e72fc379a9f89c3b78686afdd2cac4ce4da06b75c9.pdf",
+            "bytes": 13512952,
+            "sha256": "203fbb0662bd06ada208b1e72fc379a9f89c3b78686afdd2cac4ce4da06b75c9"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/28982cd5353fa6a8bf578755fef5e73eb56df0a92affec384587a78a0c8e05e5.pptx",
+            "bytes": 14352890,
+            "sha256": "28982cd5353fa6a8bf578755fef5e73eb56df0a92affec384587a78a0c8e05e5"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/203fbb0662bd06ada208b1e72fc379a9f89c3b78686afdd2cac4ce4da06b75c9.pdf",
+        "pdfBytes": 13512952,
+        "pptx": "https://assets.acuity.institute/library/assets/28982cd5353fa6a8bf578755fef5e73eb56df0a92affec384587a78a0c8e05e5.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=gHmOFeXGSng",
@@ -25498,7 +25890,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": []
+    "overviews": [
+      {
+        "id": "overview-palmer-quran-sbe-vol-6-1880",
+        "title": "The Sacred Books of the East - The Qur'an Part I (SBE Vol. VI) — visual overview",
+        "sourceBookIds": [
+          "palmer-quran-sbe-vol-6-1880"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/324d97679a65c0d9425815bd6a4a04c6ec777115b4868ff11e1b7dde535a757b.pdf",
+            "bytes": 17023120,
+            "sha256": "324d97679a65c0d9425815bd6a4a04c6ec777115b4868ff11e1b7dde535a757b"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/fe048aeba566ee66f72e4d88d64fc3b6c6d265fc47211d588fa9ec00f727607d.pptx",
+            "bytes": 18740675,
+            "sha256": "fe048aeba566ee66f72e4d88d64fc3b6c6d265fc47211d588fa9ec00f727607d"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/324d97679a65c0d9425815bd6a4a04c6ec777115b4868ff11e1b7dde535a757b.pdf",
+        "pdfBytes": 17023120,
+        "pptx": "https://assets.acuity.institute/library/assets/fe048aeba566ee66f72e4d88d64fc3b6c6d265fc47211d588fa9ec00f727607d.pptx"
+      }
+    ]
   },
   {
     "id": "hilton-scale-of-perfection-underhill-1923",
@@ -26202,7 +26622,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-charles-testaments-of-the-twelve-patriarchs-1908",
+        "title": "The Testaments of the Twelve Patriarchs — visual overview",
+        "sourceBookIds": [
+          "charles-testaments-of-the-twelve-patriarchs-1908"
+        ],
+        "language": "English",
+        "pages": 12,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/bb884a7a49d2781bf218b9b5eb833367c97d459dea073f85ad16ae089c140afc.pdf",
+            "bytes": 12171239,
+            "sha256": "bb884a7a49d2781bf218b9b5eb833367c97d459dea073f85ad16ae089c140afc"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/8f50ae4d5ba4a445635cf7f8bb76a98a2d78d536239fd23b066bceab1c3978da.pptx",
+            "bytes": 13156122,
+            "sha256": "8f50ae4d5ba4a445635cf7f8bb76a98a2d78d536239fd23b066bceab1c3978da"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/bb884a7a49d2781bf218b9b5eb833367c97d459dea073f85ad16ae089c140afc.pdf",
+        "pdfBytes": 12171239,
+        "pptx": "https://assets.acuity.institute/library/assets/8f50ae4d5ba4a445635cf7f8bb76a98a2d78d536239fd23b066bceab1c3978da.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=__qgFnDRR1c",
@@ -27198,7 +27646,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-origen-contra-celsum-crombie-1872",
+        "title": "The Writings of Origen, Vol. 2 (Contra Celsum) — visual overview",
+        "sourceBookIds": [
+          "origen-contra-celsum-crombie-1872"
+        ],
+        "language": "English",
+        "pages": 13,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/c9bcbd8a17d4e054f54ef14e164262fd2e9b0d925a9dc268850907bdea788825.pdf",
+            "bytes": 13580393,
+            "sha256": "c9bcbd8a17d4e054f54ef14e164262fd2e9b0d925a9dc268850907bdea788825"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/89746e75769917cbb4aaf2111a6d612d8ee6d6fd3d261be3167b6b1d918c619c.pptx",
+            "bytes": 14629734,
+            "sha256": "89746e75769917cbb4aaf2111a6d612d8ee6d6fd3d261be3167b6b1d918c619c"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/c9bcbd8a17d4e054f54ef14e164262fd2e9b0d925a9dc268850907bdea788825.pdf",
+        "pdfBytes": 13580393,
+        "pptx": "https://assets.acuity.institute/library/assets/89746e75769917cbb4aaf2111a6d612d8ee6d6fd3d261be3167b6b1d918c619c.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=OHeQAJWHJ4A",
@@ -27458,7 +27934,35 @@
       "present": true
     },
     "kind": "book",
-    "overviews": [],
+    "overviews": [
+      {
+        "id": "overview-evans-wentz-milarepa-1928",
+        "title": "Tibet's Great Yogi Milarepa — visual overview",
+        "sourceBookIds": [
+          "evans-wentz-milarepa-1928"
+        ],
+        "language": "English",
+        "pages": 20,
+        "imageOnly": true,
+        "assets": [
+          {
+            "format": "pdf",
+            "url": "https://assets.acuity.institute/library/assets/34cda69314915acaff046e60c0a89589398bf4c3adbeea15094854e6d2faa976.pdf",
+            "bytes": 22380513,
+            "sha256": "34cda69314915acaff046e60c0a89589398bf4c3adbeea15094854e6d2faa976"
+          },
+          {
+            "format": "pptx",
+            "url": "https://assets.acuity.institute/library/assets/ec0a2f733bdcf03b170660a70881930595a898b73ba9b295414b352f3524fbb0.pptx",
+            "bytes": 23795796,
+            "sha256": "ec0a2f733bdcf03b170660a70881930595a898b73ba9b295414b352f3524fbb0"
+          }
+        ],
+        "pdf": "https://assets.acuity.institute/library/assets/34cda69314915acaff046e60c0a89589398bf4c3adbeea15094854e6d2faa976.pdf",
+        "pdfBytes": 22380513,
+        "pptx": "https://assets.acuity.institute/library/assets/ec0a2f733bdcf03b170660a70881930595a898b73ba9b295414b352f3524fbb0.pptx"
+      }
+    ],
     "audio": {
       "mediaType": "audiobook_single",
       "youtubeUrl": "https://www.youtube.com/watch?v=6AomKZKsriI",

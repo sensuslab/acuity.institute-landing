@@ -4458,6 +4458,456 @@
           "sha256": "2a474275b2f633125818d2aa7f1d2bc08c304f6d6c04f5601a9ccdd438809a79"
         }
       ]
+    },
+    {
+      "title": "Ante-Nicene Fathers, Vol. I: The Apostolic Fathers, Justin Martyr, and Irenaeus (Against Heresies) — visual overview",
+      "sourceBookIds": [
+        "schaff-ante-nicene-fathers-vol-1-1885"
+      ],
+      "language": "English",
+      "pages": 14,
+      "imageOnly": true,
+      "id": "overview-schaff-ante-nicene-fathers-vol-1-1885",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/schaff-ante-nicene-fathers-vol-1-1885/f01687a91e75.pdf",
+          "bytes": 12685812,
+          "sha256": "f01687a91e75a939f52a9e9d753f08de275e913a50abb744a0d00145e20da650"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/schaff-ante-nicene-fathers-vol-1-1885/94bff0d5fb35.pptx",
+          "bytes": 13687151,
+          "sha256": "94bff0d5fb3551c61c636ce9e38458968a0bed0b3311769b4aa80349ec4f238f"
+        }
+      ]
+    },
+    {
+      "title": "Carmina Gadelica, Volume II — visual overview",
+      "sourceBookIds": [
+        "carmina-gadelica-carmichael-vol-2-1900"
+      ],
+      "language": "English",
+      "pages": 10,
+      "imageOnly": true,
+      "id": "overview-carmina-gadelica-carmichael-vol-2-1900",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/carmina-gadelica-carmichael-vol-2-1900/fd7b3d8df6f3.pdf",
+          "bytes": 13645638,
+          "sha256": "fd7b3d8df6f33ddf92b4e332d82d7fb143cddb3cfe125c2d9f13c958927b0f40"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/carmina-gadelica-carmichael-vol-2-1900/a4499697f95c.pptx",
+          "bytes": 14734794,
+          "sha256": "a4499697f95cff142325223dee3ef1ea1f3de5a49089e126018f3382824f42d4"
+        }
+      ]
+    },
+    {
+      "title": "Dialogues of the Buddha (Digha Nikaya), Part I — visual overview",
+      "sourceBookIds": [
+        "rhys-davids-digha-nikaya-part-1-1899"
+      ],
+      "language": "English",
+      "pages": 14,
+      "imageOnly": true,
+      "id": "overview-rhys-davids-digha-nikaya-part-1-1899",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/rhys-davids-digha-nikaya-part-1-1899/6571a25c6206.pdf",
+          "bytes": 17112957,
+          "sha256": "6571a25c6206feff650d96b6839598fa99189a59531f89069831bee96b211558"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/rhys-davids-digha-nikaya-part-1-1899/05d1e590f809.pptx",
+          "bytes": 18765859,
+          "sha256": "05d1e590f8094fde07a34afd68d44f820ce987306f820da375868ba73bd97c7c"
+        }
+      ]
+    },
+    {
+      "title": "Nicene and Post-Nicene Fathers, First Series, Vol. II: St. Augustine's City of God and Christian Doctrine — visual overview",
+      "sourceBookIds": [
+        "schaff-npnf-augustine-city-of-god-1887"
+      ],
+      "language": "English",
+      "pages": 15,
+      "imageOnly": true,
+      "id": "overview-schaff-npnf-augustine-city-of-god-1887",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/schaff-npnf-augustine-city-of-god-1887/90d4ac257a12.pdf",
+          "bytes": 18702585,
+          "sha256": "90d4ac257a124400a33ecc7b6685971667e7d21f997022f145c153a006785292"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/schaff-npnf-augustine-city-of-god-1887/f4f61ef5264e.pptx",
+          "bytes": 20083114,
+          "sha256": "f4f61ef5264ec50cc8301016462ef959bcc59fff85b914f8fc321f9eee10b291"
+        }
+      ]
+    },
+    {
+      "title": "Numbered Discourses (Anguttara Nikaya, SuttaCentral Edition) — visual overview",
+      "sourceBookIds": [
+        "sujato-numbered-discourses-anguttara-nikaya-2026"
+      ],
+      "language": "English",
+      "pages": 20,
+      "imageOnly": true,
+      "id": "overview-sujato-numbered-discourses-anguttara-nikaya-2026",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/sujato-numbered-discourses-anguttara-nikaya-2026/89ef55b738e9.pdf",
+          "bytes": 23558298,
+          "sha256": "89ef55b738e9e076471ccb1a0b5babcd9798e6f85bc6b789f1e0d7466c81ed9d"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/sujato-numbered-discourses-anguttara-nikaya-2026/83208ada5849.pptx",
+          "bytes": 25549538,
+          "sha256": "83208ada5849e377a3e7de6a3decefd6682940c8c01a990c20f7e2074e71f6ae"
+        }
+      ]
+    },
+    {
+      "title": "Psalms of the Early Buddhists, I: Psalms of the Sisters (Therigatha) — visual overview",
+      "sourceBookIds": [
+        "rhys-davids-therigatha-1909"
+      ],
+      "language": "English",
+      "pages": 17,
+      "imageOnly": true,
+      "id": "overview-rhys-davids-therigatha-1909",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/rhys-davids-therigatha-1909/63ecbd311543.pdf",
+          "bytes": 19128799,
+          "sha256": "63ecbd311543a042df10f80ad1264dbae6cb9dcf30c822da5f14c9c058893cad"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/rhys-davids-therigatha-1909/b921d633210d.pptx",
+          "bytes": 20902996,
+          "sha256": "b921d633210d25415146a71c285dde4590669ff193d180dee23871d0748112ca"
+        }
+      ]
+    },
+    {
+      "title": "Sayings of the Jewish Fathers (Pirqe Aboth) — visual overview",
+      "sourceBookIds": [
+        "taylor-pirqe-aboth-1897"
+      ],
+      "language": "English",
+      "pages": 16,
+      "imageOnly": true,
+      "id": "overview-taylor-pirqe-aboth-1897",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/taylor-pirqe-aboth-1897/95d52b170289.pdf",
+          "bytes": 19060493,
+          "sha256": "95d52b17028939c297e409578080828c3ef7c89c59d358b5be779e1158ebf31b"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/taylor-pirqe-aboth-1897/42b7b7f5f2c6.pptx",
+          "bytes": 20470427,
+          "sha256": "42b7b7f5f2c6eb91a6ab1472ad8d7ce45276b5bd9d902aedc4297cebfb024512"
+        }
+      ]
+    },
+    {
+      "title": "Tantra of the Great Liberation (Mahanirvana Tantra) — visual overview",
+      "sourceBookIds": [
+        "woodroffe-mahanirvana-tantra-1913"
+      ],
+      "language": "English",
+      "pages": 15,
+      "imageOnly": true,
+      "id": "overview-woodroffe-mahanirvana-tantra-1913",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/woodroffe-mahanirvana-tantra-1913/8091612596dd.pdf",
+          "bytes": 16867874,
+          "sha256": "8091612596ddc5c470e11528aa00ae4506f9dd27e0f974f3c6a92aa0b6401e15"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/woodroffe-mahanirvana-tantra-1913/1be7e8c478bb.pptx",
+          "bytes": 18310736,
+          "sha256": "1be7e8c478bb8b564756435085f3a92379ad19a1ac9de96074f33ca455e1a345"
+        }
+      ]
+    },
+    {
+      "title": "The Apocalypse of Baruch (2 Baruch) — visual overview",
+      "sourceBookIds": [
+        "charles-apocalypse-of-baruch-1896"
+      ],
+      "language": "English",
+      "pages": 15,
+      "imageOnly": true,
+      "id": "overview-charles-apocalypse-of-baruch-1896",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/charles-apocalypse-of-baruch-1896/ec56c559728d.pdf",
+          "bytes": 16868967,
+          "sha256": "ec56c559728d4a0c78c665dd923820e9532ff1f79bce106d0f8f4e7e1016818a"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/charles-apocalypse-of-baruch-1896/40ce647fc83e.pptx",
+          "bytes": 18033595,
+          "sha256": "40ce647fc83e300bc0cc601f85df484d02ae2f4248c894713e73fc32aec7821d"
+        }
+      ]
+    },
+    {
+      "title": "The Apocryphal New Testament — visual overview",
+      "sourceBookIds": [
+        "james-apocryphal-new-testament-1924"
+      ],
+      "language": "English",
+      "pages": 12,
+      "imageOnly": true,
+      "id": "overview-james-apocryphal-new-testament-1924",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/james-apocryphal-new-testament-1924/7fffb6808ef2.pdf",
+          "bytes": 14039778,
+          "sha256": "7fffb6808ef2503e2c74ee70097cab5f3332ca396b1360b3746753938b9a77fe"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/james-apocryphal-new-testament-1924/3362cbd4cf86.pptx",
+          "bytes": 15241011,
+          "sha256": "3362cbd4cf8677f3ad8596a09a9e5ca9d6b26f824340d23f91bbd2c0c1776814"
+        }
+      ]
+    },
+    {
+      "title": "The Ascension of Isaiah — visual overview",
+      "sourceBookIds": [
+        "charles-ascension-of-isaiah-1900"
+      ],
+      "language": "English",
+      "pages": 12,
+      "imageOnly": true,
+      "id": "overview-charles-ascension-of-isaiah-1900",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/charles-ascension-of-isaiah-1900/4b3b93ec6960.pdf",
+          "bytes": 15068077,
+          "sha256": "4b3b93ec6960d95f7bdf5990921cc779cfaa9eec4b2cedf0c45341761726d148"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/charles-ascension-of-isaiah-1900/2a44febe139a.pptx",
+          "bytes": 16321638,
+          "sha256": "2a44febe139a79b1bf452facfbc672ec34bc7e4170b15f54edb6a703569caafc"
+        }
+      ]
+    },
+    {
+      "title": "The Confessions of St. Augustine — visual overview",
+      "sourceBookIds": [
+        "augustine-confessions-pusey-1909"
+      ],
+      "language": "English",
+      "pages": 13,
+      "imageOnly": true,
+      "id": "overview-augustine-confessions-pusey-1909",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/augustine-confessions-pusey-1909/dfbe603ae7f7.pdf",
+          "bytes": 16234677,
+          "sha256": "dfbe603ae7f70c675a7a8f9a89cb9323dcadb406013854dcd0ae728ea86fe83c"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/augustine-confessions-pusey-1909/f76ed008a595.pptx",
+          "bytes": 17726638,
+          "sha256": "f76ed008a5959d33a408d56a5ea9d38d99a1c1930bbe87ee6099aae0b69f9a97"
+        }
+      ]
+    },
+    {
+      "title": "The Jataka; or, Stories of the Buddha's Former Births, Vol. II — visual overview",
+      "sourceBookIds": [
+        "cowell-jataka-vol-2-rouse-1895"
+      ],
+      "language": "English",
+      "pages": 15,
+      "imageOnly": true,
+      "id": "overview-cowell-jataka-vol-2-rouse-1895",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/cowell-jataka-vol-2-rouse-1895/3e5c3e237c75.pdf",
+          "bytes": 19054372,
+          "sha256": "3e5c3e237c7599e17827e1fabd40498f775db97f4b7ab9289c6bff92e694917b"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/cowell-jataka-vol-2-rouse-1895/a6a5d2a620a8.pptx",
+          "bytes": 20834747,
+          "sha256": "a6a5d2a620a863c3fefe7b97e4a431604e3e12fa141af744c4623ef0c8b6be3e"
+        }
+      ]
+    },
+    {
+      "title": "The Lausiac History of Palladius — visual overview",
+      "sourceBookIds": [
+        "palladius-lausiac-history-clarke-1918"
+      ],
+      "language": "English",
+      "pages": 13,
+      "imageOnly": true,
+      "id": "overview-palladius-lausiac-history-clarke-1918",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/palladius-lausiac-history-clarke-1918/203fbb0662bd.pdf",
+          "bytes": 13512952,
+          "sha256": "203fbb0662bd06ada208b1e72fc379a9f89c3b78686afdd2cac4ce4da06b75c9"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/palladius-lausiac-history-clarke-1918/28982cd5353f.pptx",
+          "bytes": 14352890,
+          "sha256": "28982cd5353fa6a8bf578755fef5e73eb56df0a92affec384587a78a0c8e05e5"
+        }
+      ]
+    },
+    {
+      "title": "The Sacred Books of the East - The Qur'an Part I (SBE Vol. VI) — visual overview",
+      "sourceBookIds": [
+        "palmer-quran-sbe-vol-6-1880"
+      ],
+      "language": "English",
+      "pages": 12,
+      "imageOnly": true,
+      "id": "overview-palmer-quran-sbe-vol-6-1880",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/palmer-quran-sbe-vol-6-1880/324d97679a65.pdf",
+          "bytes": 17023120,
+          "sha256": "324d97679a65c0d9425815bd6a4a04c6ec777115b4868ff11e1b7dde535a757b"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/palmer-quran-sbe-vol-6-1880/fe048aeba566.pptx",
+          "bytes": 18740675,
+          "sha256": "fe048aeba566ee66f72e4d88d64fc3b6c6d265fc47211d588fa9ec00f727607d"
+        }
+      ]
+    },
+    {
+      "title": "The Testaments of the Twelve Patriarchs — visual overview",
+      "sourceBookIds": [
+        "charles-testaments-of-the-twelve-patriarchs-1908"
+      ],
+      "language": "English",
+      "pages": 12,
+      "imageOnly": true,
+      "id": "overview-charles-testaments-of-the-twelve-patriarchs-1908",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/charles-testaments-of-the-twelve-patriarchs-1908/bb884a7a49d2.pdf",
+          "bytes": 12171239,
+          "sha256": "bb884a7a49d2781bf218b9b5eb833367c97d459dea073f85ad16ae089c140afc"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/charles-testaments-of-the-twelve-patriarchs-1908/8f50ae4d5ba4.pptx",
+          "bytes": 13156122,
+          "sha256": "8f50ae4d5ba4a445635cf7f8bb76a98a2d78d536239fd23b066bceab1c3978da"
+        }
+      ]
+    },
+    {
+      "title": "The Writings of Origen, Vol. 2 (Contra Celsum) — visual overview",
+      "sourceBookIds": [
+        "origen-contra-celsum-crombie-1872"
+      ],
+      "language": "English",
+      "pages": 13,
+      "imageOnly": true,
+      "id": "overview-origen-contra-celsum-crombie-1872",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/origen-contra-celsum-crombie-1872/c9bcbd8a17d4.pdf",
+          "bytes": 13580393,
+          "sha256": "c9bcbd8a17d4e054f54ef14e164262fd2e9b0d925a9dc268850907bdea788825"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/origen-contra-celsum-crombie-1872/89746e757699.pptx",
+          "bytes": 14629734,
+          "sha256": "89746e75769917cbb4aaf2111a6d612d8ee6d6fd3d261be3167b6b1d918c619c"
+        }
+      ]
+    },
+    {
+      "title": "Tibet's Great Yogi Milarepa — visual overview",
+      "sourceBookIds": [
+        "evans-wentz-milarepa-1928"
+      ],
+      "language": "English",
+      "pages": 20,
+      "imageOnly": true,
+      "id": "overview-evans-wentz-milarepa-1928",
+      "resourceRole": "visual-overview",
+      "assets": [
+        {
+          "format": "pdf",
+          "url": "/library/overviews/evans-wentz-milarepa-1928/34cda6931491.pdf",
+          "bytes": 22380513,
+          "sha256": "34cda69314915acaff046e60c0a89589398bf4c3adbeea15094854e6d2faa976"
+        },
+        {
+          "format": "pptx",
+          "url": "/library/overviews/evans-wentz-milarepa-1928/ec0a2f733bdc.pptx",
+          "bytes": 23795796,
+          "sha256": "ec0a2f733bdcf03b170660a70881930595a898b73ba9b295414b352f3524fbb0"
+        }
+      ]
     }
   ]
 }
