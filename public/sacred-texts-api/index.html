@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Sacred Texts MCP · Free API access | Acuity Institute</title>
+<meta name="description" content="Free, rate-limited access to the Acuity sacred-text library through MCP and REST: source-bound passages with citations for study and research. Get a free API key or sign in from your MCP client." />
+<link rel="canonical" href="https://texts.acuity.institute/" />
+<meta property="og:site_name" content="Acuity Institute" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Sacred Texts MCP · Free API access" />
+<meta property="og:description" content="Free, rate-limited MCP and REST access to public-domain sacred and esoteric texts, with citations." />
+<meta property="og:url" content="https://texts.acuity.institute/" />
+<meta property="og:image" content="https://acuity.institute/og.png" />
+<meta name="theme-color" content="#09090f" />
+<link rel="icon" href="https://acuity.institute/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="https://acuity.institute/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=JetBrains+Mono&family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+:root{--void:#09090f;--void2:#14111f;--gold:#d4a94a;--gold2:#f3d38a;--ink:#fafafa;--mute:#b9b4c6;--line:rgba(212,169,74,.28)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--void);color:var(--ink);font:300 17px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+main{max-width:48rem;margin:0 auto;padding:2.5rem 1.25rem 5rem}
+a{color:var(--gold2);text-underline-offset:3px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(2.3rem,7vw,3.4rem);margin:.4rem 0 .8rem;text-align:center}
+h2{font-size:1.75rem;margin:3rem 0 .8rem;background:linear-gradient(90deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h3{font-size:1.3rem;margin:1.6rem 0 .4rem;color:var(--gold2)}
+.mark{display:block;text-align:center;font:500 .72rem/1 "JetBrains Mono",monospace;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);text-decoration:none;min-height:44px;padding-top:14px}
+.lead{text-align:center;color:var(--mute);max-width:36rem;margin:0 auto 1.6rem}
+.portal{display:block;margin:1.2rem auto .4rem;width:min(220px,55vw);height:auto;filter:drop-shadow(0 0 14px rgba(243,211,138,.35))}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin:1.4rem 0 .4rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;min-width:44px;padding:0 1.4rem;border-radius:999px;font:500 .95rem Inter,sans-serif;text-decoration:none;
+  border:1px solid var(--gold);color:var(--void);background:linear-gradient(90deg,var(--gold),var(--gold2));box-shadow:0 0 22px rgba(212,169,74,.25)}
+.btn.ghost{background:transparent;color:var(--gold2);box-shadow:none}
+.card{border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(20,17,31,.85),rgba(9,9,15,.85));padding:1.1rem 1.2rem;margin:1rem 0}
+.grid{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+ul{padding-left:1.2rem}li{margin:.25rem 0}
+code,pre{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.84rem}
+code{color:var(--gold2)}
+pre{background:#0f0d18;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;overflow-x:auto;-webkit-overflow-scrolling:touch;line-height:1.55;color:#e9e6f2}
+table{width:100%;border-collapse:collapse;font-size:.95rem}td,th{border-bottom:1px solid var(--line);padding:.55rem .4rem;text-align:left;vertical-align:top}th{font-weight:500;color:var(--gold2)}
+.note{color:var(--mute);font-size:.9rem}
+.env{font:.75rem "JetBrains Mono",monospace;color:var(--mute);text-align:center;margin-top:.4rem}
+footer{margin-top:3.5rem;border-top:1px solid var(--line);padding-top:1.2rem;color:var(--mute);font-size:.9rem;text-align:center}
+@media (prefers-reduced-motion:no-preference){.portal{animation:glow 6s ease-in-out infinite}@keyframes glow{50%{filter:drop-shadow(0 0 22px rgba(243,211,138,.55))}}}
+</style>
+</head>
+<body>
+<main>
+  <a class="mark" href="https://acuity.institute/">Acuity.Institute</a>
+
+  <svg class="portal" viewBox="0 0 200 240" role="img" aria-label="Arched portal">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4a94a"/><stop offset="1" stop-color="#f3d38a"/></linearGradient></defs>
+    <g fill="none" stroke="url(#g)" stroke-width="1.6" stroke-linecap="round">
+      <path d="M30 230V100a70 70 0 0 1 140 0v130"/>
+      <path d="M50 230V104a50 50 0 0 1 100 0v126" opacity=".7"/>
+      <path d="M70 230V110a30 30 0 0 1 60 0v120" opacity=".45"/>
+      <path d="M100 18v22M88 30h24" />
+      <path d="M20 230h160"/>
+      <circle cx="100" cy="128" r="9" opacity=".8"/>
+      <path d="M78 196h44M84 184h32M90 172h20" opacity=".55"/>
+    </g>
+  </svg>
+
+  <h1>Sacred Texts MCP</h1>
+  <p class="lead">Free, rate-limited access to the Acuity sacred-text library through MCP and REST. Ask in your own tools; get back source-bound passages with citations, for study and research.</p>
+  <div class="cta">
+    <a class="btn" data-href="{AUTH}/sign-in?next=/account%23member-key" href="#get-key">Get your free API key</a>
+    <a class="btn ghost" href="#connect">Connect an MCP client</a>
+  </div>
+  <p class="env" id="env-note"></p>
+
+  <h2 id="about">What it is</h2>
+  <div class="grid">
+    <div class="card"><h3>A library, not an oracle</h3><p>Over a hundred thousand passages from public-domain sacred and esoteric texts across traditions: scripture, mysticism, Gnosticism, Kabbalah, Sufism, Hermeticism and more.</p></div>
+    <div class="card"><h3>Source-bound answers</h3><p>Every result carries its title, tradition and source link. Your assistant writes the answer from those passages and cites them as [n], so claims can be checked.</p></div>
+    <div class="card"><h3>For study and research</h3><p>Thematic search, exact phrase lookup, comparison across traditions, parallels and sequential reading. Traditions are presented in their own terms.</p></div>
+  </div>
+
+  <h2 id="get-key">Get your free API key</h2>
+  <ol>
+    <li><a data-href="{AUTH}/sign-in?next=/account%23member-key" href="#">Sign in or create an Acuity account</a> (one account for every Acuity app).</li>
+    <li>On your <a data-href="{AUTH}/account#member-key" href="#">account page</a>, choose <strong>Generate key</strong>. The key starts with <code>acy_</code> and is shown once, so copy it then.</li>
+    <li>The page afterwards shows only a masked key. Choose <strong>Rotate key</strong> to replace it: the new key works at once and the old one stops.</li>
+  </ol>
+  <p class="note">One key per account. Keep it in your client's config or an environment variable, never in shared files or prompts.</p>
+
+  <h2 id="oauth">Or sign in from your MCP client</h2>
+  <p>Clients that support the MCP authorization spec (for example Claude, Cursor, VS Code, MCP Inspector and <code>mcp-remote</code>) need no key. Add the server URL without a header. On first use the client opens Acuity sign-in in your browser, you allow access, and the client keeps a short-lived token that it refreshes itself. Signing out of Acuity ends that access.</p>
+
+  <h2 id="connect">Connect</h2>
+  <h3>MCP client, with a key</h3>
+  <pre><code>{
+  "mcpServers": {
+    "sacred-texts": {
+      "url": "{MCP}/mcp",
+      "headers": { "Authorization": "Bearer YOUR_ACY_KEY" }
+    }
+  }
+}</code></pre>
+  <h3>MCP client, sign in (no key)</h3>
+  <pre><code>{
+  "mcpServers": {
+    "sacred-texts": { "url": "{MCP}/mcp" }
+  }
+}</code></pre>
+  <p class="note">Clients that only speak stdio can use <code>npx mcp-remote {MCP}/mcp</code> as the command (add <code>--header "Authorization: Bearer YOUR_ACY_KEY"</code> to use a key). The header <code>x-api-key: YOUR_ACY_KEY</code> also works anywhere a Bearer token does.</p>
+
+  <h3>REST</h3>
+  <pre><code>export ACY_KEY=acy_...   # your key
+
+# Search by meaning
+curl -s "{MCP}/v1/search" -H "Authorization: Bearer $ACY_KEY" \
+  -H "Content-Type: application/json" -d '{"query":"the stillness beyond thought","k":5}'
+
+# Numbered passages for a question, no server-written answer
+curl -s "{MCP}/v1/ask" -H "x-api-key: $ACY_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"question":"What do these texts say about silence?","k":6,"synthesize":false}'
+
+# One passage with its neighbours (# in the id is %23)
+curl -s "{MCP}/v1/passages/tao/ltw/ltw.txt.gz%2300003?neighbors=2" -H "x-api-key: $ACY_KEY"</code></pre>
+
+  <h2 id="limits">Limits and rules</h2>
+  <table>
+    <tr><th>Rate</th><td>60 requests a minute and 2,000 a day (UTC) per account. Keys and sign-ins share one allowance.</td></tr>
+    <tr><th>Over the limit</th><td><code>429</code> with a <code>Retry-After</code> header in seconds. The daily allowance resets at 00:00 UTC.</td></tr>
+    <tr><th>Keys</th><td>One active key per account, prefix <code>acy_</code>. Rotate at any time; a rotated or revoked key stops working within a minute.</td></tr>
+    <tr><th>Errors</th><td><code>401</code> missing or invalid key or token · <code>403</code> admin-only route · <code>503</code> sign-in service briefly unavailable.</td></tr>
+  </table>
+
+  <h2 id="privacy">Privacy</h2>
+  <p>Access is free. We keep your account email, your key in hashed form (we cannot read it back), and request counts needed to apply limits. We do not sell data. You can rotate or revoke your key, or sign out to end client access, at any time. See the <a href="https://acuity.institute/privacy/">privacy policy</a>.</p>
+
+  <h2 id="credits">Credits</h2>
+  <p>Texts come from <a href="https://sacred-texts.com" rel="noopener">sacred-texts.com</a>, the Internet Sacred Text Archive (public domain editions). Retrieval design adapted from <a href="https://github.com/artvandelay/sacred-text-llm" rel="noopener">artvandelay/sacred-text-llm</a>. Served by Acuity Institute.</p>
+
+  <footer><a href="https://acuity.institute/">Acuity.Institute</a> · Beyond the Horizon of Knowledge</footer>
+</main>
+<script>
+/* Hosts: MCP + REST at texts.acuity.institute, sign-in and keys at auth.acuity.institute.
+   Preview against the smoke services with ?env=smoke. */
+(function () {
+  var HOSTS = {
+    production: { MCP: "https://texts.acuity.institute", AUTH: "https://auth.acuity.institute" },
+    smoke: { MCP: "https://sacred-text-mcp-smoke-vector.up.railway.app", AUTH: "https://acuity-auth-smoke-staging.up.railway.app" }
+  };
+  var env = new URLSearchParams(location.search).get("env") === "smoke" ? "smoke" : "production";
+  var h = (window.ACUITY_API_HOSTS && window.ACUITY_API_HOSTS[env]) || HOSTS[env];
+  var fill = function (s) { return s.replace(/\{MCP\}/g, h.MCP).replace(/\{AUTH\}/g, h.AUTH); };
+  document.querySelectorAll("pre code, .note code").forEach(function (el) { el.textContent = fill(el.textContent); });
+  document.querySelectorAll("[data-href]").forEach(function (a) { a.href = fill(a.getAttribute("data-href")); });
+  if (env === "smoke") document.getElementById("env-note").textContent = "Preview: smoke-test services";
+})();
+</script>
+</body>
+</html>
