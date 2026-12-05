@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Sacred Texts MCP · Free API access | Acuity Institute</title>
 <meta name="description" content="Free, rate-limited access to the Acuity sacred-text library through MCP and REST: source-bound passages with citations for study and research. Get a free API key or sign in from your MCP client." />
-<link rel="canonical" href="https://acuity.institute/sacred-texts-api/" />
+<link rel="canonical" href="https://texts.acuity.institute/" />
 <meta property="og:site_name" content="Acuity Institute" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Sacred Texts MCP · Free API access" />
 <meta property="og:description" content="Free, rate-limited MCP and REST access to public-domain sacred and esoteric texts, with citations." />
-<meta property="og:url" content="https://acuity.institute/sacred-texts-api/" />
+<meta property="og:url" content="https://texts.acuity.institute/" />
 <meta property="og:image" content="https://acuity.institute/og.png" />
 <meta name="theme-color" content="#09090f" />
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="icon" href="https://acuity.institute/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="https://acuity.institute/apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=JetBrains+Mono&family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet" />
@@ -52,7 +52,7 @@ footer{margin-top:3.5rem;border-top:1px solid var(--line);padding-top:1.2rem;col
 </head>
 <body>
 <main>
-  <a class="mark" href="/">Acuity.Institute</a>
+  <a class="mark" href="https://acuity.institute/">Acuity.Institute</a>
 
   <svg class="portal" viewBox="0 0 200 240" role="img" aria-label="Arched portal">
     <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4a94a"/><stop offset="1" stop-color="#f3d38a"/></linearGradient></defs>
@@ -135,19 +135,19 @@ curl -s "{MCP}/v1/passages/tao/ltw/ltw.txt.gz%2300003?neighbors=2" -H "x-api-key
   </table>
 
   <h2 id="privacy">Privacy</h2>
-  <p>Access is free. We keep your account email, your key in hashed form (we cannot read it back), and request counts needed to apply limits. We do not sell data. You can rotate or revoke your key, or sign out to end client access, at any time. See the <a href="/privacy/">privacy policy</a>.</p>
+  <p>Access is free. We keep your account email, your key in hashed form (we cannot read it back), and request counts needed to apply limits. We do not sell data. You can rotate or revoke your key, or sign out to end client access, at any time. See the <a href="https://acuity.institute/privacy/">privacy policy</a>.</p>
 
   <h2 id="credits">Credits</h2>
   <p>Texts come from <a href="https://sacred-texts.com" rel="noopener">sacred-texts.com</a>, the Internet Sacred Text Archive (public domain editions). Retrieval design adapted from <a href="https://github.com/artvandelay/sacred-text-llm" rel="noopener">artvandelay/sacred-text-llm</a>. Served by Acuity Institute.</p>
 
-  <footer><a href="/">Acuity.Institute</a> · Beyond the Horizon of Knowledge</footer>
+  <footer><a href="https://acuity.institute/">Acuity.Institute</a> · Beyond the Horizon of Knowledge</footer>
 </main>
 <script>
-/* Hosts. Final public hosts are not decided yet: these defaults are placeholders.
+/* Hosts: MCP + REST at texts.acuity.institute, sign-in and keys at auth.acuity.institute.
    Preview against the smoke services with ?env=smoke. */
 (function () {
   var HOSTS = {
-    production: { MCP: "https://api.acuity.institute", AUTH: "https://auth.acuity.institute" },
+    production: { MCP: "https://texts.acuity.institute", AUTH: "https://auth.acuity.institute" },
     smoke: { MCP: "https://sacred-text-mcp-smoke-vector.up.railway.app", AUTH: "https://acuity-auth-smoke-staging.up.railway.app" }
   };
   var env = new URLSearchParams(location.search).get("env") === "smoke" ? "smoke" : "production";
