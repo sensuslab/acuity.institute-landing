@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { BookOpen, CalendarDays, ChevronDown, Clock, Compass, Headphones, Hexagon, List, PlayCircle, Route, Search, X } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { audioActionLabel, audioBadgeLabel, books as bundledBooks, isExplainerVideo, mergeBundledAudio, mergeCatalogueWithBundled } from '../data/library';
-import { fetchPublicLibrary } from '../data/publicLibrary';
+import { fetchPublicLibraryUpdate } from '../data/publicLibrary';
 import { buildTimeline, eras, featuredTimelineEntries, includeCodebaseRecords, matchesTimelineQuery, type TimelineEntry, type TimelineMode } from '../data/libraryTimeline';
 import AudioPlayerModal from '../components/AudioPlayerModal';
 import './libraryTimeline.css';
@@ -184,8 +184,11 @@ export default function LibraryTimelinePage() {
   const [books, setBooks] = useState(() => includeCodebaseRecords(bundledBooks));
   useEffect(() => {
     const controller = new AbortController();
-    void fetchPublicLibrary(controller.signal)
-      .then(catalogue => setBooks(mergeBundledAudio(includeCodebaseRecords(mergeCatalogueWithBundled(catalogue.books, bundledBooks).books), bundledBooks)))
+    void fetchPublicLibraryUpdate(controller.signal)
+      .then(catalogue => {
+        if (!catalogue) return;
+        setBooks(mergeBundledAudio(includeCodebaseRecords(mergeCatalogueWithBundled(catalogue.books, bundledBooks).books), bundledBooks));
+      })
       .catch(() => {
       // Use the same embedded catalogue as the Library if the live release is unavailable.
     });

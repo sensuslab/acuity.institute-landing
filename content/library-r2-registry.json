@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "sourceCommit": "0e750eb374de3746b974831c470a1979b024bc24",
+  "sourceCommit": "d2d865a60966d973e70a2931446aaadc8e705192",
   "bucket": "acuity",
   "baseUrl": "https://assets.acuity.institute",
   "assets": [
@@ -24276,9 +24276,777 @@
       "status": "verified",
       "verifiedAt": "2026-11-30T11:53:39.403246+00:00",
       "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "8948c4b2405df0e178abfe435ef9365360c9b38028f0b1a2d855ac6aaf980172",
+      "bytes": 64128814,
+      "key": "library/assets/8948c4b2405df0e178abfe435ef9365360c9b38028f0b1a2d855ac6aaf980172.epub",
+      "url": "https://assets.acuity.institute/library/assets/8948c4b2405df0e178abfe435ef9365360c9b38028f0b1a2d855ac6aaf980172.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/amphitheatrum-sapientiae-aeternae-khunrath-1609.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "amphitheatrum-sapientiae-aeternae-khunrath-1609"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:00:57.008789+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "ab59f1a9dd4c1d63725cbf326bbde382b627dd0e18826b73a652f42a62622de9",
+      "bytes": 15191707,
+      "key": "library/assets/ab59f1a9dd4c1d63725cbf326bbde382b627dd0e18826b73a652f42a62622de9.pdf",
+      "url": "https://assets.acuity.institute/library/assets/ab59f1a9dd4c1d63725cbf326bbde382b627dd0e18826b73a652f42a62622de9.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/amphitheatrum-sapientiae-aeternae-khunrath-1609.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "amphitheatrum-sapientiae-aeternae-khunrath-1609"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:49.382557+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "498c0a03ae8b5e8eefcb396008f427e15671bf91eebc3001eecc24222d36091d",
+      "bytes": 141606,
+      "key": "library/assets/498c0a03ae8b5e8eefcb396008f427e15671bf91eebc3001eecc24222d36091d.epub",
+      "url": "https://assets.acuity.institute/library/assets/498c0a03ae8b5e8eefcb396008f427e15671bf91eebc3001eecc24222d36091d.epub",
+      "legacyUrl": "/library/books/Esoteric/Theosophy/astral-plane-leadbeater-1895.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "astral-plane-leadbeater-1895"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:24.194408+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "27518a4b625b42626c888ef6ef0f00e345c76107ad29396f4c7d9cee9deb0d36",
+      "bytes": 1791612,
+      "key": "library/assets/27518a4b625b42626c888ef6ef0f00e345c76107ad29396f4c7d9cee9deb0d36.pdf",
+      "url": "https://assets.acuity.institute/library/assets/27518a4b625b42626c888ef6ef0f00e345c76107ad29396f4c7d9cee9deb0d36.pdf",
+      "legacyUrl": "/library/books/Esoteric/Theosophy/astral-plane-leadbeater-1895.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "astral-plane-leadbeater-1895"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:25.187587+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "783fe56cda6ff72f1c059b6f0f221f0ba1d5d404671a73d013ffcd09b64c3692",
+      "bytes": 68799176,
+      "key": "library/assets/783fe56cda6ff72f1c059b6f0f221f0ba1d5d404671a73d013ffcd09b64c3692.epub",
+      "url": "https://assets.acuity.institute/library/assets/783fe56cda6ff72f1c059b6f0f221f0ba1d5d404671a73d013ffcd09b64c3692.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/atalanta-fugiens-maier-1618.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "atalanta-fugiens-maier-1618"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:01:06.111241+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "4415b0546f821289c5b7460e3207cdf5443181fc8414080449c2824708b04cf3",
+      "bytes": 33010961,
+      "key": "library/assets/4415b0546f821289c5b7460e3207cdf5443181fc8414080449c2824708b04cf3.pdf",
+      "url": "https://assets.acuity.institute/library/assets/4415b0546f821289c5b7460e3207cdf5443181fc8414080449c2824708b04cf3.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/atalanta-fugiens-maier-1618.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "atalanta-fugiens-maier-1618"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:00:36.216214+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "3cb9e0f7fdf2cbc27f54d8e17501f62cad0062f9053d47b02e80dd397851c7ae",
+      "bytes": 369346,
+      "key": "library/assets/3cb9e0f7fdf2cbc27f54d8e17501f62cad0062f9053d47b02e80dd397851c7ae.epub",
+      "url": "https://assets.acuity.institute/library/assets/3cb9e0f7fdf2cbc27f54d8e17501f62cad0062f9053d47b02e80dd397851c7ae.epub",
+      "legacyUrl": "/library/books/Esoteric/Occult/book-of-sacred-magic-abramelin-mathers-1898.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "book-of-sacred-magic-abramelin-mathers-1898"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:24.443985+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "5b3b21c535f7e6f70d6472a35bca1885c6c2bd7bcd22cfc9bf4102ca4535ec57",
+      "bytes": 22506849,
+      "key": "library/assets/5b3b21c535f7e6f70d6472a35bca1885c6c2bd7bcd22cfc9bf4102ca4535ec57.pdf",
+      "url": "https://assets.acuity.institute/library/assets/5b3b21c535f7e6f70d6472a35bca1885c6c2bd7bcd22cfc9bf4102ca4535ec57.pdf",
+      "legacyUrl": "/library/books/Esoteric/Occult/book-of-sacred-magic-abramelin-mathers-1898.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "book-of-sacred-magic-abramelin-mathers-1898"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:58.997778+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "5f71f386ddb3c7cc2474ffee6700132506c6ee358f6baba4c9dcf9fce3458df7",
+      "bytes": 194529151,
+      "key": "library/assets/5f71f386ddb3c7cc2474ffee6700132506c6ee358f6baba4c9dcf9fce3458df7.epub",
+      "url": "https://assets.acuity.institute/library/assets/5f71f386ddb3c7cc2474ffee6700132506c6ee358f6baba4c9dcf9fce3458df7.epub",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/christian-astrology-lilly-1647.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "christian-astrology-lilly-1647"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:15:06.538042+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "2cb53e20e122ffc6e47917ba10241f6c49687cd7a4696f3b5db655a2a1aab28b",
+      "bytes": 141842963,
+      "key": "library/assets/2cb53e20e122ffc6e47917ba10241f6c49687cd7a4696f3b5db655a2a1aab28b.pdf",
+      "url": "https://assets.acuity.institute/library/assets/2cb53e20e122ffc6e47917ba10241f6c49687cd7a4696f3b5db655a2a1aab28b.pdf",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/christian-astrology-lilly-1647.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "christian-astrology-lilly-1647"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:14:57.852543+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "6d87dec6271f7c85571b7d299051fb68855acdd4bc4980f7d1b011a849d26d62",
+      "bytes": 76798717,
+      "key": "library/assets/6d87dec6271f7c85571b7d299051fb68855acdd4bc4980f7d1b011a849d26d62.pdf",
+      "url": "https://assets.acuity.institute/library/assets/6d87dec6271f7c85571b7d299051fb68855acdd4bc4980f7d1b011a849d26d62.pdf",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/de-arte-cabalistica-reuchlin-1517.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "de-arte-cabalistica-reuchlin-1517"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:01:18.953130+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "d8c116d5dc86c1ff5655ab450f3fd48b2efa0e51c99e4af76cac57981b924609",
+      "bytes": 9058641,
+      "key": "library/assets/d8c116d5dc86c1ff5655ab450f3fd48b2efa0e51c99e4af76cac57981b924609.epub",
+      "url": "https://assets.acuity.institute/library/assets/d8c116d5dc86c1ff5655ab450f3fd48b2efa0e51c99e4af76cac57981b924609.epub",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/de-harmonia-mundi-giorgi-1525.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "de-harmonia-mundi-giorgi-1525"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:40.812440+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "86d5725427f79ece37649f5ab08fd51ca252ac5c74879796a7d162f3c098ef22",
+      "bytes": 61212701,
+      "key": "library/assets/86d5725427f79ece37649f5ab08fd51ca252ac5c74879796a7d162f3c098ef22.pdf",
+      "url": "https://assets.acuity.institute/library/assets/86d5725427f79ece37649f5ab08fd51ca252ac5c74879796a7d162f3c098ef22.pdf",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/de-harmonia-mundi-giorgi-1525.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "de-harmonia-mundi-giorgi-1525"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:00:50.398630+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "6a8b114b7cce66c6b4fe5f9b1a39b7d80fd185c5b5f26fe2dc9ac6d7741c4432",
+      "bytes": 6153460,
+      "key": "library/assets/6a8b114b7cce66c6b4fe5f9b1a39b7d80fd185c5b5f26fe2dc9ac6d7741c4432.epub",
+      "url": "https://assets.acuity.institute/library/assets/6a8b114b7cce66c6b4fe5f9b1a39b7d80fd185c5b5f26fe2dc9ac6d7741c4432.epub",
+      "legacyUrl": "/library/books/Esoteric/Occult/discoverie-of-witchcraft-scot-1584.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "discoverie-of-witchcraft-scot-1584"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:34.804694+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "18df7882e4cadebada15f0d48f387c40632fd5f5f402b23ef9473b3a9118ace4",
+      "bytes": 46578038,
+      "key": "library/assets/18df7882e4cadebada15f0d48f387c40632fd5f5f402b23ef9473b3a9118ace4.pdf",
+      "url": "https://assets.acuity.institute/library/assets/18df7882e4cadebada15f0d48f387c40632fd5f5f402b23ef9473b3a9118ace4.pdf",
+      "legacyUrl": "/library/books/Esoteric/Occult/discoverie-of-witchcraft-scot-1584.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "discoverie-of-witchcraft-scot-1584"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:00:31.504325+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "0fbe9854f86bef0e2f1dc59b267740d117e1b347c6cff60f126148cfc5237811",
+      "bytes": 3056571,
+      "key": "library/assets/0fbe9854f86bef0e2f1dc59b267740d117e1b347c6cff60f126148cfc5237811.epub",
+      "url": "https://assets.acuity.institute/library/assets/0fbe9854f86bef0e2f1dc59b267740d117e1b347c6cff60f126148cfc5237811.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/fama-fraternitatis-andreae-1615.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "fama-fraternitatis-andreae-1615"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:29.149682+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "ed954d41f324e4bba35529eefe9f85324654a78415552b746f4ca1f783c8f02b",
+      "bytes": 9275082,
+      "key": "library/assets/ed954d41f324e4bba35529eefe9f85324654a78415552b746f4ca1f783c8f02b.pdf",
+      "url": "https://assets.acuity.institute/library/assets/ed954d41f324e4bba35529eefe9f85324654a78415552b746f4ca1f783c8f02b.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/fama-fraternitatis-andreae-1615.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "fama-fraternitatis-andreae-1615"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:38.601206+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "fbdf7989a6cd1af6208794ee91929ea07534a36db3019a5e41102aeecb31b048",
+      "bytes": 26163944,
+      "key": "library/assets/fbdf7989a6cd1af6208794ee91929ea07534a36db3019a5e41102aeecb31b048.pdf",
+      "url": "https://assets.acuity.institute/library/assets/fbdf7989a6cd1af6208794ee91929ea07534a36db3019a5e41102aeecb31b048.pdf",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/kabbala-denudata-knorr-von-rosenroth-1677.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "kabbala-denudata-knorr-von-rosenroth-1677"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:53:00.438977+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "5996dd400493bf44b97f3a3ba13dfe6b93b66eb4b9cc7fe8fb815ff3e8bfeddf",
+      "bytes": 11832387,
+      "key": "library/assets/5996dd400493bf44b97f3a3ba13dfe6b93b66eb4b9cc7fe8fb815ff3e8bfeddf.epub",
+      "url": "https://assets.acuity.institute/library/assets/5996dd400493bf44b97f3a3ba13dfe6b93b66eb4b9cc7fe8fb815ff3e8bfeddf.epub",
+      "legacyUrl": "/library/books/Esoteric/Occult/key-of-solomon-mathers-1889.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "key-of-solomon-mathers-1889"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:45.212938+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "cbcc3c3de8451485f09554aefd3d49fe91f5a047f6df37a5139f2af2c9c95994",
+      "bytes": 7303015,
+      "key": "library/assets/cbcc3c3de8451485f09554aefd3d49fe91f5a047f6df37a5139f2af2c9c95994.pdf",
+      "url": "https://assets.acuity.institute/library/assets/cbcc3c3de8451485f09554aefd3d49fe91f5a047f6df37a5139f2af2c9c95994.pdf",
+      "legacyUrl": "/library/books/Esoteric/Occult/key-of-solomon-mathers-1889.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "key-of-solomon-mathers-1889"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:37.666495+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "786cdf3f52d33e533b62f17d6a9e647d3d797a8ae82430fa51e9e8c4bd99b991",
+      "bytes": 212641026,
+      "key": "library/assets/786cdf3f52d33e533b62f17d6a9e647d3d797a8ae82430fa51e9e8c4bd99b991.epub",
+      "url": "https://assets.acuity.institute/library/assets/786cdf3f52d33e533b62f17d6a9e647d3d797a8ae82430fa51e9e8c4bd99b991.epub",
+      "legacyUrl": "/library/books/Esoteric/Sufism/mathnawi-nicholson-vol-2-1926.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "mathnawi-nicholson-vol-2-1926"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:10:47.166670+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "588415214ec39ad0d92f68900a0bfd24772ed10840e1cab8dd2d512c20aac9b0",
+      "bytes": 254642218,
+      "key": "library/assets/588415214ec39ad0d92f68900a0bfd24772ed10840e1cab8dd2d512c20aac9b0.epub",
+      "url": "https://assets.acuity.institute/library/assets/588415214ec39ad0d92f68900a0bfd24772ed10840e1cab8dd2d512c20aac9b0.epub",
+      "legacyUrl": "/library/books/Esoteric/Sufism/mathnawi-nicholson-vol-4-1930.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "mathnawi-nicholson-vol-4-1930"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:12:13.085902+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "3d24ca999057fc7f9f7460bd265e4b4a1c6220be132deb38c6ce320069352745",
+      "bytes": 332971,
+      "key": "library/assets/3d24ca999057fc7f9f7460bd265e4b4a1c6220be132deb38c6ce320069352745.epub",
+      "url": "https://assets.acuity.institute/library/assets/3d24ca999057fc7f9f7460bd265e4b4a1c6220be132deb38c6ce320069352745.epub",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/mystics-of-the-church-underhill-1925.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "mystics-of-the-church-underhill-1925"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:24.188764+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "1121a76d831f479d3b003accec2595894793b278fc43b2189f738e2401c747b1",
+      "bytes": 12423775,
+      "key": "library/assets/1121a76d831f479d3b003accec2595894793b278fc43b2189f738e2401c747b1.pdf",
+      "url": "https://assets.acuity.institute/library/assets/1121a76d831f479d3b003accec2595894793b278fc43b2189f738e2401c747b1.pdf",
+      "legacyUrl": "/library/books/Esoteric/Christian%20Mysticism/mystics-of-the-church-underhill-1925.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "mystics-of-the-church-underhill-1925"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:45.899789+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "2f7fa1c4c8eefd6841b019e1fc773a6ddcc3f40393c9b635017c82dd7afd0780",
+      "bytes": 4055902,
+      "key": "library/assets/2f7fa1c4c8eefd6841b019e1fc773a6ddcc3f40393c9b635017c82dd7afd0780.epub",
+      "url": "https://assets.acuity.institute/library/assets/2f7fa1c4c8eefd6841b019e1fc773a6ddcc3f40393c9b635017c82dd7afd0780.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/new-pearl-of-great-price-waite-1894.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "new-pearl-of-great-price-waite-1894"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:28.362140+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "e8afee384f62a2dfc4dd5675cf31bbe81e6c219b7e34bc1804f6e896c09efdab",
+      "bytes": 22600505,
+      "key": "library/assets/e8afee384f62a2dfc4dd5675cf31bbe81e6c219b7e34bc1804f6e896c09efdab.pdf",
+      "url": "https://assets.acuity.institute/library/assets/e8afee384f62a2dfc4dd5675cf31bbe81e6c219b7e34bc1804f6e896c09efdab.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/new-pearl-of-great-price-waite-1894.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "new-pearl-of-great-price-waite-1894"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:53:00.887840+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "dfe5262fe33caa075da5da58506804162af8b9d65727dc0711b2c8c10f2eb951",
+      "bytes": 1968551,
+      "key": "library/assets/dfe5262fe33caa075da5da58506804162af8b9d65727dc0711b2c8c10f2eb951.epub",
+      "url": "https://assets.acuity.institute/library/assets/dfe5262fe33caa075da5da58506804162af8b9d65727dc0711b2c8c10f2eb951.epub",
+      "legacyUrl": "/library/books/Esoteric/Theosophy/ocean-of-theosophy-judge-1893.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "ocean-of-theosophy-judge-1893"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:27.760789+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "56cbc55eadc9d75a397c85bb4867e4a9b024d14460b66ce661f5ec303a0282bf",
+      "bytes": 8217344,
+      "key": "library/assets/56cbc55eadc9d75a397c85bb4867e4a9b024d14460b66ce661f5ec303a0282bf.pdf",
+      "url": "https://assets.acuity.institute/library/assets/56cbc55eadc9d75a397c85bb4867e4a9b024d14460b66ce661f5ec303a0282bf.pdf",
+      "legacyUrl": "/library/books/Esoteric/Theosophy/ocean-of-theosophy-judge-1893.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "ocean-of-theosophy-judge-1893"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:32.651357+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "40b7fb34dac0d0f7c743d7f569e3ee71907e48dec61f5e2e71f712942a11d994",
+      "bytes": 498126,
+      "key": "library/assets/40b7fb34dac0d0f7c743d7f569e3ee71907e48dec61f5e2e71f712942a11d994.epub",
+      "url": "https://assets.acuity.institute/library/assets/40b7fb34dac0d0f7c743d7f569e3ee71907e48dec61f5e2e71f712942a11d994.epub",
+      "legacyUrl": "/library/books/Philosophy/Neoplatonism/on-the-cave-of-the-nymphs-porphyry-taylor-1917.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "on-the-cave-of-the-nymphs-porphyry-taylor-1917"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:24.642681+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "a91db70f3f66af969f2f3c3a993b4d16cc46ce4f537016a84179fb4f2b855b4d",
+      "bytes": 2562480,
+      "key": "library/assets/a91db70f3f66af969f2f3c3a993b4d16cc46ce4f537016a84179fb4f2b855b4d.pdf",
+      "url": "https://assets.acuity.institute/library/assets/a91db70f3f66af969f2f3c3a993b4d16cc46ce4f537016a84179fb4f2b855b4d.pdf",
+      "legacyUrl": "/library/books/Philosophy/Neoplatonism/on-the-cave-of-the-nymphs-porphyry-taylor-1917.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "on-the-cave-of-the-nymphs-porphyry-taylor-1917"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:27.670065+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "9d5eba61eb032f5d402e03cdd863ffd222a6cb32a88bbc7c79f64b9e5f069ae5",
+      "bytes": 595393223,
+      "key": "library/assets/9d5eba61eb032f5d402e03cdd863ffd222a6cb32a88bbc7c79f64b9e5f069ae5.epub",
+      "url": "https://assets.acuity.institute/library/assets/9d5eba61eb032f5d402e03cdd863ffd222a6cb32a88bbc7c79f64b9e5f069ae5.epub",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/sepher-ha-zohar-pauly-vol-1-french-1906.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sepher-ha-zohar-pauly-vol-1-french-1906"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T08:08:29.298395+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "3d05cef023652d3a0768897ed0dff35ab1fb8b102b7135b33594dfa8549c3d9c",
+      "bytes": 22446025,
+      "key": "library/assets/3d05cef023652d3a0768897ed0dff35ab1fb8b102b7135b33594dfa8549c3d9c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/3d05cef023652d3a0768897ed0dff35ab1fb8b102b7135b33594dfa8549c3d9c.pdf",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/sepher-ha-zohar-pauly-vol-1-french-1906.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sepher-ha-zohar-pauly-vol-1-french-1906"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:59.416469+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "a88d4b5fa6f1ee0b51b83df57ce4c9df87d86f029d803ba16cabc6fc6a8bad19",
+      "bytes": 789187016,
+      "key": "library/assets/a88d4b5fa6f1ee0b51b83df57ce4c9df87d86f029d803ba16cabc6fc6a8bad19.epub",
+      "url": "https://assets.acuity.institute/library/assets/a88d4b5fa6f1ee0b51b83df57ce4c9df87d86f029d803ba16cabc6fc6a8bad19.epub",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/sepher-ha-zohar-pauly-vol-2-french-1907.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sepher-ha-zohar-pauly-vol-2-french-1907"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-03T08:10:28.272472+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "fc06d560e1d255e4a78dc1c53ee0b78c445c5937af4cc490e78f7753de5ef7c5",
+      "bytes": 24947005,
+      "key": "library/assets/fc06d560e1d255e4a78dc1c53ee0b78c445c5937af4cc490e78f7753de5ef7c5.pdf",
+      "url": "https://assets.acuity.institute/library/assets/fc06d560e1d255e4a78dc1c53ee0b78c445c5937af4cc490e78f7753de5ef7c5.pdf",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/sepher-ha-zohar-pauly-vol-2-french-1907.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sepher-ha-zohar-pauly-vol-2-french-1907"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:00:14.885211+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "452ba7d363df517c565e8560ced0425e93c11ae33d3939c85dd534da60a41d46",
+      "bytes": 49976643,
+      "key": "library/assets/452ba7d363df517c565e8560ced0425e93c11ae33d3939c85dd534da60a41d46.epub",
+      "url": "https://assets.acuity.institute/library/assets/452ba7d363df517c565e8560ced0425e93c11ae33d3939c85dd534da60a41d46.epub",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/sepher-ha-zohar-pauly-vol-4-french-1909.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sepher-ha-zohar-pauly-vol-4-french-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:00:46.453350+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "2e68a9043beee0752596e2a0a65f4f68aa5a2924b9b28504b6908a7f3b79162c",
+      "bytes": 10033053,
+      "key": "library/assets/2e68a9043beee0752596e2a0a65f4f68aa5a2924b9b28504b6908a7f3b79162c.pdf",
+      "url": "https://assets.acuity.institute/library/assets/2e68a9043beee0752596e2a0a65f4f68aa5a2924b9b28504b6908a7f3b79162c.pdf",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/sepher-ha-zohar-pauly-vol-4-french-1909.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sepher-ha-zohar-pauly-vol-4-french-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:38.613989+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "319df5e32dd61289f9dbd3388af87df2a79938cd40dc80cac81ac97ebe724fd0",
+      "bytes": 88996135,
+      "key": "library/assets/319df5e32dd61289f9dbd3388af87df2a79938cd40dc80cac81ac97ebe724fd0.epub",
+      "url": "https://assets.acuity.institute/library/assets/319df5e32dd61289f9dbd3388af87df2a79938cd40dc80cac81ac97ebe724fd0.epub",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/sepher-ha-zohar-pauly-vol-5-french-1909.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sepher-ha-zohar-pauly-vol-5-french-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:08:57.648173+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "58651e8a294e23d28c32f5d918cfb200a0da008c744921d212e070134dd400ca",
+      "bytes": 13946098,
+      "key": "library/assets/58651e8a294e23d28c32f5d918cfb200a0da008c744921d212e070134dd400ca.pdf",
+      "url": "https://assets.acuity.institute/library/assets/58651e8a294e23d28c32f5d918cfb200a0da008c744921d212e070134dd400ca.pdf",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/sepher-ha-zohar-pauly-vol-5-french-1909.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sepher-ha-zohar-pauly-vol-5-french-1909"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:46.665061+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "e86f7e99aef5a5f1ed420913d4dd4f81d826954819ac2a63a2dc33f07066ae46",
+      "bytes": 78036678,
+      "key": "library/assets/e86f7e99aef5a5f1ed420913d4dd4f81d826954819ac2a63a2dc33f07066ae46.epub",
+      "url": "https://assets.acuity.institute/library/assets/e86f7e99aef5a5f1ed420913d4dd4f81d826954819ac2a63a2dc33f07066ae46.epub",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/sepher-ha-zohar-pauly-vol-6-french-1911.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sepher-ha-zohar-pauly-vol-6-french-1911"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:08:48.593566+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "569e7c1c0e2bba2bf5a3d046ea7354b0949c4a1753584e7c20f371e28035d16e",
+      "bytes": 13944943,
+      "key": "library/assets/569e7c1c0e2bba2bf5a3d046ea7354b0949c4a1753584e7c20f371e28035d16e.pdf",
+      "url": "https://assets.acuity.institute/library/assets/569e7c1c0e2bba2bf5a3d046ea7354b0949c4a1753584e7c20f371e28035d16e.pdf",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/sepher-ha-zohar-pauly-vol-6-french-1911.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sepher-ha-zohar-pauly-vol-6-french-1911"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:50.691500+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "77ba1f881caf94e352ad205c97540bc3b1c67fa0a2505c5ec6ae52b34182a371",
+      "bytes": 495583,
+      "key": "library/assets/77ba1f881caf94e352ad205c97540bc3b1c67fa0a2505c5ec6ae52b34182a371.epub",
+      "url": "https://assets.acuity.institute/library/assets/77ba1f881caf94e352ad205c97540bc3b1c67fa0a2505c5ec6ae52b34182a371.epub",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/the-kabbalah-ginsburg-1865.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "the-kabbalah-ginsburg-1865"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:24.414705+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "bf702ebd7b7c8995619e3ee511c901a370afea8b77cc81156727f4507e677687",
+      "bytes": 6025048,
+      "key": "library/assets/bf702ebd7b7c8995619e3ee511c901a370afea8b77cc81156727f4507e677687.pdf",
+      "url": "https://assets.acuity.institute/library/assets/bf702ebd7b7c8995619e3ee511c901a370afea8b77cc81156727f4507e677687.pdf",
+      "legacyUrl": "/library/books/Esoteric/Kabbalah/the-kabbalah-ginsburg-1865.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "the-kabbalah-ginsburg-1865"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:34.968421+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "04eff535d31d890905819911b6b49293a9c7299f7baaccf560a48b3f46856e19",
+      "bytes": 2326259,
+      "key": "library/assets/04eff535d31d890905819911b6b49293a9c7299f7baaccf560a48b3f46856e19.epub",
+      "url": "https://assets.acuity.institute/library/assets/04eff535d31d890905819911b6b49293a9c7299f7baaccf560a48b3f46856e19.epub",
+      "legacyUrl": "/library/books/Esoteric/Occult/the-magus-barrett-1801.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "the-magus-barrett-1801"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:26.986189+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "0b50db569adcef99da43aefc296c204f5dd8bf345babdceca492213f68ad8d18",
+      "bytes": 4002585,
+      "key": "library/assets/0b50db569adcef99da43aefc296c204f5dd8bf345babdceca492213f68ad8d18.pdf",
+      "url": "https://assets.acuity.institute/library/assets/0b50db569adcef99da43aefc296c204f5dd8bf345babdceca492213f68ad8d18.pdf",
+      "legacyUrl": "/library/books/Esoteric/Occult/the-magus-barrett-1801.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "the-magus-barrett-1801"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:54:11.022561+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "d54782fff7bc85e299e8c092f5d4c5374a041fb73101cc3de3145b1f6eaa9577",
+      "bytes": 1868270,
+      "key": "library/assets/d54782fff7bc85e299e8c092f5d4c5374a041fb73101cc3de3145b1f6eaa9577.epub",
+      "url": "https://assets.acuity.institute/library/assets/d54782fff7bc85e299e8c092f5d4c5374a041fb73101cc3de3145b1f6eaa9577.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/turba-philosophorum-waite-1896.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "turba-philosophorum-waite-1896"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:27.665645+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "81bf9a607207236dd370e502327db27eb25b3be1e5a94b04e833a2b1e402daf6",
+      "bytes": 5901444,
+      "key": "library/assets/81bf9a607207236dd370e502327db27eb25b3be1e5a94b04e833a2b1e402daf6.pdf",
+      "url": "https://assets.acuity.institute/library/assets/81bf9a607207236dd370e502327db27eb25b3be1e5a94b04e833a2b1e402daf6.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/turba-philosophorum-waite-1896.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "turba-philosophorum-waite-1896"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T09:52:31.527856+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "epub",
+      "sha256": "20d8b2ed0b4af1a11381f17327b83a0d488022e19041a5b89b8b7dc51ed589e8",
+      "bytes": 133502195,
+      "key": "library/assets/20d8b2ed0b4af1a11381f17327b83a0d488022e19041a5b89b8b7dc51ed589e8.epub",
+      "url": "https://assets.acuity.institute/library/assets/20d8b2ed0b4af1a11381f17327b83a0d488022e19041a5b89b8b7dc51ed589e8.epub",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/utriusque-cosmi-historia-fludd-vol-1-1617.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "utriusque-cosmi-historia-fludd-vol-1-1617"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:09:20.159717+00:00",
+      "verification": "independent GET byte count and SHA-256"
+    },
+    {
+      "format": "pdf",
+      "sha256": "69d11e2c52cb17ed726eeb38c8ca326e4e04c6d8c1d1274cdb4a36031a358493",
+      "bytes": 66871565,
+      "key": "library/assets/69d11e2c52cb17ed726eeb38c8ca326e4e04c6d8c1d1274cdb4a36031a358493.pdf",
+      "url": "https://assets.acuity.institute/library/assets/69d11e2c52cb17ed726eeb38c8ca326e4e04c6d8c1d1274cdb4a36031a358493.pdf",
+      "legacyUrl": "/library/books/Esoteric/Hermeticism/utriusque-cosmi-historia-fludd-vol-1-1617.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "utriusque-cosmi-historia-fludd-vol-1-1617"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-02T10:00:54.502128+00:00",
+      "verification": "independent GET byte count and SHA-256"
     }
   ],
-  "release": "2026-11-30-r2-v6",
+  "release": "2026-12-03-r2-v7",
   "publication": {
     "confirmedAt": "2026-11-30T12:00:00Z",
     "scope": "Added 155 independently verified expansion assets. All previously public keys remain public."

@@ -27,14 +27,14 @@
   }
 
   html {
-    scroll-behavior: smooth;
+    scroll-behavior: auto;
   }
 
   body {
     background-color: var(--color-void);
     color: var(--color-starlight);
     font-family: 'Inter', system-ui, sans-serif;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   ::selection {

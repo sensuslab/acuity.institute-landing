@@ -1,0 +1,36 @@
+{
+  "id": "de-arte-cabalistica-reuchlin-1517",
+  "title": "De Arte Cabalistica Libri Tres",
+  "author": "Johannes Reuchlin",
+  "language": "Latin",
+  "period": "1517",
+  "description": "De Arte Cabalistica (On the Art of the Kabbalah, 1517) by Johannes Reuchlin, the first systematic presentation of the Kabbalah by a Christian scholar. In three books framed as a dialogue between Simon the Jew, Philolaus the Pythagorean and Marranus the Muslim, Reuchlin presents the Kabbalah as a divine science revealed to Moses on Sinai, transmitted through the prophets and preserved by the Jewish sages. He expounds the doctrine of the Sefirot, the names of God, the angelic hierarchies and the mystical interpretation of Scripture, arguing that the Kabbalah confirms Christian doctrine. Together with his earlier De Verbo Mirifico (1494), this work established Christian Kabbalah as a major intellectual current of the Renaissance.",
+  "editionNote": "1517 (Johannes Reuchlin, Hagenau; Wellcome Library scan)",
+  "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+  "sourceUrl": "https://archive.org/details/b13135004_0001",
+  "tags": [
+    "Kabbalah",
+    "Latin",
+    "Christian Kabbalah",
+    "Reuchlin",
+    "Renaissance"
+  ],
+  "accent": "gold",
+  "sourceMetadata": {
+    "tradition": "kabbalah",
+    "provenance": {
+      "publication_year": 1517
+    }
+  },
+  "rightsMetadata": {
+    "status": "public_domain",
+    "jurisdiction": "US",
+    "notes": "Historical edition dated 1517. Digitization credits and notices are retained.",
+    "training_use": "allowed",
+    "full_text": "allowed",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "shortDescription": "De Arte Cabalistica (On the Art of the Kabbalah, 1517) by Johannes Reuchlin, the first systematic presentation of the Kabbalah by a Christian scholar. In three books framed as a dialogue between Simon…",
+  "collection": "Kabbalah",
+  "pages": 186
+}

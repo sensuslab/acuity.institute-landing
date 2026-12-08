@@ -1,0 +1,37 @@
+{
+  "id": "sepher-ha-zohar-pauly-vol-6-french-1911",
+  "title": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 6",
+  "author": "Moses de Leon",
+  "language": "French",
+  "period": "1911",
+  "description": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 6, translated into French by Jean de Pauly (1911). The sixth and final volume of the complete French translation of the Zohar, containing supplementary texts including the Zohar Chadash (New Zohar) on the Song of Songs, Ruth, Lamentations and Esther, the Tikkunei Zohar, and other mystical compositions attributed to the Zoharic circle.",
+  "editionNote": "1911 French translation by Jean de Pauly, volume 6, Ernest Leroux, Paris. Published under the care of Émile Lafuma-Giraud.",
+  "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+  "sourceUrl": "https://archive.org/details/SepherHaZoharLeLivre6",
+  "tags": [
+    "Kabbalah",
+    "Zohar",
+    "French",
+    "Jean de Pauly",
+    "mysticism"
+  ],
+  "accent": "gold",
+  "sourceMetadata": {
+    "tradition": "kabbalah",
+    "provenance": {
+      "publication_year": 1911
+    }
+  },
+  "rightsMetadata": {
+    "status": "public_domain",
+    "jurisdiction": "US",
+    "notes": "Historical edition dated 1911. Digitization credits and notices are retained.",
+    "training_use": "allowed",
+    "full_text": "allowed"
+  },
+  "shortDescription": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 6, translated into French by Jean de Pauly (1911). The sixth and final volume of the complete French translation of the Zohar, containing supplementary…",
+  "subtitle": "Doctrine ésotérique des Israélites",
+  "translator": "Jean de Pauly",
+  "collection": "Kabbalah",
+  "pages": 642
+}

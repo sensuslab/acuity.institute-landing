@@ -1,0 +1,212 @@
+.library-pwa-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 16px 12px max(18px, calc(env(safe-area-inset-bottom) + 12px));
+  background: rgba(5, 5, 10, 0.72);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  animation: pwa-backdrop-in 0.22s ease-out both;
+}
+
+@keyframes pwa-backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pwa-sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.library-pwa-modal {
+  position: relative;
+  width: min(400px, 100%);
+  padding: 16px 18px 20px;
+  border: 1px solid rgba(212, 181, 107, 0.34);
+  border-radius: 20px;
+  background: linear-gradient(180deg, #1b1815 0%, #121119 42%, #0e0e15 100%);
+  color: #eeece7;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(232, 201, 106, 0.14);
+  animation: pwa-sheet-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.library-pwa-modal::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -8px;
+  width: 14px;
+  height: 14px;
+  background: #0e0e15;
+  border-right: 1px solid rgba(212, 181, 107, 0.34);
+  border-bottom: 1px solid rgba(212, 181, 107, 0.34);
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.library-pwa-modal.no-pointer::after {
+  display: none;
+}
+
+.library-pwa-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.library-pwa-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-style: italic;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #d8bd7c;
+}
+
+.library-pwa-close {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border: 1px solid rgba(212, 181, 107, 0.42);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  color: #f3eee5;
+  transition: border-color 0.2s, background-color 0.2s, color 0.2s;
+}
+
+.library-pwa-close:hover,
+.library-pwa-close:focus-visible {
+  border-color: #e8c96a;
+  background: rgba(212, 168, 67, 0.14);
+  color: #fff;
+}
+
+.library-pwa-spotlight {
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 12px;
+  background: #09090f;
+}
+
+.library-pwa-spotlight img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.library-pwa-body {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.library-pwa-body h2 {
+  margin: 0 0 10px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(23px, 5.8vw, 28px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: #f3eee5;
+}
+
+.library-pwa-body p {
+  max-width: 34ch;
+  margin: 0 auto;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #d2ced8;
+}
+
+.library-pwa-share-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  margin: 0 3px;
+  vertical-align: -7px;
+  border: 1px solid rgba(212, 181, 107, 0.48);
+  border-radius: 7px;
+  background: rgba(212, 181, 107, 0.08);
+  color: #e6cb88;
+}
+
+.library-pwa-share-badge svg {
+  width: 15px;
+  height: 15px;
+}
+
+.library-pwa-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.library-pwa-install-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 20px;
+  border-radius: 10px;
+  background: #d4b56b;
+  color: #16130c;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.library-pwa-install-btn:hover {
+  background: #e8c96a;
+}
+
+.library-pwa-dismiss {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 26px;
+  border: 1px solid rgba(225, 213, 190, 0.24);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.02);
+  color: #eeece7;
+  font-size: 13px;
+  font-weight: 500;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.library-pwa-dismiss:hover {
+  border-color: rgba(212, 181, 107, 0.55);
+  background: rgba(212, 168, 67, 0.08);
+}
+
+.library-pwa-modal :is(button):focus-visible {
+  outline: 2px solid #e8c96a;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .library-pwa-backdrop,
+  .library-pwa-modal {
+    animation: none;
+  }
+}

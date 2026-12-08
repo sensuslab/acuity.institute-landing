@@ -32,6 +32,22 @@
     "path": "https://assets.acuity.institute/library/assets/5021ab7763f64bac5ad6e6f0f8dcfac27905839e017e8f206553dac0461e55c0.epub"
   },
   {
+    "bookId": "christian-astrology-lilly-1647",
+    "format": "pdf",
+    "bytes": 141842963,
+    "sha256": "2cb53e20e122ffc6e47917ba10241f6c49687cd7a4696f3b5db655a2a1aab28b",
+    "source": "https://archive.org/details/b30338724",
+    "path": "https://assets.acuity.institute/library/assets/2cb53e20e122ffc6e47917ba10241f6c49687cd7a4696f3b5db655a2a1aab28b.pdf"
+  },
+  {
+    "bookId": "christian-astrology-lilly-1647",
+    "format": "epub",
+    "bytes": 194529151,
+    "sha256": "5f71f386ddb3c7cc2474ffee6700132506c6ee358f6baba4c9dcf9fce3458df7",
+    "source": "https://archive.org/details/b30338724",
+    "path": "https://assets.acuity.institute/library/assets/5f71f386ddb3c7cc2474ffee6700132506c6ee358f6baba4c9dcf9fce3458df7.epub"
+  },
+  {
     "bookId": "de-vita-libri-tres-latin-1549",
     "format": "pdf",
     "bytes": 32915562,
@@ -688,6 +704,22 @@
     "path": "https://assets.acuity.institute/library/assets/65aad9f272632ea22f16b7ad2adc6a312b3ed1e925e52eeb2738a2023554af6e.epub"
   },
   {
+    "bookId": "mystics-of-the-church-underhill-1925",
+    "format": "pdf",
+    "bytes": 12423775,
+    "sha256": "1121a76d831f479d3b003accec2595894793b278fc43b2189f738e2401c747b1",
+    "source": "https://archive.org/details/mysticsofchurch0000unde",
+    "path": "https://assets.acuity.institute/library/assets/1121a76d831f479d3b003accec2595894793b278fc43b2189f738e2401c747b1.pdf"
+  },
+  {
+    "bookId": "mystics-of-the-church-underhill-1925",
+    "format": "epub",
+    "bytes": 332971,
+    "sha256": "3d24ca999057fc7f9f7460bd265e4b4a1c6220be132deb38c6ce320069352745",
+    "source": "https://archive.org/details/mysticsofchurch0000unde",
+    "path": "https://assets.acuity.institute/library/assets/3d24ca999057fc7f9f7460bd265e4b4a1c6220be132deb38c6ce320069352745.epub"
+  },
+  {
     "bookId": "on-the-divine-names-and-the-mystical-theology",
     "format": "pdf",
     "bytes": 13425313,
@@ -1056,6 +1088,38 @@
     "path": "https://assets.acuity.institute/library/assets/5ae0de1dd056ce5d478c7a107c597e284489ed032b2ed9e99b2b2e5fbeca198e.epub"
   },
   {
+    "bookId": "amphitheatrum-sapientiae-aeternae-khunrath-1609",
+    "format": "pdf",
+    "bytes": 15191707,
+    "sha256": "ab59f1a9dd4c1d63725cbf326bbde382b627dd0e18826b73a652f42a62622de9",
+    "source": "https://archive.org/details/bub_gb_S-dWEySknaAC",
+    "path": "https://assets.acuity.institute/library/assets/ab59f1a9dd4c1d63725cbf326bbde382b627dd0e18826b73a652f42a62622de9.pdf"
+  },
+  {
+    "bookId": "amphitheatrum-sapientiae-aeternae-khunrath-1609",
+    "format": "epub",
+    "bytes": 64128814,
+    "sha256": "8948c4b2405df0e178abfe435ef9365360c9b38028f0b1a2d855ac6aaf980172",
+    "source": "https://archive.org/details/bub_gb_S-dWEySknaAC",
+    "path": "https://assets.acuity.institute/library/assets/8948c4b2405df0e178abfe435ef9365360c9b38028f0b1a2d855ac6aaf980172.epub"
+  },
+  {
+    "bookId": "atalanta-fugiens-maier-1618",
+    "format": "pdf",
+    "bytes": 33010961,
+    "sha256": "4415b0546f821289c5b7460e3207cdf5443181fc8414080449c2824708b04cf3",
+    "source": "https://archive.org/details/atalantafugiensh00maie",
+    "path": "https://assets.acuity.institute/library/assets/4415b0546f821289c5b7460e3207cdf5443181fc8414080449c2824708b04cf3.pdf"
+  },
+  {
+    "bookId": "atalanta-fugiens-maier-1618",
+    "format": "epub",
+    "bytes": 68799176,
+    "sha256": "783fe56cda6ff72f1c059b6f0f221f0ba1d5d404671a73d013ffcd09b64c3692",
+    "source": "https://archive.org/details/atalantafugiensh00maie",
+    "path": "https://assets.acuity.institute/library/assets/783fe56cda6ff72f1c059b6f0f221f0ba1d5d404671a73d013ffcd09b64c3692.epub"
+  },
+  {
     "bookId": "atwood-suggestive-inquiry-hermetic-1850",
     "format": "pdf",
     "bytes": 35744515,
@@ -1126,6 +1190,22 @@
     "sha256": "8e850dec15e83222c2fc595632e396cbbc34595031b76e5811667068554e3bea",
     "source": "https://archive.org/details/hermetickromance00rose",
     "path": "https://assets.acuity.institute/library/assets/8e850dec15e83222c2fc595632e396cbbc34595031b76e5811667068554e3bea.epub"
+  },
+  {
+    "bookId": "fama-fraternitatis-andreae-1615",
+    "format": "pdf",
+    "bytes": 9275082,
+    "sha256": "ed954d41f324e4bba35529eefe9f85324654a78415552b746f4ca1f783c8f02b",
+    "source": "https://archive.org/details/famafraternitati00andr",
+    "path": "https://assets.acuity.institute/library/assets/ed954d41f324e4bba35529eefe9f85324654a78415552b746f4ca1f783c8f02b.pdf"
+  },
+  {
+    "bookId": "fama-fraternitatis-andreae-1615",
+    "format": "epub",
+    "bytes": 3056571,
+    "sha256": "0fbe9854f86bef0e2f1dc59b267740d117e1b347c6cff60f126148cfc5237811",
+    "source": "https://archive.org/details/famafraternitati00andr",
+    "path": "https://assets.acuity.institute/library/assets/0fbe9854f86bef0e2f1dc59b267740d117e1b347c6cff60f126148cfc5237811.epub"
   },
   {
     "bookId": "hermes-divine-pymander-everard-1650",
@@ -1214,6 +1294,22 @@
     "sha256": "25666af3b9c78aaf9f47ce7d6b8dc9aebcc8eea71e3bb8621e8adbac9c085730",
     "source": "https://archive.org/details/doctrinesubtle00meaduoft",
     "path": "https://assets.acuity.institute/library/assets/25666af3b9c78aaf9f47ce7d6b8dc9aebcc8eea71e3bb8621e8adbac9c085730.epub"
+  },
+  {
+    "bookId": "new-pearl-of-great-price-waite-1894",
+    "format": "pdf",
+    "bytes": 22600505,
+    "sha256": "e8afee384f62a2dfc4dd5675cf31bbe81e6c219b7e34bc1804f6e896c09efdab",
+    "source": "https://archive.org/details/newpearlofgreatp00laciiala",
+    "path": "https://assets.acuity.institute/library/assets/e8afee384f62a2dfc4dd5675cf31bbe81e6c219b7e34bc1804f6e896c09efdab.pdf"
+  },
+  {
+    "bookId": "new-pearl-of-great-price-waite-1894",
+    "format": "epub",
+    "bytes": 4055902,
+    "sha256": "2f7fa1c4c8eefd6841b019e1fc773a6ddcc3f40393c9b635017c82dd7afd0780",
+    "source": "https://archive.org/details/newpearlofgreatp00laciiala",
+    "path": "https://assets.acuity.institute/library/assets/2f7fa1c4c8eefd6841b019e1fc773a6ddcc3f40393c9b635017c82dd7afd0780.epub"
   },
   {
     "bookId": "orphic-hymns-taylor-1824",
@@ -1315,6 +1411,38 @@
     "path": "https://assets.acuity.institute/library/assets/fa13497a4c9b5221562c795459c9d0f63aaf72bed3a739899e57c9e446ecfd9d.epub"
   },
   {
+    "bookId": "turba-philosophorum-waite-1896",
+    "format": "pdf",
+    "bytes": 5901444,
+    "sha256": "81bf9a607207236dd370e502327db27eb25b3be1e5a94b04e833a2b1e402daf6",
+    "source": "https://archive.org/details/cu31924012366088",
+    "path": "https://assets.acuity.institute/library/assets/81bf9a607207236dd370e502327db27eb25b3be1e5a94b04e833a2b1e402daf6.pdf"
+  },
+  {
+    "bookId": "turba-philosophorum-waite-1896",
+    "format": "epub",
+    "bytes": 1868270,
+    "sha256": "d54782fff7bc85e299e8c092f5d4c5374a041fb73101cc3de3145b1f6eaa9577",
+    "source": "https://archive.org/details/cu31924012366088",
+    "path": "https://assets.acuity.institute/library/assets/d54782fff7bc85e299e8c092f5d4c5374a041fb73101cc3de3145b1f6eaa9577.epub"
+  },
+  {
+    "bookId": "utriusque-cosmi-historia-fludd-vol-1-1617",
+    "format": "pdf",
+    "bytes": 66871565,
+    "sha256": "69d11e2c52cb17ed726eeb38c8ca326e4e04c6d8c1d1274cdb4a36031a358493",
+    "source": "https://archive.org/details/utriusquecosmima01flud",
+    "path": "https://assets.acuity.institute/library/assets/69d11e2c52cb17ed726eeb38c8ca326e4e04c6d8c1d1274cdb4a36031a358493.pdf"
+  },
+  {
+    "bookId": "utriusque-cosmi-historia-fludd-vol-1-1617",
+    "format": "epub",
+    "bytes": 133502195,
+    "sha256": "20d8b2ed0b4af1a11381f17327b83a0d488022e19041a5b89b8b7dc51ed589e8",
+    "source": "https://archive.org/details/utriusquecosmima01flud",
+    "path": "https://assets.acuity.institute/library/assets/20d8b2ed0b4af1a11381f17327b83a0d488022e19041a5b89b8b7dc51ed589e8.epub"
+  },
+  {
     "bookId": "3-enoch-or-the-hebrew-book-of-enoch",
     "format": "pdf",
     "bytes": 46800299,
@@ -1345,6 +1473,30 @@
     "sha256": "06e84c26dc3539589934e00a58c22ae21c420e44d71796db68f5ce248317ad74",
     "source": "https://archive.org/details/dutiesofheart00bahy",
     "path": "https://assets.acuity.institute/library/assets/06e84c26dc3539589934e00a58c22ae21c420e44d71796db68f5ce248317ad74.epub"
+  },
+  {
+    "bookId": "de-arte-cabalistica-reuchlin-1517",
+    "format": "pdf",
+    "bytes": 76798717,
+    "sha256": "6d87dec6271f7c85571b7d299051fb68855acdd4bc4980f7d1b011a849d26d62",
+    "source": "https://archive.org/details/b13135004_0001",
+    "path": "https://assets.acuity.institute/library/assets/6d87dec6271f7c85571b7d299051fb68855acdd4bc4980f7d1b011a849d26d62.pdf"
+  },
+  {
+    "bookId": "de-harmonia-mundi-giorgi-1525",
+    "format": "pdf",
+    "bytes": 61212701,
+    "sha256": "86d5725427f79ece37649f5ab08fd51ca252ac5c74879796a7d162f3c098ef22",
+    "source": "https://archive.org/details/bub_gb_shCT1ePhvjQC",
+    "path": "https://assets.acuity.institute/library/assets/86d5725427f79ece37649f5ab08fd51ca252ac5c74879796a7d162f3c098ef22.pdf"
+  },
+  {
+    "bookId": "de-harmonia-mundi-giorgi-1525",
+    "format": "epub",
+    "bytes": 9058641,
+    "sha256": "d8c116d5dc86c1ff5655ab450f3fd48b2efa0e51c99e4af76cac57981b924609",
+    "source": "https://archive.org/details/bub_gb_shCT1ePhvjQC",
+    "path": "https://assets.acuity.institute/library/assets/d8c116d5dc86c1ff5655ab450f3fd48b2efa0e51c99e4af76cac57981b924609.epub"
   },
   {
     "bookId": "derekh-hokhmah-hebrew-amsterdam-imprint",
@@ -1417,6 +1569,14 @@
     "sha256": "7d7def4193cf22b4e0532e54c85a53764923a20f9c9af96d7d5c5ea5d8a6178b",
     "source": "https://archive.org/details/legendsofjews02ginz",
     "path": "https://assets.acuity.institute/library/assets/7d7def4193cf22b4e0532e54c85a53764923a20f9c9af96d7d5c5ea5d8a6178b.epub"
+  },
+  {
+    "bookId": "kabbala-denudata-knorr-von-rosenroth-1677",
+    "format": "pdf",
+    "bytes": 26163944,
+    "sha256": "fbdf7989a6cd1af6208794ee91929ea07534a36db3019a5e41102aeecb31b048",
+    "source": "https://archive.org/details/bub_gb_Dbxj6jhuieoC",
+    "path": "https://assets.acuity.institute/library/assets/fbdf7989a6cd1af6208794ee91929ea07534a36db3019a5e41102aeecb31b048.pdf"
   },
   {
     "bookId": "margoliouth-ether-in-the-kabbalah-jqr-1908",
@@ -1539,6 +1699,86 @@
     "path": "https://assets.acuity.institute/library/assets/df4e1f4f6d340b3bb3b151ace72bcccab325da66322c0fe94bf2aa323c10275d.epub"
   },
   {
+    "bookId": "sepher-ha-zohar-pauly-vol-1-french-1906",
+    "format": "pdf",
+    "bytes": 22446025,
+    "sha256": "3d05cef023652d3a0768897ed0dff35ab1fb8b102b7135b33594dfa8549c3d9c",
+    "source": "https://archive.org/details/SepherHaZoharLeLivre1",
+    "path": "https://assets.acuity.institute/library/assets/3d05cef023652d3a0768897ed0dff35ab1fb8b102b7135b33594dfa8549c3d9c.pdf"
+  },
+  {
+    "bookId": "sepher-ha-zohar-pauly-vol-1-french-1906",
+    "format": "epub",
+    "bytes": 595393223,
+    "sha256": "9d5eba61eb032f5d402e03cdd863ffd222a6cb32a88bbc7c79f64b9e5f069ae5",
+    "source": "https://archive.org/details/SepherHaZoharLeLivre1",
+    "path": "https://assets.acuity.institute/library/assets/9d5eba61eb032f5d402e03cdd863ffd222a6cb32a88bbc7c79f64b9e5f069ae5.epub"
+  },
+  {
+    "bookId": "sepher-ha-zohar-pauly-vol-2-french-1907",
+    "format": "pdf",
+    "bytes": 24947005,
+    "sha256": "fc06d560e1d255e4a78dc1c53ee0b78c445c5937af4cc490e78f7753de5ef7c5",
+    "source": "https://archive.org/details/SepherHaZoharLeLivre2",
+    "path": "https://assets.acuity.institute/library/assets/fc06d560e1d255e4a78dc1c53ee0b78c445c5937af4cc490e78f7753de5ef7c5.pdf"
+  },
+  {
+    "bookId": "sepher-ha-zohar-pauly-vol-2-french-1907",
+    "format": "epub",
+    "bytes": 789187016,
+    "sha256": "a88d4b5fa6f1ee0b51b83df57ce4c9df87d86f029d803ba16cabc6fc6a8bad19",
+    "source": "https://archive.org/details/SepherHaZoharLeLivre2",
+    "path": "https://assets.acuity.institute/library/assets/a88d4b5fa6f1ee0b51b83df57ce4c9df87d86f029d803ba16cabc6fc6a8bad19.epub"
+  },
+  {
+    "bookId": "sepher-ha-zohar-pauly-vol-4-french-1909",
+    "format": "pdf",
+    "bytes": 10033053,
+    "sha256": "2e68a9043beee0752596e2a0a65f4f68aa5a2924b9b28504b6908a7f3b79162c",
+    "source": "https://archive.org/details/SepherHaZoharLeLivre4",
+    "path": "https://assets.acuity.institute/library/assets/2e68a9043beee0752596e2a0a65f4f68aa5a2924b9b28504b6908a7f3b79162c.pdf"
+  },
+  {
+    "bookId": "sepher-ha-zohar-pauly-vol-4-french-1909",
+    "format": "epub",
+    "bytes": 49976643,
+    "sha256": "452ba7d363df517c565e8560ced0425e93c11ae33d3939c85dd534da60a41d46",
+    "source": "https://archive.org/details/SepherHaZoharLeLivre4",
+    "path": "https://assets.acuity.institute/library/assets/452ba7d363df517c565e8560ced0425e93c11ae33d3939c85dd534da60a41d46.epub"
+  },
+  {
+    "bookId": "sepher-ha-zohar-pauly-vol-5-french-1909",
+    "format": "pdf",
+    "bytes": 13946098,
+    "sha256": "58651e8a294e23d28c32f5d918cfb200a0da008c744921d212e070134dd400ca",
+    "source": "https://archive.org/details/SepherHaZoharLeLivre5",
+    "path": "https://assets.acuity.institute/library/assets/58651e8a294e23d28c32f5d918cfb200a0da008c744921d212e070134dd400ca.pdf"
+  },
+  {
+    "bookId": "sepher-ha-zohar-pauly-vol-5-french-1909",
+    "format": "epub",
+    "bytes": 88996135,
+    "sha256": "319df5e32dd61289f9dbd3388af87df2a79938cd40dc80cac81ac97ebe724fd0",
+    "source": "https://archive.org/details/SepherHaZoharLeLivre5",
+    "path": "https://assets.acuity.institute/library/assets/319df5e32dd61289f9dbd3388af87df2a79938cd40dc80cac81ac97ebe724fd0.epub"
+  },
+  {
+    "bookId": "sepher-ha-zohar-pauly-vol-6-french-1911",
+    "format": "pdf",
+    "bytes": 13944943,
+    "sha256": "569e7c1c0e2bba2bf5a3d046ea7354b0949c4a1753584e7c20f371e28035d16e",
+    "source": "https://archive.org/details/SepherHaZoharLeLivre6",
+    "path": "https://assets.acuity.institute/library/assets/569e7c1c0e2bba2bf5a3d046ea7354b0949c4a1753584e7c20f371e28035d16e.pdf"
+  },
+  {
+    "bookId": "sepher-ha-zohar-pauly-vol-6-french-1911",
+    "format": "epub",
+    "bytes": 78036678,
+    "sha256": "e86f7e99aef5a5f1ed420913d4dd4f81d826954819ac2a63a2dc33f07066ae46",
+    "source": "https://archive.org/details/SepherHaZoharLeLivre6",
+    "path": "https://assets.acuity.institute/library/assets/e86f7e99aef5a5f1ed420913d4dd4f81d826954819ac2a63a2dc33f07066ae46.epub"
+  },
+  {
     "bookId": "sepher-yetzirah",
     "format": "pdf",
     "bytes": 1712736,
@@ -1585,6 +1825,22 @@
     "sha256": "40802d12007764f33335ea56e42ace33af417d1494436eb112c6f27f93ae1b38",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/40802d12007764f33335ea56e42ace33af417d1494436eb112c6f27f93ae1b38.epub"
+  },
+  {
+    "bookId": "the-kabbalah-ginsburg-1865",
+    "format": "pdf",
+    "bytes": 6025048,
+    "sha256": "bf702ebd7b7c8995619e3ee511c901a370afea8b77cc81156727f4507e677687",
+    "source": "https://archive.org/details/cu31924075115380",
+    "path": "https://assets.acuity.institute/library/assets/bf702ebd7b7c8995619e3ee511c901a370afea8b77cc81156727f4507e677687.pdf"
+  },
+  {
+    "bookId": "the-kabbalah-ginsburg-1865",
+    "format": "epub",
+    "bytes": 495583,
+    "sha256": "77ba1f881caf94e352ad205c97540bc3b1c67fa0a2505c5ec6ae52b34182a371",
+    "source": "https://archive.org/details/cu31924075115380",
+    "path": "https://assets.acuity.institute/library/assets/77ba1f881caf94e352ad205c97540bc3b1c67fa0a2505c5ec6ae52b34182a371.epub"
   },
   {
     "bookId": "the-kabbalah-unveiled",
@@ -1683,6 +1939,22 @@
     "path": "https://assets.acuity.institute/library/assets/050166f87a2f3a4a672aee2453e2897bd72e9d0e9e18254c05739e9628b413ec.epub"
   },
   {
+    "bookId": "book-of-sacred-magic-abramelin-mathers-1898",
+    "format": "pdf",
+    "bytes": 22506849,
+    "sha256": "5b3b21c535f7e6f70d6472a35bca1885c6c2bd7bcd22cfc9bf4102ca4535ec57",
+    "source": "https://archive.org/details/dli.ministry.10516",
+    "path": "https://assets.acuity.institute/library/assets/5b3b21c535f7e6f70d6472a35bca1885c6c2bd7bcd22cfc9bf4102ca4535ec57.pdf"
+  },
+  {
+    "bookId": "book-of-sacred-magic-abramelin-mathers-1898",
+    "format": "epub",
+    "bytes": 369346,
+    "sha256": "3cb9e0f7fdf2cbc27f54d8e17501f62cad0062f9053d47b02e80dd397851c7ae",
+    "source": "https://archive.org/details/dli.ministry.10516",
+    "path": "https://assets.acuity.institute/library/assets/3cb9e0f7fdf2cbc27f54d8e17501f62cad0062f9053d47b02e80dd397851c7ae.epub"
+  },
+  {
     "bookId": "dee-true-faithful-relation-casaubon-1659",
     "format": "pdf",
     "bytes": 43160634,
@@ -1699,6 +1971,22 @@
     "path": "https://assets.acuity.institute/library/assets/4136cf965be3adb74a590d1ffbac987745e870dcbc6e9a44569c4c5a59b2f924.epub"
   },
   {
+    "bookId": "discoverie-of-witchcraft-scot-1584",
+    "format": "pdf",
+    "bytes": 46578038,
+    "sha256": "18df7882e4cadebada15f0d48f387c40632fd5f5f402b23ef9473b3a9118ace4",
+    "source": "https://archive.org/details/discoverieofwitc00scot",
+    "path": "https://assets.acuity.institute/library/assets/18df7882e4cadebada15f0d48f387c40632fd5f5f402b23ef9473b3a9118ace4.pdf"
+  },
+  {
+    "bookId": "discoverie-of-witchcraft-scot-1584",
+    "format": "epub",
+    "bytes": 6153460,
+    "sha256": "6a8b114b7cce66c6b4fe5f9b1a39b7d80fd185c5b5f26fe2dc9ac6d7741c4432",
+    "source": "https://archive.org/details/discoverieofwitc00scot",
+    "path": "https://assets.acuity.institute/library/assets/6a8b114b7cce66c6b4fe5f9b1a39b7d80fd185c5b5f26fe2dc9ac6d7741c4432.epub"
+  },
+  {
     "bookId": "how-to-win-or-sure-secrets-of-success",
     "format": "pdf",
     "bytes": 973120,
@@ -1713,6 +2001,22 @@
     "sha256": "f0d2844401b79621270eaa8d8c4a815b03f8338271e5dfabb23936eb15427e5b",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/f0d2844401b79621270eaa8d8c4a815b03f8338271e5dfabb23936eb15427e5b.epub"
+  },
+  {
+    "bookId": "key-of-solomon-mathers-1889",
+    "format": "pdf",
+    "bytes": 7303015,
+    "sha256": "cbcc3c3de8451485f09554aefd3d49fe91f5a047f6df37a5139f2af2c9c95994",
+    "source": "https://archive.org/details/b24884431",
+    "path": "https://assets.acuity.institute/library/assets/cbcc3c3de8451485f09554aefd3d49fe91f5a047f6df37a5139f2af2c9c95994.pdf"
+  },
+  {
+    "bookId": "key-of-solomon-mathers-1889",
+    "format": "epub",
+    "bytes": 11832387,
+    "sha256": "5996dd400493bf44b97f3a3ba13dfe6b93b66eb4b9cc7fe8fb815ff3e8bfeddf",
+    "source": "https://archive.org/details/b24884431",
+    "path": "https://assets.acuity.institute/library/assets/5996dd400493bf44b97f3a3ba13dfe6b93b66eb4b9cc7fe8fb815ff3e8bfeddf.epub"
   },
   {
     "bookId": "kirk-secret-commonwealth-lang-1893",
@@ -1939,6 +2243,22 @@
     "path": "https://assets.acuity.institute/library/assets/b21a2ae262c05511769bdf4f85e3765c5570b5d54cf112052232cf7d124b47c8.epub"
   },
   {
+    "bookId": "the-magus-barrett-1801",
+    "format": "pdf",
+    "bytes": 4002585,
+    "sha256": "0b50db569adcef99da43aefc296c204f5dd8bf345babdceca492213f68ad8d18",
+    "source": "https://archive.org/details/b24926735",
+    "path": "https://assets.acuity.institute/library/assets/0b50db569adcef99da43aefc296c204f5dd8bf345babdceca492213f68ad8d18.pdf"
+  },
+  {
+    "bookId": "the-magus-barrett-1801",
+    "format": "epub",
+    "bytes": 2326259,
+    "sha256": "04eff535d31d890905819911b6b49293a9c7299f7baaccf560a48b3f46856e19",
+    "source": "https://archive.org/details/b24926735",
+    "path": "https://assets.acuity.institute/library/assets/04eff535d31d890905819911b6b49293a9c7299f7baaccf560a48b3f46856e19.epub"
+  },
+  {
     "bookId": "the-ra-contact-volume-1",
     "format": "pdf",
     "bytes": 13319098,
@@ -2163,6 +2483,22 @@
     "path": "https://assets.acuity.institute/library/assets/523b3ade658933dd06a4abebc121ca5d68bf3a3a60eb345cb1b40a361774351d.epub"
   },
   {
+    "bookId": "mathnawi-nicholson-vol-2-1926",
+    "format": "epub",
+    "bytes": 212641026,
+    "sha256": "786cdf3f52d33e533b62f17d6a9e647d3d797a8ae82430fa51e9e8c4bd99b991",
+    "source": "https://archive.org/details/in.ernet.dli.2015.70297",
+    "path": "https://assets.acuity.institute/library/assets/786cdf3f52d33e533b62f17d6a9e647d3d797a8ae82430fa51e9e8c4bd99b991.epub"
+  },
+  {
+    "bookId": "mathnawi-nicholson-vol-4-1930",
+    "format": "epub",
+    "bytes": 254642218,
+    "sha256": "588415214ec39ad0d92f68900a0bfd24772ed10840e1cab8dd2d512c20aac9b0",
+    "source": "https://archive.org/details/in.ernet.dli.2015.70298",
+    "path": "https://assets.acuity.institute/library/assets/588415214ec39ad0d92f68900a0bfd24772ed10840e1cab8dd2d512c20aac9b0.epub"
+  },
+  {
     "bookId": "poems-from-the-divan-of-hafiz",
     "format": "pdf",
     "bytes": 947081,
@@ -2355,6 +2691,22 @@
     "path": "https://assets.acuity.institute/library/assets/e3187cd615690306923a461e53d3b2fca4696c944255425d827c19a373bbbabd.epub"
   },
   {
+    "bookId": "astral-plane-leadbeater-1895",
+    "format": "pdf",
+    "bytes": 1791612,
+    "sha256": "27518a4b625b42626c888ef6ef0f00e345c76107ad29396f4c7d9cee9deb0d36",
+    "source": "https://archive.org/details/astralplane00leadgoog",
+    "path": "https://assets.acuity.institute/library/assets/27518a4b625b42626c888ef6ef0f00e345c76107ad29396f4c7d9cee9deb0d36.pdf"
+  },
+  {
+    "bookId": "astral-plane-leadbeater-1895",
+    "format": "epub",
+    "bytes": 141606,
+    "sha256": "498c0a03ae8b5e8eefcb396008f427e15671bf91eebc3001eecc24222d36091d",
+    "source": "https://archive.org/details/astralplane00leadgoog",
+    "path": "https://assets.acuity.institute/library/assets/498c0a03ae8b5e8eefcb396008f427e15671bf91eebc3001eecc24222d36091d.epub"
+  },
+  {
     "bookId": "blavatsky-isis-unveiled-v1-science-1877",
     "format": "pdf",
     "bytes": 31291690,
@@ -2417,6 +2769,22 @@
     "sha256": "d9e9977ea8b068cfd8e57a1562235d87f94d5f5326714fa4139c44e28f1b0549",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/d9e9977ea8b068cfd8e57a1562235d87f94d5f5326714fa4139c44e28f1b0549.epub"
+  },
+  {
+    "bookId": "ocean-of-theosophy-judge-1893",
+    "format": "pdf",
+    "bytes": 8217344,
+    "sha256": "56cbc55eadc9d75a397c85bb4867e4a9b024d14460b66ce661f5ec303a0282bf",
+    "source": "https://archive.org/details/oceanoftheosophy0000will",
+    "path": "https://assets.acuity.institute/library/assets/56cbc55eadc9d75a397c85bb4867e4a9b024d14460b66ce661f5ec303a0282bf.pdf"
+  },
+  {
+    "bookId": "ocean-of-theosophy-judge-1893",
+    "format": "epub",
+    "bytes": 1968551,
+    "sha256": "dfe5262fe33caa075da5da58506804162af8b9d65727dc0711b2c8c10f2eb951",
+    "source": "https://archive.org/details/oceanoftheosophy0000will",
+    "path": "https://assets.acuity.institute/library/assets/dfe5262fe33caa075da5da58506804162af8b9d65727dc0711b2c8c10f2eb951.epub"
   },
   {
     "bookId": "the-key-to-theosophy",
@@ -3409,6 +3777,22 @@
     "sha256": "37dfef590debb90adcd338bb9a0fe6a6cae9cbe80e1b96d16d92081ca6c03581",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/37dfef590debb90adcd338bb9a0fe6a6cae9cbe80e1b96d16d92081ca6c03581.epub"
+  },
+  {
+    "bookId": "on-the-cave-of-the-nymphs-porphyry-taylor-1917",
+    "format": "pdf",
+    "bytes": 2562480,
+    "sha256": "a91db70f3f66af969f2f3c3a993b4d16cc46ce4f537016a84179fb4f2b855b4d",
+    "source": "https://archive.org/details/onthecaveoftheny00porpuoft",
+    "path": "https://assets.acuity.institute/library/assets/a91db70f3f66af969f2f3c3a993b4d16cc46ce4f537016a84179fb4f2b855b4d.pdf"
+  },
+  {
+    "bookId": "on-the-cave-of-the-nymphs-porphyry-taylor-1917",
+    "format": "epub",
+    "bytes": 498126,
+    "sha256": "40b7fb34dac0d0f7c743d7f569e3ee71907e48dec61f5e2e71f712942a11d994",
+    "source": "https://archive.org/details/onthecaveoftheny00porpuoft",
+    "path": "https://assets.acuity.institute/library/assets/40b7fb34dac0d0f7c743d7f569e3ee71907e48dec61f5e2e71f712942a11d994.epub"
   },
   {
     "bookId": "on-the-mysteries-taylor-translation",

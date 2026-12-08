@@ -14921,6 +14921,74 @@
     }
   },
   {
+    "id": "amphitheatrum-sapientiae-aeternae-khunrath-1609",
+    "title": "Amphitheatrum Sapientiae Aeternae Solius Verae",
+    "author": "Heinrich Khunrath",
+    "language": "Latin",
+    "period": "1609",
+    "description": "Amphitheatrum Sapientiae Aeternae (Amphitheatre of Eternal Wisdom, 1609) by Heinrich Khunrath, one of the most visually stunning and philosophically rich alchemical works of the early 17th century. Subtitled 'Christiano-Kabalisticum, Divino-Magicum', it presents the alchemical process as a spiritual journey illuminated by Christian faith, Kabbalistic wisdom and divine magic. The work is famous for its large engraved plates, including the celebrated 'Laboratorium' (the alchemist's laboratory-oratory) and the 'Amphitheatrum' itself, which encode the stages of the great work in elaborate visual symbolism. Khunrath synthesises Paracelsian alchemy, Lurianic Kabbalah and Rosicrucian spirituality into a unified programme of spiritual transformation.",
+    "editionNote": "1609 (Heinrich Khunrath, Hanau; Bayerische Staatsbibliothek scan)",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/bub_gb_S-dWEySknaAC",
+    "tags": [
+      "Hermeticism",
+      "alchemy",
+      "Khunrath",
+      "Kabbalah",
+      "Rosicrucian",
+      "Latin"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "hermetic",
+      "provenance": {
+        "publication_year": 1609
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1609. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "Amphitheatrum Sapientiae Aeternae (Amphitheatre of Eternal Wisdom, 1609) by Heinrich Khunrath, one of the most visually stunning and philosophically rich alchemical works of the early 17th century. Su…",
+    "subtitle": "Christiano-Kabalisticum, Divino-Magicum",
+    "collection": "Hermeticism",
+    "pages": 337,
+    "translator": null,
+    "categoryKey": "Esoteric/Hermeticism",
+    "categoryPath": [
+      "Esoteric",
+      "Hermeticism"
+    ],
+    "categoryLabel": "Esoteric / Hermeticism",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/ab59f1a9dd4c1d63725cbf326bbde382b627dd0e18826b73a652f42a62622de9.pdf",
+        "bytes": 15191707,
+        "sha256": "ab59f1a9dd4c1d63725cbf326bbde382b627dd0e18826b73a652f42a62622de9"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/8948c4b2405df0e178abfe435ef9365360c9b38028f0b1a2d855ac6aaf980172.epub",
+        "bytes": 64128814,
+        "sha256": "8948c4b2405df0e178abfe435ef9365360c9b38028f0b1a2d855ac6aaf980172"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/ab59f1a9dd4c1d63725cbf326bbde382b627dd0e18826b73a652f42a62622de9.pdf",
+    "pdfBytes": 15191707,
+    "epub": "https://assets.acuity.institute/library/assets/8948c4b2405df0e178abfe435ef9365360c9b38028f0b1a2d855ac6aaf980172.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
     "id": "de-sales-devout-life-richards-1878",
     "title": "An Introduction to the Devout Life",
     "author": "Francis de Sales",
@@ -15365,6 +15433,84 @@
     "overviews": []
   },
   {
+    "id": "atalanta-fugiens-maier-1618",
+    "title": "Atalanta Fugiens",
+    "author": "Michael Maier",
+    "language": "Latin",
+    "period": "1618",
+    "description": "Atalanta Fugiens (1618) by Michael Maier, the most elaborate and multimedia alchemical emblem book ever produced. It contains 50 emblems, each accompanied by a Latin epigram, a prose discourse, and a three-voice musical fugue (the earliest known example of multimedia art). The emblems depict the alchemical process through the myth of Atalanta, Hippomenes and the golden apples, encoding the stages of the philosopher's stone in visual, verbal and musical form. Maier, physician to Emperor Rudolf II, synthesises Hermetic philosophy, Paracelsian alchemy and Rosicrucian symbolism into a unified artistic and spiritual programme. It is a masterpiece of Baroque esoteric art and a key source for understanding the relationship between alchemy, music and visual symbolism.",
+    "editionNote": "1618 (Michael Maier, Oppenheim; Internet Archive scan)",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/atalantafugiensh00maie",
+    "tags": [
+      "Hermeticism",
+      "alchemy",
+      "Maier",
+      "emblems",
+      "music",
+      "17th century"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "hermetic",
+      "provenance": {
+        "publication_year": 1618
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1618. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "Atalanta Fugiens (1618) by Michael Maier, the most elaborate and multimedia alchemical emblem book ever produced. It contains 50 emblems, each accompanied by a Latin epigram, a prose discourse, and a …",
+    "subtitle": "Hoc est, Emblemata Nova de Secretis Naturae Chymica",
+    "collection": "Hermeticism",
+    "pages": 230,
+    "translator": null,
+    "categoryKey": "Esoteric/Hermeticism",
+    "categoryPath": [
+      "Esoteric",
+      "Hermeticism"
+    ],
+    "categoryLabel": "Esoteric / Hermeticism",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/4415b0546f821289c5b7460e3207cdf5443181fc8414080449c2824708b04cf3.pdf",
+        "bytes": 33010961,
+        "sha256": "4415b0546f821289c5b7460e3207cdf5443181fc8414080449c2824708b04cf3"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/783fe56cda6ff72f1c059b6f0f221f0ba1d5d404671a73d013ffcd09b64c3692.epub",
+        "bytes": 68799176,
+        "sha256": "783fe56cda6ff72f1c059b6f0f221f0ba1d5d404671a73d013ffcd09b64c3692"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/4415b0546f821289c5b7460e3207cdf5443181fc8414080449c2824708b04cf3.pdf",
+    "pdfBytes": 33010961,
+    "epub": "https://assets.acuity.institute/library/assets/783fe56cda6ff72f1c059b6f0f221f0ba1d5d404671a73d013ffcd09b64c3692.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": [],
+    "audio": {
+      "mediaType": "audiobook_single",
+      "youtubeUrl": "https://www.youtube.com/watch?v=UQcK7ZNjqJs",
+      "videoId": "UQcK7ZNjqJs",
+      "title": "Atalanta Fugiens, Michael Maier [Complete AudioBook ]",
+      "channel": "Sophic Books",
+      "duration": "4:00:32",
+      "matchConfidence": "high",
+      "notes": "English narration of the author’s epigram and all 50 emblems of Maier’s Latin work."
+    }
+  },
+  {
     "id": "carmina-gadelica-volume-1",
     "title": "Carmina Gadelica, Volume I",
     "author": "Traditional · Scottish Gaelic",
@@ -15538,6 +15684,74 @@
     }
   },
   {
+    "id": "christian-astrology-lilly-1647",
+    "title": "Christian Astrology",
+    "author": "William Lilly",
+    "language": "English",
+    "period": "1647",
+    "description": "Christian Astrology (1647) by William Lilly, the most influential English-language textbook of horary astrology ever written. In three books, it covers the use of the ephemeris and the construction of the horary figure, the judgement of questions relating to each of the twelve houses, and the resolution of all manner of questions concerning health, wealth, marriage, travel, lost objects and the outcome of events. Lilly's systematic approach to horary judgement, his table of essential dignities and his numerous example charts made this the standard reference for English astrologers for over two centuries. It remains the foundational text for the study of traditional horary astrology.",
+    "editionNote": "1647 (William Lilly, London; Wellcome Library scan)",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/b30338724",
+    "tags": [
+      "Astrology",
+      "horary",
+      "Lilly",
+      "17th century",
+      "divination"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "astrology",
+      "provenance": {
+        "publication_year": 1647
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1647. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "shortDescription": "Christian Astrology (1647) by William Lilly, the most influential English-language textbook of horary astrology ever written. In three books, it covers the use of the ephemeris and the construction of…",
+    "collection": "Astrology and Cosmology",
+    "pages": 894,
+    "subtitle": "",
+    "translator": null,
+    "categoryKey": "Esoteric/Astrology and Cosmology",
+    "categoryPath": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "categoryLabel": "Esoteric / Astrology and Cosmology",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/2cb53e20e122ffc6e47917ba10241f6c49687cd7a4696f3b5db655a2a1aab28b.pdf",
+        "bytes": 141842963,
+        "sha256": "2cb53e20e122ffc6e47917ba10241f6c49687cd7a4696f3b5db655a2a1aab28b"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/5f71f386ddb3c7cc2474ffee6700132506c6ee358f6baba4c9dcf9fce3458df7.epub",
+        "bytes": 194529151,
+        "sha256": "5f71f386ddb3c7cc2474ffee6700132506c6ee358f6baba4c9dcf9fce3458df7"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/2cb53e20e122ffc6e47917ba10241f6c49687cd7a4696f3b5db655a2a1aab28b.pdf",
+    "pdfBytes": 141842963,
+    "epub": "https://assets.acuity.institute/library/assets/5f71f386ddb3c7cc2474ffee6700132506c6ee358f6baba4c9dcf9fce3458df7.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
     "id": "inge-christian-mysticism-1899",
     "title": "Christian Mysticism (Bampton Lectures, 1899)",
     "author": "William Ralph Inge",
@@ -15695,6 +15909,145 @@
       "matchConfidence": "high",
       "notes": "Single full audiobook (highest viewed valid match)"
     }
+  },
+  {
+    "id": "de-arte-cabalistica-reuchlin-1517",
+    "title": "De Arte Cabalistica Libri Tres",
+    "author": "Johannes Reuchlin",
+    "language": "Latin",
+    "period": "1517",
+    "description": "De Arte Cabalistica (On the Art of the Kabbalah, 1517) by Johannes Reuchlin, the first systematic presentation of the Kabbalah by a Christian scholar. In three books framed as a dialogue between Simon the Jew, Philolaus the Pythagorean and Marranus the Muslim, Reuchlin presents the Kabbalah as a divine science revealed to Moses on Sinai, transmitted through the prophets and preserved by the Jewish sages. He expounds the doctrine of the Sefirot, the names of God, the angelic hierarchies and the mystical interpretation of Scripture, arguing that the Kabbalah confirms Christian doctrine. Together with his earlier De Verbo Mirifico (1494), this work established Christian Kabbalah as a major intellectual current of the Renaissance.",
+    "editionNote": "1517 (Johannes Reuchlin, Hagenau; Wellcome Library scan)",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/b13135004_0001",
+    "tags": [
+      "Kabbalah",
+      "Latin",
+      "Christian Kabbalah",
+      "Reuchlin",
+      "Renaissance"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "kabbalah",
+      "provenance": {
+        "publication_year": 1517
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1517. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "shortDescription": "De Arte Cabalistica (On the Art of the Kabbalah, 1517) by Johannes Reuchlin, the first systematic presentation of the Kabbalah by a Christian scholar. In three books framed as a dialogue between Simon…",
+    "collection": "Kabbalah",
+    "pages": 186,
+    "subtitle": "",
+    "translator": null,
+    "categoryKey": "Esoteric/Kabbalah",
+    "categoryPath": [
+      "Esoteric",
+      "Kabbalah"
+    ],
+    "categoryLabel": "Esoteric / Kabbalah",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/6d87dec6271f7c85571b7d299051fb68855acdd4bc4980f7d1b011a849d26d62.pdf",
+        "bytes": 76798717,
+        "sha256": "6d87dec6271f7c85571b7d299051fb68855acdd4bc4980f7d1b011a849d26d62"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/6d87dec6271f7c85571b7d299051fb68855acdd4bc4980f7d1b011a849d26d62.pdf",
+    "pdfBytes": 76798717,
+    "capabilities": {
+      "pdf": true,
+      "ebook": false,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": [],
+    "audio": {
+      "mediaType": "audiobook_single",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jZlsHShTIwQ",
+      "videoId": "jZlsHShTIwQ",
+      "title": "De Arte Cabalistica - Johann Reuchlin - The Art of Cabala Book 1 - Audiobook",
+      "channel": "Ari Akiva",
+      "duration": "1:43:33",
+      "matchConfidence": "medium",
+      "notes": "English recording of Book 1 of Reuchlin’s three-book Latin work."
+    }
+  },
+  {
+    "id": "de-harmonia-mundi-giorgi-1525",
+    "title": "De Harmonia Mundi Totius Cantica Tria",
+    "author": "Francesco Giorgi (Zorzi)",
+    "language": "Latin",
+    "period": "1525",
+    "description": "De Harmonia Mundi Totius Cantica Tria (On the Harmony of the Whole World, 1525) by Francesco Giorgi (Zorzi), a Venetian Franciscan friar and Christian Kabbalist. This monumental work presents a cosmic harmony in three 'songs' (cantica), synthesising Kabbalah, Neoplatonism, Pythagorean number theory and Christian theology into a unified vision of the universe as a musical instrument tuned by divine proportion. Giorgi expounds the Sefirot as the structure of creation, the Hebrew letters as the building blocks of reality, and the musical ratios as the key to understanding the relationship between God, the angels, the celestial spheres and the material world. It profoundly influenced Renaissance architecture, music theory and esoteric cosmology.",
+    "editionNote": "1525 (Francesco Giorgi, Venice; Bayerische Staatsbibliothek scan)",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/bub_gb_shCT1ePhvjQC",
+    "tags": [
+      "Kabbalah",
+      "Latin",
+      "Christian Kabbalah",
+      "Giorgi",
+      "Renaissance",
+      "cosmology"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "kabbalah",
+      "provenance": {
+        "publication_year": 1525
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1525. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "De Harmonia Mundi Totius Cantica Tria (On the Harmony of the Whole World, 1525) by Francesco Giorgi (Zorzi), a Venetian Franciscan friar and Christian Kabbalist. This monumental work presents a cosmic…",
+    "collection": "Kabbalah",
+    "pages": 975,
+    "subtitle": "",
+    "translator": null,
+    "categoryKey": "Esoteric/Kabbalah",
+    "categoryPath": [
+      "Esoteric",
+      "Kabbalah"
+    ],
+    "categoryLabel": "Esoteric / Kabbalah",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/86d5725427f79ece37649f5ab08fd51ca252ac5c74879796a7d162f3c098ef22.pdf",
+        "bytes": 61212701,
+        "sha256": "86d5725427f79ece37649f5ab08fd51ca252ac5c74879796a7d162f3c098ef22"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/d8c116d5dc86c1ff5655ab450f3fd48b2efa0e51c99e4af76cac57981b924609.epub",
+        "bytes": 9058641,
+        "sha256": "d8c116d5dc86c1ff5655ab450f3fd48b2efa0e51c99e4af76cac57981b924609"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/86d5725427f79ece37649f5ab08fd51ca252ac5c74879796a7d162f3c098ef22.pdf",
+    "pdfBytes": 61212701,
+    "epub": "https://assets.acuity.institute/library/assets/d8c116d5dc86c1ff5655ab450f3fd48b2efa0e51c99e4af76cac57981b924609.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
   },
   {
     "id": "rhys-davids-digha-nikaya-part-1-1899",
@@ -16011,6 +16364,84 @@
       "duration": "8:23:01",
       "matchConfidence": "high",
       "notes": "Single full audiobook (highest viewed valid match)"
+    }
+  },
+  {
+    "id": "fama-fraternitatis-andreae-1615",
+    "title": "Fama Fraternitatis and Confessio Fraternitatis",
+    "author": "Johann Valentin Andreae (attributed)",
+    "language": "German",
+    "period": "1615",
+    "description": "Fama Fraternitatis (1615), the first of the three Rosicrucian manifestos, attributed to Johann Valentin Andreae. It announces the existence of a secret brotherhood founded by the legendary Christian Rosenkreutz, who travelled to the East to acquire ancient wisdom and returned to Europe to establish a fraternity dedicated to the healing of the sick, the reform of society and the advancement of learning. The Fama describes the discovery of Rosenkreutz's tomb, the opening of his vault, and the call for a general reformation of the whole wide world. It sparked a European-wide controversy and gave rise to the Rosicrucian movement, profoundly influencing the development of Western esotericism, Freemasonry and the Enlightenment.",
+    "editionNote": "1615 Danzig printing by Andreas Hünefeldt, collected with the Confessio and replies. The Fama appeared in print in 1614.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/famafraternitati00andr",
+    "tags": [
+      "Hermeticism",
+      "Rosicrucian",
+      "Fama",
+      "Andreae",
+      "German",
+      "17th century"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "hermetic",
+      "provenance": {
+        "publication_year": 1615
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1615. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "Fama Fraternitatis (1615), the first of the three Rosicrucian manifestos, attributed to Johann Valentin Andreae. It announces the existence of a secret brotherhood founded by the legendary Christian R…",
+    "subtitle": "Oder Entdeckung der Brüderschafft des löblichen Ordens dess Rosenkreutzes",
+    "collection": "Hermeticism",
+    "pages": 152,
+    "translator": null,
+    "categoryKey": "Esoteric/Hermeticism",
+    "categoryPath": [
+      "Esoteric",
+      "Hermeticism"
+    ],
+    "categoryLabel": "Esoteric / Hermeticism",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/ed954d41f324e4bba35529eefe9f85324654a78415552b746f4ca1f783c8f02b.pdf",
+        "bytes": 9275082,
+        "sha256": "ed954d41f324e4bba35529eefe9f85324654a78415552b746f4ca1f783c8f02b"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/0fbe9854f86bef0e2f1dc59b267740d117e1b347c6cff60f126148cfc5237811.epub",
+        "bytes": 3056571,
+        "sha256": "0fbe9854f86bef0e2f1dc59b267740d117e1b347c6cff60f126148cfc5237811"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/ed954d41f324e4bba35529eefe9f85324654a78415552b746f4ca1f783c8f02b.pdf",
+    "pdfBytes": 9275082,
+    "epub": "https://assets.acuity.institute/library/assets/0fbe9854f86bef0e2f1dc59b267740d117e1b347c6cff60f126148cfc5237811.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": [],
+    "audio": {
+      "mediaType": "audiobook_single",
+      "youtubeUrl": "https://www.youtube.com/watch?v=MuNaekaxLUE",
+      "videoId": "MuNaekaxLUE",
+      "title": "Fama Fraternitatis by Father C R Translated by Thomas Vaughan 1614 Rosicrucian Audio Book",
+      "channel": "Spiritus Mundi Universalis",
+      "duration": "43:58",
+      "matchConfidence": "high",
+      "notes": "English audiobook in Thomas Vaughan’s translation of the Rosicrucian manifesto."
     }
   },
   {
@@ -16348,6 +16779,65 @@
       "matchConfidence": "medium",
       "notes": "Single full audiobook (highest viewed valid match)"
     }
+  },
+  {
+    "id": "kabbala-denudata-knorr-von-rosenroth-1677",
+    "title": "Kabbala Denudata, Vol. 1, Part 2",
+    "author": "Christian Knorr von Rosenroth",
+    "language": "Latin",
+    "period": "1677",
+    "description": "This scan reproduces part 2 of volume I of Christian Knorr von Rosenroth’s Kabbala Denudata. The Latin compilation collects material on Jewish Kabbalah for an early modern European readership.",
+    "editionNote": "1677 Sulzbach printing, volume I, part 2. Digitized Bayerische Staatsbibliothek copy.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/bub_gb_Dbxj6jhuieoC",
+    "tags": [
+      "Kabbalah",
+      "Latin",
+      "Christian Kabbalah",
+      "Knorr von Rosenroth",
+      "Zohar"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "kabbalah",
+      "provenance": {
+        "publication_year": 1677
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1677. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "subtitle": "Seu Doctrina Hebraeorum Transcendentalis et Metaphysica atque Theologica",
+    "collection": "Kabbalah",
+    "pages": 433,
+    "translator": null,
+    "categoryKey": "Esoteric/Kabbalah",
+    "categoryPath": [
+      "Esoteric",
+      "Kabbalah"
+    ],
+    "categoryLabel": "Esoteric / Kabbalah",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/fbdf7989a6cd1af6208794ee91929ea07534a36db3019a5e41102aeecb31b048.pdf",
+        "bytes": 26163944,
+        "sha256": "fbdf7989a6cd1af6208794ee91929ea07534a36db3019a5e41102aeecb31b048"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/fbdf7989a6cd1af6208794ee91929ea07534a36db3019a5e41102aeecb31b048.pdf",
+    "pdfBytes": 26163944,
+    "capabilities": {
+      "pdf": true,
+      "ebook": false,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
   },
   {
     "id": "halevi-kuzari-hirschfeld-1905",
@@ -16986,6 +17476,84 @@
     "overviews": []
   },
   {
+    "id": "on-the-cave-of-the-nymphs-porphyry-taylor-1917",
+    "title": "On the Cave of the Nymphs in the Thirteenth Book of the Odyssey",
+    "author": "Porphyry",
+    "language": "English",
+    "period": "1917",
+    "description": "On the Cave of the Nymphs (De Antro Nympharum) by Porphyry, translated by Thomas Taylor. This short but profoundly influential Neoplatonic treatise offers an allegorical interpretation of the cave of the nymphs described in Book 13 of Homer's Odyssey. Porphyry reads the cave as a symbol of the material universe, its two gates as the paths of descent (genesis) and ascent (apogenesis) for souls, the nymphs as the powers presiding over generation, and the olive tree as the symbol of divine wisdom. It is a key text for understanding the Neoplatonic hermeneutics of Homer and the symbolic interpretation of myth that profoundly influenced Renaissance and later esoteric thought.",
+    "editionNote": "1917 J. M. Watkins reprint of Thomas Taylor’s English translation. University of Toronto scan.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/onthecaveoftheny00porpuoft",
+    "tags": [
+      "Neoplatonism",
+      "Porphyry",
+      "Taylor",
+      "allegory",
+      "Homer",
+      "symbolism"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "neoplatonism",
+      "provenance": {
+        "publication_year": 1917
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1917. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "On the Cave of the Nymphs (De Antro Nympharum) by Porphyry, translated by Thomas Taylor. This short but profoundly influential Neoplatonic treatise offers an allegorical interpretation of the cave of …",
+    "translator": "Thomas Taylor",
+    "collection": "Neoplatonism",
+    "pages": 72,
+    "subtitle": "",
+    "categoryKey": "Philosophy/Neoplatonism",
+    "categoryPath": [
+      "Philosophy",
+      "Neoplatonism"
+    ],
+    "categoryLabel": "Philosophy / Neoplatonism",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/a91db70f3f66af969f2f3c3a993b4d16cc46ce4f537016a84179fb4f2b855b4d.pdf",
+        "bytes": 2562480,
+        "sha256": "a91db70f3f66af969f2f3c3a993b4d16cc46ce4f537016a84179fb4f2b855b4d"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/40b7fb34dac0d0f7c743d7f569e3ee71907e48dec61f5e2e71f712942a11d994.epub",
+        "bytes": 498126,
+        "sha256": "40b7fb34dac0d0f7c743d7f569e3ee71907e48dec61f5e2e71f712942a11d994"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/a91db70f3f66af969f2f3c3a993b4d16cc46ce4f537016a84179fb4f2b855b4d.pdf",
+    "pdfBytes": 2562480,
+    "epub": "https://assets.acuity.institute/library/assets/40b7fb34dac0d0f7c743d7f569e3ee71907e48dec61f5e2e71f712942a11d994.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": [],
+    "audio": {
+      "mediaType": "audiobook_single",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jGv89Cw7FiA",
+      "videoId": "jGv89Cw7FiA",
+      "title": "Select Works of Porphyry Volume 2 by Thomas Taylor Full Audiobook The Cave of the Nymphs",
+      "channel": "Strange Books Read Aloud",
+      "duration": "3:40:17",
+      "matchConfidence": "high",
+      "notes": "Thomas Taylor’s English translation opens the recording. A second work by Porphyry starts at 1:07:40."
+    }
+  },
+  {
     "id": "suzuki-outlines-of-mahayana-buddhism-1907",
     "title": "Outlines of Mahayana Buddhism",
     "author": "D. T. Suzuki",
@@ -17413,6 +17981,341 @@
       "matchConfidence": "medium",
       "notes": "No full audiobook found; highest-viewed English explainer/overview video"
     }
+  },
+  {
+    "id": "sepher-ha-zohar-pauly-vol-1-french-1906",
+    "title": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 1",
+    "author": "Moses de Leon",
+    "language": "French",
+    "period": "1906",
+    "description": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 1, translated into French by Jean de Pauly (1906). This is the first volume of the complete French translation of the Zohar, the foundational work of Jewish mysticism attributed to Moses de Leon (13th century). The Zohar is a mystical commentary on the Torah, written in Aramaic, that explores the nature of God (Ein Sof), the ten Sefirot, the creation of the world, the soul and its destiny, and the hidden meanings of Scripture. Pauly's translation, though controversial for its liberties, was the first complete rendering of the Zohar into a modern European language and remains a significant historical document for the study of Kabbalah in the Western esoteric tradition.",
+    "editionNote": "1906 French translation by Jean de Pauly, volume 1, Ernest Leroux, Paris. Published under the care of Émile Lafuma-Giraud.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/SepherHaZoharLeLivre1",
+    "tags": [
+      "Kabbalah",
+      "Zohar",
+      "French",
+      "Jean de Pauly",
+      "mysticism"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "kabbalah",
+      "provenance": {
+        "publication_year": 1906
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1906. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 1, translated into French by Jean de Pauly (1906). This is the first volume of the complete French translation of the Zohar, the foundational work of J…",
+    "subtitle": "Doctrine ésotérique des Israélites",
+    "translator": "Jean de Pauly",
+    "collection": "Kabbalah",
+    "pages": 598,
+    "categoryKey": "Esoteric/Kabbalah",
+    "categoryPath": [
+      "Esoteric",
+      "Kabbalah"
+    ],
+    "categoryLabel": "Esoteric / Kabbalah",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/3d05cef023652d3a0768897ed0dff35ab1fb8b102b7135b33594dfa8549c3d9c.pdf",
+        "bytes": 22446025,
+        "sha256": "3d05cef023652d3a0768897ed0dff35ab1fb8b102b7135b33594dfa8549c3d9c"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/9d5eba61eb032f5d402e03cdd863ffd222a6cb32a88bbc7c79f64b9e5f069ae5.epub",
+        "bytes": 595393223,
+        "sha256": "9d5eba61eb032f5d402e03cdd863ffd222a6cb32a88bbc7c79f64b9e5f069ae5"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/3d05cef023652d3a0768897ed0dff35ab1fb8b102b7135b33594dfa8549c3d9c.pdf",
+    "pdfBytes": 22446025,
+    "epub": "https://assets.acuity.institute/library/assets/9d5eba61eb032f5d402e03cdd863ffd222a6cb32a88bbc7c79f64b9e5f069ae5.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
+    "id": "sepher-ha-zohar-pauly-vol-2-french-1907",
+    "title": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 2",
+    "author": "Moses de Leon",
+    "language": "French",
+    "period": "1907",
+    "description": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 2, translated into French by Jean de Pauly (1907). The second volume of the complete French translation of the Zohar, continuing the mystical commentary on the Torah. This volume covers the later portions of Genesis and the beginning of Exodus, exploring the mysteries of creation, the patriarchs, the exile in Egypt and the revelation at Sinai through the lens of Kabbalistic theosophy.",
+    "editionNote": "1907 French translation by Jean de Pauly, volume 2, Ernest Leroux, Paris. Published under the care of Émile Lafuma-Giraud.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/SepherHaZoharLeLivre2",
+    "tags": [
+      "Kabbalah",
+      "Zohar",
+      "French",
+      "Jean de Pauly",
+      "mysticism"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "kabbalah",
+      "provenance": {
+        "publication_year": 1907
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1907. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 2, translated into French by Jean de Pauly (1907). The second volume of the complete French translation of the Zohar, continuing the mystical commentar…",
+    "subtitle": "Doctrine ésotérique des Israélites",
+    "translator": "Jean de Pauly",
+    "collection": "Kabbalah",
+    "pages": 760,
+    "categoryKey": "Esoteric/Kabbalah",
+    "categoryPath": [
+      "Esoteric",
+      "Kabbalah"
+    ],
+    "categoryLabel": "Esoteric / Kabbalah",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/fc06d560e1d255e4a78dc1c53ee0b78c445c5937af4cc490e78f7753de5ef7c5.pdf",
+        "bytes": 24947005,
+        "sha256": "fc06d560e1d255e4a78dc1c53ee0b78c445c5937af4cc490e78f7753de5ef7c5"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/a88d4b5fa6f1ee0b51b83df57ce4c9df87d86f029d803ba16cabc6fc6a8bad19.epub",
+        "bytes": 789187016,
+        "sha256": "a88d4b5fa6f1ee0b51b83df57ce4c9df87d86f029d803ba16cabc6fc6a8bad19"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/fc06d560e1d255e4a78dc1c53ee0b78c445c5937af4cc490e78f7753de5ef7c5.pdf",
+    "pdfBytes": 24947005,
+    "epub": "https://assets.acuity.institute/library/assets/a88d4b5fa6f1ee0b51b83df57ce4c9df87d86f029d803ba16cabc6fc6a8bad19.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
+    "id": "sepher-ha-zohar-pauly-vol-4-french-1909",
+    "title": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 4",
+    "author": "Moses de Leon",
+    "language": "French",
+    "period": "1909",
+    "description": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 4, translated into French by Jean de Pauly (1909). The fourth volume of the complete French translation of the Zohar, continuing the mystical commentary on the Torah through Leviticus and Numbers, exploring the sacrificial system, the priestly service, the wilderness wanderings and the hidden meanings of the commandments.",
+    "editionNote": "1909 French translation by Jean de Pauly, volume 4, Ernest Leroux, Paris. Published under the care of Émile Lafuma-Giraud.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/SepherHaZoharLeLivre4",
+    "tags": [
+      "Kabbalah",
+      "Zohar",
+      "French",
+      "Jean de Pauly",
+      "mysticism"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "kabbalah",
+      "provenance": {
+        "publication_year": 1909
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1909. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 4, translated into French by Jean de Pauly (1909). The fourth volume of the complete French translation of the Zohar, continuing the mystical commentar…",
+    "subtitle": "Doctrine ésotérique des Israélites",
+    "translator": "Jean de Pauly",
+    "collection": "Kabbalah",
+    "pages": 346,
+    "categoryKey": "Esoteric/Kabbalah",
+    "categoryPath": [
+      "Esoteric",
+      "Kabbalah"
+    ],
+    "categoryLabel": "Esoteric / Kabbalah",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/2e68a9043beee0752596e2a0a65f4f68aa5a2924b9b28504b6908a7f3b79162c.pdf",
+        "bytes": 10033053,
+        "sha256": "2e68a9043beee0752596e2a0a65f4f68aa5a2924b9b28504b6908a7f3b79162c"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/452ba7d363df517c565e8560ced0425e93c11ae33d3939c85dd534da60a41d46.epub",
+        "bytes": 49976643,
+        "sha256": "452ba7d363df517c565e8560ced0425e93c11ae33d3939c85dd534da60a41d46"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/2e68a9043beee0752596e2a0a65f4f68aa5a2924b9b28504b6908a7f3b79162c.pdf",
+    "pdfBytes": 10033053,
+    "epub": "https://assets.acuity.institute/library/assets/452ba7d363df517c565e8560ced0425e93c11ae33d3939c85dd534da60a41d46.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
+    "id": "sepher-ha-zohar-pauly-vol-5-french-1909",
+    "title": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 5",
+    "author": "Moses de Leon",
+    "language": "French",
+    "period": "1909",
+    "description": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 5, translated into French by Jean de Pauly (1909). The fifth volume of the complete French translation of the Zohar, covering Deuteronomy and the mystical interpretation of Moses' final teachings, the blessings and curses, and the hidden meanings of the covenant.",
+    "editionNote": "1909 French translation by Jean de Pauly, volume 5, Ernest Leroux, Paris. Published under the care of Émile Lafuma-Giraud.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/SepherHaZoharLeLivre5",
+    "tags": [
+      "Kabbalah",
+      "Zohar",
+      "French",
+      "Jean de Pauly",
+      "mysticism"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "kabbalah",
+      "provenance": {
+        "publication_year": 1909
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1909. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 5, translated into French by Jean de Pauly (1909). The fifth volume of the complete French translation of the Zohar, covering Deuteronomy and the mysti…",
+    "subtitle": "Doctrine ésotérique des Israélites",
+    "translator": "Jean de Pauly",
+    "collection": "Kabbalah",
+    "pages": 636,
+    "categoryKey": "Esoteric/Kabbalah",
+    "categoryPath": [
+      "Esoteric",
+      "Kabbalah"
+    ],
+    "categoryLabel": "Esoteric / Kabbalah",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/58651e8a294e23d28c32f5d918cfb200a0da008c744921d212e070134dd400ca.pdf",
+        "bytes": 13946098,
+        "sha256": "58651e8a294e23d28c32f5d918cfb200a0da008c744921d212e070134dd400ca"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/319df5e32dd61289f9dbd3388af87df2a79938cd40dc80cac81ac97ebe724fd0.epub",
+        "bytes": 88996135,
+        "sha256": "319df5e32dd61289f9dbd3388af87df2a79938cd40dc80cac81ac97ebe724fd0"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/58651e8a294e23d28c32f5d918cfb200a0da008c744921d212e070134dd400ca.pdf",
+    "pdfBytes": 13946098,
+    "epub": "https://assets.acuity.institute/library/assets/319df5e32dd61289f9dbd3388af87df2a79938cd40dc80cac81ac97ebe724fd0.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
+    "id": "sepher-ha-zohar-pauly-vol-6-french-1911",
+    "title": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 6",
+    "author": "Moses de Leon",
+    "language": "French",
+    "period": "1911",
+    "description": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 6, translated into French by Jean de Pauly (1911). The sixth and final volume of the complete French translation of the Zohar, containing supplementary texts including the Zohar Chadash (New Zohar) on the Song of Songs, Ruth, Lamentations and Esther, the Tikkunei Zohar, and other mystical compositions attributed to the Zoharic circle.",
+    "editionNote": "1911 French translation by Jean de Pauly, volume 6, Ernest Leroux, Paris. Published under the care of Émile Lafuma-Giraud.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/SepherHaZoharLeLivre6",
+    "tags": [
+      "Kabbalah",
+      "Zohar",
+      "French",
+      "Jean de Pauly",
+      "mysticism"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "kabbalah",
+      "provenance": {
+        "publication_year": 1911
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1911. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "Sepher ha-Zohar (Le Livre de la Splendeur), Vol. 6, translated into French by Jean de Pauly (1911). The sixth and final volume of the complete French translation of the Zohar, containing supplementary…",
+    "subtitle": "Doctrine ésotérique des Israélites",
+    "translator": "Jean de Pauly",
+    "collection": "Kabbalah",
+    "pages": 642,
+    "categoryKey": "Esoteric/Kabbalah",
+    "categoryPath": [
+      "Esoteric",
+      "Kabbalah"
+    ],
+    "categoryLabel": "Esoteric / Kabbalah",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/569e7c1c0e2bba2bf5a3d046ea7354b0949c4a1753584e7c20f371e28035d16e.pdf",
+        "bytes": 13944943,
+        "sha256": "569e7c1c0e2bba2bf5a3d046ea7354b0949c4a1753584e7c20f371e28035d16e"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/e86f7e99aef5a5f1ed420913d4dd4f81d826954819ac2a63a2dc33f07066ae46.epub",
+        "bytes": 78036678,
+        "sha256": "e86f7e99aef5a5f1ed420913d4dd4f81d826954819ac2a63a2dc33f07066ae46"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/569e7c1c0e2bba2bf5a3d046ea7354b0949c4a1753584e7c20f371e28035d16e.pdf",
+    "pdfBytes": 13944943,
+    "epub": "https://assets.acuity.institute/library/assets/e86f7e99aef5a5f1ed420913d4dd4f81d826954819ac2a63a2dc33f07066ae46.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
   },
   {
     "id": "kabir-songs-tagore-1915",
@@ -17970,6 +18873,83 @@
     }
   },
   {
+    "id": "astral-plane-leadbeater-1895",
+    "title": "The Astral Plane: Its Scenery, Inhabitants and Phenomena",
+    "author": "C. W. Leadbeater",
+    "language": "English",
+    "period": "1895",
+    "description": "The Astral Plane: Its Scenery, Inhabitants and Phenomena (1895) by C. W. Leadbeater, a pioneering Theosophical investigation of the astral world based on the author's claimed clairvoyant observations. Leadbeater describes the seven sub-planes of the astral world, its scenery and inhabitants (including the deceased, nature spirits, and artificial elementals), the phenomena of astral travel, the astral body and its chakras, and the relationship between the astral and physical worlds. It is one of the most influential texts in the modern esoteric understanding of the subtle bodies and the afterlife, shaping much subsequent occult and New Thought literature.",
+    "editionNote": "1895 (C. W. Leadbeater, London; Google Books scan via Internet Archive)",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/astralplane00leadgoog",
+    "tags": [
+      "Theosophy",
+      "Leadbeater",
+      "astral plane",
+      "clairvoyance",
+      "subtle bodies"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "theosophy",
+      "provenance": {
+        "publication_year": 1895
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1895. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "The Astral Plane: Its Scenery, Inhabitants and Phenomena (1895) by C. W. Leadbeater, a pioneering Theosophical investigation of the astral world based on the author's claimed clairvoyant observations.…",
+    "collection": "Theosophy",
+    "pages": 118,
+    "subtitle": "",
+    "translator": null,
+    "categoryKey": "Esoteric/Theosophy",
+    "categoryPath": [
+      "Esoteric",
+      "Theosophy"
+    ],
+    "categoryLabel": "Esoteric / Theosophy",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/27518a4b625b42626c888ef6ef0f00e345c76107ad29396f4c7d9cee9deb0d36.pdf",
+        "bytes": 1791612,
+        "sha256": "27518a4b625b42626c888ef6ef0f00e345c76107ad29396f4c7d9cee9deb0d36"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/498c0a03ae8b5e8eefcb396008f427e15671bf91eebc3001eecc24222d36091d.epub",
+        "bytes": 141606,
+        "sha256": "498c0a03ae8b5e8eefcb396008f427e15671bf91eebc3001eecc24222d36091d"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/27518a4b625b42626c888ef6ef0f00e345c76107ad29396f4c7d9cee9deb0d36.pdf",
+    "pdfBytes": 1791612,
+    "epub": "https://assets.acuity.institute/library/assets/498c0a03ae8b5e8eefcb396008f427e15671bf91eebc3001eecc24222d36091d.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": [],
+    "audio": {
+      "mediaType": "audiobook_single",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-8f2DyMJq2E",
+      "videoId": "-8f2DyMJq2E",
+      "title": "The Astral Plane: Its Scenery, Inhabitants and Phenomena by C. W. LEADBEATER | Full Audio Book",
+      "channel": "LibriVox Audiobooks",
+      "duration": "3:29:46",
+      "matchConfidence": "high",
+      "notes": "LibriVox reading by Phil Benson in English, including the preface and conclusion."
+    }
+  },
+  {
     "id": "neubauer-bahir-and-the-zohar-jqr-1892",
     "title": "The Bahir and the Zohar (article, JQR 1892)",
     "author": "Adolf Neubauer",
@@ -18125,6 +19105,83 @@
     },
     "kind": "book",
     "overviews": []
+  },
+  {
+    "id": "book-of-sacred-magic-abramelin-mathers-1898",
+    "title": "The Book of the Sacred Magic of Abra-Melin the Mage",
+    "author": "Abraham of Worms",
+    "language": "English",
+    "period": "1898",
+    "description": "The Book of the Sacred Magic of Abra-Melin the Mage, translated by S. L. MacGregor Mathers in 1898 from a 15th-century Hebrew manuscript. Attributed to Abraham of Worms, a Jewish mage who allegedly transmitted the system to his son Lamech in 1458, it describes an elaborate 18-month retreat of prayer and purification culminating in the Knowledge and Conversation of the Holy Guardian Angel, followed by the evocation and binding of the twelve Kings and Dukes of Hell. The text includes magical squares, invocations and instructions for achieving various spiritual and material ends. It is one of the most influential grimoires in the Western esoteric tradition, profoundly shaping the Hermetic Order of the Golden Dawn and modern ceremonial magic.",
+    "editionNote": "1898 (S. L. MacGregor Mathers English edition, London; Digital Library of India scan)",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/dli.ministry.10516",
+    "tags": [
+      "Occult",
+      "grimoire",
+      "magic",
+      "Mathers",
+      "Abramelin"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "occult",
+      "provenance": {
+        "publication_year": 1898
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1898. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "The Book of the Sacred Magic of Abra-Melin the Mage, translated by S. L. MacGregor Mathers in 1898 from a 15th-century Hebrew manuscript. Attributed to Abraham of Worms, a Jewish mage who allegedly tr…",
+    "translator": "S. L. MacGregor Mathers",
+    "collection": "Occult",
+    "pages": 324,
+    "subtitle": "",
+    "categoryKey": "Esoteric/Occult",
+    "categoryPath": [
+      "Esoteric",
+      "Occult"
+    ],
+    "categoryLabel": "Esoteric / Occult",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/5b3b21c535f7e6f70d6472a35bca1885c6c2bd7bcd22cfc9bf4102ca4535ec57.pdf",
+        "bytes": 22506849,
+        "sha256": "5b3b21c535f7e6f70d6472a35bca1885c6c2bd7bcd22cfc9bf4102ca4535ec57"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/3cb9e0f7fdf2cbc27f54d8e17501f62cad0062f9053d47b02e80dd397851c7ae.epub",
+        "bytes": 369346,
+        "sha256": "3cb9e0f7fdf2cbc27f54d8e17501f62cad0062f9053d47b02e80dd397851c7ae"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/5b3b21c535f7e6f70d6472a35bca1885c6c2bd7bcd22cfc9bf4102ca4535ec57.pdf",
+    "pdfBytes": 22506849,
+    "epub": "https://assets.acuity.institute/library/assets/3cb9e0f7fdf2cbc27f54d8e17501f62cad0062f9053d47b02e80dd397851c7ae.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": [],
+    "audio": {
+      "mediaType": "audiobook_single",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WMwSk6A1X1Y",
+      "videoId": "WMwSk6A1X1Y",
+      "title": "The Sacred Magic of Abramelin the Mage ⭐ By Samuel Liddell MacGregor Mathers. FULL Audiobook",
+      "channel": "Audiobooks. Full length, free",
+      "duration": "8:20:42",
+      "matchConfidence": "high",
+      "notes": "English audiobook of the work credited to S. L. MacGregor Mathers."
+    }
   },
   {
     "id": "spinoza-ethics-elwes-v1-1901",
@@ -18686,6 +19743,84 @@
       "duration": "3:09:12",
       "matchConfidence": "medium",
       "notes": "Single full audiobook (highest viewed valid match)"
+    }
+  },
+  {
+    "id": "discoverie-of-witchcraft-scot-1584",
+    "title": "The Discoverie of Witchcraft",
+    "author": "Reginald Scot",
+    "language": "English",
+    "period": "1886",
+    "description": "The Discoverie of Witchcraft (1584) by Reginald Scot, a landmark sceptical treatise that sought to expose the frauds of witchcraft accusations and the superstitions of the witch-hunters. Scot systematically demolishes the arguments of the Malleus Maleficarum and other demonological texts, arguing that the alleged powers of witches are either impossible, fraudulent or attributable to natural causes. Paradoxically, the work preserves detailed descriptions of magical practices, conjurations, charms and the construction of magic circles that would otherwise have been lost, making it an invaluable source for the history of Western esotericism. It was ordered burned by James I and profoundly influenced later sceptical thought.",
+    "editionNote": "1886 Elliot Stock reprint of Reginald Scot’s 1584 work, edited and annotated by Brinsley Nicholson.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/discoverieofwitc00scot",
+    "tags": [
+      "Occult",
+      "witchcraft",
+      "history",
+      "Scot",
+      "16th century",
+      "skepticism"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "occult",
+      "provenance": {
+        "publication_year": 1886
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1886. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "The Discoverie of Witchcraft (1584) by Reginald Scot, a landmark sceptical treatise that sought to expose the frauds of witchcraft accusations and the superstitions of the witch-hunters. Scot systemat…",
+    "collection": "Occult",
+    "pages": 692,
+    "subtitle": "",
+    "translator": null,
+    "categoryKey": "Esoteric/Occult",
+    "categoryPath": [
+      "Esoteric",
+      "Occult"
+    ],
+    "categoryLabel": "Esoteric / Occult",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/18df7882e4cadebada15f0d48f387c40632fd5f5f402b23ef9473b3a9118ace4.pdf",
+        "bytes": 46578038,
+        "sha256": "18df7882e4cadebada15f0d48f387c40632fd5f5f402b23ef9473b3a9118ace4"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/6a8b114b7cce66c6b4fe5f9b1a39b7d80fd185c5b5f26fe2dc9ac6d7741c4432.epub",
+        "bytes": 6153460,
+        "sha256": "6a8b114b7cce66c6b4fe5f9b1a39b7d80fd185c5b5f26fe2dc9ac6d7741c4432"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/18df7882e4cadebada15f0d48f387c40632fd5f5f402b23ef9473b3a9118ace4.pdf",
+    "pdfBytes": 46578038,
+    "epub": "https://assets.acuity.institute/library/assets/6a8b114b7cce66c6b4fe5f9b1a39b7d80fd185c5b5f26fe2dc9ac6d7741c4432.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": [],
+    "audio": {
+      "mediaType": "audiobook_single",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9Pfzrotl_r8",
+      "videoId": "9Pfzrotl_r8",
+      "title": "(1/3) The Discoverie of Witchcraft BY REGINALD SCOT. Audiobook, full length",
+      "channel": "Audiobooks. Full length, free",
+      "duration": "11:26:09",
+      "matchConfidence": "high",
+      "notes": "Part 1 of a three-part English reading of Scot’s work."
     }
   },
   {
@@ -20353,6 +21488,83 @@
     }
   },
   {
+    "id": "the-kabbalah-ginsburg-1865",
+    "title": "The Kabbalah: Its Doctrines, Development, and Literature",
+    "author": "Christian D. Ginsburg",
+    "language": "English",
+    "period": "1920",
+    "description": "The Kabbalah: Its Doctrines, Development, and Literature (1865) by Christian D. Ginsburg, the first systematic scholarly survey of Jewish mysticism in English. Ginsburg traces the origins of the Kabbalah from the Merkabah mysticism of the Talmudic period through the Sefer Yetzirah, the Bahir, the Zohar and the Lurianic school, analysing its doctrines of the Sefirot, the nature of God, creation, the soul and redemption. Though superseded by later scholarship (particularly Scholem), it remains a valuable historical document for understanding how the Kabbalah was first presented to the English-speaking world and its influence on 19th-century esoteric thought.",
+    "editionNote": "1920 Routledge second impression of Christian D. Ginsburg’s account, first published in 1865. Cornell University Library scan.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/cu31924075115380",
+    "tags": [
+      "Kabbalah",
+      "Ginsburg",
+      "history",
+      "scholarship",
+      "19th century"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "kabbalah",
+      "provenance": {
+        "publication_year": 1920
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1920. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "The Kabbalah: Its Doctrines, Development, and Literature (1865) by Christian D. Ginsburg, the first systematic scholarly survey of Jewish mysticism in English. Ginsburg traces the origins of the Kabba…",
+    "collection": "Kabbalah",
+    "pages": 166,
+    "subtitle": "",
+    "translator": null,
+    "categoryKey": "Esoteric/Kabbalah",
+    "categoryPath": [
+      "Esoteric",
+      "Kabbalah"
+    ],
+    "categoryLabel": "Esoteric / Kabbalah",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/bf702ebd7b7c8995619e3ee511c901a370afea8b77cc81156727f4507e677687.pdf",
+        "bytes": 6025048,
+        "sha256": "bf702ebd7b7c8995619e3ee511c901a370afea8b77cc81156727f4507e677687"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/77ba1f881caf94e352ad205c97540bc3b1c67fa0a2505c5ec6ae52b34182a371.epub",
+        "bytes": 495583,
+        "sha256": "77ba1f881caf94e352ad205c97540bc3b1c67fa0a2505c5ec6ae52b34182a371"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/bf702ebd7b7c8995619e3ee511c901a370afea8b77cc81156727f4507e677687.pdf",
+    "pdfBytes": 6025048,
+    "epub": "https://assets.acuity.institute/library/assets/77ba1f881caf94e352ad205c97540bc3b1c67fa0a2505c5ec6ae52b34182a371.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": [],
+    "audio": {
+      "mediaType": "audiobook_single",
+      "youtubeUrl": "https://www.youtube.com/watch?v=C03LiRtK8yY",
+      "videoId": "C03LiRtK8yY",
+      "title": "The Kabbalah — Christian D. Ginsburg (1865) | Complete Audiobook | First-Ever Audio Version",
+      "channel": "Co powie Tata",
+      "duration": "4:46:13",
+      "matchConfidence": "medium",
+      "notes": "The uploader credits Ginsburg’s 1865 work and 1920 reprint. The English narration uses a synthetic voice and groups the text into listening chapters."
+    }
+  },
+  {
     "id": "hujwiri-kashf-al-mahjub-nicholson-1911",
     "title": "The Kashf al-Mahjub: The Oldest Persian Treatise on Sufism",
     "author": "Ali ibn Uthman al-Hujwiri",
@@ -20409,6 +21621,84 @@
       "duration": "34:54",
       "matchConfidence": "high",
       "notes": "Single full audiobook (matched via concise main title)"
+    }
+  },
+  {
+    "id": "key-of-solomon-mathers-1889",
+    "title": "The Key of Solomon the King (Clavicula Salomonis)",
+    "author": "Traditional · Solomonic",
+    "language": "English",
+    "period": "1889",
+    "description": "The Key of Solomon the King (Clavicula Salomonis), translated and edited by S. L. MacGregor Mathers in 1889 from seven Hebrew and Latin manuscripts. This is the most complete and influential grimoire of the Solomonic tradition, describing the preparation of the magician, the construction of the magic circle, the consecration of instruments, the invocation of spirits, and the construction of pentacles. Unlike the Goetia (Lesser Key), the Greater Key focuses on the preparation and purification of the operator and the construction of planetary pentacles for various purposes. It is a foundational text for understanding medieval and Renaissance ceremonial magic.",
+    "editionNote": "1889 (S. L. MacGregor Mathers English edition, London; Wellcome Library scan)",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/b24884431",
+    "tags": [
+      "Occult",
+      "grimoire",
+      "Solomon",
+      "Mathers",
+      "ceremonial magic"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "occult",
+      "provenance": {
+        "publication_year": 1889
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1889. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "shortDescription": "The Key of Solomon the King (Clavicula Salomonis), translated and edited by S. L. MacGregor Mathers in 1889 from seven Hebrew and Latin manuscripts. This is the most complete and influential grimoire …",
+    "translator": "S. L. MacGregor Mathers",
+    "collection": "Occult",
+    "pages": 166,
+    "subtitle": "",
+    "categoryKey": "Esoteric/Occult",
+    "categoryPath": [
+      "Esoteric",
+      "Occult"
+    ],
+    "categoryLabel": "Esoteric / Occult",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/cbcc3c3de8451485f09554aefd3d49fe91f5a047f6df37a5139f2af2c9c95994.pdf",
+        "bytes": 7303015,
+        "sha256": "cbcc3c3de8451485f09554aefd3d49fe91f5a047f6df37a5139f2af2c9c95994"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/5996dd400493bf44b97f3a3ba13dfe6b93b66eb4b9cc7fe8fb815ff3e8bfeddf.epub",
+        "bytes": 11832387,
+        "sha256": "5996dd400493bf44b97f3a3ba13dfe6b93b66eb4b9cc7fe8fb815ff3e8bfeddf"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/cbcc3c3de8451485f09554aefd3d49fe91f5a047f6df37a5139f2af2c9c95994.pdf",
+    "pdfBytes": 7303015,
+    "epub": "https://assets.acuity.institute/library/assets/5996dd400493bf44b97f3a3ba13dfe6b93b66eb4b9cc7fe8fb815ff3e8bfeddf.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": [],
+    "audio": {
+      "mediaType": "audiobook_single",
+      "youtubeUrl": "https://www.youtube.com/watch?v=u4wvbqgkmQY",
+      "videoId": "u4wvbqgkmQY",
+      "title": "The Key of Solomon, Book I [Grimoire Audiobook]",
+      "channel": "The Modern Hermeticist",
+      "duration": "3:09:16",
+      "matchConfidence": "high",
+      "notes": "Dan Attrell reads Book I of the Mathers translation. His recording of Book II is linked from the YouTube description."
     }
   },
   {
@@ -20632,6 +21922,83 @@
     }
   },
   {
+    "id": "the-magus-barrett-1801",
+    "title": "The Magus, or Celestial Intelligencer (Natural Magic excerpt)",
+    "author": "Francis Barrett",
+    "language": "English",
+    "period": "1801",
+    "description": "This 1801 excerpt from Francis Barrett’s The Magus reproduces the introductory material and Natural Magic section. Barrett compiles material on the elements and their properties alongside discussions of minerals, plants and animals.",
+    "editionNote": "Excerpt from the 1801 London edition, ending with the Natural Magic section. University of Glasgow Library scan via Wellcome Collection.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/b24926735",
+    "tags": [
+      "Occult",
+      "magic",
+      "Barrett",
+      "astrology",
+      "talismans",
+      "Kabbalah"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "occult",
+      "provenance": {
+        "publication_year": 1801
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1801. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "subtitle": "Being a Complete System of Occult Philosophy",
+    "collection": "Occult",
+    "pages": 72,
+    "translator": null,
+    "categoryKey": "Esoteric/Occult",
+    "categoryPath": [
+      "Esoteric",
+      "Occult"
+    ],
+    "categoryLabel": "Esoteric / Occult",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/0b50db569adcef99da43aefc296c204f5dd8bf345babdceca492213f68ad8d18.pdf",
+        "bytes": 4002585,
+        "sha256": "0b50db569adcef99da43aefc296c204f5dd8bf345babdceca492213f68ad8d18"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/04eff535d31d890905819911b6b49293a9c7299f7baaccf560a48b3f46856e19.epub",
+        "bytes": 2326259,
+        "sha256": "04eff535d31d890905819911b6b49293a9c7299f7baaccf560a48b3f46856e19"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/0b50db569adcef99da43aefc296c204f5dd8bf345babdceca492213f68ad8d18.pdf",
+    "pdfBytes": 4002585,
+    "epub": "https://assets.acuity.institute/library/assets/04eff535d31d890905819911b6b49293a9c7299f7baaccf560a48b3f46856e19.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": [],
+    "audio": {
+      "mediaType": "audiobook_single",
+      "youtubeUrl": "https://www.youtube.com/watch?v=nwkroWhs0jk",
+      "videoId": "nwkroWhs0jk",
+      "title": "The Magus (1801) Audiobook by Francis Barrett [Book 1]",
+      "channel": "New Library of Alexandria",
+      "duration": "6:37:08",
+      "matchConfidence": "high",
+      "notes": "Book 1 of Barrett’s 1801 work. Book 2 is a separate recording on the same channel."
+    }
+  },
+  {
     "id": "mathnawi-nicholson-v3-1929",
     "title": "The Mathnawi of Jalalu’d din Rumi, Vol. 3",
     "author": "Rumi",
@@ -20693,6 +22060,144 @@
       "matchConfidence": "high",
       "notes": "No full audiobook found; highest-viewed English explainer/overview video"
     }
+  },
+  {
+    "id": "mathnawi-nicholson-vol-2-1926",
+    "title": "The Mathnawi of Jalalu'ddin Rumi, Vol. 2",
+    "author": "Jalal al-Din Rumi",
+    "language": "English",
+    "period": "1926",
+    "description": "Reynold A. Nicholson’s English translation of Books I and II of Rumi’s Mathnawi, the long Persian poem that combines stories, commentary and teachings on the Sufi path. The digital edition derives from the 1926 volume II scan.",
+    "editionNote": "1926 Cambridge University Press and Luzac edition, volume II. Reynold A. Nicholson’s English translation of Books I and II. Internet Archive OCR EPUB of the Digital Library of India scan.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.70297",
+    "tags": [
+      "Sufism",
+      "Rumi",
+      "Mathnawi",
+      "Nicholson",
+      "Persian",
+      "poetry"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "sufism",
+      "provenance": {
+        "publication_year": 1926
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1926. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "translator": "Reynold A. Nicholson",
+    "collection": "Sufism",
+    "primaryFormat": "epub",
+    "relatedEditionIds": [
+      "mathnawi-nicholson-vol-4-1930",
+      "mathnawi-nicholson-v3-1929",
+      "the-mathnawi-of-jalaluddin-rumi-vol-1"
+    ],
+    "subtitle": "",
+    "categoryKey": "Esoteric/Sufism",
+    "categoryPath": [
+      "Esoteric",
+      "Sufism"
+    ],
+    "categoryLabel": "Esoteric / Sufism",
+    "assets": [
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/786cdf3f52d33e533b62f17d6a9e647d3d797a8ae82430fa51e9e8c4bd99b991.epub",
+        "bytes": 212641026,
+        "sha256": "786cdf3f52d33e533b62f17d6a9e647d3d797a8ae82430fa51e9e8c4bd99b991"
+      }
+    ],
+    "epub": "https://assets.acuity.institute/library/assets/786cdf3f52d33e533b62f17d6a9e647d3d797a8ae82430fa51e9e8c4bd99b991.epub",
+    "capabilities": {
+      "pdf": false,
+      "ebook": true,
+      "present": false
+    },
+    "kind": "book",
+    "overviews": [],
+    "audio": {
+      "mediaType": "audiobook_single",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mrmdY1u-T5g",
+      "videoId": "mrmdY1u-T5g",
+      "title": "The Masnavi (Book 2) by Rumi | Full Audiobook with Text",
+      "channel": "ReelBooks",
+      "duration": "9:00:43",
+      "matchConfidence": "high",
+      "notes": "Reynold A. Nicholson’s English translation of Book 2, from a printed volume that includes Books 1 and 2. Book 1 is linked in the YouTube description."
+    }
+  },
+  {
+    "id": "mathnawi-nicholson-vol-4-1930",
+    "title": "The Mathnawi of Jalalu'ddin Rumi, Vol. 4",
+    "author": "Jalal al-Din Rumi",
+    "language": "English",
+    "period": "1930",
+    "description": "Reynold A. Nicholson’s English translation of Books III and IV of Rumi’s Mathnawi, the long Persian poem that combines stories, commentary and teachings on the Sufi path. The digital edition derives from the 1930 volume IV scan.",
+    "editionNote": "1930 Cambridge University Press and Luzac edition, volume IV. Reynold A. Nicholson’s English translation of Books III and IV. Internet Archive OCR EPUB of the Digital Library of India scan.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.70298",
+    "tags": [
+      "Sufism",
+      "Rumi",
+      "Mathnawi",
+      "Nicholson",
+      "Persian",
+      "poetry"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "sufism",
+      "provenance": {
+        "publication_year": 1930
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1930. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "translator": "Reynold A. Nicholson",
+    "collection": "Sufism",
+    "primaryFormat": "epub",
+    "relatedEditionIds": [
+      "mathnawi-nicholson-vol-2-1926",
+      "mathnawi-nicholson-v3-1929",
+      "the-mathnawi-of-jalaluddin-rumi-vol-1"
+    ],
+    "subtitle": "",
+    "categoryKey": "Esoteric/Sufism",
+    "categoryPath": [
+      "Esoteric",
+      "Sufism"
+    ],
+    "categoryLabel": "Esoteric / Sufism",
+    "assets": [
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/588415214ec39ad0d92f68900a0bfd24772ed10840e1cab8dd2d512c20aac9b0.epub",
+        "bytes": 254642218,
+        "sha256": "588415214ec39ad0d92f68900a0bfd24772ed10840e1cab8dd2d512c20aac9b0"
+      }
+    ],
+    "epub": "https://assets.acuity.institute/library/assets/588415214ec39ad0d92f68900a0bfd24772ed10840e1cab8dd2d512c20aac9b0.epub",
+    "capabilities": {
+      "pdf": false,
+      "ebook": true,
+      "present": false
+    },
+    "kind": "book",
+    "overviews": []
   },
   {
     "id": "leibniz-monadology-latta-1925",
@@ -20803,6 +22308,140 @@
     }
   },
   {
+    "id": "mystics-of-the-church-underhill-1925",
+    "title": "The Mystics of the Church",
+    "author": "Evelyn Underhill",
+    "language": "English",
+    "period": "1925",
+    "description": "The Mystics of the Church (1925) by Evelyn Underhill, a companion volume to her classic Mysticism (1911). Underhill surveys the lives and teachings of the great Christian mystics from the early Church through the medieval period to the modern era, including Paul, Augustine, Dionysius, Bernard, Francis, Bonaventure, Eckhart, Tauler, Suso, Ruysbroeck, Catherine of Siena, Teresa of Avila, John of the Cross and many others. She analyses the common patterns of the mystical life — awakening, purgation, illumination, dark night and union — and argues for the centrality of mysticism to the Christian tradition. It is an accessible and deeply learned introduction to the history of Christian contemplative spirituality.",
+    "editionNote": "1925 (Evelyn Underhill, London; Internet Archive scan)",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/mysticsofchurch0000unde",
+    "tags": [
+      "Christian Mysticism",
+      "Underhill",
+      "history",
+      "saints",
+      "contemplation"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "christian_mysticism",
+      "provenance": {
+        "publication_year": 1925
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1925. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "The Mystics of the Church (1925) by Evelyn Underhill, a companion volume to her classic Mysticism (1911). Underhill surveys the lives and teachings of the great Christian mystics from the early Church…",
+    "collection": "Christian Mysticism",
+    "pages": 270,
+    "subtitle": "",
+    "translator": null,
+    "categoryKey": "Esoteric/Christian Mysticism",
+    "categoryPath": [
+      "Esoteric",
+      "Christian Mysticism"
+    ],
+    "categoryLabel": "Esoteric / Christian Mysticism",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/1121a76d831f479d3b003accec2595894793b278fc43b2189f738e2401c747b1.pdf",
+        "bytes": 12423775,
+        "sha256": "1121a76d831f479d3b003accec2595894793b278fc43b2189f738e2401c747b1"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/3d24ca999057fc7f9f7460bd265e4b4a1c6220be132deb38c6ce320069352745.epub",
+        "bytes": 332971,
+        "sha256": "3d24ca999057fc7f9f7460bd265e4b4a1c6220be132deb38c6ce320069352745"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/1121a76d831f479d3b003accec2595894793b278fc43b2189f738e2401c747b1.pdf",
+    "pdfBytes": 12423775,
+    "epub": "https://assets.acuity.institute/library/assets/3d24ca999057fc7f9f7460bd265e4b4a1c6220be132deb38c6ce320069352745.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
+    "id": "new-pearl-of-great-price-waite-1894",
+    "title": "The New Pearl of Great Price",
+    "author": "Pietro Bono (Petrus Bonus)",
+    "language": "English",
+    "period": "1894",
+    "description": "The New Pearl of Great Price (Pretiosa Margarita Novella), translated by A. E. Waite in 1894 from the 14th-century Latin alchemical treatise attributed to Pietro Bono of Ferrara. This is one of the most systematic and philosophically rigorous alchemical texts of the medieval period, presenting the theory and practice of the philosopher's stone through a careful analysis of the nature of metals, the prima materia, the stages of the great work and the spiritual qualifications of the operator. Waite's translation includes his extensive introduction and commentary, situating the work within the broader Hermetic and alchemical tradition.",
+    "editionNote": "1894 (A. E. Waite English edition, London; Internet Archive scan)",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/newpearlofgreatp00laciiala",
+    "tags": [
+      "Hermeticism",
+      "alchemy",
+      "Waite",
+      "medieval",
+      "philosopher's stone"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "hermetic",
+      "provenance": {
+        "publication_year": 1894
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1894. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "The New Pearl of Great Price (Pretiosa Margarita Novella), translated by A. E. Waite in 1894 from the 14th-century Latin alchemical treatise attributed to Pietro Bono of Ferrara. This is one of the mo…",
+    "subtitle": "A Treatise Concerning the Treasure and Most Precious Stone of the Philosophers",
+    "translator": "A. E. Waite",
+    "collection": "Hermeticism",
+    "pages": 464,
+    "categoryKey": "Esoteric/Hermeticism",
+    "categoryPath": [
+      "Esoteric",
+      "Hermeticism"
+    ],
+    "categoryLabel": "Esoteric / Hermeticism",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/e8afee384f62a2dfc4dd5675cf31bbe81e6c219b7e34bc1804f6e896c09efdab.pdf",
+        "bytes": 22600505,
+        "sha256": "e8afee384f62a2dfc4dd5675cf31bbe81e6c219b7e34bc1804f6e896c09efdab"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/2f7fa1c4c8eefd6841b019e1fc773a6ddcc3f40393c9b635017c82dd7afd0780.epub",
+        "bytes": 4055902,
+        "sha256": "2f7fa1c4c8eefd6841b019e1fc773a6ddcc3f40393c9b635017c82dd7afd0780"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/e8afee384f62a2dfc4dd5675cf31bbe81e6c219b7e34bc1804f6e896c09efdab.pdf",
+    "pdfBytes": 22600505,
+    "epub": "https://assets.acuity.institute/library/assets/2f7fa1c4c8eefd6841b019e1fc773a6ddcc3f40393c9b635017c82dd7afd0780.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
     "id": "aristotle-nicomachean-ethics-peters-1886",
     "title": "The Nicomachean Ethics of Aristotle",
     "author": "Aristotle",
@@ -20852,6 +22491,83 @@
       "duration": "27:42",
       "matchConfidence": "medium",
       "notes": "Single full audiobook (highest viewed valid match)"
+    }
+  },
+  {
+    "id": "ocean-of-theosophy-judge-1893",
+    "title": "The Ocean of Theosophy",
+    "author": "William Q. Judge",
+    "language": "English",
+    "period": "1928",
+    "description": "The Ocean of Theosophy (1893) by William Q. Judge, co-founder of the Theosophical Society and one of the most important expositors of Theosophical doctrine. In seventeen chapters, Judge presents the core teachings of Theosophy: the unity of all life, the septenary constitution of man and the universe, karma and reincarnation, the evolution of the soul through the races and rounds, the masters of wisdom, and the path of spiritual initiation. Written in a clear and accessible style, it serves as an excellent introduction to the Theosophical worldview and complements Blavatsky's more encyclopaedic Secret Doctrine.",
+    "editionNote": "1928 Los Angeles twelfth edition, published by Theosophy Company. The first edition appeared in 1893.",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/oceanoftheosophy0000will",
+    "tags": [
+      "Theosophy",
+      "Judge",
+      "karma",
+      "reincarnation",
+      "spiritual evolution"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "theosophy",
+      "provenance": {
+        "publication_year": 1928
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1928. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "The Ocean of Theosophy (1893) by William Q. Judge, co-founder of the Theosophical Society and one of the most important expositors of Theosophical doctrine. In seventeen chapters, Judge presents the c…",
+    "collection": "Theosophy",
+    "pages": 178,
+    "subtitle": "",
+    "translator": null,
+    "categoryKey": "Esoteric/Theosophy",
+    "categoryPath": [
+      "Esoteric",
+      "Theosophy"
+    ],
+    "categoryLabel": "Esoteric / Theosophy",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/56cbc55eadc9d75a397c85bb4867e4a9b024d14460b66ce661f5ec303a0282bf.pdf",
+        "bytes": 8217344,
+        "sha256": "56cbc55eadc9d75a397c85bb4867e4a9b024d14460b66ce661f5ec303a0282bf"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/dfe5262fe33caa075da5da58506804162af8b9d65727dc0711b2c8c10f2eb951.epub",
+        "bytes": 1968551,
+        "sha256": "dfe5262fe33caa075da5da58506804162af8b9d65727dc0711b2c8c10f2eb951"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/56cbc55eadc9d75a397c85bb4867e4a9b024d14460b66ce661f5ec303a0282bf.pdf",
+    "pdfBytes": 8217344,
+    "epub": "https://assets.acuity.institute/library/assets/dfe5262fe33caa075da5da58506804162af8b9d65727dc0711b2c8c10f2eb951.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": [],
+    "audio": {
+      "mediaType": "audiobook_single",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DFpaQd_bZMk",
+      "videoId": "DFpaQd_bZMk",
+      "title": "The Ocean of Theosophy by William Q. JUDGE read by KirksVoice | Full Audio Book",
+      "channel": "LibriVox Audiobooks",
+      "duration": "5:32:17",
+      "matchConfidence": "high",
+      "notes": "LibriVox reading by KirksVoice in English, including the prefaces and all 17 chapters."
     }
   },
   {
@@ -22135,6 +23851,82 @@
     }
   },
   {
+    "id": "turba-philosophorum-waite-1896",
+    "title": "The Turba Philosophorum, or Assembly of the Sages",
+    "author": "Traditional · Alchemical",
+    "language": "English",
+    "period": "1896",
+    "description": "The Turba Philosophorum (Assembly of the Sages), one of the oldest and most influential Latin alchemical texts, translated by A. E. Waite in 1896. Originally composed in Arabic around the 9th–10th century and attributed to a council of ancient philosophers, it presents alchemical doctrine through a series of speeches by sages including Pythagoras, Plato, Aristotle and Hermes. The text describes the nature of the philosopher's stone, the prima materia, the stages of the great work (nigredo, albedo, rubedo), and the spiritual transformation of the operator. It is a foundational source for understanding medieval Islamic and Latin alchemy and its relationship to Hermetic philosophy.",
+    "editionNote": "1896 (A. E. Waite English edition, London; Cornell University Library scan)",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/cu31924012366088",
+    "tags": [
+      "Hermeticism",
+      "alchemy",
+      "A. E. Waite",
+      "medieval"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "hermetic",
+      "provenance": {
+        "publication_year": 1896
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1896. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "The Turba Philosophorum (Assembly of the Sages), one of the oldest and most influential Latin alchemical texts, translated by A. E. Waite in 1896. Originally composed in Arabic around the 9th–10th cen…",
+    "subtitle": "Called also the Book of Truth",
+    "translator": "A. E. Waite",
+    "collection": "Hermeticism",
+    "pages": 232,
+    "categoryKey": "Esoteric/Hermeticism",
+    "categoryPath": [
+      "Esoteric",
+      "Hermeticism"
+    ],
+    "categoryLabel": "Esoteric / Hermeticism",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/81bf9a607207236dd370e502327db27eb25b3be1e5a94b04e833a2b1e402daf6.pdf",
+        "bytes": 5901444,
+        "sha256": "81bf9a607207236dd370e502327db27eb25b3be1e5a94b04e833a2b1e402daf6"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/d54782fff7bc85e299e8c092f5d4c5374a041fb73101cc3de3145b1f6eaa9577.epub",
+        "bytes": 1868270,
+        "sha256": "d54782fff7bc85e299e8c092f5d4c5374a041fb73101cc3de3145b1f6eaa9577"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/81bf9a607207236dd370e502327db27eb25b3be1e5a94b04e833a2b1e402daf6.pdf",
+    "pdfBytes": 5901444,
+    "epub": "https://assets.acuity.institute/library/assets/d54782fff7bc85e299e8c092f5d4c5374a041fb73101cc3de3145b1f6eaa9577.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": [],
+    "audio": {
+      "mediaType": "audiobook_single",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DqqVs1WeZzg",
+      "videoId": "DqqVs1WeZzg",
+      "title": "The Turba Philosophorum: Assembly Of The Philosophers - Arthur Waite - Alchemy Audiobook",
+      "channel": "Altrusian Grace Media",
+      "duration": "2:58:40",
+      "matchConfidence": "high",
+      "notes": "English audio reading of the Turba Philosophorum credited to Arthur Edward Waite. The recording covers the alchemical text."
+    }
+  },
+  {
     "id": "strong-udana-1902",
     "title": "The Udana, or The Solemn Utterances of the Buddha",
     "author": "Traditional · Early Buddhism",
@@ -23154,6 +24946,74 @@
       "matchConfidence": "high",
       "notes": "Single full audiobook (highest viewed valid match)"
     }
+  },
+  {
+    "id": "utriusque-cosmi-historia-fludd-vol-1-1617",
+    "title": "Utriusque Cosmi Maioris Scilicet et Minoris Metaphysica, Physica atque Technica Historia, Vol. 1",
+    "author": "Robert Fludd",
+    "language": "Latin",
+    "period": "1617",
+    "description": "Utriusque Cosmi Historia (History of the Two Worlds, 1617–1621) by Robert Fludd, the most elaborate and visually magnificent cosmological work of the Rosicrucian era. This first volume presents the metaphysics, physics and technics of the macrocosm (the greater world), with extraordinary engraved illustrations depicting the creation, the celestial hierarchies, the zodiac, the elements, and the relationship between God and the universe. Fludd synthesises Hermetic philosophy, Kabbalah, Paracelsian alchemy and Christian theology into a unified cosmic vision, defending the Rosicrucian worldview against its critics. The work is a masterpiece of Baroque esoteric art and a key source for understanding the cosmological imagination of the early 17th century.",
+    "editionNote": "1617 (Robert Fludd, Oppenheim; Internet Archive scan)",
+    "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/utriusquecosmima01flud",
+    "tags": [
+      "Hermeticism",
+      "Fludd",
+      "Rosicrucian",
+      "cosmology",
+      "Latin",
+      "17th century"
+    ],
+    "accent": "gold",
+    "sourceMetadata": {
+      "tradition": "hermetic",
+      "provenance": {
+        "publication_year": 1617
+      }
+    },
+    "rightsMetadata": {
+      "status": "public_domain",
+      "jurisdiction": "US",
+      "notes": "Historical edition dated 1617. Digitization credits and notices are retained.",
+      "training_use": "allowed",
+      "full_text": "allowed"
+    },
+    "shortDescription": "Utriusque Cosmi Historia (History of the Two Worlds, 1617–1621) by Robert Fludd, the most elaborate and visually magnificent cosmological work of the Rosicrucian era. This first volume presents the me…",
+    "collection": "Hermeticism",
+    "pages": 1036,
+    "subtitle": "",
+    "translator": null,
+    "categoryKey": "Esoteric/Hermeticism",
+    "categoryPath": [
+      "Esoteric",
+      "Hermeticism"
+    ],
+    "categoryLabel": "Esoteric / Hermeticism",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/69d11e2c52cb17ed726eeb38c8ca326e4e04c6d8c1d1274cdb4a36031a358493.pdf",
+        "bytes": 66871565,
+        "sha256": "69d11e2c52cb17ed726eeb38c8ca326e4e04c6d8c1d1274cdb4a36031a358493"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/20d8b2ed0b4af1a11381f17327b83a0d488022e19041a5b89b8b7dc51ed589e8.epub",
+        "bytes": 133502195,
+        "sha256": "20d8b2ed0b4af1a11381f17327b83a0d488022e19041a5b89b8b7dc51ed589e8"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/69d11e2c52cb17ed726eeb38c8ca326e4e04c6d8c1d1274cdb4a36031a358493.pdf",
+    "pdfBytes": 66871565,
+    "epub": "https://assets.acuity.institute/library/assets/20d8b2ed0b4af1a11381f17327b83a0d488022e19041a5b89b8b7dc51ed589e8.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
   },
   {
     "id": "world-english-bible-classic",

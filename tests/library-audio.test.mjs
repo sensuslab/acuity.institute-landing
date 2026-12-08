@@ -17,6 +17,9 @@ import {
 import { publicLibraryCatalogue } from '../scripts/library-public-catalogue.mjs';
 
 const books = JSON.parse(fs.readFileSync('src/data/libraryCatalogue.json', 'utf8'));
+const [audioHeader, ...audioRows] = parseCsv(fs.readFileSync('content/library-audio.csv', 'utf8'));
+const [idColumn, typeColumn, urlColumn] = ['id', 'media_type', 'youtube_url'].map(name => audioHeader.indexOf(name));
+const playableRows = audioRows.filter(row => row[urlColumn]);
 
 async function importTsModule(entryPoint) {
   const result = await build({
@@ -100,12 +103,14 @@ test('attachLibraryAudio enriches valid items, preserves capabilities/assets and
   }), /Duplicate audio CSV id/);
 });
 
-test('Compiled libraryCatalogue.json matches all 497 enriched audio/explainer records and playlist counts', () => {
-  const withAudio = books.filter(b => b.audio);
-  assert.equal(withAudio.length, 497);
-  assert.equal(withAudio.filter(b => b.audio.mediaType === 'audiobook_single').length, 436);
-  assert.equal(withAudio.filter(b => b.audio.mediaType === 'audiobook_playlist').length, 5);
-  assert.equal(withAudio.filter(b => b.audio.mediaType === 'explainer_overview').length, 56);
+test('Compiled libraryCatalogue.json matches curated audio/explainer records and playlist counts', () => {
+  const compiledAudio = new Map(books.filter(book => book.audio).map(book => [
+    book.id, { mediaType: book.audio.mediaType, url: book.audio.youtubeUrl },
+  ]));
+  const curatedAudio = new Map(playableRows.map(row => [
+    row[idColumn], { mediaType: row[typeColumn], url: row[urlColumn] },
+  ]));
+  assert.deepEqual(compiledAudio, curatedAudio);
   assert.equal(books.filter(b => b.kind === 'presentation' && b.audio).length, 0);
 
   assert.equal(books.find(b => b.id === 'geneva-bible').audio.chapters.length, 80);
@@ -119,8 +124,9 @@ test('Public catalogue, validatePublicLibrary, mergeBundledAudio and filterBooks
   const { validatePublicLibrary } = await importTsModule('src/data/publicLibrary.ts');
   const { filterBooks, mergeBundledAudio } = await importTsModule('src/data/library.ts');
 
-  assert.equal(filterBooks('', 'All collections', 'audio').length, 497);
-  assert.equal(filterBooks('', 'All collections', 'audiobook').length, 441);
+  assert.equal(filterBooks('', 'All collections', 'audio').length, playableRows.length);
+  assert.equal(filterBooks('', 'All collections', 'audiobook').length,
+    playableRows.filter(row => ['audiobook_single', 'audiobook_playlist'].includes(row[typeColumn])).length);
 
   const shaPdf = 'a'.repeat(64);
   const shaEpub = 'b'.repeat(64);

@@ -9,7 +9,7 @@ export const DEFAULT_OG_IMAGE = ORIGIN + '/og.png';
 // Bump when the generated page templates change so sitemap lastmod stays truthful.
 export const TEMPLATE_DATE = '2026-11-17';
 // Paths already used under /library/ by assets, data files and hubs.
-export const RESERVED_SLUGS = new Set(['books', 'overviews', 'collections', 'assets', 'catalogues', 'timeline', 'pdfjs', 'index.html', 'provenance.json', 'redirects.json', 'categories.json', 'release.json']);
+export const RESERVED_SLUGS = new Set(['books', 'overviews', 'collections', 'assets', 'catalogues', 'timeline', 'pdfjs', 'pwa', 'manifest.webmanifest', 'sw.js', 'index.html', 'provenance.json', 'redirects.json', 'categories.json', 'release.json']);
 
 export const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const jsonLd = data => `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;

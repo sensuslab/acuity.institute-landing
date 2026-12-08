@@ -50,14 +50,74 @@ for (const source of Object.keys(redirects)) {
   while (redirects[target] && !seen.has(target)) {seen.add(target);target=redirects[target];}
   if (seen.has(target) || source===target) delete redirects[source]; else redirects[source]=target;
 }
+function toClientBook(book) {
+  const projected = {
+    id: book.id,
+    title: book.title,
+    subtitle: book.subtitle,
+    author: book.author,
+    translator: book.translator,
+    collection: book.collection,
+    period: book.period,
+    language: book.language,
+    description: book.description,
+    ...(book.shortDescription ? { shortDescription: book.shortDescription } : {}),
+    editionNote: book.editionNote,
+    tags: book.tags,
+    sourceUrl: book.sourceUrl,
+    ...(book.sourceId != null ? { sourceId: book.sourceId } : {}),
+    rights: book.rights,
+    ...(book.markdown ? { markdown: book.markdown } : {}),
+    ...(book.trademark ? { trademark: book.trademark } : {}),
+    ...(book.pdf ? { pdf: book.pdf } : {}),
+    ...(book.epub ? { epub: book.epub } : {}),
+    ...(book.text ? { text: book.text } : {}),
+    ...(book.pptx ? { pptx: book.pptx } : {}),
+    accent: book.accent,
+    ...(book.pages != null ? { pages: book.pages } : {}),
+    ...(book.pdfBytes != null ? { pdfBytes: book.pdfBytes } : {}),
+    categoryKey: book.categoryKey,
+    categoryPath: book.categoryPath,
+    categoryLabel: book.categoryLabel,
+    kind: book.kind,
+    ...(book.primaryFormat ? { primaryFormat: book.primaryFormat } : {}),
+    capabilities: book.capabilities,
+    assets: (book.assets || []).map(({ format, sha256 }) => ({ format, sha256 })),
+    ...(book.direction ? { direction: book.direction } : {}),
+    ...(book.overviews?.length
+      ? {
+          overviews: book.overviews.map(({ id, title, sourceBookIds, language, pages, imageOnly, pdf, pptx, pdfBytes }) => ({
+            id,
+            title,
+            sourceBookIds,
+            language,
+            pages,
+            imageOnly,
+            ...(pdf ? { pdf } : {}),
+            ...(pptx ? { pptx } : {}),
+            ...(pdfBytes != null ? { pdfBytes } : {}),
+          })),
+        }
+      : {}),
+    ...(book.audio ? { audio: book.audio } : {}),
+  };
+  return projected;
+}
+const clientCatalogue = path.join(root, 'src/data/libraryCatalogueClient.json');
 for (const [file,data] of [[catalogue,result.books],[path.join(root,'src/data/libraryCategories.json'),result.categories],[manifestPath,result.manifest],[redirectsPath,redirects]]) fs.writeFileSync(file,JSON.stringify(data,null,2)+'\n');
+fs.writeFileSync(clientCatalogue, JSON.stringify(result.books.map(toClientBook)));
 console.log(`Indexed ${result.books.length} curated records across ${result.categories.length} categories. Ebook launchers: ${result.books.filter(b=>b.capabilities.ebook).length}. Audio/video companions: ${result.books.filter(b=>b.audio).length}.`);
 await buildReaderGuide(root);
 
 
+const clientReleasePath = path.join(root, 'src/data/libraryRelease.json');
 if (assetRegistry) {
   const registry = read(registryPath,{});
-  fs.writeFileSync(path.join(root,'public/library/release.json'),JSON.stringify({version:1,release:registry.release,sourceCommit:registry.sourceCommit,assetCount:assetRegistry.assets.length,catalogueUrl:`https://assets.acuity.institute/library/catalogues/public-${registry.release}.json`},null,2)+'\n');
+  const releaseData = {version:1,release:registry.release,sourceCommit:registry.sourceCommit,assetCount:assetRegistry.assets.length,catalogueUrl:`https://assets.acuity.institute/library/catalogues/public-${registry.release}.json`};
+  fs.writeFileSync(path.join(root,'public/library/release.json'),JSON.stringify(releaseData,null,2)+'\n');
+  fs.writeFileSync(clientReleasePath, JSON.stringify({ catalogueUrl: releaseData.catalogueUrl }) + '\n');
+} else if (!fs.existsSync(clientReleasePath)) {
+  fs.writeFileSync(clientReleasePath, JSON.stringify({ catalogueUrl: '' }) + '\n');
 }
 
 const timelineResearch = [

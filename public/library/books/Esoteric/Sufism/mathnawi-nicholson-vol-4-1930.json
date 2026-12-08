@@ -1,0 +1,41 @@
+{
+  "id": "mathnawi-nicholson-vol-4-1930",
+  "title": "The Mathnawi of Jalalu'ddin Rumi, Vol. 4",
+  "author": "Jalal al-Din Rumi",
+  "language": "English",
+  "period": "1930",
+  "description": "Reynold A. Nicholson’s English translation of Books III and IV of Rumi’s Mathnawi, the long Persian poem that combines stories, commentary and teachings on the Sufi path. The digital edition derives from the 1930 volume IV scan.",
+  "editionNote": "1930 Cambridge University Press and Luzac edition, volume IV. Reynold A. Nicholson’s English translation of Books III and IV. Internet Archive OCR EPUB of the Digital Library of India scan.",
+  "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+  "sourceUrl": "https://archive.org/details/in.ernet.dli.2015.70298",
+  "tags": [
+    "Sufism",
+    "Rumi",
+    "Mathnawi",
+    "Nicholson",
+    "Persian",
+    "poetry"
+  ],
+  "accent": "gold",
+  "sourceMetadata": {
+    "tradition": "sufism",
+    "provenance": {
+      "publication_year": 1930
+    }
+  },
+  "rightsMetadata": {
+    "status": "public_domain",
+    "jurisdiction": "US",
+    "notes": "Historical edition dated 1930. Digitization credits and notices are retained.",
+    "training_use": "allowed",
+    "full_text": "allowed"
+  },
+  "translator": "Reynold A. Nicholson",
+  "collection": "Sufism",
+  "primaryFormat": "epub",
+  "relatedEditionIds": [
+    "mathnawi-nicholson-vol-2-1926",
+    "mathnawi-nicholson-v3-1929",
+    "the-mathnawi-of-jalaluddin-rumi-vol-1"
+  ]
+}

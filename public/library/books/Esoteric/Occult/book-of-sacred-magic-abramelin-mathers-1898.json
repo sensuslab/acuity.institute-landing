@@ -1,0 +1,36 @@
+{
+  "id": "book-of-sacred-magic-abramelin-mathers-1898",
+  "title": "The Book of the Sacred Magic of Abra-Melin the Mage",
+  "author": "Abraham of Worms",
+  "language": "English",
+  "period": "1898",
+  "description": "The Book of the Sacred Magic of Abra-Melin the Mage, translated by S. L. MacGregor Mathers in 1898 from a 15th-century Hebrew manuscript. Attributed to Abraham of Worms, a Jewish mage who allegedly transmitted the system to his son Lamech in 1458, it describes an elaborate 18-month retreat of prayer and purification culminating in the Knowledge and Conversation of the Holy Guardian Angel, followed by the evocation and binding of the twelve Kings and Dukes of Hell. The text includes magical squares, invocations and instructions for achieving various spiritual and material ends. It is one of the most influential grimoires in the Western esoteric tradition, profoundly shaping the Hermetic Order of the Golden Dawn and modern ceremonial magic.",
+  "editionNote": "1898 (S. L. MacGregor Mathers English edition, London; Digital Library of India scan)",
+  "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+  "sourceUrl": "https://archive.org/details/dli.ministry.10516",
+  "tags": [
+    "Occult",
+    "grimoire",
+    "magic",
+    "Mathers",
+    "Abramelin"
+  ],
+  "accent": "gold",
+  "sourceMetadata": {
+    "tradition": "occult",
+    "provenance": {
+      "publication_year": 1898
+    }
+  },
+  "rightsMetadata": {
+    "status": "public_domain",
+    "jurisdiction": "US",
+    "notes": "Historical edition dated 1898. Digitization credits and notices are retained.",
+    "training_use": "allowed",
+    "full_text": "allowed"
+  },
+  "shortDescription": "The Book of the Sacred Magic of Abra-Melin the Mage, translated by S. L. MacGregor Mathers in 1898 from a 15th-century Hebrew manuscript. Attributed to Abraham of Worms, a Jewish mage who allegedly tr…",
+  "translator": "S. L. MacGregor Mathers",
+  "collection": "Occult",
+  "pages": 324
+}

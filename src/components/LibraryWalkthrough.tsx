@@ -336,7 +336,7 @@ const timeViews = [
     icon: CalendarRange,
     eyebrow: 'Chronological reference',
     heading: 'Library timeline',
-    summary: 'Follow all 760 records by Publication or Content date alongside the main Open Library palette, era distribution bars, collection pills, and audio triggers.',
+    summary: `Follow all ${books.length} records by publication or content date, with an era chart, collection filters, and audiobook links.`,
     to: '/library/timeline/',
     cta: 'Open Library timeline',
     image: '/library/timeline-art/walkthrough-timeline.webp',

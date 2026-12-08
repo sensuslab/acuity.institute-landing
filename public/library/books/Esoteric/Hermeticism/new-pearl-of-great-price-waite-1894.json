@@ -1,0 +1,37 @@
+{
+  "id": "new-pearl-of-great-price-waite-1894",
+  "title": "The New Pearl of Great Price",
+  "author": "Pietro Bono (Petrus Bonus)",
+  "language": "English",
+  "period": "1894",
+  "description": "The New Pearl of Great Price (Pretiosa Margarita Novella), translated by A. E. Waite in 1894 from the 14th-century Latin alchemical treatise attributed to Pietro Bono of Ferrara. This is one of the most systematic and philosophically rigorous alchemical texts of the medieval period, presenting the theory and practice of the philosopher's stone through a careful analysis of the nature of metals, the prima materia, the stages of the great work and the spiritual qualifications of the operator. Waite's translation includes his extensive introduction and commentary, situating the work within the broader Hermetic and alchemical tradition.",
+  "editionNote": "1894 (A. E. Waite English edition, London; Internet Archive scan)",
+  "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
+  "sourceUrl": "https://archive.org/details/newpearlofgreatp00laciiala",
+  "tags": [
+    "Hermeticism",
+    "alchemy",
+    "Waite",
+    "medieval",
+    "philosopher's stone"
+  ],
+  "accent": "gold",
+  "sourceMetadata": {
+    "tradition": "hermetic",
+    "provenance": {
+      "publication_year": 1894
+    }
+  },
+  "rightsMetadata": {
+    "status": "public_domain",
+    "jurisdiction": "US",
+    "notes": "Historical edition dated 1894. Digitization credits and notices are retained.",
+    "training_use": "allowed",
+    "full_text": "allowed"
+  },
+  "shortDescription": "The New Pearl of Great Price (Pretiosa Margarita Novella), translated by A. E. Waite in 1894 from the 14th-century Latin alchemical treatise attributed to Pietro Bono of Ferrara. This is one of the mo…",
+  "subtitle": "A Treatise Concerning the Treasure and Most Precious Stone of the Philosophers",
+  "translator": "A. E. Waite",
+  "collection": "Hermeticism",
+  "pages": 464
+}
