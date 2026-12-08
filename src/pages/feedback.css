@@ -1,0 +1,69 @@
+.feedback-page {
+  --fb-gold: #eac782;
+  --fb-paper: #f5eee3;
+  --fb-muted: #c2b7ac;
+  --fb-line: #ffffff26;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(ellipse at 18% 40%, #342239 0%, #201625 26%, transparent 62%), #120e19;
+  color: var(--fb-paper);
+}
+.feedback-header { display: flex; justify-content: space-between; align-items: center; padding: 1.15rem clamp(1.25rem, 5vw, 5rem); }
+.feedback-brand, .feedback-privacy { text-decoration: none; display: inline-flex; gap: .5rem; align-items: center; color: var(--fb-paper); }
+.feedback-brand { font: 600 .78rem/1.5 sans-serif; letter-spacing: .16em; }
+.feedback-brand span, .feedback-brand svg { color: var(--fb-gold); }
+.feedback-privacy { font-size: .8rem; color: var(--fb-muted); }
+.feedback-track { height: 3px; background: #ffffff16; }
+.feedback-track span { display: block; height: 100%; background: var(--fb-gold); transition: width .3s ease; }
+.feedback-layout { width: min(100%, 79rem); margin: auto; padding: clamp(2rem, 6vw, 5rem) clamp(1.25rem, 5vw, 5rem); display: grid; grid-template-columns: minmax(14rem, 1fr) minmax(0, 2.15fr); column-gap: clamp(2rem, 7vw, 7rem); }
+.feedback-aside { border-right: 1px solid var(--fb-line); padding: 1rem clamp(1rem, 4vw, 4rem) 1rem 0; color: var(--fb-muted); font-size: .94rem; line-height: 1.65; }
+.feedback-insignia { width: 4rem; height: 4rem; display: grid; place-items: center; margin: 0 0 1.4rem .55rem; border: 1px solid #eac78260; transform: rotate(45deg); color: var(--fb-gold); background: #201525; box-shadow: 0 0 2rem #eac78215; }
+.feedback-insignia span { font-size: 1.8rem; transform: rotate(-45deg); }
+.feedback-caption { margin: 0 0 .55rem; color: var(--fb-gold); font-size: .72rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+.feedback-aside-title { margin: 0 0 .6rem; font: 500 clamp(2rem, 3vw, 3.1rem)/.94 'Cormorant Garamond', Georgia, serif; color: var(--fb-paper); }
+.feedback-anonymous { display: flex; align-items: center; gap: .45rem; margin-top: 1.4rem; font-size: .8rem; }
+.feedback-content { min-width: 0; align-content: center; }
+.feedback-step { animation: feedback-in .25s ease both; min-height: 17rem; }
+@keyframes feedback-in { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+.feedback-step h1 { margin: 0 0 .9rem; font: 500 clamp(2.45rem, 5vw, 4.5rem)/.99 'Cormorant Garamond', Georgia, serif; text-wrap: balance; outline: none; }
+.feedback-step > p:not(.feedback-caption) { font-size: .95rem; line-height: 1.65; color: var(--fb-muted); }
+.feedback-options { border: 0; padding: 0; margin: 1.35rem 0 0; min-inline-size: 0; display: grid; gap: .5rem; }
+.feedback-areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.feedback-option { position: relative; display: flex; align-items: center; gap: .7rem; padding: .65rem .85rem; min-height: 3rem; border: 1px solid var(--fb-line); border-radius: .4rem; background: #ffffff07; cursor: pointer; line-height: 1.35; }
+.feedback-option input { position: absolute; opacity: 0; pointer-events: none; }
+.feedback-option:hover { border-color: #eac78288; }
+.feedback-option.feedback-selected { border-color: var(--fb-gold); background: #eac78219; }
+.feedback-option:focus-within, .feedback-page a:focus-visible, .feedback-page button:focus-visible { outline: 2px solid var(--fb-gold); outline-offset: 3px; }
+.feedback-option small { display: block; color: var(--fb-muted); font-size: .75rem; margin-top: .2rem; }
+.feedback-indicator { width: 1.28rem; height: 1.28rem; flex: 0 0 1.28rem; display: grid; place-items: center; border: 1px solid #eac78288; border-radius: .24rem; color: var(--fb-gold); }
+.feedback-scale { display: flex; flex-wrap: wrap; gap: .5rem; }
+.feedback-scale .feedback-option { justify-content: center; min-width: 2.9rem; }
+.feedback-endpoints { display: flex; justify-content: space-between; margin-top: .55rem; font-size: .8rem; color: var(--fb-muted); max-width: 22rem; }
+.feedback-page textarea, .feedback-page input:is([type=email], [type=text]) { display: block; margin-top: 1.25rem; width: 100%; border: 1px solid var(--fb-line); border-radius: .4rem; background: #ffffff08; color: var(--fb-paper); padding: .85rem; font-size: 1rem; }
+.feedback-page textarea { min-height: 7rem; resize: vertical; }
+.feedback-page textarea:focus, .feedback-page input:is([type=email], [type=text]):focus { outline: 1px solid var(--fb-gold); }
+.feedback-actions { margin-top: 1.35rem; display: flex; align-items: center; flex-wrap: wrap; gap: .9rem; }
+.feedback-primary { display: inline-flex; align-items: center; gap: .65rem; padding: .65rem 1.05rem; min-height: 2.85rem; background: var(--fb-gold); color: #211624; text-decoration: none; font-weight: 700; border-radius: .32rem; }
+.feedback-primary:hover { background: #ffe0a1; }
+.feedback-primary:disabled { opacity: .65; cursor: wait; }
+.feedback-enter, .feedback-step > .feedback-note { color: var(--fb-muted); font-size: .78rem; }
+.feedback-step > .feedback-note { margin-top: 1.2rem; }
+.feedback-step > .feedback-error { color: #ffbfb2; margin-top: .8rem; }
+.feedback-summary { margin-top: 1.25rem; border-left: 1px solid #eac78288; padding-left: 1rem; }
+.feedback-summary p { margin: .5rem 0; color: var(--fb-muted); overflow-wrap: anywhere; }
+.feedback-summary svg { display: inline; margin-right: .25rem; }
+.feedback-received { display: inline-grid; place-items: center; width: 2.7rem; height: 2.7rem; margin-bottom: .8rem; border: 1px solid var(--fb-gold); border-radius: 50%; color: var(--fb-gold); }
+.feedback-receipt { font-family: monospace; overflow-wrap: anywhere; margin: .7rem 0 1.1rem; }
+.feedback-footer { border-top: 1px solid var(--fb-line); display: flex; align-items: center; justify-content: space-between; padding: .7rem clamp(1.25rem, 5vw, 5rem); }
+.feedback-back, .feedback-navigation button { min-width: 2.75rem; min-height: 2.75rem; display: inline-flex; align-items: center; justify-content: center; gap: .35rem; color: var(--fb-paper); }
+.feedback-navigation { display: flex; gap: .35rem; }
+.feedback-navigation button { border: 1px solid var(--fb-line); border-radius: .32rem; }
+.feedback-footer button:disabled { opacity: .38; }
+@media (max-width: 760px) {
+  .feedback-layout { display: block; margin: 0 auto auto; }
+  .feedback-aside { display: none; }
+  .feedback-enter, .feedback-navigation { display: none; }
+}
+@media (max-width: 405px) { .feedback-areas { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .feedback-step { animation: none; } .feedback-track span { transition: none; } }

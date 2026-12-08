@@ -1,0 +1,235 @@
+{
+  "name": "Save Acuity feedback to Notion",
+  "description": "Receive validated Acuity feedback from the Institute and save it in the private review inbox. Return the same confirmation on a retry and keep feedback payloads out of saved executions.",
+  "active": false,
+  "nodes": [
+    {
+      "id": "ffa2efda-e488-4447-bcf0-d7516fd6e8b4",
+      "name": "Receive validated feedback",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "acuity-feedback-v1",
+        "authentication": "headerAuth",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "webhookId": "88dcb8a6-7588-4a69-8296-57b6fa70ae12",
+      "notes": "Bind an n8n Header Auth credential with the Authorization header. Only the Institute server sends the authenticated submission."
+    },
+    {
+      "id": "c71f59a2-e80d-49cb-a847-3740330dacb2",
+      "name": "Find submission by reference",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.notion.com/v1/data_sources/REPLACE_WITH_NOTION_DATA_SOURCE_ID/query",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "notionOAuth2Api",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Notion-Version",
+              "value": "2025-09-03"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { page_size: 1, filter: { property: \"Reference\", rich_text: { equals: $('Receive validated feedback').first().json.body.reference } } } }}",
+        "options": {
+          "timeout": 8000
+        }
+      },
+      "onError": "continueErrorOutput",
+      "notes": "A retried request uses the same reference. Select the Notion OAuth2 account whose N8N integration has access to the private Acuity Feedback database."
+    },
+    {
+      "id": "c0576e3d-16e5-4933-8cd3-409e0c9f7448",
+      "name": "Submission already received?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        480,
+        -60
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "adbdb844-4dd8-4d41-8813-e6ce76a447b9",
+              "leftValue": "={{ $('Find submission by reference').first().json.results.length }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "5cd968f8-06b3-4afe-94f4-a34084c2764c",
+      "name": "Save feedback in Notion",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        700,
+        20
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.notion.com/v1/pages",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "notionOAuth2Api",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Notion-Version",
+              "value": "2025-09-03"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { parent: { type: \"data_source_id\", data_source_id: \"REPLACE_WITH_NOTION_DATA_SOURCE_ID\" }, properties: $('Receive validated feedback').first().json.body.page.properties, children: $('Receive validated feedback').first().json.body.page.children } }}",
+        "options": {
+          "timeout": 8000
+        }
+      },
+      "onError": "continueErrorOutput",
+      "notes": "The server constructs the typed Notion fields and removes identity proof and unrequested contact fields before reaching this workflow."
+    },
+    {
+      "id": "a1880f8c-9f29-4a95-9984-46856bd9c761",
+      "name": "Confirm saved feedback",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        950,
+        -80
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { ok: true, reference: $('Receive validated feedback').first().json.body.reference } }}",
+        "options": {
+          "responseCode": 200
+        }
+      }
+    },
+    {
+      "id": "ae3b983a-8f34-4cbf-ae47-fcebbbb03d3b",
+      "name": "Return temporary delivery failure",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        950,
+        180
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "{\"ok\":false,\"message\":\"Feedback storage is temporarily unavailable.\"}",
+        "options": {
+          "responseCode": 502
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Receive validated feedback": {
+      "main": [
+        [
+          {
+            "node": "Find submission by reference",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Find submission by reference": {
+      "main": [
+        [
+          {
+            "node": "Submission already received?",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Return temporary delivery failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Submission already received?": {
+      "main": [
+        [
+          {
+            "node": "Confirm saved feedback",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Save feedback in Notion",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save feedback in Notion": {
+      "main": [
+        [
+          {
+            "node": "Confirm saved feedback",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Return temporary delivery failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataErrorExecution": "none",
+    "saveDataSuccessExecution": "none",
+    "saveManualExecutions": false,
+    "saveExecutionProgress": false,
+    "executionTimeout": 22
+  },
+  "pinData": {}
+}

@@ -83,22 +83,22 @@
       "rel": "icon",
       "type": "image/png",
       "sizes": "192x192",
-      "href": "/tools/icons/library/icon-192.png"
+      "href": "/library/pwa/icon-192.png"
     },
     {
       "rel": "icon",
       "type": "image/png",
       "sizes": "512x512",
-      "href": "/tools/icons/library/icon-512.png"
+      "href": "/library/pwa/icon-512.png"
     },
     {
       "rel": "apple-touch-icon",
       "sizes": "180x180",
-      "href": "/tools/icons/library/apple-touch-icon.png"
+      "href": "/library/pwa/apple-touch-icon.png"
     },
     {
       "rel": "manifest",
-      "href": "/tools/icons/library/site.webmanifest"
+      "href": "/library/manifest.webmanifest"
     }
   ],
   "search": [

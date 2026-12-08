@@ -1,77 +1,25 @@
-import { lazy, Suspense, useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
-const LibraryPage = lazy(() => import('./components/LibraryPage'));
-const LibraryTimelinePage = lazy(() => import('./pages/LibraryTimelinePage'));
-import Navigation from './components/Navigation';
-import HeroSection from './components/HeroSection';
-import ManifestoSection from './components/ManifestoSection';
-import LibrarySection from './components/LibrarySection';
-import PillarsGrid from './components/PillarsGrid';
-import LatestUpdates from './components/LatestUpdates';
-import AppsSection from './components/AppsSection';
-import { GoldDivider } from './components/SectionChrome';
-import TrustConstellation from './components/TrustConstellation';
-import FaqSection from './components/FaqSection';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
-import GrainOverlay from './components/GrainOverlay';
-import MediaModal from './components/MediaModal';
-import ShortsModal from './components/ShortsModal';
-import ToolsIndex from './pages/ToolsIndex';
-import AgentPage from './pages/AgentPage';
-import CodexPage from './pages/CodexPage';
-import LibraryToolsPage from './pages/LibraryPage';
-import SearchPage from './pages/SearchPage';
-import WisdomVaultPage from './pages/WisdomVaultPage';
 import RouteMetadata from './components/RouteMetadata';
 import { setFilmOverlayActive } from './components/filmOverlay';
 
-function HomePage() {
-  const { search } = useLocation();
-  const requestedMedia = new URLSearchParams(search).get('media');
-  const [mediaOpen, setMediaOpen] = useState(requestedMedia === 'webinars');
-  const [shortsOpen, setShortsOpen] = useState(requestedMedia === 'shorts');
+const HomePage = lazy(() => import('./pages/HomePage'));
+const LibraryPage = lazy(() => import('./components/LibraryPage'));
+const FeedbackPage = lazy(() => import('./pages/FeedbackPage'));
+const LibraryTimelinePage = lazy(() => import('./pages/LibraryTimelinePage'));
+const Navigation = lazy(() => import('./components/Navigation'));
+const Footer = lazy(() => import('./components/Footer'));
+const GrainOverlay = lazy(() => import('./components/GrainOverlay'));
+const MediaModal = lazy(() => import('./components/MediaModal'));
+const ShortsModal = lazy(() => import('./components/ShortsModal'));
+const ToolsIndex = lazy(() => import('./pages/ToolsIndex'));
+const AgentPage = lazy(() => import('./pages/AgentPage'));
+const CodexPage = lazy(() => import('./pages/CodexPage'));
+const LibraryToolsPage = lazy(() => import('./pages/LibraryPage'));
+const SearchPage = lazy(() => import('./pages/SearchPage'));
+const WisdomVaultPage = lazy(() => import('./pages/WisdomVaultPage'));
 
-  useEffect(() => {
-    setFilmOverlayActive(mediaOpen || shortsOpen);
-    return () => setFilmOverlayActive(false);
-  }, [mediaOpen, shortsOpen]);
-
-  useEffect(() => {
-    if (requestedMedia === 'webinars') setMediaOpen(true);
-    if (requestedMedia === 'shorts') setShortsOpen(true);
-  }, [requestedMedia]);
-
-  return (
-    <div className="min-h-screen bg-void text-starlight">
-      <GrainOverlay />
-      <Navigation
-        onWebinarsClick={() => setMediaOpen(true)}
-        onShortsClick={() => setShortsOpen(true)}
-      />
-      <main id="main" tabIndex={-1}>
-        <HeroSection />
-        <ManifestoSection />
-        <GoldDivider />
-        <LibrarySection />
-        <GoldDivider />
-        <PillarsGrid />
-        <GoldDivider />
-        <AppsSection />
-        <GoldDivider />
-        <LatestUpdates />
-        <TrustConstellation />
-        <FaqSection />
-        <Contact />
-      </main>
-      <Footer />
-      <MediaModal open={mediaOpen} onClose={() => setMediaOpen(false)} />
-      <ShortsModal open={shortsOpen} onClose={() => setShortsOpen(false)} />
-    </div>
-  );
-}
-
-function ToolsShell({ children }: { children: React.ReactNode }) {
+function ToolsShell({ children }: { children: ReactNode }) {
   const [mediaOpen, setMediaOpen] = useState(false);
   const [shortsOpen, setShortsOpen] = useState(false);
   useEffect(() => {
@@ -79,14 +27,16 @@ function ToolsShell({ children }: { children: React.ReactNode }) {
     return () => setFilmOverlayActive(false);
   }, [mediaOpen, shortsOpen]);
   return (
-    <div className="min-h-screen bg-void text-starlight">
-      <GrainOverlay />
-      <Navigation onWebinarsClick={() => setMediaOpen(true)} onShortsClick={() => setShortsOpen(true)} />
-      {children}
-      <Footer />
-      <MediaModal open={mediaOpen} onClose={() => setMediaOpen(false)} />
-      <ShortsModal open={shortsOpen} onClose={() => setShortsOpen(false)} />
-    </div>
+    <Suspense fallback={<main id="main" className="min-h-screen bg-void p-12 text-starlight">Loading…</main>}>
+      <div className="min-h-screen bg-void text-starlight">
+        <GrainOverlay />
+        <Navigation onWebinarsClick={() => setMediaOpen(true)} onShortsClick={() => setShortsOpen(true)} />
+        {children}
+        <Footer />
+        <MediaModal open={mediaOpen} onClose={() => setMediaOpen(false)} />
+        <ShortsModal open={shortsOpen} onClose={() => setShortsOpen(false)} />
+      </div>
+    </Suspense>
   );
 }
 
@@ -103,31 +53,35 @@ function RoutePosition() {
 }
 
 function LibraryEntry() {
-  return <Suspense fallback={<main id="main" className="p-12 text-starlight">Opening the Acuity Library…</main>}><LibraryPage /></Suspense>;
+  return <Suspense fallback={<main id="main" className="min-h-screen bg-[#09090f] p-12 text-starlight">Opening the Acuity Library…</main>}><LibraryPage /></Suspense>;
 }
 
 export default function App() {
   const libraryHost = window.location.hostname.toLowerCase() === 'library.acuity.institute';
   return (
     <>
-    <RouteMetadata />
-    <RoutePosition />
-    <Routes>
-      <Route path="/" element={libraryHost ? <LibraryEntry /> : <HomePage />} />
-      <Route path="/library" element={<LibraryEntry />} />
-      <Route path="/library/timeline" element={
-        <Suspense fallback={<main id="main" className="p-12 text-starlight">Opening the Library Timeline…</main>}>
-          <LibraryTimelinePage />
-        </Suspense>
-      } />
-      <Route path="/tools" element={<ToolsShell><ToolsIndex /></ToolsShell>} />
-      <Route path="/tools/agent" element={<ToolsShell><AgentPage /></ToolsShell>} />
-      <Route path="/tools/codex" element={<ToolsShell><CodexPage /></ToolsShell>} />
-      <Route path="/tools/library" element={<ToolsShell><LibraryToolsPage /></ToolsShell>} />
-      <Route path="/tools/search" element={<ToolsShell><SearchPage /></ToolsShell>} />
-      <Route path="/tools/wisdomvault" element={<ToolsShell><WisdomVaultPage /></ToolsShell>} />
-    </Routes>
+      <RouteMetadata />
+      <RoutePosition />
+      <Routes>
+        <Route path="/" element={libraryHost ? <LibraryEntry /> : <Suspense fallback={<main id="main" className="min-h-screen bg-void p-12 text-starlight">Loading Acuity Institute…</main>}><HomePage /></Suspense>} />
+        <Route path="/library" element={<LibraryEntry />} />
+        <Route path="/library/timeline" element={
+          <Suspense fallback={<main id="main" className="min-h-screen bg-[#09090f] p-12 text-starlight">Opening the Library Timeline…</main>}>
+            <LibraryTimelinePage />
+          </Suspense>
+        } />
+        <Route path="/feedback" element={
+          <Suspense fallback={<main id="main" className="min-h-screen bg-[#09090f] p-12 text-starlight">Opening feedback…</main>}>
+            <FeedbackPage />
+          </Suspense>
+        } />
+        <Route path="/tools" element={<ToolsShell><ToolsIndex /></ToolsShell>} />
+        <Route path="/tools/agent" element={<ToolsShell><AgentPage /></ToolsShell>} />
+        <Route path="/tools/codex" element={<ToolsShell><CodexPage /></ToolsShell>} />
+        <Route path="/tools/library" element={<ToolsShell><LibraryToolsPage /></ToolsShell>} />
+        <Route path="/tools/search" element={<ToolsShell><SearchPage /></ToolsShell>} />
+        <Route path="/tools/wisdomvault" element={<ToolsShell><WisdomVaultPage /></ToolsShell>} />
+      </Routes>
     </>
   );
 }
-

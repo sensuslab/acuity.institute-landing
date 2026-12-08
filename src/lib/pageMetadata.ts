@@ -18,6 +18,13 @@ function containsPage(value: unknown, canonical: string): boolean {
   return ['WebPage', 'CollectionPage'].includes(String(graph['@type'])) && graph.url === canonical;
 }
 
+const LIBRARY_PWA_META: Array<[string, string]> = [
+  ['apple-mobile-web-app-capable', 'yes'],
+  ['mobile-web-app-capable', 'yes'],
+  ['apple-mobile-web-app-status-bar-style', 'black-translucent'],
+  ['apple-mobile-web-app-title', 'Acuity.Library'],
+];
+
 /** Apply the destination's metadata; never restore the page originally loaded. */
 export function applyPageMetadata(document: Document, page: PageMetadata) {
   const canonical = origin + page.path;
@@ -29,6 +36,16 @@ export function applyPageMetadata(document: Document, page: PageMetadata) {
     const link = document.createElement('link');
     for (const [name, value] of Object.entries(attributes)) link.setAttribute(name, value);
     document.head.append(link);
+  }
+  const pwaSelector = LIBRARY_PWA_META.map(([name]) => `meta[name="${name}"]`).join(',');
+  document.querySelectorAll(pwaSelector).forEach(node => node.remove());
+  if (brand === 'library') {
+    for (const [name, content] of LIBRARY_PWA_META) {
+      const meta = document.createElement('meta');
+      meta.name = name;
+      meta.content = content;
+      document.head.append(meta);
+    }
   }
   const fields = [
     ['meta[name="description"]', page.description],
