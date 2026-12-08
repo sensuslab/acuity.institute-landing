@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 const LibraryPage = lazy(() => import('./components/LibraryPage'));
+const FeedbackPage = lazy(() => import('./pages/FeedbackPage'));
 const LibraryTimelinePage = lazy(() => import('./pages/LibraryTimelinePage'));
 import Navigation from './components/Navigation';
 import HeroSection from './components/HeroSection';
@@ -118,6 +119,11 @@ export default function App() {
       <Route path="/library/timeline" element={
         <Suspense fallback={<main id="main" className="p-12 text-starlight">Opening the Library Timeline…</main>}>
           <LibraryTimelinePage />
+        </Suspense>
+      } />
+      <Route path="/feedback" element={
+        <Suspense fallback={<main id="main" className="p-12 text-starlight">Opening feedback…</main>}>
+          <FeedbackPage />
         </Suspense>
       } />
       <Route path="/tools" element={<ToolsShell><ToolsIndex /></ToolsShell>} />

@@ -64,6 +64,9 @@ function clearOverviewUrl() {
   window.history.replaceState({}, '', url);
 }
 export default function LibraryPage() {
+  const feedbackHref = window.location.hostname === 'library.acuity.institute'
+    ? 'https://acuity.institute/feedback/?area=library'
+    : '/feedback/?area=library';
   const [{books,categories},setCatalogue]=useState({books:bundledBooks,categories:bundledCategories});
   useEffect(()=>{
     const controller=new AbortController();
@@ -235,9 +238,9 @@ export default function LibraryPage() {
           ? <div className="library-empty"><Bookmark size={32} /><h3>Your reading list is empty.</h3><p>Use the bookmark button on any Library entry to save it here.</p><button className="library-primary" onClick={() => setScope('all')}>Browse all entries</button></div>
           : <div className="library-empty"><BookOpen size={32} /><h3>No items found.</h3><p>Try another title, author or subject, or clear the filters.</p><button className="library-primary" onClick={reset}>Clear filters</button></div>)}
       </section>
-      <section className="library-next"><span className="library-eyebrow">A FOUNDATION FOR DEEPER INQUIRY</span><h2>Begin with the source.</h2><p>This is the first chapter of the Acuity Library. Our next step is a workspace for asking questions across texts, comparing passages and tracing answers back to their sources.</p><span className="library-planned">AI-assisted inquiry · In development</span><a href="https://acuity.institute/#contact">Suggest a text or share an idea <ArrowUpRight size={16} /></a></section>
+      <section className="library-next"><span className="library-eyebrow">A FOUNDATION FOR DEEPER INQUIRY</span><h2>Begin with the source.</h2><p>This is the first chapter of the Acuity Library. Our next step is a workspace for asking questions across texts, comparing passages and tracing answers back to their sources.</p><span className="library-planned">AI-assisted inquiry · In development</span><a href={feedbackHref}>Suggest a text or share an idea <ArrowUpRight size={16} /></a></section>
     </main>
-    <footer className="library-footer"><span>© 2026 Acuity Institute</span><p>Historical texts invite interpretation, not unquestioning acceptance.</p><div className="flex gap-4"><a href="https://acuity.institute/about/">About Acuity</a><a href="https://acuity.institute/privacy/">Privacy</a></div></footer>
+    <footer className="library-footer"><span>© 2026 Acuity Institute</span><p>Historical texts invite interpretation, not unquestioning acceptance.</p><div className="flex flex-wrap justify-center gap-x-4 gap-y-2"><a href="https://acuity.institute/about/">About Acuity</a><a href={feedbackHref}>Feedback on Acuity</a><a href="https://acuity.institute/privacy/">Privacy</a></div></footer>
     {walkthroughOpen && <LibraryWalkthrough onClose={closeWalkthrough} onPractice={() => {
       closeWalkthrough();
       setReading({ mode: 'ebook', practice: true });

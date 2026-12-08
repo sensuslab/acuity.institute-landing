@@ -8,6 +8,11 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
 const cachedRenderer = path.join(root, 'node_modules/.cache/acuity-tools-render.mjs');
 await build({
+  entryPoints: [path.join(root, 'src/feedback/questions.ts')],
+  outfile: path.join(root, 'node_modules/.cache/acuity-feedback-questions.mjs'),
+  bundle: true, platform: 'node', format: 'esm',
+});
+await build({
   entryPoints: [path.join(root, 'scripts/render-tool-pages.tsx')],
   outfile: cachedRenderer, bundle: true, platform: 'node', format: 'esm',
   packages: 'external', jsx: 'automatic', loader: { '.css': 'empty' },
@@ -35,6 +40,16 @@ for (const page of pages) {
   await fs.mkdir(directory, { recursive: true });
   await fs.writeFile(path.join(directory, 'index.html'), withBrandIcons(html, page.path.split('/')[2]));
 }
+const feedback = template
+  .replace(/<title>[\s\S]*?<\/title>/, '<title>Feedback on Acuity | Acuity Institute</title>')
+  .replace(/(<link rel="canonical" href=")[^"]*(")/, '$1https://acuity.institute/feedback/$2')
+  .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')
+  .replace(/<meta name="robots"[^>]*>/, '<meta name="robots" content="noindex">')
+  .replace(/(<meta name="description" content=")[^"]*(")/, '$1Share anonymous feedback about Acuity.$2')
+  .replace('</head>', '<meta name="referrer" content="no-referrer"></head>')
+  .replace(/<div id="root">[\s\S]*?(?=\n\s*<script type="module"|\n\s*<\/body>)/, '<div id="root"><main class="home-fallback"><h1>Feedback on Acuity</h1><noscript>Enable JavaScript to complete the feedback form.</noscript></main></div>\n');
+await fs.mkdir(path.join(dist, 'feedback'), { recursive: true });
+await fs.writeFile(path.join(dist, 'feedback/index.html'), feedback);
 const sitemapPath = path.join(dist, 'sitemap.xml');
 let sitemap = await fs.readFile(sitemapPath, 'utf8');
 sitemap = sitemap.replace('</urlset>', pages.map(page => '<url><loc>https://acuity.institute' + page.path + '</loc></url>').join('\n') + '\n</urlset>');

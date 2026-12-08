@@ -175,7 +175,7 @@ ${shareable ? '<link rel="stylesheet" href="/library/share.css" /><script type="
 <main id="main">
 ${body}
 </main>
-<footer><p>The Acuity Open Library: free to read and download, no account needed. <a href="/library/">Browse all texts</a> · <a href="/">Acuity Institute</a> · <a href="/privacy/">Privacy</a></p></footer>
+<footer><p>The Acuity Open Library: free to read and download, no account needed. <a href="/library/">Browse all texts</a> · <a href="/">Acuity Institute</a> · <a href="https://acuity.institute/feedback/?area=library">Feedback on Acuity</a> · <a href="/privacy/">Privacy</a></p></footer>
 </div>
 </body>
 </html>

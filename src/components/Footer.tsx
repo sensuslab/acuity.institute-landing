@@ -1,13 +1,19 @@
 import { Hexagon } from 'lucide-react';
+import { useLocation } from 'react-router-dom';
 
 const FOOTER_LINKS = [
   { label: 'Library', href: '/library/' },
   { label: 'About', href: '/about/' },
   { label: 'Contact', href: '/#contact' },
+  { label: 'Feedback on Acuity', href: '/feedback/' },
   { label: 'Privacy', href: '/privacy/' },
 ];
 
 export default function Footer() {
+  const { pathname } = useLocation();
+  const tool = pathname.startsWith('/tools/') ? pathname.split('/')[2] : '';
+  const area = tool === 'wisdomvault' ? 'vault' : ['agent', 'codex', 'library', 'search'].includes(tool) ? tool : '';
+  const feedbackHref = area ? `/feedback/?area=${area}` : '/feedback/';
   return (
     <footer className="relative pt-32 pb-12 overflow-hidden">
       <div
@@ -36,11 +42,11 @@ export default function Footer() {
           Beyond the Horizon of Knowledge.
         </p>
 
-        <div className="flex items-center justify-center gap-8 mb-10">
+        <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 mb-10">
           {FOOTER_LINKS.map((link) => (
             <a
               key={link.label}
-              href={link.href}
+              href={link.href === '/feedback/' ? feedbackHref : link.href}
               className="font-mono text-[10px] uppercase tracking-[0.15em] text-starlight/55 gold-underline pb-0.5 transition-colors duration-300 hover:text-starlight/80"
             >
               {link.label}

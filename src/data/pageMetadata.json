@@ -17,6 +17,12 @@
     "title": "Library Timeline | Acuity Institute",
     "description": "Explore the Acuity Open Library by publication date or by the period a work covers. Browse the full library or choose a collection."
   },
+  "/feedback/": {
+    "path": "/feedback/",
+    "name": "Feedback on Acuity",
+    "title": "Feedback on Acuity | Acuity Institute",
+    "description": "Share anonymous feedback about the Acuity Institute, Library, tools and Acuity.One."
+  },
   "/tools/": {
     "path": "/tools/",
     "name": "The Tools",

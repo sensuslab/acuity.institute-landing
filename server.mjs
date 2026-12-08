@@ -2,6 +2,7 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { handleFeedback } from './src/feedback/intake.mjs';
 import { blogConfig, createLatestHandler, isBlogPath, NOINDEX_ROBOTS, proxyToGhost } from './server-blog.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -71,6 +72,7 @@ const server = http.createServer((req, res) => {
   if (pathname === '/robots.txt' && BLOG.noindex && ['GET', 'HEAD'].includes(req.method)) {
     res.writeHead(200, {'Content-Type':'text/plain; charset=utf-8', 'Cache-Control':'public, max-age=300'}).end(req.method === 'HEAD' ? undefined : NOINDEX_ROBOTS); return;
   }
+  if (pathname === '/api/feedback') { void handleFeedback(req, res); return; }
   if (req.method === 'OPTIONS') {
     res.writeHead(204, {'Access-Control-Allow-Origin':'*', 'Access-Control-Allow-Methods':'GET,HEAD,OPTIONS', 'Access-Control-Allow-Headers':'Range'}).end(); return;
   }
