@@ -1,6 +1,34 @@
 import { parseCsv } from './library-audio.mjs';
 
 const ORIGIN = 'https://acuity.institute';
+const CURATOR_NOTICE = 'Acuity.Institute acts as curator and claims no ownership, copyright or licensing authority over the source material. Retain original credits and licence notices.';
+const REPOSITORY_RIGHTS_NOTICE = `The Library curates editions from the Internet Archive and similar open-access repositories. This edition is available for personal use and download. Sharing and redistribution are subject to the original source terms. ${CURATOR_NOTICE}`;
+const CONTRIBUTOR_RIGHTS_NOTICE = `This contributor-supplied edition is available for personal use and download. Sharing and redistribution are subject to the contributor’s terms and any applicable third-party rights. ${CURATOR_NOTICE}`;
+const SUPERSEDED_RIGHTS_NOTICE = "From the curator's private collection. Publication rights for this edition are to be confirmed before public release.";
+
+/** Apply the Library's curation policy where an edition has no structured rights statement. */
+export function applyLibraryRightsDefaults(books) {
+  for (const book of books) {
+    const rights = book.rightsMetadata ?? book.sourceMetadata?.rights;
+    if (rights?.status) {
+      book.rightsMetadata ??= rights;
+      continue;
+    }
+
+    const contributorSupplied = book.author === 'Acuity Institute' || book.author === 'Ethan James Farrell';
+    const notice = contributorSupplied ? CONTRIBUTOR_RIGHTS_NOTICE : REPOSITORY_RIGHTS_NOTICE;
+    if (book.rights === SUPERSEDED_RIGHTS_NOTICE) book.rights = notice;
+    const editionNote = rights?.notes || book.rights;
+    book.rightsMetadata = {
+      personal_use: 'allowed',
+      download: 'allowed',
+      redistribution: 'subject_to_source_terms',
+      ...rights,
+      status: contributorSupplied ? 'contributor_terms_apply' : 'source_terms_apply',
+      notes: editionNote && editionNote !== notice ? `${notice} ${editionNote}` : notice,
+    };
+  }
+}
 
 export const MANIFEST_COLUMNS = [
   'id', 'title', 'subtitle', 'author', 'translator', 'language', 'period', 'collection',

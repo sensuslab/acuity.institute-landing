@@ -7,7 +7,7 @@ import { compileLibrary } from './library-catalogue.mjs';
 import { hydrateLibraryImports } from './fetch-library-imports.mjs';
 import { attachLibraryOverviews } from './library-overviews.mjs';
 import { attachLibraryAudio } from './library-audio.mjs';
-import { buildLibraryManifestCsv } from './library-manifest.mjs';
+import { applyLibraryRightsDefaults, buildLibraryManifestCsv } from './library-manifest.mjs';
 import { isPublicSourceUrl } from './library-seo.mjs';
 import { buildReaderGuide } from './build-reader-guide.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -33,6 +33,7 @@ const audioCsvPath = path.join(root,'content/library-audio.csv');
 if (fs.existsSync(audioCsvPath)) {
   result.books = attachLibraryAudio({books:result.books, csvText:fs.readFileSync(audioCsvPath,'utf8')});
 }
+applyLibraryRightsDefaults(result.books);
 // Intake links (e.g. Dropbox shared links with access keys) stay in the authenticated R2
 // provenance release; they must never reach the browser bundle, static pages or public JSON.
 for (const book of result.books) if (book.sourceUrl && !isPublicSourceUrl(book.sourceUrl)) book.sourceUrl = '';

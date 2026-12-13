@@ -1,5 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import {applyLibraryRightsDefaults} from '../scripts/library-manifest.mjs';
 import {publicLibraryCatalogue} from '../scripts/library-public-catalogue.mjs';
 function fixture(){
  const make=(n,format,visibility='public')=>({sha256:n.repeat(64),format,bytes:100,key:`library/assets/${n.repeat(64)}.${format}`,visibility,role:'source',recordIds:['source'],sourceUrl:'https://www.dropbox.com/file?rlkey=PRIVATE',provenance:{secret:'PRIVATE'}});
@@ -18,4 +19,26 @@ test('Same-title distinct content is preserved; identical identities are rejecte
 test('A missing private EPUB cannot leave an ebook launcher enabled',()=>{
  const full=fixture();full.assets[1].visibility='private';const out=publicLibraryCatalogue(full);assert.equal(out.books[0].capabilities.ebook,false);assert.equal(out.books[0].epub,undefined);
  full.assets[0].key='library/assets/wrong.pdf';assert.throws(()=>publicLibraryCatalogue(full),/Invalid/);
+});
+
+test('The public release carries standard rights notices and preserves edition-specific terms', () => {
+  const full = fixture();
+  const [source, contributor] = full.books;
+  source.rights = "From the curator's private collection. Publication rights for this edition are to be confirmed before public release.";
+  contributor.author = 'Acuity Institute';
+  contributor.rights = 'Third-party source material retains its respective rights.';
+  full.assets[2].visibility = 'public';
+  const editionRights = { status: 'public_domain', jurisdiction: 'US', full_text: 'allowed' };
+  full.books.push({ ...source, id: 'licensed-edition', rightsMetadata: editionRights });
+
+  applyLibraryRightsDefaults(full.books);
+  const [publicSource, publicContributor, publicEdition] = publicLibraryCatalogue(full).books;
+  assert.equal(publicSource.rightsMetadata.status, 'source_terms_apply');
+  assert.match(publicSource.rights, /Internet Archive.*personal use and download.*Sharing and redistribution/);
+  assert.match(publicSource.rightsMetadata.notes, /claims no ownership, copyright or licensing authority/);
+  assert.equal(publicSource.rightsMetadata.full_text, undefined);
+  assert.equal(publicSource.rightsMetadata.training_use, undefined);
+  assert.equal(publicContributor.rightsMetadata.status, 'contributor_terms_apply');
+  assert.match(publicContributor.rightsMetadata.notes, /contributor-supplied.*Third-party source material/);
+  assert.deepEqual(publicEdition.rightsMetadata, editionRights);
 });
