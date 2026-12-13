@@ -4,9 +4,9 @@
  * submission_type must be 'enquiry' | 'updates', submission_id a UUID,
  * submitted_at an ISO timestamp and page_url exactly https://acuity.institute.
  */
-export const WEBHOOK_URL =
-  (import.meta.env?.VITE_N8N_CONTACT_WEBHOOK_URL as string | undefined) ||
-  'https://n8n-production-f93d.up.railway.app/webhook/acuity-contact';
+// The browser posts to this site, which verifies the human check and forwards
+// to the n8n workflow server-side with its shared header.
+export const WEBHOOK_URL = '/api/enquiry';
 
 export const PAGE_URL = 'https://acuity.institute';
 

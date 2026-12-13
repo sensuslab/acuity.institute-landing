@@ -1,4 +1,5 @@
 import { createPublicKey, verify } from 'node:crypto';
+import { clientIp, HUMAN_CHECK_FAILED, verifyTurnstile } from '../turnstile/verify.mjs';
 
 const intakeURL = process.env.FEEDBACK_WEBHOOK_URL;
 const intakeKey = process.env.FEEDBACK_WEBHOOK_TOKEN;
@@ -161,6 +162,8 @@ export async function handleFeedback(req, res) {
     if (input.proof !== undefined && !member) {
       throw new FeedbackError(403, 'Your membership verification is missing or has expired. Open a fresh evaluation from the Acuity.One portal.');
     }
+    // Verified Acuity.One members are already proven; public feedback needs a fresh human check.
+    if (!member && !(await verifyTurnstile(input.turnstile, 'feedback', clientIp(req)))) throw new FeedbackError(403, HUMAN_CHECK_FAILED);
     const submission = await buildFeedback(input, member);
     if (!inFlight.has(submission.reference)) {
       if (inFlight.size >= 20) throw new FeedbackError(503, 'Feedback is busy. Please try again shortly.');

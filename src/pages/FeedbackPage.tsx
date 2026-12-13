@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { ArrowDown, ArrowLeft, ArrowRight, Check, Hexagon, LockKeyhole } from 'lucide-react';
 import { areas, getQuestions, type Answers, type Area, type Question } from '../feedback/questions';
+import { HUMAN_CHECK_FAILED, HUMAN_CHECK_PENDING, useTurnstile } from '../lib/turnstile';
 import './feedback.css';
 
 function entry() {
@@ -37,6 +38,8 @@ export default function FeedbackPage() {
   const pickedAreas = Array.isArray(answers.areas) ? answers.areas as Area[] : [];
   const reply = answers.reply === 'I’d like to be contacted back';
   const missingProof = start.member && !start.proof;
+  const needsHumanCheck = step.kind === 'review' && !start.member && !receipt && !missingProof;
+  const human = useTurnstile('feedback', needsHumanCheck);
   const progress = receipt || step.kind === 'review' ? 100 : Math.round(index / Math.max(steps.length, 4) * 100);
 
   useEffect(() => {
@@ -81,6 +84,10 @@ export default function FeedbackPage() {
       goTo(index + 1);
       return;
     }
+    if (needsHumanCheck && !human.token) {
+      setError(HUMAN_CHECK_PENDING);
+      return;
+    }
     setBusy(true);
     setError('');
     try {
@@ -91,7 +98,7 @@ export default function FeedbackPage() {
       }));
       const response = await fetch('/api/feedback', {
         method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ reference: submission.current, answers: visible, preselected: start.preselected, ...(start.member ? { proof: start.proof } : {}) }),
+        body: JSON.stringify({ reference: submission.current, answers: visible, preselected: start.preselected, ...(start.member ? { proof: start.proof } : { turnstile: human.token }) }),
         signal: AbortSignal.timeout(28_000),
       });
       const result = await response.json();
@@ -104,6 +111,8 @@ export default function FeedbackPage() {
     } catch {
       setError('We couldn’t confirm receipt. Your answers are still here. Please try again.');
     } finally {
+      // Tokens are single-use: prepare a fresh check for any further attempt.
+      if (!start.member) human.reset();
       setBusy(false);
     }
   }
@@ -167,9 +176,10 @@ export default function FeedbackPage() {
             <p><LockKeyhole size={15} aria-hidden="true" /> {reply ? `Reply requested at ${answers.email}.` : 'You’re submitting anonymously.'}</p>
             {start.member && <p>Your membership proof contains no account details.</p>}
           </div>}
-          {error && <p className="feedback-error" role="alert">{error}</p>}
+          {needsHumanCheck && <div className="feedback-human-check" ref={human.containerRef} />}
+          {(error || (needsHumanCheck && human.failed)) && <p className="feedback-error" role="alert">{error || HUMAN_CHECK_FAILED}</p>}
           <div className="feedback-actions">
-            <button type="submit" className="feedback-primary" disabled={busy}>{busy ? 'Sending…' : step.kind === 'review' ? 'Send feedback' : !step.required && (Array.isArray(value) ? value.length === 0 : !text) ? 'Skip' : 'Continue'} <ArrowRight size={19} aria-hidden="true" /></button>
+            <button type="submit" className="feedback-primary" disabled={busy || (needsHumanCheck && !human.token)}>{busy ? 'Sending…' : step.kind === 'review' ? 'Send feedback' : !step.required && (Array.isArray(value) ? value.length === 0 : !text) ? 'Skip' : 'Continue'} <ArrowRight size={19} aria-hidden="true" /></button>
             {step.kind !== 'review' && step.kind !== 'text' && <span className="feedback-enter">Press <kbd>Enter ↵</kbd> to continue</span>}
           </div>
           {index === 0 && <p className="feedback-note">Please leave private material and identifying details out of your answers. You can request a reply at the end.</p>}

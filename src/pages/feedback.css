@@ -67,3 +67,8 @@
 }
 @media (max-width: 405px) { .feedback-areas { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .feedback-step { animation: none; } .feedback-track span { transition: none; } }
+
+.feedback-human-check {
+  min-height: 65px;
+  margin-top: 1.25rem;
+}

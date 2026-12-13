@@ -20,6 +20,7 @@ import {
   getOrCreateSubmissionId,
   postSubmission,
 } from '../lib/n8n';
+import { HUMAN_CHECK_FAILED, HUMAN_CHECK_PENDING, useTurnstile } from '../lib/turnstile';
 
 const SUBMISSION_KEY = 'acuity-agent-waitlist-submission-id';
 const AGENT_URL = 'https://agent.acuity.institute';
@@ -267,6 +268,7 @@ function WaitlistDialog({ open, onClose }: { open: boolean; onClose: () => void 
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const human = useTurnstile('agent_waitlist', open && !done);
 
   useEffect(() => {
     const d = dialogRef.current;
@@ -288,12 +290,21 @@ function WaitlistDialog({ open, onClose }: { open: boolean; onClose: () => void 
     if (!EMAIL_RE.test(email) || email.length > 254) return setError('Please enter a valid email address.');
     if (name.length > 100 || interest.length > 1000) return setError('Name or note is too long.');
 
+    if (!human.token) return setError(HUMAN_CHECK_PENDING);
+
     setSending(true);
     setError(null);
-    const result = await postSubmission(
-      buildAgentWaitlistPayload({ submissionId: getOrCreateSubmissionId(SUBMISSION_KEY), name, email, interest, updatesOptIn }),
-    );
-    setSending(false);
+    let result;
+    try {
+      result = await postSubmission({
+        ...buildAgentWaitlistPayload({ submissionId: getOrCreateSubmissionId(SUBMISSION_KEY), name, email, interest, updatesOptIn }),
+        turnstile: human.token,
+      });
+    } finally {
+      // Tokens are single-use: prepare a fresh check for any further attempt.
+      human.reset();
+      setSending(false);
+    }
     if (result.ok) {
       clearSubmissionId(SUBMISSION_KEY);
       setDone(true);
@@ -354,10 +365,11 @@ function WaitlistDialog({ open, onClose }: { open: boolean; onClose: () => void 
                 Privacy Policy<span className="sr-only"> (opens in a new tab)</span>
               </a>
             </p>
-            {error && <p role="alert" className="text-[13px] text-gold">{error}</p>}
+            <div ref={human.containerRef} className="min-h-[65px]" />
+            {(error || human.failed) && <p role="alert" className="text-[13px] text-gold">{error || HUMAN_CHECK_FAILED}</p>}
             <button
               type="submit"
-              disabled={sending}
+              disabled={sending || !human.token}
               aria-busy={sending}
               className="w-full inline-flex items-center justify-center gap-3 bg-gold text-void rounded-full px-6 py-3.5 text-[12px] font-mono uppercase tracking-[0.16em] hover:bg-gold-light transition-colors disabled:opacity-60 min-h-[48px]"
             >

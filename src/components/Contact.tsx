@@ -7,6 +7,7 @@ import {
   getOrCreateSubmissionId,
   postSubmission,
 } from '../lib/n8n';
+import { HUMAN_CHECK_FAILED, HUMAN_CHECK_PENDING, useTurnstile } from '../lib/turnstile';
 
 const SUBMISSION_KEY = 'acuity-contact-submission-id';
 
@@ -14,6 +15,7 @@ export default function Contact() {
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const human = useTurnstile('enquiry', !done);
 
   const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -36,6 +38,11 @@ export default function Contact() {
       return;
     }
 
+    if (!human.token) {
+      setError(HUMAN_CHECK_PENDING);
+      return;
+    }
+
     setSending(true);
     setError(null);
 
@@ -49,10 +56,17 @@ export default function Contact() {
       updates_opt_in: false,
       submitted_at: new Date().toISOString(),
       page_url: PAGE_URL,
+      turnstile: human.token,
     };
 
-    const result = await postSubmission(payload);
-    setSending(false);
+    let result;
+    try {
+      result = await postSubmission(payload);
+    } finally {
+      // Tokens are single-use: prepare a fresh check for any further attempt.
+      human.reset();
+      setSending(false);
+    }
     if (result.ok) {
       clearSubmissionId(SUBMISSION_KEY);
       setDone(true);
@@ -106,15 +120,17 @@ export default function Contact() {
                   </a>
                 </p>
 
-                {error && (
+                <div ref={human.containerRef} className="min-h-[65px]" />
+
+                {(error || human.failed) && (
                   <p id="contact-error" role="alert" className="text-[13px] text-gold">
-                    {error}
+                    {error || HUMAN_CHECK_FAILED}
                   </p>
                 )}
 
                 <button
                   type="submit"
-                  disabled={sending}
+                  disabled={sending || !human.token}
                   aria-busy={sending}
                   className="inline-flex items-center justify-between gap-4 bg-gold text-void rounded-full px-6 py-3.5 text-[12px] font-mono uppercase tracking-[0.16em] hover:bg-gold-light transition-colors disabled:opacity-60 min-h-[44px]"
                 >
