@@ -8,11 +8,13 @@ import HeroSection from '../src/components/HeroSection';
 import AgentPage from '../src/pages/AgentPage';
 import CodexPage from '../src/pages/CodexPage';
 import LibraryPage from '../src/pages/LibraryPage';
+import LibraryMcpPage from '../src/pages/LibraryMcpPage';
 import SearchPage from '../src/pages/SearchPage';
 import ToolsIndex from '../src/pages/ToolsIndex';
 import WisdomVaultPage from '../src/pages/WisdomVaultPage';
 
 export const pages = [
+  { ...metadata['/library/mcp/'], component: LibraryMcpPage, libraryShell: true },
   { ...metadata['/tools/'], component: ToolsIndex },
   { ...metadata['/tools/agent/'], component: AgentPage },
   { ...metadata['/tools/codex/'], component: CodexPage },
@@ -23,6 +25,7 @@ export const pages = [
 
 export function renderPage(page: typeof pages[number]) {
   const Page = page.component;
+  if (page.libraryShell) return renderToString(<StaticRouter location={page.path}><Page /></StaticRouter>);
   return renderToString(<StaticRouter location={page.path}><div className="min-h-screen bg-void text-starlight"><Navigation onWebinarsClick={() => {}} onShortsClick={() => {}} /><Page /><Footer /></div></StaticRouter>);
 }
 

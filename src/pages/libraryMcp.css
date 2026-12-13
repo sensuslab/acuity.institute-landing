@@ -1,0 +1,220 @@
+.mcp-page {
+  --gold: #dec68e;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --mono: 'JetBrains Mono', monospace;
+}
+.mcp-page main { width: min(1264px, 100% - 96px); margin: auto; }
+.mcp-page :is(h1,h2,h3) { font: 400 1em/1.04 var(--serif); letter-spacing: -.035em; }
+.mcp-page h1 { font-size: clamp(62px, 6.6vw, 96px); margin: 24px 0; }
+.mcp-page h1 em { color: var(--gold); font-style: normal; }
+.mcp-page p { color: #b9b6c2; font-size: 15px; line-height: 1.8; }
+.mcp-page svg { flex: none; }
+.mcp-page button, .mcp-page a { transition: background .2s, border-color .2s, color .2s; }
+.mcp-hero {
+  display: grid;
+  grid-template-columns: 46% 54%;
+  align-items: center;
+  padding: 56px 0 60px;
+}
+.mcp-intro { position: relative; z-index: 1; }
+.mcp-intro > p { max-width: 460px; font-size: 16px; }
+.mcp-actions, .mcp-download, .mcp-url, .mcp-promise, .mcp-controls,
+.mcp-caption, .mcp-answer a, .mcp-footer > div { display: flex; align-items: center; }
+.mcp-actions { gap: 28px; margin: 32px 0 22px; }
+.mcp-page :is(.mcp-action,.mcp-copy), .mcp-actions a {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  font: 500 13px/1.4 Inter, system-ui, sans-serif;
+  min-height: 44px;
+}
+.mcp-page .mcp-action {
+  background: var(--gold);
+  border-radius: 5px;
+  color: #18140e;
+  padding: 0 22px;
+  min-height: 49px;
+  min-width: 164px;
+}
+.mcp-page .mcp-action:hover { background: #f3dca7; color: #09090f; }
+.mcp-actions a svg { color: var(--gold); }
+.mcp-promise { font-size: 12px; gap: 6px; color: var(--muted); }
+.mcp-promise svg, .mcp-promise strong { color: var(--gold); font-weight: 500; }
+.mcp-promise svg { margin-right: 3px; }
+.mcp-page .mcp-copy { color: var(--gold); font-size: 12px; gap: 7px; }
+.mcp-page .mcp-copy:hover { color: white; }
+.mcp-dialog {
+  margin: auto;
+  padding: 24px;
+  background: #16151e;
+  color: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  width: min(500px, 90vw);
+}
+.mcp-dialog::backdrop { background: #000a; }
+.mcp-dialog form { text-align: right; }
+.mcp-dialog textarea { width: 100%; padding: 12px; margin-top: 18px; font-size: 14px; background: var(--ink); }
+
+/* The two messages sit on opposite edges of the compass. */
+.mcp-demo {
+  position: relative;
+  isolation: isolate;
+  padding: 70px 0 0;
+  min-height: 510px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.mcp-demo::before {
+  content: '';
+  position: absolute;
+  inset: -10% -22%;
+  background: radial-gradient(ellipse, #62508030, transparent 64%),
+              radial-gradient(ellipse at 64% 27%, #b18b4520, transparent 40%);
+  z-index: -2;
+}
+.mcp-orbit {
+  position: absolute;
+  width: min(110%, 626px);
+  top: 44%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  z-index: -1;
+  color: #d2ac65;
+  pointer-events: none;
+}
+.mcp-messages { width: min(88%, 550px); display: grid; gap: 22px; align-content: center; min-height: 362px; }
+.mcp-caption { color: var(--gold); font: 11px/1.5 var(--mono); text-transform: uppercase; letter-spacing: .13em; gap: 9px; }
+.mcp-question, .mcp-answer {
+  padding: 19px 25px;
+  border: 1px solid;
+  box-shadow: 0 16px 46px #0006, inset 0 1px #ffffff08;
+  backdrop-filter: blur(15px);
+}
+.mcp-question {
+  justify-self: end;
+  width: min(79%, 364px);
+  border-radius: 22px 22px 4px 22px;
+  border-color: #baa0ff45;
+  background: linear-gradient(120deg, #343046ed, #211e32ed);
+}
+.mcp-question .mcp-caption { color: #c6b7e8; }
+.mcp-answer {
+  width: min(89%, 422px);
+  border-radius: 22px 22px 22px 4px;
+  border-color: #c8a15c60;
+  background: linear-gradient(125deg, #27241fef, #16151bef 72%);
+}
+.mcp-messages p { font-size: 15px; line-height: 1.6; color: #f0edf6; margin-top: 8px; }
+.mcp-answer p { color: #dedbe3; }
+.mcp-answer a {
+  font-size: 12px;
+  color: var(--gold);
+  margin-top: 15px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  gap: 10px;
+}
+.mcp-answer a svg:last-child { margin-left: auto; }
+.mcp-controls { gap: 13px; margin: 29px auto 0; z-index: 1; }
+.mcp-controls .mcp-caption { color: #beb9c7; font-size: 10px; }
+.mcp-controls > button:not(.mcp-copy) {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #ffffff30;
+  border-radius: 50%;
+  background: var(--ink);
+}
+.mcp-controls > button:not(.mcp-copy):hover { border-color: var(--gold); color: var(--gold); }
+.mcp-controls .mcp-copy { min-width: 118px; margin-left: 10px; }
+@media (prefers-reduced-motion: no-preference) {
+  .mcp-question, .mcp-answer { animation: mcp-appear .45s ease-out both, mcp-drift 7s ease-in-out .5s infinite; }
+  .mcp-answer { animation-delay: .12s, -3s; }
+  .mcp-demo:hover .mcp-messages > div, .mcp-demo:focus-within .mcp-messages > div { animation-play-state: running, paused; }
+}
+@keyframes mcp-appear { from { opacity: 0; translate: 0 8px; } }
+@keyframes mcp-drift { 50% { transform: translateY(-5px); } }
+
+.mcp-setup { padding: 66px 0; border-top: 1px solid var(--line); }
+.mcp-page h2 { margin: 18px 0; font-size: clamp(42px, 4.3vw, 66px); }
+.mcp-setup > p, .mcp-preview { max-width: 680px; }
+.mcp-preview { margin-top: 8px; }
+.mcp-page summary { width: fit-content; color: var(--gold); cursor: pointer; padding: 8px 0; font-size: 13px; }
+.mcp-preview > p { white-space: pre-line; overflow-wrap: anywhere; padding-left: 20px; margin: 10px 0; border-left: 1px solid var(--gold); }
+.mcp-options { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; margin-top: 32px; }
+.mcp-options article {
+  padding: clamp(24px, 3vw, 42px);
+  background: linear-gradient(136deg, #dec68e09, transparent 75%);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  scroll-margin-top: 30px;
+}
+.mcp-options article + article { background: linear-gradient(136deg, #a78bec0e, transparent 75%); }
+.mcp-options article + article .mcp-caption { color: #c6b7e8; }
+.mcp-page h3 { font-size: clamp(34px,3vw,46px); margin: 19px 0 12px; }
+.mcp-options p, .mcp-options li { font-size: 14px; line-height: 1.75; }
+.mcp-url, .mcp-download { margin: 24px 0; min-height: 56px; gap: 14px; }
+.mcp-url { justify-content: space-between; background: var(--ink); border: 1px solid var(--line); border-radius: 5px; padding: 6px 15px; }
+.mcp-url code { font: 12px/1.7 var(--mono); overflow-wrap: anywhere; }
+.mcp-url .mcp-copy { flex: none; min-width: 84px; }
+.mcp-download span { font: 11px/1.6 var(--mono); color: var(--muted); }
+.mcp-options ol { counter-reset: step; }
+.mcp-options li { counter-increment: step; display: block; position: relative; padding-left: 36px; margin-top: 17px; color: #c2bec9; }
+.mcp-options li::before { content: counter(step, decimal-leading-zero); font: 12px/2 var(--mono); position: absolute; left: 0; color: var(--gold); }
+.mcp-options strong { font-weight: 500; color: #f5f1e8; }
+.mcp-options .mcp-note, .mcp-footer p { color: var(--muted); font-size: 12px; }
+.mcp-guides { margin-top: 24px; padding-top: 10px; border-top: 1px solid var(--line); }
+.mcp-guides p { padding: 6px 0 14px; font-size: 13px; }
+.mcp-options .mcp-note { padding-top: 18px; margin-top: 24px; border-top: 1px solid var(--line); }
+.mcp-options p a, .mcp-footer a { display: inline-flex; align-items: center; gap: 3px; color: var(--gold); }
+.mcp-footer { padding: 40px 0 56px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 30px; }
+.mcp-footer > div { font: 32px/1.2 var(--serif); color: var(--gold); gap: 12px; white-space: nowrap; }
+.mcp-footer p { max-width: 740px; }
+
+@media (max-width: 1100px) {
+  .mcp-page main { width: calc(100% - 64px); }
+  .mcp-messages { width: 96%; }
+  .mcp-intro { padding-right: 14px; }
+  .mcp-intro > p { max-width: 370px; }
+  .mcp-url { flex-wrap: wrap; gap: 0 12px; }
+}
+@media (max-width: 880px) {
+  .mcp-hero { grid-template-columns: 1fr; gap: 34px; padding: 58px 0 38px; }
+  .mcp-intro { padding: 0; text-align: center; }
+  .mcp-intro > p { margin: auto; max-width: 480px; }
+  .mcp-intro :is(.library-eyebrow,.mcp-actions,.mcp-promise) { justify-content: center; }
+  .mcp-page h1 { font-size: clamp(46px, 11vw, 78px); }
+  .mcp-options { grid-template-columns: minmax(0,1fr); }
+  .mcp-footer { flex-direction: column; align-items: start; gap: 16px; }
+}
+@media (max-width: 580px) {
+  .mcp-page main { width: calc(100% - 40px); }
+  .mcp-page .library-home { padding: 10px; font-size: 11px; }
+  .mcp-hero { padding-top: 42px; gap: 24px; }
+  .mcp-page h1 { margin: 19px 0; font-size: clamp(43px, 12.6vw, 67px); }
+  .mcp-intro > p { font-size: 14px; }
+  .mcp-actions { gap: 18px; margin: 24px 0 16px; flex-wrap: wrap; }
+  .mcp-page .mcp-action { min-width: 0; padding: 0 16px; }
+  .mcp-promise { font-size: 11px; gap: 4px; }
+  .mcp-demo { min-height: 0; padding-top: 37px; }
+  .mcp-messages { width: 100%; gap: 17px; min-height: 0; }
+  .mcp-orbit { width: min(139%, 478px); top: 45%; }
+  .mcp-question, .mcp-answer { padding: 15px 17px; }
+  .mcp-question { width: 84%; }
+  .mcp-answer { width: 95%; }
+  .mcp-messages p { font-size: 14px; }
+  .mcp-caption { font-size: 10px; }
+  .mcp-answer a { font-size: 11px; gap: 7px; }
+  .mcp-controls { margin-top: 19px; gap: 8px; flex-wrap: wrap; justify-content: center; }
+  .mcp-controls .mcp-copy { margin-left: 0; min-width: 112px; }
+  .mcp-setup { padding: 40px 0; }
+  .mcp-options article { padding: 24px 19px; }
+  .mcp-options li { padding-left: 28px; }
+  .mcp-download { flex-wrap: wrap; }
+  .mcp-url code { padding-top: 6px; }
+}

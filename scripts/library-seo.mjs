@@ -9,7 +9,7 @@ export const DEFAULT_OG_IMAGE = ORIGIN + '/og.png';
 // Bump when the generated page templates change so sitemap lastmod stays truthful.
 export const TEMPLATE_DATE = '2026-11-17';
 // Paths already used under /library/ by assets, data files and hubs.
-export const RESERVED_SLUGS = new Set(['books', 'overviews', 'collections', 'assets', 'catalogues', 'timeline', 'pdfjs', 'pwa', 'manifest.webmanifest', 'sw.js', 'index.html', 'provenance.json', 'redirects.json', 'categories.json', 'release.json']);
+export const RESERVED_SLUGS = new Set(['books', 'overviews', 'collections', 'assets', 'catalogues', 'timeline', 'mcp', 'pdfjs', 'pwa', 'manifest.webmanifest', 'sw.js', 'index.html', 'provenance.json', 'redirects.json', 'categories.json', 'release.json']);
 
 export const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const jsonLd = data => `<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
@@ -303,6 +303,7 @@ export function renderIndexBody(books, {hubs, description}) {
   const uncategorised = books.filter(b => !b.categoryKey);
   return `<main><h1>The Acuity Open Library</h1><p>${escapeHtml(description)}</p>
 <p>${books.length} records: ${books.filter(b => b.kind !== 'presentation').length} texts and ${books.filter(b => b.kind === 'presentation').length} research presentations, all free to read and download.</p>
+<p><a href="/library/mcp/">Connect the Library to your AI chat</a> for free.</p>
 <p><a href="/library/timeline/">Browse the timeline</a> by publication date or historical subject period.</p>
 <nav aria-label="Collections"><h2>Collections</h2><ul>${tops.map(h => `<li><a href="${h.path}">${escapeHtml(h.label)}</a> (${h.books.length})</li>`).join('')}</ul></nav>
 ${tops.map(h => `<section><h2><a href="${h.path}">${escapeHtml(h.label)}</a></h2><ul>${h.books.map(b => `<li><a href="${bookPath(b)}">${escapeHtml(b.title)}</a> — ${escapeHtml(b.author)}${b.translator ? `, trans. ${escapeHtml(b.translator)}` : ''}</li>`).join('')}</ul></section>`).join('\n')}
@@ -317,5 +318,5 @@ export function lastmodFor(book, verifiedAt = new Map()) {
 
 export function llmsSection(books, hubs) {
   const tops = hubs.filter(h => h.depth === 0);
-  return `\n## Library\n\nThe Acuity Open Library has ${books.length} records: ${books.filter(b => b.kind !== 'presentation').length} texts and ${books.filter(b => b.kind === 'presentation').length} research presentations. Each has its own page at https://acuity.institute/library/<id>/ with author, translator, tradition, period, language, edition notes, rights and direct PDF/EPUB links. All library URLs are listed in https://acuity.institute/sitemap.xml.\n\n${tops.map(h => `- [${h.label}](${ORIGIN}${h.path}): ${h.books.length} records`).join('\n')}\n`;
+  return `\n## Library\n\nThe Acuity Open Library has ${books.length} records: ${books.filter(b => b.kind !== 'presentation').length} texts and ${books.filter(b => b.kind === 'presentation').length} research presentations. Each has its own page at https://acuity.institute/library/<id>/ with author, translator, tradition, period, language, edition notes, rights and direct PDF/EPUB links. All library URLs are listed in https://acuity.institute/sitemap.xml.\n\n- [Connect the Library to your AI chat](${ORIGIN}/library/mcp/) with the free read-only MCP server at https://library-mcp.acuity.institute/mcp\n${tops.map(h => `- [${h.label}](${ORIGIN}${h.path}): ${h.books.length} records`).join('\n')}\n`;
 }

@@ -11,6 +11,12 @@
     "title": "Open Library | Ancient Wisdom & Philosophy | Acuity Institute",
     "description": "Read and download available editions of sacred texts, philosophy and esoteric literature. Explore the Acuity open library, virtual e-reader and presentations."
   },
+  "/library/mcp/": {
+    "path": "/library/mcp/",
+    "name": "Acuity Library in your AI chat",
+    "title": "Connect your AI chat to the Library | Acuity Library MCP",
+    "description": "Explore the Acuity Open Library in your AI chat. Copy a prompt, connect the free read-only MCP server or download the Acuity Library Librarian plugin for ChatGPT."
+  },
   "/library/timeline/": {
     "path": "/library/timeline/",
     "name": "Library Timeline",

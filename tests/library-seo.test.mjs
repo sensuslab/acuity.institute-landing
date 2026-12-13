@@ -28,7 +28,49 @@ test('Slugs are stable record ids, unique and clear of reserved Library paths', 
   validateSlugs(books);
   assert.throws(() => validateSlugs([{id: 'books'}]), /reserved/);
   assert.throws(() => validateSlugs([{id: 'timeline'}]), /reserved/);
+  assert.throws(() => validateSlugs([{id: 'mcp'}]), /reserved/);
   assert.throws(() => validateSlugs([{id: 'a'}, {id: 'a'}]), /Duplicate/);
+});
+
+test('Library MCP guide links a public, self-contained ChatGPT download', async () => {
+  const route = '/library/mcp/';
+  const canonical = 'https://acuity.institute' + route;
+  const page = await fetch(origin + route);
+  assert.equal(page.status, 200);
+  const html = await page.text();
+  assert.ok(html.includes(`<link rel="canonical" href="${canonical}"`));
+  assert.ok(graphOf(html).some(node => node['@type'] === 'WebPage' && node.url === canonical));
+  assert.ok(html.includes('/tools/icons/library/favicon.ico'));
+  assert.match(html, /Free, always/);
+  assert.match(html, /Copy prompt/);
+  assert.match(html, /Streamable HTTP/);
+  assert.ok((await (await fetch(origin + '/library/')).text()).includes(`href="${route}"`));
+  assert.ok((await (await fetch(origin + '/sitemap.xml')).text()).includes(`<loc>${canonical}</loc>`));
+  const [,file] = html.match(/href="(\/library\/mcp\/[^"]+\.zip)"/);
+  const [,prompt] = html.match(/<details class="mcp-preview">.*?<p>([\s\S]*?)<\/p>/);
+  assert.match(prompt, /Adopt the Acuity Library Librarian skill and install/);
+  assert.ok(prompt.includes('https://acuity.institute' + file));
+  assert.match(prompt, /Streamable HTTP with no authentication/);
+  assert.match(prompt, /get_library_stats/);
+  const response = await fetch(origin + file);
+  assert.equal(response.status, 200);
+  assert.equal(response.headers.get('content-type'), 'application/zip');
+  const zip = await JSZip.loadAsync(await response.arrayBuffer(), {checkCRC32: true});
+  const read = name => zip.file(name).async('string');
+  const manifest = JSON.parse(await read('plugin.json'));
+  assert.equal(manifest.name, 'acuity-library-librarian');
+  assert.equal(manifest.author.email, undefined);
+  assert.ok(file.endsWith(`-${manifest.version}.zip`));
+  const config = JSON.parse(await read('mcp.json')).mcpServers['acuity-library'];
+  assert.equal(config.url, 'https://library-mcp.acuity.institute/mcp');
+  assert.ok(prompt.includes(config.url));
+  assert.equal(config.type, 'streamable-http');
+  assert.equal(config.extensions['com.openai'].auth.type, 'none');
+  const skill = 'skills/library-librarian/';
+  assert.match(await read(skill + 'SKILL.md'), /name: library-librarian/);
+  for (const ref of ['catalogue', 'institute']) {
+    assert.ok(zip.file(skill + 'references/' + ref + '.md'));
+  }
 });
 
 test('Timeline is discoverable and its direct URL retains view filters', async () => {

@@ -38,7 +38,7 @@ for (const page of pages) {
   html = html.replace(/<div id="root">[\s\S]*?<\/div>/, () => '<div id="root">' + renderPage(page) + '</div>');
   const directory = path.join(dist, page.path);
   await fs.mkdir(directory, { recursive: true });
-  await fs.writeFile(path.join(directory, 'index.html'), withBrandIcons(html, page.path.split('/')[2]));
+  await fs.writeFile(path.join(directory, 'index.html'), withBrandIcons(html, page.libraryShell ? 'library' : page.path.split('/')[2]));
 }
 const feedback = template
   .replace(/<title>[\s\S]*?<\/title>/, '<title>Feedback on Acuity | Acuity Institute</title>')
