@@ -6,8 +6,8 @@ import json
 import logging
 import re
 import sqlite3
-import tempfile
 import sys
+import tempfile
 from collections import defaultdict
 from pathlib import Path
 
@@ -118,12 +118,13 @@ class Documents:
                         if asset.sha256 not in self.indexed and asset.sha256 not in self.failed:
                             try:
                                 async with large if asset.bytes > MAX_BOOK else contextlib.nullcontext():
-                                    async with asyncio.timeout(600 if asset.bytes > MAX_INPUT else 90):
+                                    async with asyncio.timeout(600 if asset.bytes > MAX_INPUT else 150):
                                         extracted = await self.extract(client, asset)
                                 self.store(asset, extracted)
                             except (OSError, httpx.HTTPError, ValueError, TimeoutError) as exc:
                                 self.failed.add(asset.sha256)
-                                LOG.warning("asset extraction failed format=%s type=%s", asset.format, type(exc).__name__)
+                                LOG.warning("asset extraction failed record=%s format=%s type=%s",
+                                            record.id, asset.format, type(exc).__name__)
                         if self.indexed.get(asset.sha256):
                             break
 
@@ -148,12 +149,21 @@ class Documents:
             if asset.format in {"markdown", "text"}:
                 from .extract import extract
                 return await asyncio.to_thread(extract, asset.format, file.read())
-            return await Documents.extract_file(asset, file)
+            try:
+                rows = await Documents.extract_file(asset, file)
+                if rows or asset.format != "pdf":
+                    return rows
+            except ValueError:
+                if asset.format != "pdf":
+                    raise
+            # Dense scans with existing text layers can exceed pypdf's CPU budget.
+            file.seek(0)
+            return await Documents.extract_file(asset, file, fallback=True)
 
     @staticmethod
-    async def extract_file(asset: Asset, file) -> list:
+    async def extract_file(asset: Asset, file, *, fallback=False) -> list:
         process = await asyncio.create_subprocess_exec(
-            sys.executable, "-m", "library_mcp.extract", asset.format,
+            sys.executable, "-m", "library_mcp.extract", "pdf-text" if fallback else asset.format,
             stdin=file, stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.DEVNULL,
         )
         try:

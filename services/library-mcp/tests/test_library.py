@@ -219,3 +219,12 @@ def test_stream_verified_asset_and_skip_scans(library, tmp_path):
     assert docs.status(record)["status"] == "no_extracted_text"
     cat.db.close()
     docs.db.close()
+
+
+def test_embedded_pdf_fallback_preserves_page_numbers(monkeypatch):
+    def convert(command, **kwargs):
+        assert command[0] == "pdftotext"
+        kwargs["stdout"].write(b"One\f\fThree\f")
+    monkeypatch.setattr("library_mcp.extract.subprocess.run", convert)
+    rows = extract("pdf-text", io.BytesIO())
+    assert [(row[1]["page"], row[2]) for row in rows] == [(1, "One"), (3, "Three")]

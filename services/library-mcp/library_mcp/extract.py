@@ -3,7 +3,9 @@ import io
 import json
 import posixpath
 import re
+import subprocess
 import sys
+import tempfile
 import zipfile
 from html.parser import HTMLParser
 from urllib.parse import unquote
@@ -115,6 +117,21 @@ def pdf_sections(data: bytes):
         yield None, {"page": index}, page.extract_text() or ""
 
 
+def embedded_pdf_text(stream):
+    """Read only existing text. Poppler separates physical pages with form feeds."""
+    with tempfile.TemporaryFile() as output:
+        subprocess.run(["pdftotext", "-enc", "UTF-8", "-", "-"], stdin=stream, stdout=output,
+                       stderr=subprocess.DEVNULL, timeout=35, check=True)
+        if output.tell() > 4 * MAX_TEXT:
+            raise ValueError("PDF text exceeds extraction budget")
+        output.seek(0)
+        pages = output.read().decode("utf-8").removesuffix("\f").split("\f")
+        if len(pages) > 5000:
+            raise ValueError("PDF exceeds extraction budget")
+        for index, text in enumerate(pages, 1):
+            yield None, {"page": index}, text
+
+
 def pptx_sections(data: bytes):
     relns = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
     drawing = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
@@ -151,7 +168,7 @@ def extract(fmt: str, source: bytes) -> list[list]:
         sections = [(None, {}, source.decode("utf-8-sig"))]
     else:
         parser = {"markdown": markdown_sections, "epub": epub_sections,
-                  "pdf": pdf_sections, "pptx": pptx_sections}[fmt]
+                  "pdf": pdf_sections, "pdf-text": embedded_pdf_text, "pptx": pptx_sections}[fmt]
         sections = parser(source)
     result, total = [], 0
     for section, (heading, locator, text) in enumerate(sections, 1):
@@ -169,8 +186,9 @@ def main():
 
         resource.setrlimit(resource.RLIMIT_CPU, (40, 45))
         resource.setrlimit(resource.RLIMIT_AS, (512 * 1024 * 1024, 512 * 1024 * 1024))
+        resource.setrlimit(resource.RLIMIT_FSIZE, (4 * MAX_TEXT, 4 * MAX_TEXT))
     stream = sys.stdin.buffer
-    data = stream if stream.seekable() and sys.argv[1] in {"epub", "pdf", "pptx"} else stream.read()
+    data = stream if stream.seekable() and sys.argv[1] in {"epub", "pdf", "pdf-text", "pptx"} else stream.read()
     sys.stdout.write(json.dumps(extract(sys.argv[1], data), ensure_ascii=False))
 
 

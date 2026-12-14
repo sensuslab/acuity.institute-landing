@@ -12,7 +12,7 @@ The service polls the public R2 pointer every five minutes, validates the catalo
 
 The free, anonymous service supports personal discovery and attributed extracts. The published record must have `rightsMetadata.mcp_use` set to `personal_use` or an existing `full_text` value of `allowed`. Explicit restrictions on either field take precedence. MCP approval leaves copyright, training, redistribution and original licence terms unchanged. Every extract includes `attribution`, `author`, `translator` and `library_card_url`. Clients should display the supplied credit and link with each extract. Companion slides credit their source work separately.
 
-The indexer reads verified Markdown, plain text and PPTX up to 50 MiB, PDF up to 256 MiB and EPUB up to 800 MiB. Binary files stream into temporary storage before the isolated extractor reads them. No OCR runs. The catalogue and downloads remain available for image-only works. An operator can exclude a record on restart with `DENY_RECORD_IDS`.
+The indexer reads verified Markdown, plain text and PPTX up to 50 MiB, PDF up to 256 MiB and EPUB up to 800 MiB. Binary files stream into temporary storage before the isolated extractor reads them. If pypdf fails or returns no text, the Docker image uses Poppler’s pdftotext to read the existing text layer. Local development needs pdftotext on PATH for this fallback. No OCR runs. The catalogue and downloads remain available for image-only works. An operator can exclude a record on restart with `DENY_RECORD_IDS`.
 
 ## Publishing a new edition
 
