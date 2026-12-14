@@ -71,12 +71,17 @@ async def check(url: str):
             passage = await call("read_document", record_id=book["id"], locator=passage_id)
             fetched = await call("fetch", id=passage_id)
             assert passage["text"] == fetched["text"]
+            for item in (passage, fetched["metadata"]):
+                assert item["library_card_url"] == edition["url"]
+                assert edition["url"] in item["attribution"] and "James Legge" in item["attribution"]
             assert (await call("get_citation", passage_id=passage_id))["source_url"] == edition["url"]
             assert (await call("search_document", query="Tao", record_id=book["id"]))["passages"]
             assert (await call("search_passages", query="Tao", record_ids=[book["id"]]))["passages"]
             overview = await call("get_presentation", record_id=details["overview_ids"][0])
             assert overview["source_editions"][0]["id"] == book["id"]
-            assert (await call("read_slide", presentation_id=overview["id"], slide_number=1))["status"] != "available"
+            slide = await call("read_slide", presentation_id=overview["id"], slide_number=1)
+            for item in slide.get("passages", []):
+                assert item["library_card_url"] in item["attribution"]
             missing = await session.call_tool("get_record", {"record_id": "no-such-public-record"})
             assert missing.is_error
             print(json.dumps({"protocol": session.protocol_version, "legacy": "2025-11-25",

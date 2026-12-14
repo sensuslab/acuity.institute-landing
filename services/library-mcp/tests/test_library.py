@@ -175,3 +175,47 @@ def test_anonymous_transport_origin_body_and_request_limits(library, tmp_path, m
     asyncio.run(check())
     runtime.documents.db.close()
     runtime.catalogue.db.close()
+
+
+def test_personal_mcp_scope_and_credit(library, tmp_path):
+    asset, body = library
+    raw = body["books"][1]
+    raw["rightsMetadata"] = {"mcp_use": "personal_use"}
+    catalogue = Catalogue(body, {"alternate-edition"}, set())
+    docs = Documents(tmp_path / "text.sqlite")
+    docs.store(asset, extract("markdown", TEXT))
+    record = catalogue.record("alternate-edition")
+    match = docs.search(catalogue, "harmony", [record.id], Filters(), 1)[0]
+    assert match["author"] == "Named Author" and match["translator"] == "Another Translator"
+    assert match["library_card_url"] == LIBRARY + "alternate-edition/"
+    assert match["library_card_url"] in match["attribution"] and "rights" in match["attribution"]
+    assert "Named Author" in match["attribution"]
+    record.details["author"] = "Traditional · Scottish Gaelic"
+    assert docs.read_id(catalogue, match["passage_id"])["author"] is None
+    record.rights["full_text"] = "denied"
+    assert not docs.selected(record)
+    record.rights.update(full_text="allowed", mcp_use="denied")
+    assert not docs.selected(record)
+    docs.db.close()
+    catalogue.db.close()
+
+
+def test_stream_verified_asset_and_skip_scans(library, tmp_path):
+    asset, body = library
+    async def check():
+        async with httpx.AsyncClient(transport=httpx.MockTransport(
+                lambda request: httpx.Response(200, content=TEXT))) as client:
+            assert await Documents.extract(client, asset) == extract("markdown", TEXT)
+            with pytest.raises(ValueError, match="checksum"):
+                await Documents.extract(client, Asset("markdown", "a" * 64, len(TEXT)))
+    asyncio.run(check())
+    docs = Documents(tmp_path / "text.sqlite")
+    cat = Catalogue(body, set(), set())
+    record = cat.record("known-edition")
+    record.assets = (Asset("pdf", "0"*64, 100*1024**2),)
+    assert docs.candidates(record)
+    record.details["imageOnly"] = True
+    assert not docs.candidates(record)
+    assert docs.status(record)["status"] == "no_extracted_text"
+    cat.db.close()
+    docs.db.close()

@@ -30,6 +30,22 @@ export function applyLibraryRightsDefaults(books) {
   }
 }
 
+/** Scope the curator's MCP policy to the reviewed record and exact public files. */
+export function applyLibraryMcpAccess(books, assets) {
+  const approved = new Map(assets.filter(a => a.mcpUse === 'personal_use' &&
+    a.visibility === 'public' && a.status === 'verified').map(a => [a.sha256, a.recordIds]));
+  for (const book of books) {
+    for (const record of [book, ...(book.overviews || [])]) {
+      const rights = record.rightsMetadata ?? {};
+      if (rights.full_text && rights.full_text !== 'allowed') continue;
+      if (rights.mcp_use || !record.assets?.length) continue;
+      if (record.assets.every(a => approved.get(a.sha256)?.includes(record.id))) {
+        record.rightsMetadata = { ...rights, mcp_use: 'personal_use' };
+      }
+    }
+  }
+}
+
 export const MANIFEST_COLUMNS = [
   'id', 'title', 'subtitle', 'author', 'translator', 'language', 'period', 'collection',
   'category', 'category_key', 'kind', 'order', 'pages', 'direction', 'primary_format',
@@ -44,7 +60,7 @@ export const MANIFEST_COLUMNS = [
   'atlas_source_id', 'source_metadata_id', 'tradition', 'text_status',
   'publication_year', 'source_path', 'upstream_commit', 'source_body_sha256',
   'rights_status', 'rights_jurisdiction', 'license_url', 'training_use',
-  'full_text_use', 'rights_notes', 'trademark_status', 'trademark_marks',
+  'full_text_use', 'mcp_use', 'rights_notes', 'trademark_status', 'trademark_marks',
   'related_edition_ids', 'original_filename', 'catalogue_release',
   'has_audio', 'audio_media_type', 'audio_youtube_url', 'audio_title',
   'audio_channel', 'audio_duration', 'audio_playlist_count',
@@ -153,6 +169,7 @@ export function buildLibraryManifestCsv({ books, researchById = new Map(), exist
       license_url: rights.license_url || '',
       training_use: rights.training_use || '',
       full_text_use: rights.full_text || '',
+      mcp_use: rights.mcp_use || '',
       rights_notes: rights.notes || '',
       trademark_status: trademark.status || '',
       trademark_marks: Array.isArray(trademark.marks) ? trademark.marks.join(' | ') : '',

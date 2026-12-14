@@ -50,18 +50,21 @@ def markup_text(data: bytes) -> str:
 
 
 def archive(data: bytes) -> zipfile.ZipFile:
-    book = zipfile.ZipFile(io.BytesIO(data))
+    book = zipfile.ZipFile(io.BytesIO(data) if isinstance(data, bytes) else data)
     entries = book.infolist()
     names = {entry.filename for entry in entries}
     if (len(entries) != len(names) or len(entries) > 10000
-            or sum(entry.file_size for entry in entries) > ARCHIVE_MAX):
+            or sum(entry.file_size for entry in entries) > 2 * 1024**3):
         book.close()
         raise ValueError("Archive exceeds extraction budget")
     return book
 
 
 def read_entry(zf, name: str) -> bytes:
-    if zf.getinfo(name).file_size > ENTRY_MAX:
+    # Embedded image bytes stay compressed. Bound actual reads including repeated spine items.
+    size = zf.getinfo(name).file_size
+    zf.text_bytes = getattr(zf, "text_bytes", 0) + size
+    if size > ENTRY_MAX or zf.text_bytes > ARCHIVE_MAX:
         raise ValueError("Archive entry exceeds extraction budget")
     return zf.read(name)
 
@@ -105,7 +108,7 @@ def epub_sections(data: bytes):
 def pdf_sections(data: bytes):
     from pypdf import PdfReader
 
-    reader = PdfReader(io.BytesIO(data))
+    reader = PdfReader(io.BytesIO(data) if isinstance(data, bytes) else data)
     if reader.is_encrypted or len(reader.pages) > 5000:
         raise ValueError("PDF exceeds extraction budget")
     for index, page in enumerate(reader.pages, 1):
@@ -166,7 +169,9 @@ def main():
 
         resource.setrlimit(resource.RLIMIT_CPU, (40, 45))
         resource.setrlimit(resource.RLIMIT_AS, (512 * 1024 * 1024, 512 * 1024 * 1024))
-    sys.stdout.write(json.dumps(extract(sys.argv[1], sys.stdin.buffer.read()), ensure_ascii=False))
+    stream = sys.stdin.buffer
+    data = stream if stream.seekable() and sys.argv[1] in {"epub", "pdf", "pptx"} else stream.read()
+    sys.stdout.write(json.dumps(extract(sys.argv[1], data), ensure_ascii=False))
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 [project]
 name = "acuity-library-mcp"
-version = "1.0.0"
+version = "1.1.0"
 description = "Read-only MCP for the Acuity Open Library"
 requires-python = ">=3.12,<3.13"
 dependencies = [

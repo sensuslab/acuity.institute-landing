@@ -4,18 +4,22 @@ import contextlib
 import hashlib
 import json
 import logging
+import re
 import sqlite3
+import tempfile
 import sys
 from collections import defaultdict
 from pathlib import Path
 
 import httpx2 as httpx
 
-from .catalogue import Asset, Catalogue, Filters, LibraryError, Record, match_query, read_bytes
+from .catalogue import Asset, Catalogue, Filters, LibraryError, Record, match_query
 
 LOG = logging.getLogger("library_mcp.index")
 EXTRACTOR_VERSION = 1
 MAX_INPUT = 50 * 1024 * 1024
+MAX_BOOK = 256 * 1024 * 1024
+MAX_EPUB = 800 * 1024 * 1024
 FORMAT_ORDER = ("markdown", "text", "epub", "pdf", "pptx")
 
 
@@ -51,8 +55,12 @@ class Documents:
     def candidates(self, record: Record) -> tuple[Asset, ...]:
         if not record.allows_text():
             return ()
-        return tuple(a for fmt in FORMAT_ORDER for a in record.assets if a.format == fmt
-                     and a.bytes <= MAX_INPUT and (fmt != "pdf" or not record.details["imageOnly"]))
+        limits = {"pdf": MAX_BOOK, "epub": MAX_EPUB}
+        candidates = [a for fmt in FORMAT_ORDER for a in record.assets if a.format == fmt
+                      and a.bytes <= limits.get(fmt, MAX_INPUT)
+                      and (fmt != "pdf" or not record.details["imageOnly"])]
+        # Try smaller alternative formats first for very large illustrated books.
+        return tuple(sorted(candidates, key=lambda a: a.bytes > MAX_BOOK))
 
     def selected(self, record: Record, sha256: str | None = None) -> Asset | None:
         return next((a for a in self.candidates(record) if self.indexed.get(a.sha256)
@@ -67,6 +75,8 @@ class Documents:
             state = "full_text_permission_required"
         elif asset := self.selected(record):
             return {"status": "available", "asset": asset.public(), "passage_count": self.indexed[asset.sha256]}
+        elif not candidates and record.details["imageOnly"]:
+            state = "no_extracted_text"
         elif not candidates:
             state = "no_supported_asset_within_size_limit"
         elif all(a.sha256 in self.indexed or a.sha256 in self.failed for a in candidates):
@@ -94,9 +104,10 @@ class Documents:
             r.id.startswith("atlas-"),
         ))
         locks: dict[str, asyncio.Lock] = {}
+        large = asyncio.Lock()
         self.failed = set()
         for record in records:
-            if self.candidates(record):
+            if self.candidates(record) and not self.selected(record):
                 queue.put_nowait(record)
 
         async def work():
@@ -106,11 +117,9 @@ class Documents:
                     async with locks.setdefault(asset.sha256, asyncio.Lock()):
                         if asset.sha256 not in self.indexed and asset.sha256 not in self.failed:
                             try:
-                                async with asyncio.timeout(90):
-                                    data = await read_bytes(client, asset.url, asset.bytes)
-                                    if len(data) != asset.bytes or hashlib.sha256(data).hexdigest() != asset.sha256:
-                                        raise ValueError("Asset failed checksum")
-                                    extracted = await self.extract(asset, data)
+                                async with large if asset.bytes > MAX_BOOK else contextlib.nullcontext():
+                                    async with asyncio.timeout(600 if asset.bytes > MAX_INPUT else 90):
+                                        extracted = await self.extract(client, asset)
                                 self.store(asset, extracted)
                             except (OSError, httpx.HTTPError, ValueError, TimeoutError) as exc:
                                 self.failed.add(asset.sha256)
@@ -122,16 +131,33 @@ class Documents:
         LOG.info("release=%s passages available for %s editions", catalogue.release, len(self.indexed_ids(catalogue)))
 
     @staticmethod
-    async def extract(asset: Asset, data: bytes) -> list:
-        if asset.format in {"markdown", "text"}:
-            from .extract import extract
-            return await asyncio.to_thread(extract, asset.format, data)
+    async def extract(client: httpx.AsyncClient, asset: Asset) -> list:
+        # Keep large scans off the server heap. No parser sees unverified bytes.
+        digest = hashlib.sha256()
+        with tempfile.TemporaryFile() as file:
+            async with client.stream("GET", asset.url, follow_redirects=False) as response:
+                response.raise_for_status()
+                async for chunk in response.aiter_bytes(chunk_size=131072):
+                    if file.tell() + len(chunk) > asset.bytes:
+                        raise ValueError("Asset exceeds published size")
+                    digest.update(chunk)
+                    file.write(chunk)
+            if file.tell() != asset.bytes or digest.hexdigest() != asset.sha256:
+                raise ValueError("Asset failed checksum")
+            file.seek(0)
+            if asset.format in {"markdown", "text"}:
+                from .extract import extract
+                return await asyncio.to_thread(extract, asset.format, file.read())
+            return await Documents.extract_file(asset, file)
+
+    @staticmethod
+    async def extract_file(asset: Asset, file) -> list:
         process = await asyncio.create_subprocess_exec(
             sys.executable, "-m", "library_mcp.extract", asset.format,
-            stdin=asyncio.subprocess.PIPE, stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.DEVNULL,
+            stdin=file, stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.DEVNULL,
         )
         try:
-            stdout, _ = await process.communicate(data)
+            stdout, _ = await process.communicate()
             if process.returncode:
                 raise ValueError("Extraction failed")
             return json.loads(stdout)
@@ -145,6 +171,28 @@ class Documents:
     def identifier(record: Record, sha: str, seq: int) -> str:
         return f"{record.id}~{sha}~{EXTRACTOR_VERSION}~{seq}"
 
+    @staticmethod
+    def attribution(catalogue: Catalogue, record: Record) -> dict:
+        card = catalogue.url(record)
+        source = catalogue.record(min(record.sources)) if record.kind == "overview" and record.sources else record
+        author, translator = source.details["author"].strip(), source.details["translator"].strip()
+        # Some older cards store the translation credit in the author line.
+        match = re.fullmatch(r"(.*?)\s*\((.*?)\s*trans\.?\)", author, re.I)
+        if match:
+            author = match[1].strip() if match[2] else ""
+            translator = translator or match[2].strip() or match[1].strip()
+        if author.casefold() in {"unknown", "various", "anonymous"} or author.startswith("Traditional ·"):
+            credit = author if author.startswith("Traditional ·") else "No individual author listed"
+            author = ""
+        else:
+            credit = f"By {author}" if author else "No individual author listed"
+        if translator:
+            credit += f". Translated by {translator}"
+        if source is not record:
+            credit = f"Companion overview of {source.title}. Source work — {credit}"
+        return dict(author=author or None, translator=translator or None, library_card_url=card,
+                    attribution=f"{credit}. For personal study. Review the edition and original rights at {card}")
+
     def passage(self, catalogue: Catalogue, record: Record, row: sqlite3.Row, *, include_text=True) -> dict:
         passage = dict(
             passage_id=self.identifier(record, row["hash"], row["seq"]),
@@ -157,6 +205,7 @@ class Documents:
             catalogue_release=catalogue.release,
         )
         if include_text:
+            passage.update(self.attribution(catalogue, record))
             passage["text"] = row["text"]
         return passage
 

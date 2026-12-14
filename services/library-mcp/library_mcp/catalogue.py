@@ -134,7 +134,7 @@ def as_strings(value, count=100, length=160) -> list[str]:
 
 def read_rights(raw: dict) -> dict:
     fields = ("status", "jurisdiction", "license_url", "training_use", "full_text", "notes",
-              "personal_use", "download", "redistribution")
+              "personal_use", "download", "redistribution", "mcp_use")
     structured = raw.get("rightsMetadata")
     rights = {key: as_text(structured.get(key)) for key in fields if structured.get(key)} if isinstance(structured, dict) else {}
     if rights.get("license_url") and not rights["license_url"].startswith("https://"):
@@ -161,7 +161,11 @@ class Record:
         }
 
     def allows_text(self) -> bool:
-        return self.rights.get("full_text") == "allowed"
+        full = self.rights.get("full_text")
+        scope = self.rights.get("mcp_use")
+        if scope is not None and scope != "personal_use":
+            return False
+        return full == "allowed" or (full is None and scope == "personal_use")
 
 
 def parse_record(raw, seen_assets, *, kind=None) -> Record | None:
@@ -246,7 +250,8 @@ class Catalogue:
                 if overview is None:
                     continue
                 existing = self.overviews.setdefault(overview.id, overview)
-                if existing.title != overview.title or existing.assets != overview.assets:
+                if (existing.title != overview.title or existing.assets != overview.assets
+                        or existing.rights != overview.rights):
                     raise ValueError("Conflicting overview records")
                 existing.sources.update(overview.sources | {record.id})
                 self.children[record.id].add(overview.id)
@@ -284,7 +289,9 @@ class Catalogue:
         if record.id in self.pages and record.kind != "overview":
             return f"{LIBRARY}{record.id}/"
         if record.kind == "overview":
-            return next((a.url for a in record.assets if a.format == "pdf"), record.assets[0].url)
+            if record.sources:
+                return self.url(self.records[min(record.sources)])
+            return LIBRARY
         return f"{LIBRARY}?book={record.id}"
 
     def summary(self, record: Record) -> dict:

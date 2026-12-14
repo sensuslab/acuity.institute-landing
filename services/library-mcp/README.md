@@ -10,7 +10,19 @@ Use `search_library` for filtered catalogue discovery and `get_record` or `get_d
 
 The service polls the public R2 pointer every five minutes, validates the catalogue's byte count and SHA-256, and swaps in the new catalogue. The last verified snapshot can serve during outages for up to 24 hours. Each successful tool response identifies the release in MCP metadata. Edition grouping and related presentations come from catalogue links.
 
-Full-text retrieval requires a published edition-level `full_text: allowed` statement. The background index works from verified Markdown, plain text, EPUB, PDF and PPTX assets up to 50 MiB. Scanned pages and image-only slides can be found and downloaded, with passage availability reported separately. An operator can exclude records immediately on the next service restart with `DENY_RECORD_IDS`.
+The free, anonymous service supports personal discovery and attributed extracts. The published record must have `rightsMetadata.mcp_use` set to `personal_use` or an existing `full_text` value of `allowed`. Explicit restrictions on either field take precedence. MCP approval leaves copyright, training, redistribution and original licence terms unchanged. Every extract includes `attribution`, `author`, `translator` and `library_card_url`. Clients should display the supplied credit and link with each extract. Companion slides credit their source work separately.
+
+The indexer reads verified Markdown, plain text and PPTX up to 50 MiB, PDF up to 256 MiB and EPUB up to 800 MiB. Binary files stream into temporary storage before the isolated extractor reads them. No OCR runs. The catalogue and downloads remain available for image-only works. An operator can exclude a record on restart with `DENY_RECORD_IDS`.
+
+## Publishing a new edition
+
+1. Follow the Library intake process. Upload the approved original, independently verify its bytes and SHA-256, and register the exact edition ID and file in `content/library-r2-registry.json`. Keep title, author, translator, provenance and original rights in the edition metadata.
+2. For personal MCP access, set `mcpUse` to `personal_use` on each reviewed public asset row. Companion assets require their own review. A replacement hash needs its own decision. A missing decision never grants access by default.
+3. Run `npm run build` at the repository root. It joins the approved IDs and assets, generates the edition cards, structured rights, catalogue and CSV manifest. Run `node --test tests/library-public-catalogue.test.mjs tests/library-seo.test.mjs` before publication.
+4. Include the compiled rights and overview metadata in the new full catalogue, generate the sanitized public projection, and publish the verified R2 release in policy, private pointer, public pointer order. Deploy the corresponding website cards.
+5. The MCP refreshes the public catalogue every five minutes and stores plain text by asset hash and extractor version in SQLite with FTS5. Monitor `/capabilities` and `get_document_info`. Check an extract and its card via `read_document`. For image-only works verify the download instead.
+
+For persistence across deployments, mount a private writable volume at `LIBRARY_CACHE_DIR` for the single replica, writable by UID 65532. Keep the SQLite database and its WAL together. Never publish the cache via the asset gateway. The active catalogue controls passage access even when an older file is cached. Rebuild from verified public assets when needed.
 
 ## Run locally
 

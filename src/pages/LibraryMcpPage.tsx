@@ -8,7 +8,7 @@ import '../components/library.css';
 import './libraryMcp.css';
 
 const endpoint = 'https://library-mcp.acuity.institute/mcp';
-const plugin = '/library/mcp/acuity-library-librarian-0.2.0.zip';
+const plugin = '/library/mcp/acuity-library-librarian-0.2.1.zip';
 const prompt = `Adopt the Acuity Library Librarian skill and install the free, read-only Acuity Library MCP connection in my AI chat app.
 
 1. Check for an existing installation first. If needed, install the Librarian plugin from https://acuity.institute${plugin} and enable its library-librarian skill. If your app only supports standalone skills, import the skills/library-librarian folder and its references from the ZIP instead.
@@ -19,7 +19,7 @@ const prompt = `Adopt the Acuity Library Librarian skill and install the free, r
 
 If you cannot complete a step, explain what remains and guide me through it in this app. Use https://acuity.institute/library/mcp/ for setup instructions. Only report success for steps you verified. If skill installation is unavailable, follow the Librarian guidance in this chat and tell me it won’t persist.
 
-Then ask what I’d like to explore. Link to verified editions, credit authors and translators, and cite the location of any passage you quote. Keep your interpretation separate from the source text.`;
+Then ask what I’d like to explore. With every extract, show the supplied author and translator credit, the passage location and an explicit link to the Acuity Library card for the original rights and terms. If the author is unknown, say so. Keep your interpretation separate from the source text.`;
 
 const examples = [
   {
@@ -194,7 +194,7 @@ export default function LibraryMcpPage() {
             <p>Get the connection and a reading guide in one ZIP. The Librarian helps you choose editions, build reading lists and check sources.</p>
             <div className="mcp-download">
               <a className="mcp-action" href={plugin} download><Download size={17} /> Download plugin</a>
-              <span>ZIP · v0.2.0</span>
+              <span>ZIP · v0.2.1</span>
             </div>
             <ol>
               <li>Keep the ZIP intact. If you’re an admin with upload access, open <strong>Admin console</strong> on ChatGPT web. Select your workspace, then <strong>Plugins</strong>.</li>
@@ -208,7 +208,7 @@ export default function LibraryMcpPage() {
 
       <footer className="mcp-footer">
         <div><InfinityIcon size={26} /> Free, always.</div>
-        <p>The Library connection and plugin are free. Your AI provider’s plan and workspace rules still apply. Access is read-only. Your chat sends search terms to the Library, so keep personal details out of queries. Some editions offer catalogue details and downloads only. <a href="https://library-mcp.acuity.institute/privacy">MCP privacy <ArrowUpRight size={13} /></a></p>
+        <p>The Library connection and plugin are free, with no subscription. Each extract includes a credit and a Library card link for rights review. Your AI provider’s plan and workspace rules still apply. Access is read-only. Your chat sends search terms to the Library, so keep personal details out of queries. Some editions offer catalogue details and downloads only. <a href="https://library-mcp.acuity.institute/privacy">MCP privacy <ArrowUpRight size={13} /></a></p>
       </footer>
     </main>
   </div>;

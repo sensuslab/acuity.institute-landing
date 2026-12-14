@@ -7,7 +7,7 @@ export const WEBSITE_ID = ORIGIN + '/#website';
 export const LIBRARY_ID = ORIGIN + '/library/#collection';
 export const DEFAULT_OG_IMAGE = ORIGIN + '/og.png';
 // Bump when the generated page templates change so sitemap lastmod stays truthful.
-export const TEMPLATE_DATE = '2026-11-17';
+export const TEMPLATE_DATE = '2026-12-14';
 // Paths already used under /library/ by assets, data files and hubs.
 export const RESERVED_SLUGS = new Set(['books', 'overviews', 'collections', 'assets', 'catalogues', 'timeline', 'mcp', 'pdfjs', 'pwa', 'manifest.webmanifest', 'sw.js', 'index.html', 'provenance.json', 'redirects.json', 'categories.json', 'release.json']);
 
@@ -260,8 +260,9 @@ ${book.subtitle ? `<p class="subtitle">${escapeHtml(book.subtitle)}</p>` : ''}
 <h2>About this ${isPresentation ? 'presentation' : 'text'}</h2>
 ${String(book.description || '').split(/\n{2,}/).map(p => `<p>${escapeHtml(p)}</p>`).join('\n')}
 ${book.editionNote ? `<h2>About this edition</h2><p>${escapeHtml(book.editionNote)}</p>` : ''}
-${book.rights ? `<h3>Rights</h3><p>${escapeHtml(book.rights)}</p>` : ''}
+${book.rights ? `<h3 id="rights">Rights</h3><p>${escapeHtml(book.rights)}</p>` : ''}
 ${source ? `<p><a href="${escapeHtml(source)}" rel="noopener">View the edition source</a></p>` : ''}
+${book.rightsMetadata?.mcp_use === 'personal_use' ? '<p>The <a href="/library/mcp/">free Library MCP</a> supports personal discovery and attributed extracts where text is available. Original rights and source terms apply. Acuity.Institute claims no ownership of the source material.</p>' : ''}
 ${(book.overviews || []).length ? `<h3>Visual overviews</h3><ul>${book.overviews.map(o => `<li><a href="/library/?book=${escapeHtml(book.id)}&amp;overview=${escapeHtml(o.id)}">${escapeHtml(o.title)}</a> · ${o.pages} slides</li>`).join('')}</ul>` : ''}
 ${audioSection}
 ${book.tags?.length ? `<p class="tags">Topics: ${book.tags.map(escapeHtml).join(' · ')}</p>` : ''}

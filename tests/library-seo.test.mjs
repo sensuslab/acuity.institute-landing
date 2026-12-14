@@ -1,3 +1,4 @@
+import { parseCsv } from '../scripts/library-audio.mjs';
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -68,6 +69,8 @@ test('Library MCP guide links a public, self-contained ChatGPT download', async 
   assert.equal(config.extensions['com.openai'].auth.type, 'none');
   const skill = 'skills/library-librarian/';
   assert.match(await read(skill + 'SKILL.md'), /name: library-librarian/);
+  assert.match(await read(skill + 'SKILL.md'), /library_card_url/);
+  assert.match(prompt, /With every extract.*rights/);
   for (const ref of ['catalogue', 'institute']) {
     assert.ok(zip.file(skill + 'references/' + ref + '.md'));
   }
@@ -91,6 +94,22 @@ test('Timeline is discoverable and its direct URL retains view filters', async (
   assert.ok(catalogue.includes('href="/library/timeline/"'));
   const sitemap = await (await fetch(`${origin}/sitemap.xml`)).text();
   assert.ok(sitemap.includes(`<loc>${canonical}</loc>`));
+});
+
+test('Every edition card and CSV row carry the compiled MCP policy', () => {
+  const [columns, ...rows] = parseCsv(fs.readFileSync('content/library-manifest.csv', 'utf8'));
+  const byId = new Map(rows.map(row => [row[columns.indexOf('id')], row]));
+  assert.equal(byId.size, books.length);
+  for (const book of books) {
+    const row = byId.get(book.id);
+    const policy = book.rightsMetadata?.mcp_use || '';
+    assert.equal(row[columns.indexOf('mcp_use')], policy, book.id);
+    assert.equal(row[columns.indexOf('author')], book.author || '', book.id);
+    if (policy === 'personal_use') {
+      const html = fs.readFileSync(`dist/library/${book.id}/index.html`, 'utf8');
+      assert.ok(html.includes('id="rights"') && html.includes('href="/library/mcp/"'), book.id);
+    }
+  }
 });
 
 test('Every record has a unique title and meta description', () => {

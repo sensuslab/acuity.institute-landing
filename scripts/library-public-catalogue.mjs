@@ -29,7 +29,7 @@ export function publicLibraryCatalogue(full) {
     out.capabilities={pdf:!!out.pdf,ebook:!!(out.epub && (out.pdf || out.markdown || out.primaryFormat === 'epub')),present:!!out.pdf};
     out.overviews=(b.overviews||[]).flatMap(o=>{
       const oa=(o.assets||[]).filter(a=>visible.has(a.sha256)).map(view);if(!oa.some(a=>a.format==='pdf'))return [];
-      const v=clean({id:o.id,title:o.title,sourceBookIds:o.sourceBookIds,language:o.language,pages:o.pages,imageOnly:o.imageOnly,pdfBytes:o.pdfBytes});v.assets=oa;
+      const v=clean({id:o.id,title:o.title,sourceBookIds:o.sourceBookIds,language:o.language,pages:o.pages,imageOnly:o.imageOnly,pdfBytes:o.pdfBytes,rightsMetadata:o.rightsMetadata});v.assets=oa;
       for(const a of oa)v[a.format]=a.url;return [v];
     });return [out];
   });

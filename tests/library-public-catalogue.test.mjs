@@ -42,3 +42,27 @@ test('The public release carries standard rights notices and preserves edition-s
   assert.match(publicContributor.rightsMetadata.notes, /contributor-supplied.*Third-party source material/);
   assert.deepEqual(publicEdition.rightsMetadata, editionRights);
 });
+
+test('MCP use follows approved public asset identities and preserves source restrictions', async () => {
+  const {applyLibraryMcpAccess} = await import('../scripts/library-manifest.mjs');
+  const full = fixture();
+  const [book] = full.books;
+  const overview = book.overviews[0];
+  for (const a of full.assets) Object.assign(a, {status:'verified', mcpUse:'personal_use'});
+  applyLibraryRightsDefaults(full.books);
+  applyLibraryMcpAccess(full.books,full.assets);
+  assert.equal(book.rightsMetadata.mcp_use,'personal_use');
+  assert.equal(book.rightsMetadata.full_text,undefined);
+  assert.equal(book.rightsMetadata.training_use,undefined);
+  assert.equal(overview.rightsMetadata,undefined);
+  Object.assign(full.assets[2],{visibility:'public',recordIds:[overview.id]});
+  applyLibraryMcpAccess(full.books,full.assets);
+  assert.equal(publicLibraryCatalogue(full).books[0].overviews[0].rightsMetadata.mcp_use,'personal_use');
+  book.rightsMetadata = {full_text:'denied'};
+  applyLibraryMcpAccess(full.books,full.assets);
+  assert.deepEqual(book.rightsMetadata,{full_text:'denied'});
+  book.rightsMetadata = {};
+  full.assets[1].recordIds = ['different-edition'];
+  applyLibraryMcpAccess(full.books,full.assets);
+  assert.deepEqual(book.rightsMetadata,{});
+});
