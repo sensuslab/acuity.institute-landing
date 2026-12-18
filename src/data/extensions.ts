@@ -34,6 +34,10 @@ export type Extension = {
   examples: [string, string][];
   access: string;
   skill?: {
+    purpose: string;
+    guidance: string;
+    features: [string, string][];
+    limits: string;
     id: string;
     plugin: string;
     version: string;
@@ -67,6 +71,30 @@ export const extensions: Extension[] = [
     access: 'Free · No account needed',
     skill: {
       id: 'library-librarian',
+      purpose:
+        'The Open Library puts the book in your hands. Follow a recommendation back to the exact edition, see who translated it and decide whether it suits you.',
+      guidance: 'Give me an edition link and credit the translator. Quote only passages you can check.',
+      features: [
+        [
+          'Find the right edition',
+          'Start with a title, a subject or a name you almost remember. Compare translators and see which edition has a readable text or a download.',
+        ],
+        [
+          'Check a quotation',
+          'Look up a line in a searchable book, read the sentences around it and take away a reference you can find again.',
+        ],
+        [
+          'Choose how to read',
+          'Ask for an ebook, an audio companion or a visual overview. Where slides are available, you can go straight to a particular slide.',
+        ],
+        [
+          'Plan a short introduction',
+          'Pair an accessible overview with a passage from the book and a contrasting reading that fits your available time.',
+        ],
+      ],
+      limits:
+        'The public collection is free. Some entries have only a book description. The Librarian can link to those editions but cannot quote unseen pages.',
+
       plugin: 'acuity-library-librarian',
       version: '0.3.0',
       servers: [library],
@@ -98,6 +126,31 @@ export const extensions: Extension[] = [
     access: 'For archive searches',
     skill: {
       id: 'acuity-sacred-texts',
+      purpose:
+        'Sacred Texts helps you slow down over a few lines. You can see what a passage says in context and where a reader’s interpretation begins.',
+      guidance:
+        'Verify the passage in the archive. Separate the text from your interpretation and cite the edition and location.',
+      features: [
+        [
+          'Trace a remembered phrase',
+          'Search for the exact words or try a distinctive fragment. Check whether a familiar saying is a quotation or a later paraphrase.',
+        ],
+        [
+          'Read around a verse',
+          'Open nearby verses to see who is speaking, what prompted the words and how the passage continues.',
+        ],
+        [
+          'Compare readings',
+          'Set two translations side by side or follow a theme across traditions. Notice where the writers use similar images for different ideas.',
+        ],
+        [
+          'Keep the evidence',
+          'Get the work, passage location, translator when known and a source link alongside the words you want to revisit.',
+        ],
+      ],
+      limits:
+        'Archive searches need a connection to Sacred Texts. Its editions can differ from those in the Open Library, even when the title is the same.',
+
       plugin: 'acuity-sacred-texts',
       version: '1.1.0',
       servers: [texts],
@@ -129,6 +182,31 @@ export const extensions: Extension[] = [
     access: 'For Sacred Texts only · Library is free',
     skill: {
       id: 'discovery',
+      purpose:
+        'Discovery helps you turn a question into a course of reading. It brings together the Library’s books and the archive’s individual passages while keeping each source distinct.',
+      guidance:
+        'Check each collection independently. Explain what each source contributes and offer one next reading.',
+      features: [
+        [
+          'Start with a question',
+          'Bring a broad idea like stillness. Pick a concrete starting point and a second reading that challenges your first impression.',
+        ],
+        [
+          'Follow a line into a book',
+          'Trace a quotation in Sacred Texts and look for a complete edition in the Library. Check whether the translators match.',
+        ],
+        [
+          'Build a reading path',
+          'Choose a language, experience level and time budget. Try three short sessions to get oriented, read closely and compare perspectives.',
+        ],
+        [
+          'Return to your place',
+          'Copy a bookmark with the work, edition, last passage and an open question to bring to your next conversation.',
+        ],
+      ],
+      limits:
+        'The Library works on its own. If Sacred Texts is unavailable, Discovery can continue with Library sources and explain what remains unverified.',
+
       plugin: 'acuity-institute-discovery',
       version: '1.1.0',
       servers: [library, texts],
@@ -159,6 +237,31 @@ export const extensions: Extension[] = [
     access: 'Works offline',
     skill: {
       id: 'lumennous',
+      purpose:
+        'LumenNous makes room for reflection in the language you use. You choose whether a moment calls for a prayer, a practical question or a little quiet.',
+      guidance:
+        'Use language that fits my beliefs. Offer one gentle practice and label any original composition clearly.',
+      features: [
+        [
+          'Find words for the moment',
+          'Describe a difficult conversation or a hope for the day. Shape a personal prayer or affirmation in a religious or secular voice.',
+        ],
+        [
+          'Pause for a practice',
+          'Ask for a brief guided meditation, a quiet prompt or a way to carry one idea into your next conversation.',
+        ],
+        [
+          'Explore a teaching',
+          'Ask what Embodied Coherence or Quantum Prayer means in everyday life. Compare the teaching with an example from your own experience.',
+        ],
+        [
+          'Make a routine',
+          'Choose a morning reflection or evening prayer. If your assistant supports schedules, ask it to offer one at a time you choose.',
+        ],
+      ],
+      limits:
+        'Conversation and the included teaching notes work offline. A real daily selection, recording or live library reference needs the connected service.',
+
       plugin: 'acuity-lumennous',
       version: '0.2.0',
       servers: [],
@@ -188,6 +291,31 @@ export const extensions: Extension[] = [
     access: 'For connected audio tools',
     skill: {
       id: 'lumenharmony',
+      purpose:
+        'LumenHarmony helps you choose what to hear. Begin with how long you have and how you want to feel when the recording ends.',
+      guidance:
+        'Respect my preferences for voice, music and religious language. Credit recordings and ask before creating a custom mix.',
+      features: [
+        [
+          'Choose a meditation',
+          'Match a recording to a short break or a longer rest. Say whether you want to return alert or drift towards sleep.',
+        ],
+        [
+          'Listen to a prayer',
+          'Explore recorded Prayers of Protection. Check the words and imagery first so you can decide what feels right.',
+        ],
+        [
+          'Explore LumenHz',
+          'Find a sound such as a singing bowl, see who made the recording and follow a listening link. Ask what a frequency label means.',
+        ],
+        [
+          'Create a personal MP3',
+          'With MedBuilder, choose an intention, duration, style, ending and optional music. Request a mix and use the private player to follow its progress.',
+        ],
+      ],
+      limits:
+        'You can browse public recordings separately. Creating a mix needs the connected service and an explicit request. Keep your private listening link to yourself.',
+
       plugin: 'acuity-lumenharmony',
       version: '0.2.0',
       servers: [harmony],
@@ -219,6 +347,31 @@ export const extensions: Extension[] = [
     access: 'Live sky only · Separate key needed',
     skill: {
       id: 'myaeon',
+      purpose:
+        'myAeon uses the sky as a starting point for reflection. You can explore how different traditions read a chart and decide what feels relevant to your life.',
+      guidance:
+        'Treat astrology as reflection. Name the tradition and distinguish verified sky positions from interpretation.',
+      features: [
+        [
+          'Understand a chart',
+          'Ask about a planet, sign or house in ordinary language. Learn which parts of a reading depend on an accurate birth time.',
+        ],
+        [
+          'Explore a particular sky',
+          'With live access, choose a date or moment, check the time used for the calculation and open the sky view to see the positions.',
+        ],
+        [
+          'Compare seven traditions',
+          'Ask how two approaches would read the same placement. See where they agree and where they use different ways of measuring the sky.',
+        ],
+        [
+          'Keep a reflection journal',
+          'Try a brief daily question or a longer reading. Assistants with scheduling can offer a recurring check-in with your permission.',
+        ],
+      ],
+      limits:
+        'You can learn concepts without sharing birth details. Live calculations need a separate key. A chart offers questions to consider and cannot predict your future.',
+
       plugin: 'acuity-myaeon',
       version: '0.2.0',
       servers: [sky],
@@ -253,10 +406,23 @@ export const extensions: Extension[] = [
 export const needsAuth = (item: Extension) => item.skill?.servers.some((server) => server.auth !== 'Public');
 export const download = (id: string) =>
   '/skills/downloads/' + (id === 'acuity-sacred-texts' ? 'sacred-texts' : id) + '.zip';
+export function skillCommand(action: 'use' | 'add', id: string) {
+  return `npx skills ${action} "${marketplace}" --skill "${id}"`;
+}
+
 export function setupPrompt(item: Extension, question = item.examples[0][0]) {
   const skill = item.skill;
   if (!skill) return '';
-  return `Help me add ${item.name} to this chat. Check whether it’s already available and ask before making changes. Use the official ${skill.plugin} plugin from ${marketplace} or the ${skill.id} skill if my app only supports skills. Guide me through any steps I need to do myself. Verify what works and explain any limits in everyday language. ${skill.servers.some((s) => s.optional) ? 'Leave optional live access off unless I request it. ' : ''}Never ask me to share passwords or keys in chat.
+  return `Use ${item.name} for this question: ${question}
 
-Then help me get started: ${question}`;
+${skill.guidance}
+
+If the skill is already available, use it. Otherwise, if you can run commands, run:
+${skillCommand('use', skill.id)}
+Read the complete output, saving it to a temporary file first if necessary. Follow the skill instructions for this request and resolve relative paths from the supporting-files directory it provides.
+
+Only if I ask for a lasting installation, run:
+${skillCommand('add', skill.id)}
+
+If you cannot run commands or reach a required service, explain what is available and guide me through the remaining steps at https://acuity.institute/skills/docs/#${skill.id}. Never ask for private keys or passwords in chat.`;
 }

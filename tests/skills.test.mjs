@@ -32,6 +32,10 @@ test('Marketplace separates example chats from installation and matches the six 
     const zip = await JSZip.loadAsync(readFileSync('dist' + path));
     const skill = await zip.file(id + '/SKILL.md').async('string');
     assert.ok(skill.includes('name: ' + id));
-    assert.ok(section.textContent.includes('--skill ' + id));
+    assert.equal(card.querySelectorAll('.skill-features dt').length, 4);
+    assert.ok(card.querySelector('.skill-features p').textContent.length > 40);
+    for (const action of ['use', 'add']) {
+      assert.ok(section.textContent.includes(`npx skills ${action} "https://github.com/ethanjamesfarrell/acuity-skills" --skill "${id}"`));
+    }
   }
 });

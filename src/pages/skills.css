@@ -508,3 +508,24 @@ body:has(.skill-details[open]) {
     max-width: 80%;
   }
 }
+.skills .feature-jump {
+  font-size: 14px;
+  color: var(--accent);
+  padding: 12px 0;
+  text-align: left;
+}
+.feature-jump:hover { text-decoration: underline; }
+.skill-features {
+  padding: 40px clamp(24px, 5vw, 48px);
+  border-top: 1px solid var(--line);
+}
+.skill-features .library-eyebrow { color: var(--accent); text-transform: uppercase; }
+.skill-features dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+  gap: 24px 38px;
+  margin: 24px 0 32px;
+}
+.skill-features dt { font-size: 16px; color: var(--accent); margin-bottom: 6px; }
+.skill-features dd { font-size: 15px; line-height: 1.7; color: #c5c2ce; }
+.skill-features h3 { font-size: 32px; }

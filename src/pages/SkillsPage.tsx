@@ -248,7 +248,17 @@ function Card({ item }: { item: Extension }) {
           <div className="skill-story-copy">
             <div className="library-eyebrow">{live ? 'EXAMPLE CONVERSATION' : 'COMING SOON · CONCEPT'}</div>
             <h2>{item.name}</h2>
-            <p>{item.description}</p>
+            <p>{item.skill?.purpose ?? item.description}</p>
+            {item.skill && (
+              <button
+                className="feature-jump"
+                onClick={() =>
+                  dialog.current?.querySelector('.skill-features')?.scrollIntoView({ block: 'start' })
+                }
+              >
+                Explore what it can do ↓
+              </button>
+            )}
             <Access item={item} />
             <h3>Choose a question</h3>
             <div className="sample-list">
@@ -302,6 +312,25 @@ function Card({ item }: { item: Extension }) {
             )}
           </div>
         </div>
+        {item.skill && (
+          <section className="skill-features">
+            <div className="library-eyebrow">{item.name}</div>
+            <h3>What you can do</h3>
+            <dl>
+              {item.skill.features.map(([title, detail]) => (
+                <div key={title}>
+                  <dt>{title}</dt>
+                  <dd>{detail}</dd>
+                </div>
+              ))}
+            </dl>
+            <h3>Before you start</h3>
+            <p>{item.skill.limits}</p>
+            <button className="feature-jump" onClick={() => dialog.current?.scrollTo(0, 0)}>
+              Back to examples ↑
+            </button>
+          </section>
+        )}
       </dialog>
     </article>
   );
@@ -319,6 +348,8 @@ export default function SkillsPage() {
         item.description,
         item.access,
         ...item.examples.flat(),
+        item.skill?.purpose,
+        ...(item.skill?.features.flat() ?? []),
         needsAuth(item) ? authFilter : '',
         item.category,
         item.skill?.servers.length ? 'MCP' : '',
@@ -423,8 +454,8 @@ export default function SkillsPage() {
             <li>
               <h3>2. Start a chat</h3>
               <p>
-                Choose Copy prompt and paste it into your AI assistant. It can help you add the extension. If
-                you already have it, use Copy question instead.
+                Choose Copy prompt and paste it into your AI assistant. It can try the skill for this chat.
+                Ask to install it if you want to keep it. If you already have it, use Copy question instead.
               </p>
             </li>
             <li>

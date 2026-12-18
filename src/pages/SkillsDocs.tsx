@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { ArrowLeft, Download, Hexagon } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { extensions, marketplace, download, release } from '../data/extensions';
+import { extensions, marketplace, download, release, skillCommand } from '../data/extensions';
 import CopyButton from '../components/PromptCopyButton';
 import '../components/library.css';
 import './libraryMcp.css';
@@ -89,7 +89,10 @@ export default function SkillsDocs() {
                   </a>
                 </div>
                 <h3>Standalone</h3>
-                <Command text={'npx skills add ethanjamesfarrell/acuity-skills --skill ' + skill.id} />
+                <p>Try once. This prints instructions for your assistant without installing the skill.</p>
+                <Command text={skillCommand('use', skill.id)} />
+                <p>Install for future use. Choose the destination when prompted.</p>
+                <Command text={skillCommand('add', skill.id)} />
                 <h3>Codex plugin</h3>
                 <Command text={'codex plugin add ' + skill.plugin + '@acuity-skills'} />
                 <h3>Claude Code plugin</h3>
