@@ -11,6 +11,18 @@
     "title": "Open Library | Ancient Wisdom & Philosophy | Acuity Institute",
     "description": "Read and download available editions of sacred texts, philosophy and esoteric literature. Explore the Acuity open library, virtual e-reader and presentations."
   },
+  "/skills/docs/": {
+    "path": "/skills/docs/",
+    "name": "Installation guide",
+    "title": "AI extension installation guide | Acuity Institute",
+    "description": "Download standalone skills, install plugins for Codex and Claude Code, configure MCP connections and verify each Acuity extension."
+  },
+  "/skills/": {
+    "path": "/skills/",
+    "name": "AI extensions",
+    "title": "AI extensions | Acuity Institute",
+    "description": "Explore Acuity skills, plugins and MCP connections for reading, research, reflection and meditation. Copy a setup prompt for your AI assistant."
+  },
   "/library/mcp/": {
     "path": "/library/mcp/",
     "name": "Acuity Library in your AI chat",

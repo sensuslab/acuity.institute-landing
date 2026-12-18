@@ -1,6 +1,6 @@
 import './phoneMockup.css';
 
-type Props = {
+type Screenshot = {
   /** Path without extension: a .webp and a .jpg fallback are expected beside each other. */
   src: string;
   alt: string;
@@ -20,7 +20,8 @@ type Props = {
  * The screenshot fills the screen below the status bar with object-fit: cover, top-aligned,
  * so slightly different aspect ratios crop at the edges rather than distort.
  */
-export default function PhoneMockup({ src, alt, width, height, statusBar = '#0b0b12', className = '', objectPosition = 'top center' }: Props) {
+export default function PhoneMockup(props: Screenshot | { children: React.ReactNode; statusBar?: string; className?: string }) {
+  const { statusBar = '#0b0b12', className = '' } = props;
   return (
     <div className={'phone-mockup ' + className}>
       <div className="phone-tilt">
@@ -38,10 +39,10 @@ export default function PhoneMockup({ src, alt, width, height, statusBar = '#0b0
                 <svg viewBox="0 0 25 12" className="phone-battery"><rect x=".5" y=".5" width="21" height="11" rx="3" fill="none" stroke="currentColor" opacity=".45" /><rect x="2" y="2" width="16" height="8" rx="1.6" /><rect x="23" y="4" width="1.6" height="4" rx=".8" opacity=".45" /></svg>
               </span>
             </div>
-            <picture>
-              <source type="image/webp" srcSet={src + '.webp'} />
-              <img src={src + '.jpg'} alt={alt} width={width} height={height} loading="lazy" decoding="async" className="phone-shot" style={{ objectPosition }} />
-            </picture>
+            {'children' in props ? props.children : <picture>
+              <source type="image/webp" srcSet={props.src + '.webp'} />
+              <img src={props.src + '.jpg'} alt={props.alt} width={props.width} height={props.height} loading="lazy" decoding="async" className="phone-shot" style={{ objectPosition: props.objectPosition ?? 'top center' }} />
+            </picture>}
             <span className="phone-home" aria-hidden />
             <span className="phone-glare" aria-hidden />
           </div>
