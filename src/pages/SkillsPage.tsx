@@ -1,5 +1,5 @@
 import PhoneMockup from '../components/PhoneMockup';
-import { useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import {
   ArrowUp,
   Menu,
@@ -13,26 +13,27 @@ import {
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import CopyButton from '../components/PromptCopyButton';
-import { extensions, needsAuth, setupPrompt, type Extension } from '../data/extensions';
+import { extensions, marketplacePrompt, needsAuth, setupPrompt, type Extension } from '../data/extensions';
 import '../components/library.css';
 import './libraryMcp.css';
 import './skills.css';
 
 function CelestialBook() {
+  const id = useId();
   return (
     <svg className="skills-art" viewBox="-300 -180 600 360" fill="none" aria-hidden="true">
       <defs>
-        <radialGradient id="halo">
+        <radialGradient id={id + '-halo'}>
           <stop stopColor="#ffdb8a" stopOpacity=".33" />
           <stop offset="1" stopColor="#ad7231" stopOpacity="0" />
         </radialGradient>
-        <linearGradient id="paper" x2="0" y2="1">
+        <linearGradient id={id + '-paper'} x2="0" y2="1">
           <stop stopColor="#866039" />
           <stop offset="1" stopColor="#171421" />
         </linearGradient>
-        <path id="spark" d="M0-12 Q1-1 9 0 Q1 1 0 12 Q-1 1-9 0 Q-1-1 0-12" fill="#ffe0a2" />
+        <path id={id + '-spark'} d="M0-12 Q1-1 9 0 Q1 1 0 12 Q-1 1-9 0 Q-1-1 0-12" fill="#ffe0a2" />
       </defs>
-      <circle r="159" fill="url(#halo)" />
+      <circle r="159" fill={`url(#${id}-halo)`} />
       {Array.from({ length: 175 }, (_, i) => (
         <circle
           key={i}
@@ -62,8 +63,8 @@ function CelestialBook() {
             />
           ))}
           <circle r="24" />
-          <circle r="19" fill="url(#halo)" />
-          <use href="#spark" transform="scale(1.6)" />
+          <circle r="19" fill={`url(#${id}-halo)`} />
+          <use href={`#${id}-spark`} transform="scale(1.6)" />
         </g>
         {[1, -1].map((side) => (
           <g key={side} transform={`scale(${side} 1)`} stroke="#f7d494" strokeWidth="1.25">
@@ -72,7 +73,7 @@ function CelestialBook() {
               <path
                 key={n}
                 d={`M0 86 Q34 ${67 - n * 9} ${105 - n * 6} ${64 - n * 4} L${85 - n * 5} ${6 - n * 4} Q28 ${3 - n * 4} 0 38Z`}
-                fill={n === 3 ? 'url(#paper)' : '#211c20'}
+                fill={n === 3 ? `url(#${id}-paper)` : '#211c20'}
               />
             ))}
             {[0, 1, 2, 3, 4].map((n) => (
@@ -86,10 +87,10 @@ function CelestialBook() {
           </g>
         ))}
       </g>
-      <use href="#spark" x="-112" y="-82" />
-      <use href="#spark" x="114" y="82" />
-      <use href="#spark" x="205" y="-116" />
-      <use href="#spark" y="128" />
+      <use href={`#${id}-spark`} x="-112" y="-82" />
+      <use href={`#${id}-spark`} x="114" y="82" />
+      <use href={`#${id}-spark`} x="205" y="-116" />
+      <use href={`#${id}-spark`} y="128" />
     </svg>
   );
 }
@@ -111,17 +112,18 @@ function Access({ item }: { item: Extension }) {
 
 function ChatArt({ item }: { item: Extension }) {
   const id = item.skill?.id ?? 'one';
+  const artId = useId();
   const Icon = item.icon;
   return (
     <svg className="chat-art" viewBox="0 0 320 166" aria-hidden="true">
       <defs>
-        <radialGradient id={id + '-light'}>
+        <radialGradient id={artId + '-light'}>
           <stop stopColor={item.color} stopOpacity=".52" />
           <stop offset="1" stopColor={item.color} stopOpacity="0" />
         </radialGradient>
       </defs>
       <rect width="320" height="166" fill="#10111f" />
-      <ellipse cx="160" cy="94" rx="195" ry="148" fill={`url(#${id}-light)`} />
+      <ellipse cx="160" cy="94" rx="195" ry="148" fill={`url(#${artId}-light)`} />
       {Array.from({ length: 60 }, (_, i) => (
         <circle
           key={i}
@@ -140,7 +142,7 @@ function ChatArt({ item }: { item: Extension }) {
       {id === 'myaeon' ? (
         <g transform="rotate(-24 160 80)">
           <defs>
-            <linearGradient id="saturn" x2=".9" y2=".4">
+            <linearGradient id={artId + '-saturn'} x2=".9" y2=".4">
               <stop stopColor="#fff1ce" />
               <stop offset=".5" stopColor="#caa5de" />
               <stop offset="1" stopColor="#302655" />
@@ -156,10 +158,10 @@ function ChatArt({ item }: { item: Extension }) {
             strokeWidth="7"
             opacity=".65"
           />
-          <circle cx="160" cy="80" r="56" fill="url(#saturn)" />
+          <circle cx="160" cy="80" r="56" fill={`url(#${artId}-saturn)`} />
           <path d="M32 80a128 20 0 0 0 256 0" fill="none" stroke="#ffdfb9" strokeWidth="7" />
           <path d="M22 80a138 26 0 0 0 276 0" fill="none" stroke="#fff2ed" strokeWidth="2" />
-          <circle cx="78" cy="34" r="10" fill="url(#saturn)" />
+          <circle cx="78" cy="34" r="10" fill={`url(#${artId}-saturn)`} />
         </g>
       ) : id === 'library-librarian' ? (
         <svg width="320" height="166" viewBox="50 0 220 166">
@@ -210,6 +212,68 @@ function ChatArt({ item }: { item: Extension }) {
         </>
       )}
     </svg>
+  );
+}
+
+const availableExtensions = extensions.filter((item) => item.skill);
+const lastSpotlightKey = 'acuity.skills.last-spotlight';
+
+function HeroSpotlight() {
+  const [item, setItem] = useState(availableExtensions[0]);
+  const selectedForVisit = useRef(false);
+
+  useEffect(() => {
+    function rotateSpotlight() {
+      try {
+        const lastName = window.localStorage.getItem(lastSpotlightKey);
+        const previousIndex = availableExtensions.findIndex((extension) => extension.name === lastName);
+        const next = availableExtensions[(previousIndex + 1) % availableExtensions.length];
+        window.localStorage.setItem(lastSpotlightKey, next.name);
+        setItem(next);
+      } catch {
+        setItem(availableExtensions[Math.floor(Math.random() * availableExtensions.length)]);
+      }
+    }
+
+    // React Strict Mode may rerun this effect during the same visit.
+    if (!selectedForVisit.current) {
+      selectedForVisit.current = true;
+      rotateSpotlight();
+    }
+
+    function resumeVisit(event: PageTransitionEvent) {
+      if (event.persisted) rotateSpotlight();
+    }
+
+    window.addEventListener('pageshow', resumeVisit);
+    return () => window.removeEventListener('pageshow', resumeVisit);
+  }, []);
+
+  const [question, reply] = item.examples[0];
+  return (
+    <aside
+      className="hero-spotlight"
+      aria-label="Featured extension"
+      style={{ '--accent': item.color } as React.CSSProperties}
+    >
+      <div className="hero-spotlight-art">
+        <ChatArt item={item} />
+      </div>
+      <div className="hero-spotlight-content">
+        <div className="hero-spotlight-heading">
+          <item.icon size={25} strokeWidth={1.35} aria-hidden="true" />
+          <div>
+            <div className="hero-spotlight-label">Example conversation</div>
+            <h2>{item.name}</h2>
+          </div>
+        </div>
+        <div className="hero-spotlight-chat">
+          <p className="hero-question">{question}</p>
+          <p className="hero-reply">{reply}</p>
+        </div>
+        <CopyButton key={item.name} label="Copy example question" text={question} />
+      </div>
+    </aside>
   );
 }
 
@@ -390,14 +454,18 @@ export default function SkillsPage() {
               <em>your AI chat.</em>
             </h1>
             <p>
-              Explore a sacred text, plan your reading or find a moment of quiet. Choose an extension and
-              paste its prompt into your AI assistant to get started.
+              Explore a sacred text, plan your reading or find a moment of quiet. Add the Acuity marketplace
+              to browse its plugins in your AI app.
             </p>
-            <a href="#help">
-              How it works <ArrowRight size={15} />
-            </a>
+            <div className="skills-hero-actions">
+              <CopyButton primary label="Copy marketplace setup prompt" text={marketplacePrompt} />
+              <a href="#browse">
+                Browse extensions <ArrowRight size={15} />
+              </a>
+            </div>
+            <p className="skills-hero-note">Paste the prompt into Codex or Claude Code to get started.</p>
           </div>
-          <CelestialBook />
+          <HeroSpotlight />
         </section>
         <section id="browse" aria-label="Browse extensions">
           <div className="skill-toolbar">

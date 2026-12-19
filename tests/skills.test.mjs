@@ -10,6 +10,13 @@ test('Marketplace separates example chats from installation and matches the six 
   const docs = page('docs/');
   assert.equal(catalog.querySelector('link[rel=canonical]').href, 'https://acuity.institute/skills/');
   assert.equal(docs.querySelector('link[rel=canonical]').href, 'https://acuity.institute/skills/docs/');
+  const hero = catalog.querySelector('.skills-hero');
+  assert.equal(hero.querySelector('.mcp-action').textContent, 'Copy marketplace setup prompt');
+  assert.ok(hero.querySelector('.hero-question').textContent);
+  assert.ok(hero.querySelector('.hero-reply').textContent);
+  const guideText = docs.querySelector('main').textContent;
+  assert.ok(guideText.includes('codex plugin marketplace add "https://github.com/ethanjamesfarrell/acuity-skills"'));
+  assert.ok(guideText.includes('/plugin marketplace add ethanjamesfarrell/acuity-skills'));
   const cards = [...catalog.querySelectorAll('.skill-card')];
   assert.equal(cards.length, 7);
   const protectedNames = ['Acuity Sacred Texts', 'Acuity.Institute Discovery', 'LumenHarmony', 'myAeon'];

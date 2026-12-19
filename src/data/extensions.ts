@@ -9,7 +9,21 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 
-export const marketplace = 'https://github.com/ethanjamesfarrell/acuity-skills';
+const marketplaceRepository = 'ethanjamesfarrell/acuity-skills';
+export const marketplace = `https://github.com/${marketplaceRepository}`;
+export const codexMarketplaceAdd = `codex plugin marketplace add "${marketplace}"`;
+export const claudeMarketplaceAdd = `/plugin marketplace add ${marketplaceRepository}`;
+
+export const marketplacePrompt = `Help me add Acuity.Institute Skills as a plugin marketplace in the app I’m using. The official repository is ${marketplace} and the marketplace name is acuity-skills. Register the source so I can browse the collection and choose individual plugins later.
+
+Identify my app and check whether acuity-skills is already registered. Use only the instructions for that app:
+
+• Codex: Use Plugins → Add marketplace if available and enter ${marketplace}. For the Codex CLI, run ${codexMarketplaceAdd}. Verify registration with codex plugin marketplace list.
+• Claude Code: Enter the slash command ${claudeMarketplaceAdd} in an interactive Claude Code session. Verify the source in /plugin → Marketplaces.
+• Other apps: If this app supports adding a GitHub plugin marketplace, use its marketplace settings with the repository above. If it lacks marketplace support, explain which options it supports and point me to https://acuity.institute/skills/docs/ for individual skills.
+
+If I need to complete a step in the app, tell me exactly what to click or enter. Confirm registration only after you can see acuity-skills in the app’s marketplace list. Leave plugin installation and service sign-in for when I choose an extension.`;
+
 export const release = '85a109a4483787c585d192b76b647bd19cb5ce2e';
 const library = { name: 'acuity-library', url: 'https://library-mcp.acuity.institute/mcp', auth: 'Public' };
 const texts = { name: 'sacred-texts', url: 'https://texts.acuity.institute/mcp', auth: 'Acuity.Auth' };

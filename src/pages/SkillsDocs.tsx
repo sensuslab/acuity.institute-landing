@@ -1,7 +1,15 @@
 import { useEffect } from 'react';
 import { ArrowLeft, Download, Hexagon } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { extensions, marketplace, download, release, skillCommand } from '../data/extensions';
+import {
+  claudeMarketplaceAdd,
+  codexMarketplaceAdd,
+  download,
+  extensions,
+  marketplace,
+  release,
+  skillCommand,
+} from '../data/extensions';
 import CopyButton from '../components/PromptCopyButton';
 import '../components/library.css';
 import './libraryMcp.css';
@@ -58,16 +66,15 @@ export default function SkillsDocs() {
           npm and run the extension’s npx command in a terminal. Review the installation destination before
           confirming. Configure any needed servers separately.
         </p>
-        <h2>Codex and Claude Code plugins</h2>
+        <h2 id="marketplace">Add the marketplace to Codex or Claude Code</h2>
         <p>
-          Use a version with plugin support. Clone the marketplace with Git, then work from the cloned folder.
+          Use a version with plugin support. Add the GitHub repository once and look for{' '}
+          <code>acuity-skills</code> in your app’s marketplace list.
         </p>
-        <Command text={'git clone ' + marketplace + '.git'} />
-        <Command text="cd acuity-skills" />
-        <p>Register the marketplace once. For Codex, run this in your terminal.</p>
-        <Command text="codex plugin marketplace add ." />
-        <p>For Claude Code, open it in the cloned folder and enter this command inside Claude Code.</p>
-        <Command text="/plugin marketplace add ." />
+        <p>For Codex, use the Plugins menu or run this command in your terminal.</p>
+        <Command text={codexMarketplaceAdd} />
+        <p>For Claude Code, enter this command inside an interactive Claude Code session.</p>
+        <Command text={claudeMarketplaceAdd} />
         <p>
           Choose the corresponding install command below. Restart your session after installation. If a server
           is already bundled and enabled, skip manual configuration.
