@@ -3,6 +3,35 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { parseHTML } from 'linkedom';
 import JSZip from 'jszip';
+import { build } from 'esbuild';
+
+test('Setup prompts separate registration from installing the selected GitHub skill', async () => {
+  const outfile = 'node_modules/.cache/skills-prompts.mjs';
+  await build({ entryPoints: ['src/data/extensions.ts'], outfile, bundle: true, format: 'esm', platform: 'node', packages: 'external' });
+  const { extensions, marketplacePrompt, setupPrompt } = await import('../' + outfile);
+  const repo = 'ethanjamesfarrell/acuity-skills';
+  const raw = `https://raw.githubusercontent.com/${repo}/main`;
+  assert.ok(marketplacePrompt.includes(`npx -y skills add ${repo} --list`));
+  assert.ok(marketplacePrompt.includes(`${raw}/README.md`));
+  assert.doesNotMatch(marketplacePrompt, /plugin (add|install) /);
+  for (const item of extensions) {
+    if (!item.skill) {
+      assert.equal(setupPrompt(item), '');
+      continue;
+    }
+    const { id, plugin, servers } = item.skill;
+    const zip = id === 'acuity-sacred-texts' ? 'sacred-texts' : id;
+    for (const [question] of item.examples) {
+      const prompt = setupPrompt(item, question);
+      for (const expected of [
+        `codex plugin add ${plugin}@acuity-skills`, `/plugin install ${plugin}@acuity-skills`,
+        `npx skills add "https://github.com/${repo}" --skill "${id}" -g`,
+        `${raw}/dist/${zip}.zip`, `${raw}/skills/${id}/SKILL.md`, question,
+        ...servers.flatMap(server => [server.url, server.probe]),
+      ]) assert.ok(prompt.includes(expected), `${id}: missing ${expected}`);
+    }
+  }
+});
 
 test('Marketplace separates example chats from installation and matches the six published skill archives', async () => {
   const page = path => parseHTML(readFileSync('dist/skills/' + path + 'index.html', 'utf8')).document;

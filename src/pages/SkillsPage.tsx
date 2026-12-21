@@ -292,7 +292,7 @@ function Card({ item }: { item: Extension }) {
       <p>{item.description}</p>
       <Access item={item} />
       <div className="skill-buttons">
-        {live && <CopyButton primary label="Copy prompt" text={setupPrompt(item)} />}
+        {live && <CopyButton primary label="Copy prompt" text={setupPrompt(item, question)} />}
         <button
           onClick={() => {
             dialog.current?.showModal();
@@ -463,7 +463,7 @@ export default function SkillsPage() {
                 Browse extensions <ArrowRight size={15} />
               </a>
             </div>
-            <p className="skills-hero-note">Paste the prompt into Codex or Claude Code to get started.</p>
+            <p className="skills-hero-note">Paste the prompt into your AI assistant to add or browse the collection.</p>
           </div>
           <HeroSpotlight />
         </section>
@@ -522,8 +522,8 @@ export default function SkillsPage() {
             <li>
               <h3>2. Start a chat</h3>
               <p>
-                Choose Copy prompt and paste it into your AI assistant. It can try the skill for this chat.
-                Ask to install it if you want to keep it. If you already have it, use Copy question instead.
+                Paste the copied prompt into your AI assistant. It asks to install the skill or use it in this
+                chat if installation isn’t available. Already installed? Use Copy question instead.
               </p>
             </li>
             <li>
