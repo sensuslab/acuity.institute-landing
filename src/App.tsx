@@ -6,6 +6,8 @@ import { setFilmOverlayActive } from './components/filmOverlay';
 const HomePage = lazy(() => import('./pages/HomePage'));
 const LibraryPage = lazy(() => import('./components/LibraryPage'));
 const FeedbackPage = lazy(() => import('./pages/FeedbackPage'));
+const SkillsDocs = lazy(() => import('./pages/SkillsDocs'));
+const SkillsPage = lazy(() => import('./pages/SkillsPage'));
 const LibraryMcpPage = lazy(() => import('./pages/LibraryMcpPage'));
 const LibraryTimelinePage = lazy(() => import('./pages/LibraryTimelinePage'));
 const Navigation = lazy(() => import('./components/Navigation'));
@@ -65,6 +67,16 @@ export default function App() {
       <RoutePosition />
       <Routes>
         <Route path="/" element={libraryHost ? <LibraryEntry /> : <Suspense fallback={<main id="main" className="min-h-screen bg-void p-12 text-starlight">Loading Acuity Institute…</main>}><HomePage /></Suspense>} />
+        <Route path="/skills/docs" element={
+          <Suspense fallback={<main id="main" className="min-h-screen bg-void p-12 text-starlight">Opening installation guide…</main>}>
+            <SkillsDocs />
+          </Suspense>
+        } />
+        <Route path="/skills" element={
+          <Suspense fallback={<main id="main" className="min-h-screen bg-void p-12 text-starlight">Opening extensions…</main>}>
+            <SkillsPage />
+          </Suspense>
+        } />
         <Route path="/library" element={<LibraryEntry />} />
         <Route path="/library/mcp" element={
           <Suspense fallback={<main id="main" className="min-h-screen bg-[#09090f] p-12 text-starlight">Opening the Library connection guide…</main>}>

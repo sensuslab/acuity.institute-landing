@@ -1,3 +1,4 @@
+import SkillsDocs from '../src/pages/SkillsDocs';
 import { renderToString } from 'react-dom/server';
 import metadata from '../src/data/pageMetadata.json';
 import { StaticRouter } from 'react-router-dom/server.js';
@@ -9,11 +10,14 @@ import AgentPage from '../src/pages/AgentPage';
 import CodexPage from '../src/pages/CodexPage';
 import LibraryPage from '../src/pages/LibraryPage';
 import LibraryMcpPage from '../src/pages/LibraryMcpPage';
+import SkillsPage from '../src/pages/SkillsPage';
 import SearchPage from '../src/pages/SearchPage';
 import ToolsIndex from '../src/pages/ToolsIndex';
 import WisdomVaultPage from '../src/pages/WisdomVaultPage';
 
 export const pages = [
+  { ...metadata['/skills/docs/'], component: SkillsDocs, libraryShell: true },
+  { ...metadata['/skills/'], component: SkillsPage, libraryShell: true },
   { ...metadata['/library/mcp/'], component: LibraryMcpPage, libraryShell: true },
   { ...metadata['/tools/'], component: ToolsIndex },
   { ...metadata['/tools/agent/'], component: AgentPage },

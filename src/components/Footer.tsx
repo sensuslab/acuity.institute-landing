@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom';
 
 const FOOTER_LINKS = [
   { label: 'Library', href: '/library/' },
+  { label: 'AI extensions', href: '/skills/' },
   { label: 'About', href: '/about/' },
   { label: 'Contact', href: '/#contact' },
   { label: 'Feedback on Acuity', href: '/feedback/' },
