@@ -14,28 +14,36 @@ export const marketplace = `https://github.com/${marketplaceRepository}`;
 export const codexMarketplaceAdd = `codex plugin marketplace add "${marketplace}"`;
 export const claudeMarketplaceAdd = `/plugin marketplace add ${marketplaceRepository}`;
 
-export const marketplacePrompt = `Help me add Acuity.Institute Skills as a plugin marketplace in the app I’m using. The official repository is ${marketplace} and the marketplace name is acuity-skills. Register the source so I can browse the collection and choose individual plugins later.
+const raw = `https://raw.githubusercontent.com/${marketplaceRepository}/main`;
+const target = `Use the tools actually available in my target app, not a temporary sandbox. Check for an existing setup from this source first. Reuse it; don’t overwrite unrelated settings. If a step needs my approval or interaction, give me the exact action. Never ask for secrets in chat.`;
+const register = `Codex CLI: ${codexMarketplaceAdd}
+Claude Code CLI: claude plugin marketplace add ${marketplaceRepository}
+Inside Claude Code instead: ${claudeMarketplaceAdd}`;
 
-Identify my app and check whether acuity-skills is already registered. Use only the instructions for that app:
+export const marketplacePrompt = `Register acuity-skills for my user account in this app from ${marketplace}. This is a GitHub source, not a public store listing. Let me choose plugins later; don’t install them or sign me in yet.
 
-• Codex: Use Plugins → Add marketplace if available and enter ${marketplace}. For the Codex CLI, run ${codexMarketplaceAdd}. Verify registration with codex plugin marketplace list.
-• Claude Code: Enter the slash command ${claudeMarketplaceAdd} in an interactive Claude Code session. Verify the source in /plugin → Marketplaces.
-• Other apps: If this app supports adding a GitHub plugin marketplace, use its marketplace settings with the repository above. If it lacks marketplace support, explain which options it supports and point me to https://acuity.institute/skills/docs/ for individual skills.
+${target}
 
-If I need to complete a step in the app, tell me exactly what to click or enter. Confirm registration only after you can see acuity-skills in the app’s marketplace list. Leave plugin installation and service sign-in for when I choose an extension.`;
+Use only the matching command or the app’s native GitHub marketplace import:
+${register}
+Verify the source and available plugins in the app’s marketplace list (codex plugin marketplace list or claude plugin marketplace list). If remote registration fails and local sources are supported, clone the repo to a persistent location and register that folder instead.
+
+If registration isn’t supported or fails, let me browse here instead. List skills with npx -y skills add ${marketplaceRepository} --list or read ${raw}/README.md and ${marketplace}/tree/main/skills. If blocked, ask me to upload the README. Summarize the available skills and ask which one I want. After I choose, install only that complete skills/<name>/ folder with npx skills add ${marketplaceRepository} --skill <name> or native file import. If limited to chat, read skills/<name>/SKILL.md and its references from GitHub or my upload. Clearly distinguish browsing, chat-only use and verified registration.`;
 
 export const release = '85a109a4483787c585d192b76b647bd19cb5ce2e';
-const library = { name: 'acuity-library', url: 'https://library-mcp.acuity.institute/mcp', auth: 'Public' };
-const texts = { name: 'sacred-texts', url: 'https://texts.acuity.institute/mcp', auth: 'Acuity.Auth' };
+const library = { name: 'acuity-library', url: 'https://library-mcp.acuity.institute/mcp', auth: 'Public', probe: 'get_library_stats' };
+const texts = { name: 'sacred-texts', url: 'https://texts.acuity.institute/mcp', auth: 'Acuity.Auth', probe: 'list_traditions' };
 const harmony = {
   name: 'lumenharmony',
   url: 'https://lumenharmony-production.up.railway.app/mcp',
   auth: 'Acuity.Auth',
+  probe: 'get_medbuilder_options',
 };
 const sky = {
   name: 'myaeon',
   url: 'https://myaeon.acuity.institute/agent/mcp',
   auth: 'API key',
+  probe: 'get_sky for a specific date',
   optional: true,
 };
 
@@ -418,8 +426,8 @@ export const extensions: Extension[] = [
 ];
 
 export const needsAuth = (item: Extension) => item.skill?.servers.some((server) => server.auth !== 'Public');
-export const download = (id: string) =>
-  '/skills/downloads/' + (id === 'acuity-sacred-texts' ? 'sacred-texts' : id) + '.zip';
+const archive = (id: string) => (id === 'acuity-sacred-texts' ? 'sacred-texts' : id) + '.zip';
+export const download = (id: string) => '/skills/downloads/' + archive(id);
 export function skillCommand(action: 'use' | 'add', id: string) {
   return `npx skills ${action} "${marketplace}" --skill "${id}"`;
 }
@@ -427,16 +435,39 @@ export function skillCommand(action: 'use' | 'add', id: string) {
 export function setupPrompt(item: Extension, question = item.examples[0][0]) {
   const skill = item.skill;
   if (!skill) return '';
-  return `Use ${item.name} for this question: ${question}
+  const { id, servers } = skill;
+  const plugin = `${skill.plugin}@acuity-skills`;
+  const folder = `skills/${id}`;
+  const zip = `${raw}/dist/${archive(id)}`;
+  const connections = servers.map(server => {
+    const auth = server === sky ? 'optional; only on request, use Acuity.Auth or a securely stored bearer key' : server.auth;
+    return `${server.name}: ${server.url} (${auth}). Test with ${server.probe}.`;
+  });
+  return `Install only ${item.name} (${id}) for me in this app from ${marketplace}, then use it for the question below. Don’t search a public store.
+${target}
 
-${skill.guidance}
+Try the first supported route. If it fails, check for partial success before trying the next. Stop installing once the app recognizes the skill.
 
-If the skill is already available, use it. Otherwise, if you can run commands, run:
-${skillCommand('use', skill.id)}
-Read the complete output, saving it to a temporary file first if necessary. Follow the skill instructions for this request and resolve relative paths from the supporting-files directory it provides.
+1. For plugin hosts, register the GitHub source once if missing:
+${register}
+Then install ${plugin} using the corresponding command:
+Codex: codex plugin add ${plugin}
+Claude Code CLI: claude plugin install ${plugin} --scope user
+Inside Claude Code instead: /plugin install ${plugin}
 
-Only if I ask for a lasting installation, run:
-${skillCommand('add', skill.id)}
+2. With a terminal in the target environment, use the standalone skill:
+${skillCommand('add', id)} -g
+Target only this agent (append -a codex or -a claude-code where applicable). If cloning fails, use a local checkout in place of the URL or continue below.
 
-If you cannot run commands or reach a required service, explain what is available and guide me through the remaining steps at https://acuity.institute/skills/docs/#${skill.id}. Never ask for private keys or passwords in chat.`;
+3. For native skill import, use ${zip}
+Alternatively copy the entire ${marketplace}/tree/main/${folder} directory into the app’s user skills folder. Preserve ${id}/SKILL.md and all supporting files. If only I can import, give me the download link and the shortest supported steps to enable it.
+
+4. If persistent installation isn’t available (including chat-only ChatGPT, Claude or Grok), use it here now. Fetch and read ${raw}/${folder}/SKILL.md and resolve referenced files relative to that folder. Alternatively read the output of ${skillCommand('use', id)} or ask me to upload the ZIP or extracted files if access is blocked. For projects that support files, offer reusable project instructions pointing to the uploaded guide.
+
+Verify installation in the app’s enabled skills or plugins after any required reload. Report installed, chat-only or blocked, with evidence and any remaining step. A download alone isn’t installation.
+${connections.length ? `Check each available MCP tool separately. Reuse bundled connections or configure Streamable HTTP where supported; use browser sign-in for Acuity.Auth.\n${connections.join('\n')}` : skill.check}
+${id === 'myaeon' ? 'Use offline explanations by default. Don’t predict the future.' : skill.limits} Never claim live results you couldn’t verify.
+
+Question: ${question}
+${skill.guidance}`;
 }
