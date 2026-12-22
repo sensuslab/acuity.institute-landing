@@ -1,6 +1,43 @@
 .library-shell.skills {
   background: radial-gradient(ellipse 50% 460px at 76% 270px, #211c30 0%, transparent 95%), var(--ink);
 }
+.skills-nav {
+  gap: 24px;
+}
+.skills-nav-start {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  min-width: 0;
+}
+@media (max-width: 700px) {
+  .skills-nav {
+    flex-wrap: wrap;
+    gap: 12px 14px;
+    padding: 18px 20px;
+  }
+  .skills-nav-start {
+    gap: 14px;
+  }
+  .library-shell .skills-nav a.acuity-auth-btn {
+    min-height: 38px;
+    padding: 0 11px;
+    font-size: 11px;
+    gap: 6px;
+  }
+  .skills-nav .library-brand {
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    gap: 8px;
+  }
+  .skills-nav .library-brand small {
+    font-size: 7px;
+    letter-spacing: 0.28em;
+  }
+  .skills-nav nav {
+    margin-left: auto;
+  }
+}
 .skills main {
   width: min(1190px, 100% - 96px);
 }

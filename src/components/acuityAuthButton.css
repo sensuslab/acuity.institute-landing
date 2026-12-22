@@ -1,0 +1,51 @@
+.acuity-auth-btn,
+.library-shell a.acuity-auth-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 15px;
+  border: 1px solid var(--gold, var(--color-gold, #d4a843));
+  border-radius: 5px;
+  background: var(--gold, var(--color-gold, #d4a843));
+  color: #18140e;
+  font: 600 12px/1 Inter, system-ui, sans-serif;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s, transform 0.15s;
+}
+
+.acuity-auth-btn--compact,
+.library-shell a.acuity-auth-btn--compact {
+  min-height: 36px;
+  padding: 0 12px;
+  gap: 6px;
+  font-size: 11px;
+}
+
+.acuity-auth-btn:hover,
+.library-shell a.acuity-auth-btn:hover {
+  background: #f3dca7;
+  border-color: #f3dca7;
+  color: #09090f;
+  box-shadow: 0 0 18px rgba(212, 168, 67, 0.28);
+}
+
+.acuity-auth-btn:active,
+.library-shell a.acuity-auth-btn:active {
+  transform: translateY(1px);
+}
+
+.acuity-auth-btn:focus-visible,
+.library-shell a.acuity-auth-btn:focus-visible {
+  outline: 2px solid #e8c96a;
+  outline-offset: 3px;
+}
+
+.acuity-auth-btn svg {
+  flex: none;
+  color: currentColor;
+}

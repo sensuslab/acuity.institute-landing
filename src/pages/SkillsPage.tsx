@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import CopyButton from '../components/PromptCopyButton';
+import AcuityAuthButton from '../components/AcuityAuthButton';
 import { extensions, marketplacePrompt, needsAuth, setupPrompt, type Extension } from '../data/extensions';
 import '../components/library.css';
 import './libraryMcp.css';
@@ -428,13 +429,16 @@ export default function SkillsPage() {
       <a className="library-skip" href="#browse">
         Skip to extensions
       </a>
-      <header className="library-nav">
-        <Link className="library-brand" to="/">
-          <Hexagon size={22} strokeWidth={1.2} />
-          <span>
-            ACUITY <small>INSTITUTE</small>
-          </span>
-        </Link>
+      <header className="library-nav skills-nav">
+        <div className="skills-nav-start">
+          <AcuityAuthButton />
+          <Link className="library-brand" to="/">
+            <Hexagon size={22} strokeWidth={1.2} />
+            <span>
+              ACUITY <small>INSTITUTE</small>
+            </span>
+          </Link>
+        </div>
         <nav aria-label="Extensions navigation">
           <Link to="/skills/docs/">Installation guide</Link>
           <Link className="library-home" to="/library/">

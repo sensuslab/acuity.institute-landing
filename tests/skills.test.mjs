@@ -39,6 +39,15 @@ test('Marketplace separates example chats from installation and matches the six 
   const docs = page('docs/');
   assert.equal(catalog.querySelector('link[rel=canonical]').href, 'https://acuity.institute/skills/');
   assert.equal(docs.querySelector('link[rel=canonical]').href, 'https://acuity.institute/skills/docs/');
+  const authLink = catalog.querySelector('header a.acuity-auth-btn');
+  assert.ok(authLink, 'Expected Acuity.Auth button in /skills header');
+  assert.equal(authLink.getAttribute('href'), 'https://auth.acuity.institute');
+  assert.ok(authLink.textContent.includes('Acuity.Auth'));
+  assert.equal(authLink.getAttribute('target'), '_blank');
+  assert.equal(authLink.getAttribute('rel'), 'noopener noreferrer');
+  assert.ok(authLink.querySelector('svg'), 'Expected padlock icon in Acuity.Auth button');
+  assert.equal(catalog.querySelector('header .skills-nav-start > a'), authLink, 'Expected Acuity.Auth button first in top-left header group');
+  assert.equal(docs.querySelector('.acuity-auth-btn'), null, 'Acuity.Auth button should only appear on /skills in this update');
   const hero = catalog.querySelector('.skills-hero');
   assert.equal(hero.querySelector('.mcp-action').textContent, 'Copy marketplace setup prompt');
   assert.ok(hero.querySelector('.hero-question').textContent);
