@@ -16480,6 +16480,182 @@
     }
   },
   {
+    "id": "dariot-introduction-to-the-judgement-of-the-starres-1598",
+    "title": "A Briefe and Most Easie Introduction to the Astrologicall Judgement of the Starres",
+    "author": "Claude Dariot",
+    "translator": "Fabian Wither",
+    "language": "English",
+    "period": "1598",
+    "editionNote": "London: printed by Thomas Purfoot. The title page says the translation by F. W. was lately renewed and in some places augmented by G. C., and a later page names Fabian Wither. The text dates a calculation to 24 April 1598.",
+    "description": "An English introduction to judging questions from the stars, written by the physician Claude Dariot and translated by Fabian Wither. G. C. renewed, augmented and amended the translation, and a short treatise of mathematical physic is annexed. The book uses 24 April 1598 as a worked example.",
+    "rights": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The edition dates itself to 1598 and is in the public domain. Rights notices in a particular digital copy can still vary by country.",
+    "tags": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "rightsMetadata": {
+      "status": "public_domain",
+      "notes": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The edition dates itself to 1598 and is in the public domain. Rights notices in a particular digital copy can still vary by country.",
+      "personal_use": "allowed",
+      "download": "allowed",
+      "redistribution": "subject_to_source_terms",
+      "mcp_use": "personal_use"
+    },
+    "pages": 246,
+    "subtitle": "",
+    "collection": "Astrology and Cosmology",
+    "sourceUrl": "",
+    "accent": "gold",
+    "categoryKey": "Esoteric/Astrology and Cosmology",
+    "categoryPath": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "categoryLabel": "Esoteric / Astrology and Cosmology",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/109338cf6100065f07380f0bd00fb6dccd42c0198edef02e18a5c144d9f9edf9.pdf",
+        "bytes": 23697400,
+        "sha256": "109338cf6100065f07380f0bd00fb6dccd42c0198edef02e18a5c144d9f9edf9"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/3813176f41af4587b8b891fc5d2ed889268588982a128c2b939bff710bbc4661.epub",
+        "bytes": 85574889,
+        "sha256": "3813176f41af4587b8b891fc5d2ed889268588982a128c2b939bff710bbc4661"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/109338cf6100065f07380f0bd00fb6dccd42c0198edef02e18a5c144d9f9edf9.pdf",
+    "pdfBytes": 23697400,
+    "epub": "https://assets.acuity.institute/library/assets/3813176f41af4587b8b891fc5d2ed889268588982a128c2b939bff710bbc4661.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
+    "id": "raphael-manual-of-astrology-1828",
+    "title": "A Manual of Astrology, or The Book of the Stars",
+    "author": "Raphael",
+    "language": "English",
+    "period": "1828",
+    "editionNote": "The Brigham Young University stamp on this copy is dated 1828. Digitized by the Internet Archive as manualofastrolog00raph. The PDF metadata names the author Raphael, 1795-1832.",
+    "description": "A manual of the celestial science by Raphael, covering the antiquity of astrology, the system of the universe, the twelve signs, the houses, the planetary orbs and the fixed stars, and the art of foretelling events from the heavenly bodies. The copy is illustrated with diagrams.",
+    "rights": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The copy is identified as the 1828 manual, so this edition is in the public domain in the United States. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/manualofastrolog00raph",
+    "tags": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "rightsMetadata": {
+      "status": "public_domain",
+      "notes": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The copy is identified as the 1828 manual, so this edition is in the public domain in the United States. Rights can vary by country.",
+      "personal_use": "allowed",
+      "download": "allowed",
+      "redistribution": "subject_to_source_terms",
+      "mcp_use": "personal_use"
+    },
+    "pages": 276,
+    "subtitle": "",
+    "translator": null,
+    "collection": "Astrology and Cosmology",
+    "accent": "gold",
+    "categoryKey": "Esoteric/Astrology and Cosmology",
+    "categoryPath": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "categoryLabel": "Esoteric / Astrology and Cosmology",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/c4223a0e18dad127460404e2ec91278e5314a0284e8e7f89fe39b4088af0cd0a.pdf",
+        "bytes": 18416129,
+        "sha256": "c4223a0e18dad127460404e2ec91278e5314a0284e8e7f89fe39b4088af0cd0a"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/d3037706f751da72c0c803149dcaa197cf721d3a762f477a87b13493bc3818e5.epub",
+        "bytes": 17338636,
+        "sha256": "d3037706f751da72c0c803149dcaa197cf721d3a762f477a87b13493bc3818e5"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/c4223a0e18dad127460404e2ec91278e5314a0284e8e7f89fe39b4088af0cd0a.pdf",
+    "pdfBytes": 18416129,
+    "epub": "https://assets.acuity.institute/library/assets/d3037706f751da72c0c803149dcaa197cf721d3a762f477a87b13493bc3818e5.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
+    "id": "sibly-celestial-science-1817",
+    "title": "A New and Complete Illustration of the Celestial Science of Astrology",
+    "author": "Ebenezer Sibly",
+    "language": "English",
+    "period": "Late eighteenth century",
+    "editionNote": "Twelfth edition, London, 1817. The PDF is the UCLA copy digitized for the Internet Archive. The EPUB is the Archive’s reading edition of that scan.",
+    "description": "The 1817 edition of Ebenezer Sibly’s illustrated work in four parts, covering astrological principles, nativities, horary questions, and occult subjects. The volume includes worked examples, charts, and engravings.",
+    "rights": "The 1817 edition is in the public domain. The source scan and reading EPUB are from the Internet Archive. Acuity.Institute curates this edition for personal use, download and attributed extracts. Acuity.Institute claims no ownership, copyright or licensing authority. Preserve the source and edition notices and consult the original terms for redistribution.",
+    "sourceUrl": "https://archive.org/details/newcompleteillus00sibl",
+    "tags": [
+      "history of astrology",
+      "natal astrology",
+      "horary astrology",
+      "occult sciences"
+    ],
+    "rightsMetadata": {
+      "status": "public_domain",
+      "notes": "The 1817 edition is in the public domain. The source scan and reading EPUB are from the Internet Archive. Acuity.Institute curates this edition for personal use, download and attributed extracts. Acuity.Institute claims no ownership, copyright or licensing authority. Preserve the source and edition notices and consult the original terms for redistribution.",
+      "personal_use": "allowed",
+      "download": "allowed",
+      "redistribution": "subject_to_source_terms",
+      "mcp_use": "personal_use"
+    },
+    "pages": 1136,
+    "subtitle": "",
+    "translator": null,
+    "collection": "Astrology and Cosmology",
+    "accent": "gold",
+    "categoryKey": "Esoteric/Astrology and Cosmology",
+    "categoryPath": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "categoryLabel": "Esoteric / Astrology and Cosmology",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/6baf1d18336f5b1a9fd670b2254b60127d579e3291e8d047f4d91bb08525346a.pdf",
+        "bytes": 65488270,
+        "sha256": "6baf1d18336f5b1a9fd670b2254b60127d579e3291e8d047f4d91bb08525346a"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/ac601bd6a4712547e8db9a53e6e9009d585cd2dd96fe8bbe6bb79be07f123f1a.epub",
+        "bytes": 15407751,
+        "sha256": "ac601bd6a4712547e8db9a53e6e9009d585cd2dd96fe8bbe6bb79be07f123f1a"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/6baf1d18336f5b1a9fd670b2254b60127d579e3291e8d047f4d91bb08525346a.pdf",
+    "pdfBytes": 65488270,
+    "epub": "https://assets.acuity.institute/library/assets/ac601bd6a4712547e8db9a53e6e9009d585cd2dd96fe8bbe6bb79be07f123f1a.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
     "id": "guyon-short-easy-method-brooke-1775",
     "title": "A Short and Easy Method of Prayer",
     "author": "Madame Guyon",
@@ -16546,6 +16722,64 @@
       "notes": "The Library curates editions from the Internet Archive and similar open-access repositories. This edition is available for personal use and download. Sharing and redistribution are subject to the original source terms. Acuity.Institute acts as curator and claims no ownership, copyright or licensing authority over the source material. Retain original credits and licence notices. Public-domain historical edition. Source credit and notices are retained.",
       "mcp_use": "personal_use"
     }
+  },
+  {
+    "id": "robson-students-text-book-of-astrology-1922",
+    "title": "A Students' Text-Book of Astrology",
+    "author": "Vivian E. Robson",
+    "language": "English",
+    "period": "1922",
+    "editionNote": "First edition, 1922. London: Cecil Palmer, Oakley House, Bloomsbury Street. The preface is signed at 48 Flanders Mansions, Bedford Park, London, 6 June 1922.",
+    "description": "Vivian E. Robson's first textbook of practical astrology, written while he was editor of Modern Astrology. The preface thanks Clifford Bax, J. Harrap and the author's wife, and is dated 6 June 1922.",
+    "rights": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The title page states first edition 1922. Publication in 1922 places this edition in the public domain in the United States. Rights can vary by country.",
+    "tags": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "rightsMetadata": {
+      "status": "public_domain",
+      "notes": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The title page states first edition 1922. Publication in 1922 places this edition in the public domain in the United States. Rights can vary by country.",
+      "personal_use": "allowed",
+      "download": "allowed",
+      "redistribution": "subject_to_source_terms",
+      "mcp_use": "personal_use"
+    },
+    "pages": 260,
+    "subtitle": "",
+    "translator": null,
+    "collection": "Astrology and Cosmology",
+    "sourceUrl": "",
+    "accent": "gold",
+    "categoryKey": "Esoteric/Astrology and Cosmology",
+    "categoryPath": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "categoryLabel": "Esoteric / Astrology and Cosmology",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/1a2abece9212a9d87062f9eaee11eb8d621494e726746936dbb79dc2062570d9.pdf",
+        "bytes": 10067332,
+        "sha256": "1a2abece9212a9d87062f9eaee11eb8d621494e726746936dbb79dc2062570d9"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/3d4f9bfba17bca8bb824109124bb92d3bcb5218ec0d6b7549edb0551a7a875c7.epub",
+        "bytes": 3484447,
+        "sha256": "3d4f9bfba17bca8bb824109124bb92d3bcb5218ec0d6b7549edb0551a7a875c7"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/1a2abece9212a9d87062f9eaee11eb8d621494e726746936dbb79dc2062570d9.pdf",
+    "pdfBytes": 10067332,
+    "epub": "https://assets.acuity.institute/library/assets/3d4f9bfba17bca8bb824109124bb92d3bcb5218ec0d6b7549edb0551a7a875c7.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
   },
   {
     "id": "james-suggestion-about-mysticism-1910",
@@ -17443,6 +17677,114 @@
       "notes": "The Library curates editions from the Internet Archive and similar open-access repositories. This edition is available for personal use and download. Sharing and redistribution are subject to the original source terms. Acuity.Institute acts as curator and claims no ownership, copyright or licensing authority over the source material. Retain original credits and licence notices. Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
       "mcp_use": "personal_use"
     }
+  },
+  {
+    "id": "ramesey-astrologia-restaurata-1653",
+    "title": "Astrologia Restaurata, or Astrologie Restored",
+    "subtitle": "An introduction to the general and chief part of the language of the stars, in four books",
+    "author": "William Ramesey",
+    "language": "English",
+    "period": "1653",
+    "editionNote": "London: printed by R. W., 1653. The supplied PDF metadata gives the author as William Ramesey, 1627 to 1675 or 1676.",
+    "description": "William Ramesey's introduction to the language of the stars, in four books, printed in London in 1653. The title presents it as a restoration of astrology among the heavenly sciences.",
+    "rights": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The imprint is London, 1653, so this edition is in the public domain. Rights can vary by country.",
+    "tags": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "rightsMetadata": {
+      "status": "public_domain",
+      "notes": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The imprint is London, 1653, so this edition is in the public domain. Rights can vary by country.",
+      "personal_use": "allowed",
+      "download": "allowed",
+      "redistribution": "subject_to_source_terms",
+      "mcp_use": "personal_use"
+    },
+    "pages": 150,
+    "translator": null,
+    "collection": "Astrology and Cosmology",
+    "sourceUrl": "",
+    "accent": "gold",
+    "categoryKey": "Esoteric/Astrology and Cosmology",
+    "categoryPath": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "categoryLabel": "Esoteric / Astrology and Cosmology",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/27757b5cd945565a5cc5d101d1a9b1efda2d5525aea0ef8a669f4f63fbc6dbc5.pdf",
+        "bytes": 26148353,
+        "sha256": "27757b5cd945565a5cc5d101d1a9b1efda2d5525aea0ef8a669f4f63fbc6dbc5"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/d3baf30266884e5a6e7b4a7d775a6c1c95c1172fefb99288357529f13250624d.epub",
+        "bytes": 37402729,
+        "sha256": "d3baf30266884e5a6e7b4a7d775a6c1c95c1172fefb99288357529f13250624d"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/27757b5cd945565a5cc5d101d1a9b1efda2d5525aea0ef8a669f4f63fbc6dbc5.pdf",
+    "pdfBytes": 26148353,
+    "epub": "https://assets.acuity.institute/library/assets/d3baf30266884e5a6e7b4a7d775a6c1c95c1172fefb99288357529f13250624d.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
+    "id": "sepharial-how-to-make-and-read-your-own-horoscope",
+    "title": "Astrology: How to Make and Read Your Own Horoscope",
+    "author": "Sepharial",
+    "language": "English",
+    "period": "1920",
+    "editionNote": "Chicago: Advanced Thought Publishing Co., 216 West Austin Avenue. Copyright 1920. Project Gutenberg ebook 46963, released 25 September 2014. The preface is to the revised and enlarged edition.",
+    "description": "A short practical manual by Sepharial on casting and reading a horoscope, revised and enlarged after two earlier editions had sold out. This copy is the Project Gutenberg ebook 46963, from the 1920 Chicago edition of Advanced Thought Publishing Company.",
+    "rights": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The book states \"Copyright, 1920, Chicago, Ill.\" Project Gutenberg ebook 46963 says this electronic edition is made from a print edition not protected by United States copyright law, and that its licence applies to the trademark. Rights outside the United States can vary.",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/46963",
+    "tags": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "rightsMetadata": {
+      "status": "public_domain",
+      "notes": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The book states \"Copyright, 1920, Chicago, Ill.\" Project Gutenberg ebook 46963 says this electronic edition is made from a print edition not protected by United States copyright law, and that its licence applies to the trademark. Rights outside the United States can vary.",
+      "personal_use": "allowed",
+      "download": "allowed",
+      "redistribution": "subject_to_source_terms",
+      "mcp_use": "personal_use"
+    },
+    "primaryFormat": "epub",
+    "subtitle": "",
+    "translator": null,
+    "collection": "Astrology and Cosmology",
+    "accent": "gold",
+    "categoryKey": "Esoteric/Astrology and Cosmology",
+    "categoryPath": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "categoryLabel": "Esoteric / Astrology and Cosmology",
+    "assets": [
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/f242918d73f7e92ca5cadb96a5fbd68ae7da0b5eaba20feb9631d951ce4f9e6c.epub",
+        "bytes": 250161,
+        "sha256": "f242918d73f7e92ca5cadb96a5fbd68ae7da0b5eaba20feb9631d951ce4f9e6c"
+      }
+    ],
+    "epub": "https://assets.acuity.institute/library/assets/f242918d73f7e92ca5cadb96a5fbd68ae7da0b5eaba20feb9631d951ce4f9e6c.epub",
+    "capabilities": {
+      "pdf": false,
+      "ebook": true,
+      "present": false
+    },
+    "kind": "book",
+    "overviews": []
   },
   {
     "id": "asvaghosha-awakening-of-faith-suzuki-1900",
@@ -22364,6 +22706,64 @@
     }
   },
   {
+    "id": "bonatti-anima-astrologiae-coley-1886",
+    "title": "The Astrologer's Guide",
+    "subtitle": "Anima Astrologiae",
+    "author": "Guido Bonatti and Girolamo Cardano",
+    "translator": "Henry Coley",
+    "language": "English",
+    "period": "Latin considerations, English edition 1675",
+    "editionNote": "London: George Redway, 1886. The title page names Bonatti as Guido Bonatus and Cardano as Jerom Cardan, and says the text was first republished from a unique copy of the 1675 edition edited by William Lilly. Internet Archive identifier astrologersguide00lill.",
+    "description": "The 146 considerations of the astrologer Guido Bonatus, translated from Latin by Henry Coley, together with aphorisms from the seven segments of Girolamo Cardano of Milan. William Lilly selected the two works for publication in 1675. This is the 1886 London republication, with notes and a preface by Wm. C. Eldon Serjeant.",
+    "rights": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The title page gives the English publication as 1675 and this reprint as 1886, so this edition is in the public domain in the United States. Rights can vary by country.",
+    "sourceUrl": "https://archive.org/details/astrologersguide00lill",
+    "tags": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "rightsMetadata": {
+      "status": "public_domain",
+      "notes": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The title page gives the English publication as 1675 and this reprint as 1886, so this edition is in the public domain in the United States. Rights can vary by country.",
+      "personal_use": "allowed",
+      "download": "allowed",
+      "redistribution": "subject_to_source_terms",
+      "mcp_use": "personal_use"
+    },
+    "pages": 184,
+    "collection": "Astrology and Cosmology",
+    "accent": "gold",
+    "categoryKey": "Esoteric/Astrology and Cosmology",
+    "categoryPath": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "categoryLabel": "Esoteric / Astrology and Cosmology",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/12d69fbb2342b41e0d4a35fced370ef6bf6831d972aeee52a4f8056958c4ff8e.pdf",
+        "bytes": 11107728,
+        "sha256": "12d69fbb2342b41e0d4a35fced370ef6bf6831d972aeee52a4f8056958c4ff8e"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/c8f5ddb7ca33f817e516df37db0c921bc3a37c31d506fcfad014e4b1032d0d0f.epub",
+        "bytes": 2330668,
+        "sha256": "c8f5ddb7ca33f817e516df37db0c921bc3a37c31d506fcfad014e4b1032d0d0f"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/12d69fbb2342b41e0d4a35fced370ef6bf6831d972aeee52a4f8056958c4ff8e.pdf",
+    "pdfBytes": 11107728,
+    "epub": "https://assets.acuity.institute/library/assets/c8f5ddb7ca33f817e516df37db0c921bc3a37c31d506fcfad014e4b1032d0d0f.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
     "id": "neubauer-bahir-and-the-zohar-jqr-1892",
     "title": "The Bahir and the Zohar (article, JQR 1892)",
     "author": "Adolf Neubauer",
@@ -23780,6 +24180,64 @@
     }
   },
   {
+    "id": "gadbury-doctrine-of-nativities-1658",
+    "title": "The Doctrine of Nativities",
+    "author": "John Gadbury",
+    "language": "English",
+    "period": "1658",
+    "editionNote": "London: printed by Ja. Cottrel for Giles Calvert, William Larnar and Daniel White, 1658.",
+    "description": "John Gadbury's treatise on nativities, directions and annual revolutions, with tables for planetary places and a doctrine of horary questions for use when no nativity is available. The title page says an ordinary reader may trace the remarkable accidents of a life.",
+    "rights": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The title page is dated 1658, so this edition is in the public domain. Rights can vary by country.",
+    "tags": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "rightsMetadata": {
+      "status": "public_domain",
+      "notes": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The title page is dated 1658, so this edition is in the public domain. Rights can vary by country.",
+      "personal_use": "allowed",
+      "download": "allowed",
+      "redistribution": "subject_to_source_terms",
+      "mcp_use": "personal_use"
+    },
+    "pages": 305,
+    "subtitle": "",
+    "translator": null,
+    "collection": "Astrology and Cosmology",
+    "sourceUrl": "",
+    "accent": "gold",
+    "categoryKey": "Esoteric/Astrology and Cosmology",
+    "categoryPath": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "categoryLabel": "Esoteric / Astrology and Cosmology",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/b030d0b9778af2afc0dbf19256fb2e17f01761ac631a2e27f1ee5848be64b6a9.pdf",
+        "bytes": 42926819,
+        "sha256": "b030d0b9778af2afc0dbf19256fb2e17f01761ac631a2e27f1ee5848be64b6a9"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/ca2d83f171377e141cb6aca72dc3ec0dad63ebb057cc62d4e16dc7dead06c07a.epub",
+        "bytes": 34841221,
+        "sha256": "ca2d83f171377e141cb6aca72dc3ec0dad63ebb057cc62d4e16dc7dead06c07a"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/b030d0b9778af2afc0dbf19256fb2e17f01761ac631a2e27f1ee5848be64b6a9.pdf",
+    "pdfBytes": 42926819,
+    "epub": "https://assets.acuity.institute/library/assets/ca2d83f171377e141cb6aca72dc3ec0dad63ebb057cc62d4e16dc7dead06c07a.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
     "id": "margoliouth-ether-in-the-kabbalah-jqr-1908",
     "title": "The Doctrine of the Ether in the Kabbalah (article, JQR 1908)",
     "author": "George Margoliouth",
@@ -24893,6 +25351,64 @@
       "notes": "The Library curates editions from the Internet Archive and similar open-access repositories. This edition is available for personal use and download. Sharing and redistribution are subject to the original source terms. Acuity.Institute acts as curator and claims no ownership, copyright or licensing authority over the source material. Retain original credits and licence notices. Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
       "mcp_use": "personal_use"
     }
+  },
+  {
+    "id": "robson-fixed-stars-1923",
+    "title": "The Fixed Stars and Constellations in Astrology",
+    "author": "Vivian E. Robson",
+    "language": "English",
+    "period": "1923",
+    "editionNote": "London: Cecil Palmer, 49 Chandos Street. The preface is signed at 48 Flanders Mansions, Bedford Park, London, 5 July 1923. Robson is named B.Sc. and as the author of A Student's Textbook of Astrology.",
+    "description": "Vivian E. Robson's handbook of the fixed stars and constellations in astrology, gathering what had been published on the subject since the Middle Ages: the stars in astronomy, the constellations, the lunar mansions, natal and mundane use, medieval magic and astro-meteorology.",
+    "rights": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The preface is dated 5 July 1923. Publication in 1923 places this edition in the public domain in the United States. Rights can vary by country.",
+    "tags": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "rightsMetadata": {
+      "status": "public_domain",
+      "notes": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The preface is dated 5 July 1923. Publication in 1923 places this edition in the public domain in the United States. Rights can vary by country.",
+      "personal_use": "allowed",
+      "download": "allowed",
+      "redistribution": "subject_to_source_terms",
+      "mcp_use": "personal_use"
+    },
+    "pages": 258,
+    "subtitle": "",
+    "translator": null,
+    "collection": "Astrology and Cosmology",
+    "sourceUrl": "",
+    "accent": "gold",
+    "categoryKey": "Esoteric/Astrology and Cosmology",
+    "categoryPath": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "categoryLabel": "Esoteric / Astrology and Cosmology",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/c958ef03ff353b2a8f801267884c1048b7bbf9296c52678c310d67387b8c73c0.pdf",
+        "bytes": 4121131,
+        "sha256": "c958ef03ff353b2a8f801267884c1048b7bbf9296c52678c310d67387b8c73c0"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/181cdb246e1c4da7b374935376467ec199edc16023eebf04c57a2c91e222a5f9.epub",
+        "bytes": 35618340,
+        "sha256": "181cdb246e1c4da7b374935376467ec199edc16023eebf04c57a2c91e222a5f9"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/c958ef03ff353b2a8f801267884c1048b7bbf9296c52678c310d67387b8c73c0.pdf",
+    "pdfBytes": 4121131,
+    "epub": "https://assets.acuity.institute/library/assets/181cdb246e1c4da7b374935376467ec199edc16023eebf04c57a2c91e222a5f9.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
+    },
+    "kind": "book",
+    "overviews": []
   },
   {
     "id": "gospel-of-john-web-classic",
@@ -27442,6 +27958,64 @@
       "pdf": false,
       "ebook": true,
       "present": false
+    },
+    "kind": "book",
+    "overviews": []
+  },
+  {
+    "id": "heindel-message-of-the-stars-1918",
+    "title": "The Message of the Stars",
+    "subtitle": "An esoteric exposition of medical and natal astrology",
+    "author": "Max Heindel and Augusta Foss Heindel",
+    "language": "English",
+    "period": "1918",
+    "editionNote": "Third edition. Copyright 1918 by Max Heindel. Fellowship Press, Oceanside, California. London: L. N. Fowler & Co., 7 Imperial Arcade, Ludgate Circus.",
+    "description": "An esoteric exposition of natal and medical astrology by Max Heindel and Augusta Foss Heindel, explaining prediction and the diagnosis of disease, and reading the zodiac as the boundary of human evolution. This is the third edition, enlarged and revised, issued from the Rosicrucian headquarters at Mount Ecclesia, Oceanside, with a London issue by L. N. Fowler.",
+    "rights": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The copyright page reads \"Copyright 1918 by Max Heindel\". Publication in 1918 places this edition in the public domain in the United States. Rights can vary by country.",
+    "tags": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "rightsMetadata": {
+      "status": "public_domain",
+      "notes": "Acuity.Institute curates this edition for personal use, download and attributed extracts, and claims no ownership, copyright or licensing authority. Direct readers to the original terms for redistribution, and retain the translator and edition notices. The copyright page reads \"Copyright 1918 by Max Heindel\". Publication in 1918 places this edition in the public domain in the United States. Rights can vary by country.",
+      "personal_use": "allowed",
+      "download": "allowed",
+      "redistribution": "subject_to_source_terms",
+      "mcp_use": "personal_use"
+    },
+    "pages": 708,
+    "translator": null,
+    "collection": "Astrology and Cosmology",
+    "sourceUrl": "",
+    "accent": "gold",
+    "categoryKey": "Esoteric/Astrology and Cosmology",
+    "categoryPath": [
+      "Esoteric",
+      "Astrology and Cosmology"
+    ],
+    "categoryLabel": "Esoteric / Astrology and Cosmology",
+    "assets": [
+      {
+        "format": "pdf",
+        "url": "https://assets.acuity.institute/library/assets/6eb859439e689f4bfa60c591e9540446c528610f9a20004cea082baa2714c04e.pdf",
+        "bytes": 33619742,
+        "sha256": "6eb859439e689f4bfa60c591e9540446c528610f9a20004cea082baa2714c04e"
+      },
+      {
+        "format": "epub",
+        "url": "https://assets.acuity.institute/library/assets/4525930933e904347e54aaee1b489f2607354d24a18c8902835482e2a9336695.epub",
+        "bytes": 6953658,
+        "sha256": "4525930933e904347e54aaee1b489f2607354d24a18c8902835482e2a9336695"
+      }
+    ],
+    "pdf": "https://assets.acuity.institute/library/assets/6eb859439e689f4bfa60c591e9540446c528610f9a20004cea082baa2714c04e.pdf",
+    "pdfBytes": 33619742,
+    "epub": "https://assets.acuity.institute/library/assets/4525930933e904347e54aaee1b489f2607354d24a18c8902835482e2a9336695.epub",
+    "capabilities": {
+      "pdf": true,
+      "ebook": true,
+      "present": true
     },
     "kind": "book",
     "overviews": []

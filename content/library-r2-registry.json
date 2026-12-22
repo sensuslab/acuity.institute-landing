@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "sourceCommit": "14951e68508aef782543224be391b7cf255d4827",
+  "sourceCommit": "ff562f7aa8a9412b98f92f0fe15a1915db976766",
   "bucket": "acuity",
   "baseUrl": "https://assets.acuity.institute",
   "assets": [
@@ -30366,11 +30366,334 @@
       "verifiedAt": "2026-12-04T12:17:19.727680+00:00",
       "verification": "independent GET byte count and SHA-256",
       "mcpUse": "personal_use"
+    },
+    {
+      "format": "epub",
+      "sha256": "c8f5ddb7ca33f817e516df37db0c921bc3a37c31d506fcfad014e4b1032d0d0f",
+      "bytes": 2330668,
+      "key": "library/assets/c8f5ddb7ca33f817e516df37db0c921bc3a37c31d506fcfad014e4b1032d0d0f.epub",
+      "url": "https://assets.acuity.institute/library/assets/c8f5ddb7ca33f817e516df37db0c921bc3a37c31d506fcfad014e4b1032d0d0f.epub",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/bonatti-anima-astrologiae-coley-1886.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "bonatti-anima-astrologiae-coley-1886"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "pdf",
+      "sha256": "12d69fbb2342b41e0d4a35fced370ef6bf6831d972aeee52a4f8056958c4ff8e",
+      "bytes": 11107728,
+      "key": "library/assets/12d69fbb2342b41e0d4a35fced370ef6bf6831d972aeee52a4f8056958c4ff8e.pdf",
+      "url": "https://assets.acuity.institute/library/assets/12d69fbb2342b41e0d4a35fced370ef6bf6831d972aeee52a4f8056958c4ff8e.pdf",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/bonatti-anima-astrologiae-coley-1886.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "bonatti-anima-astrologiae-coley-1886"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "epub",
+      "sha256": "3813176f41af4587b8b891fc5d2ed889268588982a128c2b939bff710bbc4661",
+      "bytes": 85574889,
+      "key": "library/assets/3813176f41af4587b8b891fc5d2ed889268588982a128c2b939bff710bbc4661.epub",
+      "url": "https://assets.acuity.institute/library/assets/3813176f41af4587b8b891fc5d2ed889268588982a128c2b939bff710bbc4661.epub",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/dariot-introduction-to-the-judgement-of-the-starres-1598.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "dariot-introduction-to-the-judgement-of-the-starres-1598"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "pdf",
+      "sha256": "109338cf6100065f07380f0bd00fb6dccd42c0198edef02e18a5c144d9f9edf9",
+      "bytes": 23697400,
+      "key": "library/assets/109338cf6100065f07380f0bd00fb6dccd42c0198edef02e18a5c144d9f9edf9.pdf",
+      "url": "https://assets.acuity.institute/library/assets/109338cf6100065f07380f0bd00fb6dccd42c0198edef02e18a5c144d9f9edf9.pdf",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/dariot-introduction-to-the-judgement-of-the-starres-1598.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "dariot-introduction-to-the-judgement-of-the-starres-1598"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "epub",
+      "sha256": "ca2d83f171377e141cb6aca72dc3ec0dad63ebb057cc62d4e16dc7dead06c07a",
+      "bytes": 34841221,
+      "key": "library/assets/ca2d83f171377e141cb6aca72dc3ec0dad63ebb057cc62d4e16dc7dead06c07a.epub",
+      "url": "https://assets.acuity.institute/library/assets/ca2d83f171377e141cb6aca72dc3ec0dad63ebb057cc62d4e16dc7dead06c07a.epub",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/gadbury-doctrine-of-nativities-1658.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "gadbury-doctrine-of-nativities-1658"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "pdf",
+      "sha256": "b030d0b9778af2afc0dbf19256fb2e17f01761ac631a2e27f1ee5848be64b6a9",
+      "bytes": 42926819,
+      "key": "library/assets/b030d0b9778af2afc0dbf19256fb2e17f01761ac631a2e27f1ee5848be64b6a9.pdf",
+      "url": "https://assets.acuity.institute/library/assets/b030d0b9778af2afc0dbf19256fb2e17f01761ac631a2e27f1ee5848be64b6a9.pdf",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/gadbury-doctrine-of-nativities-1658.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "gadbury-doctrine-of-nativities-1658"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "epub",
+      "sha256": "4525930933e904347e54aaee1b489f2607354d24a18c8902835482e2a9336695",
+      "bytes": 6953658,
+      "key": "library/assets/4525930933e904347e54aaee1b489f2607354d24a18c8902835482e2a9336695.epub",
+      "url": "https://assets.acuity.institute/library/assets/4525930933e904347e54aaee1b489f2607354d24a18c8902835482e2a9336695.epub",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/heindel-message-of-the-stars-1918.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "heindel-message-of-the-stars-1918"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "pdf",
+      "sha256": "6eb859439e689f4bfa60c591e9540446c528610f9a20004cea082baa2714c04e",
+      "bytes": 33619742,
+      "key": "library/assets/6eb859439e689f4bfa60c591e9540446c528610f9a20004cea082baa2714c04e.pdf",
+      "url": "https://assets.acuity.institute/library/assets/6eb859439e689f4bfa60c591e9540446c528610f9a20004cea082baa2714c04e.pdf",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/heindel-message-of-the-stars-1918.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "heindel-message-of-the-stars-1918"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "epub",
+      "sha256": "d3baf30266884e5a6e7b4a7d775a6c1c95c1172fefb99288357529f13250624d",
+      "bytes": 37402729,
+      "key": "library/assets/d3baf30266884e5a6e7b4a7d775a6c1c95c1172fefb99288357529f13250624d.epub",
+      "url": "https://assets.acuity.institute/library/assets/d3baf30266884e5a6e7b4a7d775a6c1c95c1172fefb99288357529f13250624d.epub",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/ramesey-astrologia-restaurata-1653.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "ramesey-astrologia-restaurata-1653"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "pdf",
+      "sha256": "27757b5cd945565a5cc5d101d1a9b1efda2d5525aea0ef8a669f4f63fbc6dbc5",
+      "bytes": 26148353,
+      "key": "library/assets/27757b5cd945565a5cc5d101d1a9b1efda2d5525aea0ef8a669f4f63fbc6dbc5.pdf",
+      "url": "https://assets.acuity.institute/library/assets/27757b5cd945565a5cc5d101d1a9b1efda2d5525aea0ef8a669f4f63fbc6dbc5.pdf",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/ramesey-astrologia-restaurata-1653.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "ramesey-astrologia-restaurata-1653"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "epub",
+      "sha256": "d3037706f751da72c0c803149dcaa197cf721d3a762f477a87b13493bc3818e5",
+      "bytes": 17338636,
+      "key": "library/assets/d3037706f751da72c0c803149dcaa197cf721d3a762f477a87b13493bc3818e5.epub",
+      "url": "https://assets.acuity.institute/library/assets/d3037706f751da72c0c803149dcaa197cf721d3a762f477a87b13493bc3818e5.epub",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/raphael-manual-of-astrology-1828.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "raphael-manual-of-astrology-1828"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "pdf",
+      "sha256": "c4223a0e18dad127460404e2ec91278e5314a0284e8e7f89fe39b4088af0cd0a",
+      "bytes": 18416129,
+      "key": "library/assets/c4223a0e18dad127460404e2ec91278e5314a0284e8e7f89fe39b4088af0cd0a.pdf",
+      "url": "https://assets.acuity.institute/library/assets/c4223a0e18dad127460404e2ec91278e5314a0284e8e7f89fe39b4088af0cd0a.pdf",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/raphael-manual-of-astrology-1828.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "raphael-manual-of-astrology-1828"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "epub",
+      "sha256": "181cdb246e1c4da7b374935376467ec199edc16023eebf04c57a2c91e222a5f9",
+      "bytes": 35618340,
+      "key": "library/assets/181cdb246e1c4da7b374935376467ec199edc16023eebf04c57a2c91e222a5f9.epub",
+      "url": "https://assets.acuity.institute/library/assets/181cdb246e1c4da7b374935376467ec199edc16023eebf04c57a2c91e222a5f9.epub",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/robson-fixed-stars-1923.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "robson-fixed-stars-1923"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "pdf",
+      "sha256": "c958ef03ff353b2a8f801267884c1048b7bbf9296c52678c310d67387b8c73c0",
+      "bytes": 4121131,
+      "key": "library/assets/c958ef03ff353b2a8f801267884c1048b7bbf9296c52678c310d67387b8c73c0.pdf",
+      "url": "https://assets.acuity.institute/library/assets/c958ef03ff353b2a8f801267884c1048b7bbf9296c52678c310d67387b8c73c0.pdf",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/robson-fixed-stars-1923.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "robson-fixed-stars-1923"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "epub",
+      "sha256": "3d4f9bfba17bca8bb824109124bb92d3bcb5218ec0d6b7549edb0551a7a875c7",
+      "bytes": 3484447,
+      "key": "library/assets/3d4f9bfba17bca8bb824109124bb92d3bcb5218ec0d6b7549edb0551a7a875c7.epub",
+      "url": "https://assets.acuity.institute/library/assets/3d4f9bfba17bca8bb824109124bb92d3bcb5218ec0d6b7549edb0551a7a875c7.epub",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/robson-students-text-book-of-astrology-1922.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "robson-students-text-book-of-astrology-1922"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "pdf",
+      "sha256": "1a2abece9212a9d87062f9eaee11eb8d621494e726746936dbb79dc2062570d9",
+      "bytes": 10067332,
+      "key": "library/assets/1a2abece9212a9d87062f9eaee11eb8d621494e726746936dbb79dc2062570d9.pdf",
+      "url": "https://assets.acuity.institute/library/assets/1a2abece9212a9d87062f9eaee11eb8d621494e726746936dbb79dc2062570d9.pdf",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/robson-students-text-book-of-astrology-1922.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "robson-students-text-book-of-astrology-1922"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "epub",
+      "sha256": "f242918d73f7e92ca5cadb96a5fbd68ae7da0b5eaba20feb9631d951ce4f9e6c",
+      "bytes": 250161,
+      "key": "library/assets/f242918d73f7e92ca5cadb96a5fbd68ae7da0b5eaba20feb9631d951ce4f9e6c.epub",
+      "url": "https://assets.acuity.institute/library/assets/f242918d73f7e92ca5cadb96a5fbd68ae7da0b5eaba20feb9631d951ce4f9e6c.epub",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/sepharial-how-to-make-and-read-your-own-horoscope.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sepharial-how-to-make-and-read-your-own-horoscope"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "epub",
+      "sha256": "ac601bd6a4712547e8db9a53e6e9009d585cd2dd96fe8bbe6bb79be07f123f1a",
+      "bytes": 15407751,
+      "key": "library/assets/ac601bd6a4712547e8db9a53e6e9009d585cd2dd96fe8bbe6bb79be07f123f1a.epub",
+      "url": "https://assets.acuity.institute/library/assets/ac601bd6a4712547e8db9a53e6e9009d585cd2dd96fe8bbe6bb79be07f123f1a.epub",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/sibly-celestial-science-1817.epub",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sibly-celestial-science-1817"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
+    },
+    {
+      "format": "pdf",
+      "sha256": "6baf1d18336f5b1a9fd670b2254b60127d579e3291e8d047f4d91bb08525346a",
+      "bytes": 65488270,
+      "key": "library/assets/6baf1d18336f5b1a9fd670b2254b60127d579e3291e8d047f4d91bb08525346a.pdf",
+      "url": "https://assets.acuity.institute/library/assets/6baf1d18336f5b1a9fd670b2254b60127d579e3291e8d047f4d91bb08525346a.pdf",
+      "legacyUrl": "/library/books/Esoteric/Astrology%20and%20Cosmology/sibly-celestial-science-1817.pdf",
+      "visibility": "public",
+      "role": "source",
+      "recordIds": [
+        "sibly-celestial-science-1817"
+      ],
+      "status": "verified",
+      "verifiedAt": "2026-12-22T15:46:01.217972+00:00",
+      "verification": "independent GET byte count and SHA-256",
+      "mcpUse": "personal_use"
     }
   ],
-  "release": "2026-12-14-r2-v10",
+  "release": "2026-12-22-r2-v11",
   "publication": {
-    "confirmedAt": "2026-12-14T06:29:34.231Z",
-    "scope": "Free personal MCP discovery and attributed extracts from existing text. Original source terms and file identities retained. No OCR."
+    "confirmedAt": "2026-12-22T15:46:01.217972+00:00",
+    "scope": "10 new editions for free personal discovery and credited extracts."
   }
 }

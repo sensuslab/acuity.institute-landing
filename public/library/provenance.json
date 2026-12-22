@@ -32,6 +32,22 @@
     "path": "https://assets.acuity.institute/library/assets/5021ab7763f64bac5ad6e6f0f8dcfac27905839e017e8f206553dac0461e55c0.epub"
   },
   {
+    "bookId": "bonatti-anima-astrologiae-coley-1886",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/12d69fbb2342b41e0d4a35fced370ef6bf6831d972aeee52a4f8056958c4ff8e.pdf",
+    "bytes": 11107728,
+    "sha256": "12d69fbb2342b41e0d4a35fced370ef6bf6831d972aeee52a4f8056958c4ff8e",
+    "source": "https://archive.org/details/astrologersguide00lill"
+  },
+  {
+    "bookId": "bonatti-anima-astrologiae-coley-1886",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/c8f5ddb7ca33f817e516df37db0c921bc3a37c31d506fcfad014e4b1032d0d0f.epub",
+    "bytes": 2330668,
+    "sha256": "c8f5ddb7ca33f817e516df37db0c921bc3a37c31d506fcfad014e4b1032d0d0f",
+    "source": "https://archive.org/details/astrologersguide00lill"
+  },
+  {
     "bookId": "christian-astrology-lilly-1647",
     "format": "pdf",
     "bytes": 141842963,
@@ -46,6 +62,22 @@
     "sha256": "5f71f386ddb3c7cc2474ffee6700132506c6ee358f6baba4c9dcf9fce3458df7",
     "source": "https://archive.org/details/b30338724",
     "path": "https://assets.acuity.institute/library/assets/5f71f386ddb3c7cc2474ffee6700132506c6ee358f6baba4c9dcf9fce3458df7.epub"
+  },
+  {
+    "bookId": "dariot-introduction-to-the-judgement-of-the-starres-1598",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/109338cf6100065f07380f0bd00fb6dccd42c0198edef02e18a5c144d9f9edf9.pdf",
+    "bytes": 23697400,
+    "sha256": "109338cf6100065f07380f0bd00fb6dccd42c0198edef02e18a5c144d9f9edf9",
+    "source": ""
+  },
+  {
+    "bookId": "dariot-introduction-to-the-judgement-of-the-starres-1598",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/3813176f41af4587b8b891fc5d2ed889268588982a128c2b939bff710bbc4661.epub",
+    "bytes": 85574889,
+    "sha256": "3813176f41af4587b8b891fc5d2ed889268588982a128c2b939bff710bbc4661",
+    "source": ""
   },
   {
     "bookId": "de-vita-libri-tres-latin-1549",
@@ -112,6 +144,22 @@
     "path": "https://assets.acuity.institute/library/assets/a170d46d3b100976c0244dbf937e115b3d5ef156f278222f385d6fadd888618c.epub"
   },
   {
+    "bookId": "gadbury-doctrine-of-nativities-1658",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/b030d0b9778af2afc0dbf19256fb2e17f01761ac631a2e27f1ee5848be64b6a9.pdf",
+    "bytes": 42926819,
+    "sha256": "b030d0b9778af2afc0dbf19256fb2e17f01761ac631a2e27f1ee5848be64b6a9",
+    "source": ""
+  },
+  {
+    "bookId": "gadbury-doctrine-of-nativities-1658",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/ca2d83f171377e141cb6aca72dc3ec0dad63ebb057cc62d4e16dc7dead06c07a.epub",
+    "bytes": 34841221,
+    "sha256": "ca2d83f171377e141cb6aca72dc3ec0dad63ebb057cc62d4e16dc7dead06c07a",
+    "source": ""
+  },
+  {
     "bookId": "harmonices-mundi-latin-1619",
     "format": "pdf",
     "bytes": 28873034,
@@ -126,6 +174,22 @@
     "sha256": "fe57d23e1f7062223776113a89b59ee56841ff871c1b51a4ce01d4e0b62ad545",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/fe57d23e1f7062223776113a89b59ee56841ff871c1b51a4ce01d4e0b62ad545.epub"
+  },
+  {
+    "bookId": "heindel-message-of-the-stars-1918",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/6eb859439e689f4bfa60c591e9540446c528610f9a20004cea082baa2714c04e.pdf",
+    "bytes": 33619742,
+    "sha256": "6eb859439e689f4bfa60c591e9540446c528610f9a20004cea082baa2714c04e",
+    "source": ""
+  },
+  {
+    "bookId": "heindel-message-of-the-stars-1918",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/4525930933e904347e54aaee1b489f2607354d24a18c8902835482e2a9336695.epub",
+    "bytes": 6953658,
+    "sha256": "4525930933e904347e54aaee1b489f2607354d24a18c8902835482e2a9336695",
+    "source": ""
   },
   {
     "bookId": "heliocentric-astrology-1910-edition",
@@ -206,6 +270,94 @@
     "sha256": "69239a4a8bd7bb4c9c4191d6986845228033606a8f0262c1fc95bc9af1b0b5a4",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/69239a4a8bd7bb4c9c4191d6986845228033606a8f0262c1fc95bc9af1b0b5a4.epub"
+  },
+  {
+    "bookId": "ramesey-astrologia-restaurata-1653",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/27757b5cd945565a5cc5d101d1a9b1efda2d5525aea0ef8a669f4f63fbc6dbc5.pdf",
+    "bytes": 26148353,
+    "sha256": "27757b5cd945565a5cc5d101d1a9b1efda2d5525aea0ef8a669f4f63fbc6dbc5",
+    "source": ""
+  },
+  {
+    "bookId": "ramesey-astrologia-restaurata-1653",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/d3baf30266884e5a6e7b4a7d775a6c1c95c1172fefb99288357529f13250624d.epub",
+    "bytes": 37402729,
+    "sha256": "d3baf30266884e5a6e7b4a7d775a6c1c95c1172fefb99288357529f13250624d",
+    "source": ""
+  },
+  {
+    "bookId": "raphael-manual-of-astrology-1828",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/c4223a0e18dad127460404e2ec91278e5314a0284e8e7f89fe39b4088af0cd0a.pdf",
+    "bytes": 18416129,
+    "sha256": "c4223a0e18dad127460404e2ec91278e5314a0284e8e7f89fe39b4088af0cd0a",
+    "source": "https://archive.org/details/manualofastrolog00raph"
+  },
+  {
+    "bookId": "raphael-manual-of-astrology-1828",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/d3037706f751da72c0c803149dcaa197cf721d3a762f477a87b13493bc3818e5.epub",
+    "bytes": 17338636,
+    "sha256": "d3037706f751da72c0c803149dcaa197cf721d3a762f477a87b13493bc3818e5",
+    "source": "https://archive.org/details/manualofastrolog00raph"
+  },
+  {
+    "bookId": "robson-fixed-stars-1923",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/c958ef03ff353b2a8f801267884c1048b7bbf9296c52678c310d67387b8c73c0.pdf",
+    "bytes": 4121131,
+    "sha256": "c958ef03ff353b2a8f801267884c1048b7bbf9296c52678c310d67387b8c73c0",
+    "source": ""
+  },
+  {
+    "bookId": "robson-fixed-stars-1923",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/181cdb246e1c4da7b374935376467ec199edc16023eebf04c57a2c91e222a5f9.epub",
+    "bytes": 35618340,
+    "sha256": "181cdb246e1c4da7b374935376467ec199edc16023eebf04c57a2c91e222a5f9",
+    "source": ""
+  },
+  {
+    "bookId": "robson-students-text-book-of-astrology-1922",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/1a2abece9212a9d87062f9eaee11eb8d621494e726746936dbb79dc2062570d9.pdf",
+    "bytes": 10067332,
+    "sha256": "1a2abece9212a9d87062f9eaee11eb8d621494e726746936dbb79dc2062570d9",
+    "source": ""
+  },
+  {
+    "bookId": "robson-students-text-book-of-astrology-1922",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/3d4f9bfba17bca8bb824109124bb92d3bcb5218ec0d6b7549edb0551a7a875c7.epub",
+    "bytes": 3484447,
+    "sha256": "3d4f9bfba17bca8bb824109124bb92d3bcb5218ec0d6b7549edb0551a7a875c7",
+    "source": ""
+  },
+  {
+    "bookId": "sepharial-how-to-make-and-read-your-own-horoscope",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f242918d73f7e92ca5cadb96a5fbd68ae7da0b5eaba20feb9631d951ce4f9e6c.epub",
+    "bytes": 250161,
+    "sha256": "f242918d73f7e92ca5cadb96a5fbd68ae7da0b5eaba20feb9631d951ce4f9e6c",
+    "source": "https://www.gutenberg.org/ebooks/46963"
+  },
+  {
+    "bookId": "sibly-celestial-science-1817",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/6baf1d18336f5b1a9fd670b2254b60127d579e3291e8d047f4d91bb08525346a.pdf",
+    "bytes": 65488270,
+    "sha256": "6baf1d18336f5b1a9fd670b2254b60127d579e3291e8d047f4d91bb08525346a",
+    "source": "https://archive.org/details/newcompleteillus00sibl"
+  },
+  {
+    "bookId": "sibly-celestial-science-1817",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/ac601bd6a4712547e8db9a53e6e9009d585cd2dd96fe8bbe6bb79be07f123f1a.epub",
+    "bytes": 15407751,
+    "sha256": "ac601bd6a4712547e8db9a53e6e9009d585cd2dd96fe8bbe6bb79be07f123f1a",
+    "source": "https://archive.org/details/newcompleteillus00sibl"
   },
   {
     "bookId": "tetrabiblos",
