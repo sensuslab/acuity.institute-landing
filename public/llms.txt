@@ -1,9 +1,10 @@
 # Acuity Institute
 
-> The Acuity Institute is an independent project founded by Ethan James Farrell (UK), dedicated to truth and the expansion of accurate knowledge. It offers an open library of wisdom texts and is developing Acuity.Agent, an AI research assistant for sacred texts.
+> The Acuity Institute is an independent UK project founded by Ethan James Farrell, dedicated to truth and the expansion of accurate knowledge. It offers an open library of wisdom texts, free contemplative and astrology apps, an open Sacred Texts MCP server for AI assistants, and is developing Acuity.Agent.
 
 Key facts:
 - Every library text is free to read in the browser and to download as PDF, EPUB or both. No account is required.
+- Corpus distinction: the Acuity Open Library catalogue (acuity.institute/library/) holds 699+ curated source editions and research presentations as downloadable PDFs and EPUBs; the free Sacred Texts MCP server (texts.acuity.institute) currently indexes 343 core wisdom texts from that catalogue for structured full-text passage retrieval in AI assistants.
 - Acuity.Agent is pre-release and available by waitlist only. It searches a knowledge library of more than 20,000 sacred texts and answers with traceable source references.
 - Instruments of Clarity is under development and not yet available. It is planned as one interface with five facets: The Archive, The Lens, myVault, Context Spheres and Studio.
 - Contact: hello@acuity.institute
@@ -11,9 +12,14 @@ Key facts:
 ## Available now
 - [Home](https://acuity.institute/): overview of the Library, Acuity.Agent, Instruments of Clarity, Acuity Apps, FAQ and contact.
 - [Library](https://acuity.institute/library/): catalogue of source editions with in-browser PDF and EPUB reading and downloads. Search covers titles, subtitles, authors, translators, collections, categories and tags (metadata), not full text. Search URL: https://acuity.institute/library/?q={query}
-- [About](https://acuity.institute/about/): the Institute and its founder.
-- [LumenNous](https://lumennous.acuity.institute/): an open contemplative library of daily prayers, affirmations, guided practices and sacred listening.
+- [Sacred Texts MCP](https://texts.acuity.institute/): free Model Context Protocol (MCP) server and AI research assistant indexing 343 wisdom texts for full-text passage search and citation (drawn from the 699+ Acuity Open Library catalogue).
+- [Acuity Updates (Blog)](https://acuity.institute/blog/): news, essays and release notes from the Acuity Institute.
+- [About](https://acuity.institute/about/): the Institute and its founder, Ethan James Farrell.
+- [LumenNous](https://lumennous.acuity.institute/): an open contemplative library of daily prayers, affirmations, three-minute coherence prayer sessions, guided practices and sacred listening.
+- [LumenHarmony](https://lumenharmony.acuity.institute/): 263 guided contemplative prayer, breath and sound-harmony practices.
 - [myAeon](https://myaeon.acuity.institute/): a reflective astrology app with personal AI-generated readings, natal and transit charts, an interactive 3D solar system and conversations with Zeus.
+- [Acuity.One](https://one.acuity.institute/): unified membership workspace connecting Acuity Institute's research tools and apps.
+- [Acuity.Codex](https://codex.acuity.institute/): study and citation workspace for comparing passages and recording reflections.
 - [Tools overview](https://acuity.institute/tools/): the Acuity tools and how they fit together, with pages for [Acuity.Agent](https://acuity.institute/tools/agent/), [Acuity.Codex](https://acuity.institute/tools/codex/), [the Library](https://acuity.institute/tools/library/), [Acuity.Search](https://acuity.institute/tools/search/) and [WisdomVault](https://acuity.institute/tools/wisdomvault/).
 - [Privacy policy](https://acuity.institute/privacy/)
 
@@ -23,4 +29,5 @@ Key facts:
 ## In development
 - Instruments of Clarity (The Archive, The Lens, myVault, Context Spheres, Studio). None of these features is available yet.
 
+Blog Sitemap: https://acuity.institute/blog/sitemap.xml
 Sitemap: https://acuity.institute/sitemap.xml

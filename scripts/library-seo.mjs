@@ -7,7 +7,7 @@ export const WEBSITE_ID = ORIGIN + '/#website';
 export const LIBRARY_ID = ORIGIN + '/library/#collection';
 export const DEFAULT_OG_IMAGE = ORIGIN + '/og.png';
 // Bump when the generated page templates change so sitemap lastmod stays truthful.
-export const TEMPLATE_DATE = '2026-12-14';
+export const TEMPLATE_DATE = '2026-12-23';
 // Paths already used under /library/ by assets, data files and hubs.
 export const RESERVED_SLUGS = new Set(['books', 'overviews', 'collections', 'assets', 'catalogues', 'timeline', 'mcp', 'pdfjs', 'pwa', 'manifest.webmanifest', 'sw.js', 'index.html', 'provenance.json', 'redirects.json', 'categories.json', 'release.json']);
 
@@ -278,7 +278,9 @@ export function renderHubPage(hub, {hubs, texts, byKey, books}) {
   const parentLabel = hub.depth > 0 ? hub.key.split('/').slice(0, -1).map((_, i, arr) => byKey.get(hub.key.split('/').slice(0, i + 1).join('/'))?.label).filter(Boolean).join(' / ') : '';
   const full = parentLabel ? `${parentLabel} / ${label}` : label;
   const n = hub.books.length;
-  const title = `${full}: ${n} free ${n === 1 ? 'text' : 'texts'} | Acuity Library`;
+  const isSacredTextsRoot = hub.path === '/library/collections/sacred-texts/';
+  const heading = isSacredTextsRoot ? 'Open Library of Sacred Texts — Free PDF & EPUB' : full;
+  const title = isSacredTextsRoot ? 'Open Library of Sacred Texts — Free PDF & EPUB | Acuity Library' : `${full}: ${n} free ${n === 1 ? 'text' : 'texts'} | Acuity Library`;
   const sample = hub.books.slice(0, 3).map(b => b.title).join(', ');
   const description = truncate(`Read ${n} ${full} ${n === 1 ? 'work' : 'works'} free online or download as PDF and EPUB from the Acuity Open Library, including ${sample}.`, 158);
   const trail = [{name: 'Acuity Institute', path: '/'}, {name: 'Library', path: '/library/'}];
@@ -290,7 +292,7 @@ export function renderHubPage(hub, {hubs, texts, byKey, books}) {
       mainEntity: {'@type': 'ItemList', numberOfItems: n, itemListElement: hub.books.map((b, i) => ({'@type': 'ListItem', position: i + 1, url: ORIGIN + bookPath(b), name: b.title}))}},
     {...breadcrumbs(trail), '@id': canonical + '#breadcrumb'}];
   const body = `${crumbHtml(trail)}
-<h1>${escapeHtml(full)}</h1>
+<h1>${escapeHtml(heading)}</h1>
 <p>${n} ${n === 1 ? 'work' : 'works'} in the ${escapeHtml(full)} collection of the Acuity Open Library. Every text is free to read online and to download, with no account needed.</p>
 ${children.length ? `<h2>Sub-collections</h2><ul>${children.map(c => `<li><a href="${c.path}">${escapeHtml(c.label)}</a> (${c.books.length})</li>`).join('')}</ul>` : ''}
 <h2>Texts in this collection</h2>
