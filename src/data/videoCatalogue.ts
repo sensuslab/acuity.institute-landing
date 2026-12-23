@@ -8,6 +8,24 @@ export interface VideoEntry {
 
 export const VIDEO_CATALOGUE: VideoEntry[] = [
   {
+    id: 'Le55t89StDU',
+    title: 'Acuity.Institute: Instruments of Clarity Demonstration (Part 1 of 2)',
+    description: 'A guided walkthrough of Acuity.Institute tools: Library, Search, Agent, Codex Context Spheres, membership, Apollo, LumenNous, My Aeon, and live demos of the e-reader, timeline, and integrations.',
+    date: '2026-12-11',
+  },
+  {
+    id: '5r-CR-_W9oU',
+    title: 'Acuity.Institute: Instruments of Clarity Demonstration (Part 2 of 2)',
+    description: 'Continuation of the tools demonstration: Codex Lens & Studio, live Search with citations, WisdomVault, My Aeon charts, LumenNous practices, Apollo research companion, Sacred Texts MCP, and free Library access.',
+    date: '2026-12-10',
+  },
+  {
+    id: 'rN_gQAW2phA',
+    title: 'Acuity.Institute Library Overview',
+    description: 'Introduction and overview of the free-access Acuity.Institute reading library. Journey through time, select texts, and read with audio books and visual study guides on your device of choice.',
+    date: '2026-12-09',
+  },
+  {
     id: 'Ndc40wZ046c',
     title: 'Spiritual Awakening, Boundaries & Self-Worth | Webinar Three',
     description: 'What changes when you stop sacrificing your peace to keep other people comfortable?',
