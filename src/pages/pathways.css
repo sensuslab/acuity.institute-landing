@@ -1,0 +1,604 @@
+@font-face {
+  font-family: 'Pathways Cormorant';
+  src: url('/images/pathways/cormorant-500.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pathways Cormorant';
+  src: url('/images/pathways/cormorant-500-italic.woff2') format('woff2');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+.pathways {
+  --pw-base: #110f15;
+  --pw-panel: #1b171f;
+  --pw-ink: #f7eee1;
+  --pw-muted: #c7bbc7;
+  --pw-gold: #e6c48d;
+  --pw-rule: #50404c;
+  --pw-serif: 'Pathways Cormorant', 'Cormorant Garamond', Georgia, serif;
+  --pw-mono: 'JetBrains Mono', ui-monospace, monospace;
+  color: var(--pw-ink);
+  background: var(--pw-base);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.pathways :focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+}
+
+.pathways [id] { scroll-margin-top: 1.5rem; }
+
+.pathways a { text-decoration: none; }
+
+.pathways a:hover { color: var(--pw-gold); }
+
+.pathways h1,
+.pathways h2,
+.pathways h3,
+.pathways-letter-title,
+.pathways-hero-edition strong {
+  font-family: var(--pw-serif);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 0.99;
+  text-wrap: balance;
+}
+
+.pathways h2 { font-size: clamp(2.85rem, 5.3vw, 5.2rem); }
+
+.pathways h3 { font-size: clamp(2.05rem, 3.1vw, 3rem); }
+
+.pathways-wrap {
+  width: min(75rem, calc(100% - 2 * clamp(1.25rem, 5.2vw, 5rem)));
+  margin-inline: auto;
+}
+
+.pathways-kicker {
+  color: var(--pw-gold);
+  font: 500 0.6875rem/1.5 var(--pw-mono);
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.pathways-kicker + h2 { margin-top: 1.15rem; }
+
+.pathways-lead {
+  max-width: 37rem;
+  color: var(--pw-muted);
+  font-size: clamp(1rem, 1.45vw, 1.13rem);
+  line-height: 1.7;
+}
+
+.pathways-skip {
+  position: absolute;
+  z-index: 4;
+  top: 0.75rem;
+  left: 0.75rem;
+  transform: translateY(-200%);
+  background: var(--pw-base);
+  padding: 0.7rem 1rem;
+}
+
+.pathways-skip:focus { transform: none; }
+
+.pathways-header {
+  position: relative;
+  z-index: 2;
+  border-bottom: 1px solid #40323c;
+  background: #120f16;
+}
+
+.pathways-header-inner {
+  min-height: 4.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.pathways-brand,
+.pathways-nav-action,
+.pathways-nav a,
+.pathways-button,
+.pathways-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.pathways-brand {
+  color: var(--pw-ink);
+  font-family: var(--pw-mono);
+  font-size: 0.83rem;
+  letter-spacing: 0.09em;
+  white-space: nowrap;
+}
+
+.pathways-brand svg,
+.pathways-brand > span > span { color: var(--pw-gold); }
+
+.pathways-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(0.85rem, 2.45vw, 2.45rem);
+}
+
+.pathways-nav a {
+  min-height: 2.75rem;
+  color: var(--pw-muted);
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}
+
+.pathways-nav-action {
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid #80664e;
+  color: var(--pw-gold);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.pathways-nav-action:hover { background: #2c2229; }
+
+.pathways-hero {
+  position: relative;
+  background:
+    linear-gradient(90deg, #110e16 0%, rgb(17 14 22 / 91%) 25%, rgb(17 14 22 / 48%) 54%, rgb(17 14 22 / 3%) 84%),
+    linear-gradient(0deg, #110f15 0%, rgb(17 15 21 / 0%) 29%),
+    url('/images/pathways/valley.webp') center 49% / cover no-repeat,
+    #18121d;
+}
+
+.pathways-hero-inner {
+  min-height: clamp(37rem, 50vw, 47rem);
+  display: flex;
+  position: relative;
+  align-items: center;
+  padding-block: 5rem 6.25rem;
+}
+
+.pathways-hero-copy { max-width: 44rem; }
+
+.pathways-hero .pathways-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.pathways-hero .pathways-kicker span { font-size: 1.25rem; line-height: 1; }
+
+.pathways h1 {
+  margin: 1.25rem 0 1.65rem;
+  font-size: clamp(4.25rem, 7.1vw, 7.65rem);
+  line-height: 0.89;
+  text-wrap: initial;
+}
+
+.pathways h1 em { color: var(--pw-gold); }
+
+.pathways-hero-lead {
+  max-width: 35rem;
+  color: #ded2d9;
+  font-size: clamp(1rem, 1.45vw, 1.125rem);
+  line-height: 1.75;
+}
+
+.pathways-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem 1.5rem;
+  margin-block: 2.2rem 1rem;
+}
+
+.pathways-button {
+  min-height: 3.2rem;
+  padding: 0.65rem 1rem;
+  justify-content: space-between;
+  gap: 1.1rem;
+  border: 1px solid var(--pw-gold);
+  background: var(--pw-gold);
+  color: #20151d;
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+
+.pathways .pathways-button:hover { background: #f2d4a0; color: #20151d; }
+
+.pathways-text-link {
+  min-height: 2.75rem;
+  color: var(--pw-ink);
+  font-size: 0.85rem;
+}
+
+.pathways-text-link svg { color: var(--pw-gold); }
+
+.pathways-hero-note { font-size: 0.8rem; color: var(--pw-muted); }
+
+.pathways-hero-edition {
+  position: absolute;
+  right: 0;
+  bottom: 3.35rem;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  background: rgb(22 16 24 / 82%);
+  border: 1px solid #8e7055;
+  padding: 0.8rem 1.1rem 0.95rem;
+  color: var(--pw-gold);
+  backdrop-filter: blur(10px);
+}
+
+.pathways-hero-edition small {
+  display: block;
+  color: #e2ced0;
+  font: 0.63rem/1.5 var(--pw-mono);
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+}
+
+.pathways-hero-edition strong { font-size: 1.9rem; }
+
+.pathways-section { padding-block: clamp(3.75rem, 7.4vw, 7rem); }
+
+.pathways-purpose {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.86fr);
+  align-items: end;
+  gap: 2rem clamp(2rem, 7vw, 7rem);
+  border-bottom: 1px solid var(--pw-rule);
+  padding-top: clamp(2rem, 4.5vw, 4.5rem);
+}
+
+.pathways-section-heading { margin-bottom: clamp(1.75rem, 4.1vw, 3.25rem); }
+
+.pathways-section-heading .pathways-lead { margin-top: 1.15rem; }
+
+.pathways-threads {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-block: 1px solid var(--pw-rule);
+}
+
+.pathways-thread { padding: clamp(1.35rem, 3vw, 2.5rem); }
+
+.pathways-thread:first-child { padding-left: 0; }
+
+.pathways-thread + .pathways-thread { border-left: 1px solid var(--pw-rule); }
+
+.pathways-thread-icon {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  border: 1px solid #745c48;
+  border-radius: 50%;
+  color: var(--pw-gold);
+  margin-bottom: 1.25rem;
+}
+
+.pathways-thread h3 { margin-block: 0.55rem 0.85rem; text-wrap: initial; }
+
+.pathways-thread > p:last-child { color: var(--pw-muted); }
+
+.pathways-sample {
+  background: radial-gradient(ellipse at 17% 19%, #342330, transparent 65%), #201922;
+  border-block: 1px solid var(--pw-rule);
+}
+
+.pathways-sample-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(2rem, 7.5vw, 7rem);
+  padding-block: clamp(3.5rem, 7vw, 7rem);
+}
+
+.pathways-sample-intro { padding-top: clamp(0rem, 3vw, 2.75rem); }
+
+.pathways-sample-intro h2 { text-wrap: initial; }
+
+.pathways-sample-intro .pathways-lead { max-width: 22rem; margin-top: 1.1rem; }
+
+.pathways-sample-mark {
+  max-width: 19rem;
+  border-top: 1px solid #745c66;
+  margin-top: 2rem;
+  padding-top: 0.85rem;
+  color: var(--pw-gold);
+  font-size: 1.65rem;
+}
+
+.pathways-letter {
+  color: #322731;
+  background: #f1e6d5;
+  border: 1px solid #bda78b;
+  padding: clamp(1.35rem, 4.3vw, 3.5rem);
+  box-shadow: 0 1.35rem 3.2rem rgb(8 6 10 / 28%);
+}
+
+.pathways-letter header { padding-bottom: 1.25rem; }
+
+.pathways-letter-title { font-size: clamp(2.7rem, 4vw, 4.35rem); margin-block: 0.6rem; }
+
+.pathways-letter .pathways-kicker,
+.pathways-letter-credit,
+.pathways-letter header > p:last-child { color: #6b5344; }
+
+.pathways-letter-part { border-top: 1px solid #c9b8a6; padding-block: 1rem; }
+
+.pathways-letter-part:last-child { padding-bottom: 0; }
+
+.pathways-letter-part h3 {
+  font: 600 0.69rem/1.6 var(--pw-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.55rem;
+}
+
+.pathways-letter-part h3 span { color: #6b5344; }
+
+.pathways-letter blockquote {
+  font: 500 italic clamp(1.7rem, 2.5vw, 2.4rem)/1.05 var(--pw-serif);
+  margin-block: 0.3rem 0.55rem;
+}
+
+.pathways-letter-credit { font-size: 0.82rem; }
+
+.pathways-letter-part a,
+.pathways-footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.pathways-letter-part a {
+  margin-top: 0.48rem;
+  min-height: 1.75rem;
+  color: #62391e;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.pathways-letter-part a:hover { color: #24100b; }
+
+.pathways-preferences {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.pathways-preference-group {
+  min-width: 0;
+  border: 1px solid var(--pw-rule);
+  background: var(--pw-panel);
+  padding: 0.95rem clamp(0.9rem, 2.7vw, 2.1rem) 1.35rem;
+}
+
+.pathways-preference-group legend {
+  padding-inline: 0.45rem;
+  color: var(--pw-gold);
+  font: 500 1.75rem/1.1 var(--pw-serif);
+}
+
+.pathways-options { display: grid; gap: 0.35rem; }
+
+.pathways-options label {
+  display: flex;
+  gap: 0.85rem;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.pathways-options label:hover { background: #2b222b; }
+
+.pathways-options label:has(input:checked) {
+  border-color: #8f714d;
+  background: #30252b;
+}
+
+.pathways-options input {
+  flex: none;
+  width: 0.95rem;
+  height: 0.95rem;
+  accent-color: var(--pw-gold);
+}
+
+.pathways-options small {
+  display: block;
+  color: var(--pw-muted);
+  font-size: 0.81rem;
+}
+
+.pathways-sun-sign { display: none; }
+
+.pathways-preference-group:has(input[value='By Sun Sign']:checked) .pathways-sun-sign {
+  display: grid;
+  gap: 0.3rem;
+  padding: 0.75rem 0.8rem 0;
+}
+
+.pathways-sun-sign select {
+  min-height: 2.75rem;
+  border: 1px solid var(--pw-rule);
+  padding: 0.35rem;
+  color: var(--pw-ink);
+  background: var(--pw-base);
+}
+
+.pathways-tiers {
+  background: #19151c;
+  border-block: 1px solid var(--pw-rule);
+}
+
+.pathways-plans {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.pathways-plan {
+  padding: clamp(1.3rem, 3.5vw, 3rem);
+  background: #211b23;
+  border: 1px solid var(--pw-rule);
+}
+
+.pathways-plan-personal {
+  background: radial-gradient(ellipse at 100% 0%, #3b2a34, transparent 75%), #211b23;
+  border-color: #927255;
+}
+
+.pathways-plan h3 { margin-block: 0.65rem 0.85rem; text-wrap: initial; }
+
+.pathways-plan h3 + p,
+.pathways-pricing-note { color: var(--pw-muted); }
+
+.pathways-plan ul {
+  display: grid;
+  gap: 0.65rem;
+  padding-top: 1.2rem;
+  margin-top: 1.2rem;
+  border-top: 1px solid var(--pw-rule);
+}
+
+.pathways-plan li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7rem;
+}
+
+.pathways-plan svg {
+  flex: none;
+  width: 0.95rem;
+  height: 0.95rem;
+  align-self: start;
+  margin-top: 0.28rem;
+  color: var(--pw-gold);
+}
+
+.pathways-pricing-note { margin-top: 1.1rem; font-size: 0.875rem; }
+
+.pathways-questions {
+  display: grid;
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1fr);
+  gap: 3rem clamp(2rem, 7vw, 7rem);
+}
+
+.pathways-questions .pathways-lead,
+.pathways-faq-list { margin-top: 1.25rem; }
+
+.pathways-faq-list details { border-top: 1px solid var(--pw-rule); }
+
+.pathways-faq-list details:last-child { border-bottom: 1px solid var(--pw-rule); }
+
+.pathways-faq-list summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3.2rem;
+  padding-block: 0.6rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.pathways-faq-list summary::-webkit-details-marker { display: none; }
+
+.pathways-faq-list summary svg { flex: none; color: var(--pw-gold); }
+
+.pathways-faq-list details[open] svg { transform: rotate(180deg); }
+
+.pathways-faq-list details p {
+  padding: 0 1.7rem 1rem 0;
+  color: var(--pw-muted);
+}
+
+.pathways-footer {
+  border-top: 1px solid var(--pw-rule);
+  background: #151118;
+  padding-block: 2rem;
+}
+
+.pathways-footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.pathways-footer p { color: var(--pw-muted); }
+
+.pathways-footer p a { color: var(--pw-gold); }
+
+.pathways-footer nav { display: flex; gap: 0.25rem 1.25rem; flex-wrap: wrap; }
+
+.pathways-footer nav a { min-height: 2.75rem; color: var(--pw-muted); font-size: 0.875rem; }
+
+.pathways-footer nav a:hover { color: var(--pw-gold); }
+
+@media (max-width: 62rem) {
+  .pathways-header-inner { flex-wrap: wrap; gap: 0.15rem 0.8rem; padding-top: 0.6rem; }
+  .pathways-nav {
+    order: 1;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 0 clamp(0.75rem, 3vw, 1.85rem);
+    width: 100%;
+  }
+  .pathways-hero-inner { min-height: 34.5rem; padding-bottom: 8rem; }
+  .pathways-hero-edition { bottom: 1.3rem; }
+}
+
+@media (max-width: 45rem) {
+  .pathways-hero {
+    background:
+      linear-gradient(0deg, #110f15 1%, rgb(17 15 21 / 92%) 24%, rgb(17 15 21 / 73%) 58%, rgb(17 15 21 / 18%) 100%),
+      url('/images/pathways/valley-small.webp') center top / auto 75% no-repeat,
+      #1b151e;
+  }
+  .pathways-hero-inner {
+    display: block;
+    min-height: 0;
+    padding-block: clamp(4.5rem, 20vw, 8rem) 1.65rem;
+  }
+  .pathways h1 { font-size: clamp(3.4rem, 12.2vw, 5.6rem); max-width: 34rem; }
+  .pathways-desktop-break { display: none; }
+  .pathways-hero-edition { display: none; }
+  .pathways-purpose,
+  .pathways-sample-inner,
+  .pathways-questions { grid-template-columns: minmax(0, 1fr); }
+  .pathways-purpose { gap: 1.15rem; padding-top: 2.8rem; }
+  .pathways-thread { padding-inline: 0.95rem; }
+  .pathways-thread:last-child { padding-right: 0; }
+}
+
+@media (max-width: 35rem) {
+  .pathways-threads,
+  .pathways-preferences,
+  .pathways-plans { grid-template-columns: minmax(0, 1fr); }
+  .pathways-thread { padding-inline: 0; }
+  .pathways-thread + .pathways-thread { border-left: 0; border-top: 1px solid var(--pw-rule); }
+  .pathways-nav-action { font-size: 0.73rem; padding-inline: 0.5rem; gap: 0.26rem; }
+  .pathways-nav a[href='/library/'] { display: none; }
+  .pathways-brand { font-size: 0.74rem; gap: 0.36rem; }
+  .pathways-brand svg { width: 1.14rem; }
+  .pathways-hero { background-position: center, 62% top, center; }
+}

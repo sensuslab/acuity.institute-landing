@@ -41,6 +41,12 @@
     "title": "Feedback on Acuity | Acuity Institute",
     "description": "Share anonymous feedback about the Acuity Institute, Library, tools and Acuity.One."
   },
+  "/pathways/": {
+    "path": "/pathways/",
+    "name": "Acuity Pathways",
+    "title": "Acuity Pathways | Wisdom, shaped around your inquiry",
+    "description": "Explore a forthcoming Acuity Institute subscription for letters that bring together source texts, reflective sky notes and contemplative practice."
+  },
   "/tools/": {
     "path": "/tools/",
     "name": "The Tools",

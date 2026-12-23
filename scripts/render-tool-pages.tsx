@@ -14,11 +14,13 @@ import SkillsPage from '../src/pages/SkillsPage';
 import SearchPage from '../src/pages/SearchPage';
 import ToolsIndex from '../src/pages/ToolsIndex';
 import WisdomVaultPage from '../src/pages/WisdomVaultPage';
+import PathwaysPage from '../src/pages/PathwaysPage';
 
 export const pages = [
-  { ...metadata['/skills/docs/'], component: SkillsDocs, libraryShell: true },
-  { ...metadata['/skills/'], component: SkillsPage, libraryShell: true },
-  { ...metadata['/library/mcp/'], component: LibraryMcpPage, libraryShell: true },
+  { ...metadata['/skills/docs/'], component: SkillsDocs, standalone: true },
+  { ...metadata['/skills/'], component: SkillsPage, standalone: true },
+  { ...metadata['/library/mcp/'], component: LibraryMcpPage, standalone: true },
+  { ...metadata['/pathways/'], component: PathwaysPage, standalone: true },
   { ...metadata['/tools/'], component: ToolsIndex },
   { ...metadata['/tools/agent/'], component: AgentPage },
   { ...metadata['/tools/codex/'], component: CodexPage },
@@ -29,7 +31,7 @@ export const pages = [
 
 export function renderPage(page: typeof pages[number]) {
   const Page = page.component;
-  if (page.libraryShell) return renderToString(<StaticRouter location={page.path}><Page /></StaticRouter>);
+  if (page.standalone) return renderToString(<StaticRouter location={page.path}><Page /></StaticRouter>);
   return renderToString(<StaticRouter location={page.path}><div className="min-h-screen bg-void text-starlight"><Navigation onWebinarsClick={() => {}} onShortsClick={() => {}} /><Page /><Footer /></div></StaticRouter>);
 }
 

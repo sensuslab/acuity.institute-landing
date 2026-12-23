@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import RouteMetadata from './components/RouteMetadata';
 import { setFilmOverlayActive } from './components/filmOverlay';
+import './pages/pathways.css';
 
 const HomePage = lazy(() => import('./pages/HomePage'));
 const LibraryPage = lazy(() => import('./components/LibraryPage'));
@@ -21,6 +22,7 @@ const CodexPage = lazy(() => import('./pages/CodexPage'));
 const LibraryToolsPage = lazy(() => import('./pages/LibraryPage'));
 const SearchPage = lazy(() => import('./pages/SearchPage'));
 const WisdomVaultPage = lazy(() => import('./pages/WisdomVaultPage'));
+const PathwaysPage = lazy(() => import('./pages/PathwaysPage'));
 
 function ToolsShell({ children }: { children: ReactNode }) {
   const [mediaOpen, setMediaOpen] = useState(false);
@@ -91,6 +93,11 @@ export default function App() {
         <Route path="/feedback" element={
           <Suspense fallback={<main id="main" className="min-h-screen bg-[#09090f] p-12 text-starlight">Opening feedback…</main>}>
             <FeedbackPage />
+          </Suspense>
+        } />
+        <Route path="/pathways" element={
+          <Suspense fallback={<main id="main" className="min-h-screen bg-void p-12 text-starlight">Opening Acuity Pathways…</main>}>
+            <PathwaysPage />
           </Suspense>
         } />
         <Route path="/tools" element={<ToolsShell><ToolsIndex /></ToolsShell>} />
