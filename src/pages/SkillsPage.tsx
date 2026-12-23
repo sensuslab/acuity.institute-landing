@@ -430,21 +430,21 @@ export default function SkillsPage() {
         Skip to extensions
       </a>
       <header className="library-nav skills-nav">
-        <div className="skills-nav-start">
+        <Link className="library-brand" to="/">
+          <Hexagon size={22} strokeWidth={1.2} />
+          <span>
+            ACUITY <small>INSTITUTE</small>
+          </span>
+        </Link>
+        <div className="skills-nav-end">
+          <nav aria-label="Extensions navigation">
+            <Link to="/skills/docs/">Installation guide</Link>
+            <Link className="library-home" to="/library/">
+              Open Library <ArrowUpRight size={15} />
+            </Link>
+          </nav>
           <AcuityAuthButton />
-          <Link className="library-brand" to="/">
-            <Hexagon size={22} strokeWidth={1.2} />
-            <span>
-              ACUITY <small>INSTITUTE</small>
-            </span>
-          </Link>
         </div>
-        <nav aria-label="Extensions navigation">
-          <Link to="/skills/docs/">Installation guide</Link>
-          <Link className="library-home" to="/library/">
-            Open Library <ArrowUpRight size={15} />
-          </Link>
-        </nav>
       </header>
       <main id="main" tabIndex={-1}>
         <section className="skills-hero">
