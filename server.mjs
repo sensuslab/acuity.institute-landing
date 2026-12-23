@@ -258,6 +258,11 @@ const server = http.createServer((req, res) => {
   // The dedicated hostname is an entry to the same Library and immutable assets.
   // Keep the existing Institute URL canonical; the browser retains the alias.
   const hostname = String(req.headers.host || '').split(':')[0].toLowerCase();
+  if (!BLOG.noindex && hostname.endsWith('.up.railway.app')) {
+    const target = 'https://acuity.institute' + (req.url || '/');
+    res.writeHead(301, { Location: target, 'X-Robots-Tag': 'noindex, nofollow', 'Cache-Control': 'public, max-age=3600' }).end();
+    return;
+  }
   if (pathname === '/' && hostname === 'library.acuity.institute') {
     sendFile(req, res, path.join(DIST, 'library/index.html'), { reqPath: '/library/' }); return;
   }

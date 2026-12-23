@@ -3,6 +3,7 @@ User-agent: *
 Allow: /
 
 # AI search and training crawlers: explicitly welcome.
+User-agent: Bingbot
 User-agent: GPTBot
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
