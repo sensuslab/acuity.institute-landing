@@ -6,7 +6,7 @@
       "Esoteric"
     ],
     "depth": 0,
-    "count": 204
+    "count": 275
   },
   {
     "key": "Esoteric/Astrology and Cosmology",
@@ -16,7 +16,7 @@
       "Astrology and Cosmology"
     ],
     "depth": 1,
-    "count": 28
+    "count": 39
   },
   {
     "key": "Esoteric/Christian Mysticism",
@@ -26,7 +26,7 @@
       "Christian Mysticism"
     ],
     "depth": 1,
-    "count": 57
+    "count": 66
   },
   {
     "key": "Esoteric/Hermeticism",
@@ -36,7 +36,7 @@
       "Hermeticism"
     ],
     "depth": 1,
-    "count": 23
+    "count": 31
   },
   {
     "key": "Esoteric/Kabbalah",
@@ -46,7 +46,7 @@
       "Kabbalah"
     ],
     "depth": 1,
-    "count": 30
+    "count": 47
   },
   {
     "key": "Esoteric/Occult",
@@ -56,7 +56,7 @@
       "Occult"
     ],
     "depth": 1,
-    "count": 29
+    "count": 44
   },
   {
     "key": "Esoteric/Sufism",
@@ -66,7 +66,7 @@
       "Sufism"
     ],
     "depth": 1,
-    "count": 20
+    "count": 31
   },
   {
     "key": "Esoteric/Taoist Practice",
@@ -95,7 +95,7 @@
       "Health"
     ],
     "depth": 0,
-    "count": 4
+    "count": 25
   },
   {
     "key": "Health/Wellbeing",
@@ -105,7 +105,7 @@
       "Wellbeing"
     ],
     "depth": 1,
-    "count": 4
+    "count": 25
   },
   {
     "key": "Miscellaneous",
@@ -114,7 +114,7 @@
       "Miscellaneous"
     ],
     "depth": 0,
-    "count": 7
+    "count": 135
   },
   {
     "key": "Miscellaneous/General",
@@ -124,7 +124,7 @@
       "General"
     ],
     "depth": 1,
-    "count": 7
+    "count": 135
   },
   {
     "key": "Original Works",
@@ -152,7 +152,7 @@
       "Philosophy"
     ],
     "depth": 0,
-    "count": 68
+    "count": 140
   },
   {
     "key": "Philosophy/Ancient Greek Philosophy",
@@ -162,7 +162,7 @@
       "Ancient Greek Philosophy"
     ],
     "depth": 1,
-    "count": 5
+    "count": 11
   },
   {
     "key": "Philosophy/Buddhist Philosophy",
@@ -182,7 +182,7 @@
       "Daoist Philosophy"
     ],
     "depth": 1,
-    "count": 2
+    "count": 5
   },
   {
     "key": "Philosophy/Islamic Philosophy",
@@ -212,7 +212,7 @@
       "Medieval Jewish Philosophy"
     ],
     "depth": 1,
-    "count": 2
+    "count": 7
   },
   {
     "key": "Philosophy/Modern Philosophy",
@@ -222,7 +222,7 @@
       "Modern Philosophy"
     ],
     "depth": 1,
-    "count": 3
+    "count": 35
   },
   {
     "key": "Philosophy/Neo-Confucian Philosophy",
@@ -232,7 +232,7 @@
       "Neo Confucian Philosophy"
     ],
     "depth": 1,
-    "count": 1
+    "count": 3
   },
   {
     "key": "Philosophy/Neoplatonism",
@@ -242,7 +242,7 @@
       "Neoplatonism"
     ],
     "depth": 1,
-    "count": 31
+    "count": 36
   },
   {
     "key": "Philosophy/Process Philosophy",
@@ -252,7 +252,7 @@
       "Process Philosophy"
     ],
     "depth": 1,
-    "count": 1
+    "count": 5
   },
   {
     "key": "Philosophy/Rationalism",
@@ -262,7 +262,7 @@
       "Rationalism"
     ],
     "depth": 1,
-    "count": 3
+    "count": 8
   },
   {
     "key": "Philosophy/Stoicism",
@@ -272,7 +272,7 @@
       "Stoicism"
     ],
     "depth": 1,
-    "count": 4
+    "count": 6
   },
   {
     "key": "Philosophy/Vedanta",
@@ -282,7 +282,7 @@
       "Vedanta"
     ],
     "depth": 1,
-    "count": 10
+    "count": 18
   },
   {
     "key": "Presentations",
@@ -1379,7 +1379,7 @@
       "Scripture"
     ],
     "depth": 0,
-    "count": 79
+    "count": 117
   },
   {
     "key": "Scripture/Apocrypha and Pseudepigrapha",
@@ -1389,7 +1389,7 @@
       "Apocrypha and Pseudepigrapha"
     ],
     "depth": 1,
-    "count": 8
+    "count": 11
   },
   {
     "key": "Scripture/Bahai",
@@ -1399,7 +1399,7 @@
       "Bahai"
     ],
     "depth": 1,
-    "count": 4
+    "count": 5
   },
   {
     "key": "Scripture/Buddhism",
@@ -1409,7 +1409,7 @@
       "Buddhism"
     ],
     "depth": 1,
-    "count": 13
+    "count": 16
   },
   {
     "key": "Scripture/Christian",
@@ -1419,7 +1419,7 @@
       "Christian"
     ],
     "depth": 1,
-    "count": 15
+    "count": 24
   },
   {
     "key": "Scripture/Early Church Fathers",
@@ -1429,7 +1429,7 @@
       "Early Church Fathers"
     ],
     "depth": 1,
-    "count": 12
+    "count": 13
   },
   {
     "key": "Scripture/Gnostic",
@@ -1439,7 +1439,7 @@
       "Gnostic"
     ],
     "depth": 1,
-    "count": 12
+    "count": 16
   },
   {
     "key": "Scripture/Hinduism",
@@ -1449,7 +1449,7 @@
       "Hinduism"
     ],
     "depth": 1,
-    "count": 4
+    "count": 19
   },
   {
     "key": "Scripture/Islam",
@@ -1469,7 +1469,7 @@
       "Judaism"
     ],
     "depth": 1,
-    "count": 7
+    "count": 8
   },
   {
     "key": "Scripture/Taoism",
@@ -1489,6 +1489,6 @@
       "Zoroastrianism"
     ],
     "depth": 1,
-    "count": 1
+    "count": 2
   }
 ]

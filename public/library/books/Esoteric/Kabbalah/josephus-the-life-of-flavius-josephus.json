@@ -1,0 +1,24 @@
+{
+  "id": "josephus-the-life-of-flavius-josephus",
+  "title": "The Life of Flavius Josephus",
+  "author": "Josephus, Flavius, 38?-100?",
+  "translator": "William Whiston",
+  "language": "English",
+  "editionNote": "Project Gutenberg eBook #2846 public-domain EPUB edition.",
+  "description": "A scholarly reference work by Josephus, Flavius, 38?-100? titled \"The Life of Flavius Josephus\", curated for Acuity.Institute's Kabbalah collection to supplement primary texts in esoteric kabbalah.",
+  "rights": "Public domain edition distributed via Project Gutenberg. Translation credit: William Whiston. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
+  "sourceUrl": "https://www.gutenberg.org/cache/epub/2846/pg2846.epub",
+  "tags": [
+    "esoteric",
+    "kabbalah",
+    "public domain"
+  ],
+  "rightsMetadata": {
+    "status": "public_domain",
+    "notes": "Public domain edition distributed via Project Gutenberg. Translation credit: William Whiston. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
+    "personal_use": "allowed",
+    "download": "allowed",
+    "redistribution": "subject_to_source_terms"
+  },
+  "primaryFormat": "epub"
+}

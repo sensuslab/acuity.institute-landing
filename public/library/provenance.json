@@ -16,6 +16,30 @@
     "path": "https://assets.acuity.institute/library/assets/7445df849869082c7e01bdafe269c525029d31f9fb9ba53b4bde4e57fd627f27.epub"
   },
   {
+    "bookId": "agnes-m-clerke-a-popular-history-of-astronomy-during-the-nineteenth-century-four",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/8be4aaf6dbbb9f45a52ab0de7e5a7c7fc8886b5c83c3c3844eb84b3db155f076.epub",
+    "bytes": 730504,
+    "sha256": "8be4aaf6dbbb9f45a52ab0de7e5a7c7fc8886b5c83c3c3844eb84b3db155f076",
+    "source": "https://www.gutenberg.org/cache/epub/28247/pg28247.epub"
+  },
+  {
+    "bookId": "albumasar-english-translation-of-flowers-of-astrology-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/6e28ea3e8660b0b56d74351f6454dbb697f88989af1e3cf95784d2bc57f48c48.pdf",
+    "bytes": 512757,
+    "sha256": "6e28ea3e8660b0b56d74351f6454dbb697f88989af1e3cf95784d2bc57f48c48",
+    "source": "https://zenodo.org/records/21461319/files/flores-astrologiae-tr-johannes-hispalensis-albumasar-1-scholarly-v1.0.0.pdf"
+  },
+  {
+    "bookId": "alexander-von-humboldt-cosmos-a-sketch-of-the-physical-description-of-the-universe-vol-1",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e503078073cbfb27a7e864d4c1e4420726a48d2b56e5ee77ab14f7a8ca95545e.epub",
+    "bytes": 517885,
+    "sha256": "e503078073cbfb27a7e864d4c1e4420726a48d2b56e5ee77ab14f7a8ca95545e",
+    "source": "https://www.gutenberg.org/cache/epub/14565/pg14565.epub"
+  },
+  {
     "bookId": "astrology-as-it-is-not-as-it-has-been-represented",
     "format": "pdf",
     "bytes": 10527323,
@@ -34,18 +58,18 @@
   {
     "bookId": "bonatti-anima-astrologiae-coley-1886",
     "format": "pdf",
-    "path": "https://assets.acuity.institute/library/assets/12d69fbb2342b41e0d4a35fced370ef6bf6831d972aeee52a4f8056958c4ff8e.pdf",
     "bytes": 11107728,
     "sha256": "12d69fbb2342b41e0d4a35fced370ef6bf6831d972aeee52a4f8056958c4ff8e",
-    "source": "https://archive.org/details/astrologersguide00lill"
+    "source": "https://archive.org/details/astrologersguide00lill",
+    "path": "https://assets.acuity.institute/library/assets/12d69fbb2342b41e0d4a35fced370ef6bf6831d972aeee52a4f8056958c4ff8e.pdf"
   },
   {
     "bookId": "bonatti-anima-astrologiae-coley-1886",
     "format": "epub",
-    "path": "https://assets.acuity.institute/library/assets/c8f5ddb7ca33f817e516df37db0c921bc3a37c31d506fcfad014e4b1032d0d0f.epub",
     "bytes": 2330668,
     "sha256": "c8f5ddb7ca33f817e516df37db0c921bc3a37c31d506fcfad014e4b1032d0d0f",
-    "source": "https://archive.org/details/astrologersguide00lill"
+    "source": "https://archive.org/details/astrologersguide00lill",
+    "path": "https://assets.acuity.institute/library/assets/c8f5ddb7ca33f817e516df37db0c921bc3a37c31d506fcfad014e4b1032d0d0f.epub"
   },
   {
     "bookId": "christian-astrology-lilly-1647",
@@ -66,18 +90,18 @@
   {
     "bookId": "dariot-introduction-to-the-judgement-of-the-starres-1598",
     "format": "pdf",
-    "path": "https://assets.acuity.institute/library/assets/109338cf6100065f07380f0bd00fb6dccd42c0198edef02e18a5c144d9f9edf9.pdf",
     "bytes": 23697400,
     "sha256": "109338cf6100065f07380f0bd00fb6dccd42c0198edef02e18a5c144d9f9edf9",
-    "source": ""
+    "source": "",
+    "path": "https://assets.acuity.institute/library/assets/109338cf6100065f07380f0bd00fb6dccd42c0198edef02e18a5c144d9f9edf9.pdf"
   },
   {
     "bookId": "dariot-introduction-to-the-judgement-of-the-starres-1598",
     "format": "epub",
-    "path": "https://assets.acuity.institute/library/assets/3813176f41af4587b8b891fc5d2ed889268588982a128c2b939bff710bbc4661.epub",
     "bytes": 85574889,
     "sha256": "3813176f41af4587b8b891fc5d2ed889268588982a128c2b939bff710bbc4661",
-    "source": ""
+    "source": "",
+    "path": "https://assets.acuity.institute/library/assets/3813176f41af4587b8b891fc5d2ed889268588982a128c2b939bff710bbc4661.epub"
   },
   {
     "bookId": "de-vita-libri-tres-latin-1549",
@@ -146,18 +170,26 @@
   {
     "bookId": "gadbury-doctrine-of-nativities-1658",
     "format": "pdf",
-    "path": "https://assets.acuity.institute/library/assets/b030d0b9778af2afc0dbf19256fb2e17f01761ac631a2e27f1ee5848be64b6a9.pdf",
     "bytes": 42926819,
     "sha256": "b030d0b9778af2afc0dbf19256fb2e17f01761ac631a2e27f1ee5848be64b6a9",
-    "source": ""
+    "source": "",
+    "path": "https://assets.acuity.institute/library/assets/b030d0b9778af2afc0dbf19256fb2e17f01761ac631a2e27f1ee5848be64b6a9.pdf"
   },
   {
     "bookId": "gadbury-doctrine-of-nativities-1658",
     "format": "epub",
-    "path": "https://assets.acuity.institute/library/assets/ca2d83f171377e141cb6aca72dc3ec0dad63ebb057cc62d4e16dc7dead06c07a.epub",
     "bytes": 34841221,
     "sha256": "ca2d83f171377e141cb6aca72dc3ec0dad63ebb057cc62d4e16dc7dead06c07a",
-    "source": ""
+    "source": "",
+    "path": "https://assets.acuity.institute/library/assets/ca2d83f171377e141cb6aca72dc3ec0dad63ebb057cc62d4e16dc7dead06c07a.epub"
+  },
+  {
+    "bookId": "george-forbes-history-of-astronomy",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/0602927ef6095e2958c129a396df955170c0400e080543f891bd8439c7246fad.epub",
+    "bytes": 206039,
+    "sha256": "0602927ef6095e2958c129a396df955170c0400e080543f891bd8439c7246fad",
+    "source": "https://www.gutenberg.org/cache/epub/8172/pg8172.epub"
   },
   {
     "bookId": "harmonices-mundi-latin-1619",
@@ -176,20 +208,28 @@
     "path": "https://assets.acuity.institute/library/assets/fe57d23e1f7062223776113a89b59ee56841ff871c1b51a4ce01d4e0b62ad545.epub"
   },
   {
+    "bookId": "heath-aristarchus-of-samos-the-ancient-copernicus-1913",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/ef7d43e97265766412d282174cec1b9fe319390d3b7977d826e3ef5838f43c29.epub",
+    "bytes": 668808,
+    "sha256": "ef7d43e97265766412d282174cec1b9fe319390d3b7977d826e3ef5838f43c29",
+    "source": "https://archive.org/download/aristarchusofsam00heatuoft/aristarchusofsam00heatuoft.epub"
+  },
+  {
     "bookId": "heindel-message-of-the-stars-1918",
     "format": "pdf",
-    "path": "https://assets.acuity.institute/library/assets/6eb859439e689f4bfa60c591e9540446c528610f9a20004cea082baa2714c04e.pdf",
     "bytes": 33619742,
     "sha256": "6eb859439e689f4bfa60c591e9540446c528610f9a20004cea082baa2714c04e",
-    "source": ""
+    "source": "",
+    "path": "https://assets.acuity.institute/library/assets/6eb859439e689f4bfa60c591e9540446c528610f9a20004cea082baa2714c04e.pdf"
   },
   {
     "bookId": "heindel-message-of-the-stars-1918",
     "format": "epub",
-    "path": "https://assets.acuity.institute/library/assets/4525930933e904347e54aaee1b489f2607354d24a18c8902835482e2a9336695.epub",
     "bytes": 6953658,
     "sha256": "4525930933e904347e54aaee1b489f2607354d24a18c8902835482e2a9336695",
-    "source": ""
+    "source": "",
+    "path": "https://assets.acuity.institute/library/assets/4525930933e904347e54aaee1b489f2607354d24a18c8902835482e2a9336695.epub"
   },
   {
     "bookId": "heliocentric-astrology-1910-edition",
@@ -274,90 +314,106 @@
   {
     "bookId": "ramesey-astrologia-restaurata-1653",
     "format": "pdf",
-    "path": "https://assets.acuity.institute/library/assets/27757b5cd945565a5cc5d101d1a9b1efda2d5525aea0ef8a669f4f63fbc6dbc5.pdf",
     "bytes": 26148353,
     "sha256": "27757b5cd945565a5cc5d101d1a9b1efda2d5525aea0ef8a669f4f63fbc6dbc5",
-    "source": ""
+    "source": "",
+    "path": "https://assets.acuity.institute/library/assets/27757b5cd945565a5cc5d101d1a9b1efda2d5525aea0ef8a669f4f63fbc6dbc5.pdf"
   },
   {
     "bookId": "ramesey-astrologia-restaurata-1653",
     "format": "epub",
-    "path": "https://assets.acuity.institute/library/assets/d3baf30266884e5a6e7b4a7d775a6c1c95c1172fefb99288357529f13250624d.epub",
     "bytes": 37402729,
     "sha256": "d3baf30266884e5a6e7b4a7d775a6c1c95c1172fefb99288357529f13250624d",
-    "source": ""
+    "source": "",
+    "path": "https://assets.acuity.institute/library/assets/d3baf30266884e5a6e7b4a7d775a6c1c95c1172fefb99288357529f13250624d.epub"
   },
   {
     "bookId": "raphael-manual-of-astrology-1828",
     "format": "pdf",
-    "path": "https://assets.acuity.institute/library/assets/c4223a0e18dad127460404e2ec91278e5314a0284e8e7f89fe39b4088af0cd0a.pdf",
     "bytes": 18416129,
     "sha256": "c4223a0e18dad127460404e2ec91278e5314a0284e8e7f89fe39b4088af0cd0a",
-    "source": "https://archive.org/details/manualofastrolog00raph"
+    "source": "https://archive.org/details/manualofastrolog00raph",
+    "path": "https://assets.acuity.institute/library/assets/c4223a0e18dad127460404e2ec91278e5314a0284e8e7f89fe39b4088af0cd0a.pdf"
   },
   {
     "bookId": "raphael-manual-of-astrology-1828",
     "format": "epub",
-    "path": "https://assets.acuity.institute/library/assets/d3037706f751da72c0c803149dcaa197cf721d3a762f477a87b13493bc3818e5.epub",
     "bytes": 17338636,
     "sha256": "d3037706f751da72c0c803149dcaa197cf721d3a762f477a87b13493bc3818e5",
-    "source": "https://archive.org/details/manualofastrolog00raph"
+    "source": "https://archive.org/details/manualofastrolog00raph",
+    "path": "https://assets.acuity.institute/library/assets/d3037706f751da72c0c803149dcaa197cf721d3a762f477a87b13493bc3818e5.epub"
+  },
+  {
+    "bookId": "richard-a-proctor-myths-and-marvels-of-astronomy",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/b687cbec343e3fefa12bbe9cd8d7b44292c580dea9ce52ef22ba58385569ce63.epub",
+    "bytes": 362662,
+    "sha256": "b687cbec343e3fefa12bbe9cd8d7b44292c580dea9ce52ef22ba58385569ce63",
+    "source": "https://www.gutenberg.org/cache/epub/26556/pg26556.epub"
+  },
+  {
+    "bookId": "robert-s-ball-great-astronomers",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/2c3011ef600beea7d2c725efba9602abf36fdc6df41a823116149ce86b1ca2d9.epub",
+    "bytes": 289868,
+    "sha256": "2c3011ef600beea7d2c725efba9602abf36fdc6df41a823116149ce86b1ca2d9",
+    "source": "https://www.gutenberg.org/cache/epub/2298/pg2298.epub"
   },
   {
     "bookId": "robson-fixed-stars-1923",
     "format": "pdf",
-    "path": "https://assets.acuity.institute/library/assets/c958ef03ff353b2a8f801267884c1048b7bbf9296c52678c310d67387b8c73c0.pdf",
     "bytes": 4121131,
     "sha256": "c958ef03ff353b2a8f801267884c1048b7bbf9296c52678c310d67387b8c73c0",
-    "source": ""
+    "source": "",
+    "path": "https://assets.acuity.institute/library/assets/c958ef03ff353b2a8f801267884c1048b7bbf9296c52678c310d67387b8c73c0.pdf"
   },
   {
     "bookId": "robson-fixed-stars-1923",
     "format": "epub",
-    "path": "https://assets.acuity.institute/library/assets/181cdb246e1c4da7b374935376467ec199edc16023eebf04c57a2c91e222a5f9.epub",
     "bytes": 35618340,
     "sha256": "181cdb246e1c4da7b374935376467ec199edc16023eebf04c57a2c91e222a5f9",
-    "source": ""
+    "source": "",
+    "path": "https://assets.acuity.institute/library/assets/181cdb246e1c4da7b374935376467ec199edc16023eebf04c57a2c91e222a5f9.epub"
   },
   {
     "bookId": "robson-students-text-book-of-astrology-1922",
     "format": "pdf",
-    "path": "https://assets.acuity.institute/library/assets/1a2abece9212a9d87062f9eaee11eb8d621494e726746936dbb79dc2062570d9.pdf",
     "bytes": 10067332,
     "sha256": "1a2abece9212a9d87062f9eaee11eb8d621494e726746936dbb79dc2062570d9",
-    "source": ""
+    "source": "",
+    "path": "https://assets.acuity.institute/library/assets/1a2abece9212a9d87062f9eaee11eb8d621494e726746936dbb79dc2062570d9.pdf"
   },
   {
     "bookId": "robson-students-text-book-of-astrology-1922",
     "format": "epub",
-    "path": "https://assets.acuity.institute/library/assets/3d4f9bfba17bca8bb824109124bb92d3bcb5218ec0d6b7549edb0551a7a875c7.epub",
     "bytes": 3484447,
     "sha256": "3d4f9bfba17bca8bb824109124bb92d3bcb5218ec0d6b7549edb0551a7a875c7",
-    "source": ""
+    "source": "",
+    "path": "https://assets.acuity.institute/library/assets/3d4f9bfba17bca8bb824109124bb92d3bcb5218ec0d6b7549edb0551a7a875c7.epub"
   },
   {
     "bookId": "sepharial-how-to-make-and-read-your-own-horoscope",
     "format": "epub",
-    "path": "https://assets.acuity.institute/library/assets/f242918d73f7e92ca5cadb96a5fbd68ae7da0b5eaba20feb9631d951ce4f9e6c.epub",
     "bytes": 250161,
     "sha256": "f242918d73f7e92ca5cadb96a5fbd68ae7da0b5eaba20feb9631d951ce4f9e6c",
-    "source": "https://www.gutenberg.org/ebooks/46963"
+    "source": "https://www.gutenberg.org/ebooks/46963",
+    "path": "https://assets.acuity.institute/library/assets/f242918d73f7e92ca5cadb96a5fbd68ae7da0b5eaba20feb9631d951ce4f9e6c.epub"
   },
   {
     "bookId": "sibly-celestial-science-1817",
     "format": "pdf",
-    "path": "https://assets.acuity.institute/library/assets/6baf1d18336f5b1a9fd670b2254b60127d579e3291e8d047f4d91bb08525346a.pdf",
     "bytes": 65488270,
     "sha256": "6baf1d18336f5b1a9fd670b2254b60127d579e3291e8d047f4d91bb08525346a",
-    "source": "https://archive.org/details/newcompleteillus00sibl"
+    "source": "https://archive.org/details/newcompleteillus00sibl",
+    "path": "https://assets.acuity.institute/library/assets/6baf1d18336f5b1a9fd670b2254b60127d579e3291e8d047f4d91bb08525346a.pdf"
   },
   {
     "bookId": "sibly-celestial-science-1817",
     "format": "epub",
-    "path": "https://assets.acuity.institute/library/assets/ac601bd6a4712547e8db9a53e6e9009d585cd2dd96fe8bbe6bb79be07f123f1a.epub",
     "bytes": 15407751,
     "sha256": "ac601bd6a4712547e8db9a53e6e9009d585cd2dd96fe8bbe6bb79be07f123f1a",
-    "source": "https://archive.org/details/newcompleteillus00sibl"
+    "source": "https://archive.org/details/newcompleteillus00sibl",
+    "path": "https://assets.acuity.institute/library/assets/ac601bd6a4712547e8db9a53e6e9009d585cd2dd96fe8bbe6bb79be07f123f1a.epub"
   },
   {
     "bookId": "tetrabiblos",
@@ -424,6 +480,22 @@
     "path": "https://assets.acuity.institute/library/assets/2b01893f754b060cbee8ce293275e27bc5b310cbbd70b3d8cd32f5948fd58606.epub"
   },
   {
+    "bookId": "timothy-hegedus-early-christianity-and-ancient-astrology-2007",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/a9f4b80496c4ba3eeb32d7c25c6aff50df902cd94b69d6f530971ff04b56c16a.pdf",
+    "bytes": 4982654,
+    "sha256": "a9f4b80496c4ba3eeb32d7c25c6aff50df902cd94b69d6f530971ff04b56c16a",
+    "source": "https://library.oapen.org/bitstream/20.500.12657/59693/1/9781453906187.pdf"
+  },
+  {
+    "bookId": "unknown-english-translation-of-medical-and-astrological-compendium-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/f820da84ebbd61cf2c8d372c225043d3d6ecb0d416f5f5f90610c211a6122528.pdf",
+    "bytes": 492547,
+    "sha256": "f820da84ebbd61cf2c8d372c225043d3d6ecb0d416f5f5f90610c211a6122528",
+    "source": "https://zenodo.org/records/21471794/files/bodleian-library-ms-ashmole-399-scholarly-v1.0.0.pdf"
+  },
+  {
     "bookId": "were-you-born-in-july",
     "format": "pdf",
     "bytes": 2014718,
@@ -438,6 +510,30 @@
     "sha256": "cff058615db0bcb8a4ebb82e50533983066a2d27fc7a5e5c90a4bd926f72526e",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/cff058615db0bcb8a4ebb82e50533983066a2d27fc7a5e5c90a4bd926f72526e.epub"
+  },
+  {
+    "bookId": "william-lilly-william-lilly-s-history-of-his-life-and-times-from-the-year-1602",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/5ab08c6f285467856bddff85bf8138a72bbd027046328b5afd1e6fd39de2255b.epub",
+    "bytes": 169508,
+    "sha256": "5ab08c6f285467856bddff85bf8138a72bbd027046328b5afd1e6fd39de2255b",
+    "source": "https://www.gutenberg.org/cache/epub/15835/pg15835.epub"
+  },
+  {
+    "bookId": "yen-chin-ong-understanding-the-universe-a-conversational-introduction-to-cosmo-2025",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/8715bd85068b8ba286d1fa4db0b1c66b1a005828f8db9795cfa473744298bc26.pdf",
+    "bytes": 4999534,
+    "sha256": "8715bd85068b8ba286d1fa4db0b1c66b1a005828f8db9795cfa473744298bc26",
+    "source": "https://iopscience.iop.org/book/mono/978-0-7503-6219-1.preview.pdf"
+  },
+  {
+    "bookId": "alexander-whyte-jacob-behmen-an-appreciation",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/487b78aa4d5539cd10c5b3b6953e5fa57b6817f1dc97424c4e337c742a2dac2d.epub",
+    "bytes": 105288,
+    "sha256": "487b78aa4d5539cd10c5b3b6953e5fa57b6817f1dc97424c4e337c742a2dac2d",
+    "source": "https://www.gutenberg.org/cache/epub/16306/pg16306.epub"
   },
   {
     "bookId": "aurora-the-day-spring",
@@ -576,6 +672,14 @@
     "path": "https://assets.acuity.institute/library/assets/fb39f65023f617823035ab7164fb95fbad53f7a374e227ada0af2c16eadcbdaf.epub"
   },
   {
+    "bookId": "caroline-f-e-spurgeon-mysticism-in-english-literature",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/46ca602bd4457a8cdafbd3299b0902092a01565e4b5576b278e435eb1804b850.epub",
+    "bytes": 171789,
+    "sha256": "46ca602bd4457a8cdafbd3299b0902092a01565e4b5576b278e435eb1804b850",
+    "source": "https://www.gutenberg.org/cache/epub/11935/pg11935.epub"
+  },
+  {
     "bookId": "cherubinischer-wandersmann-german",
     "format": "pdf",
     "bytes": 16739804,
@@ -614,6 +718,14 @@
     "sha256": "e6c7e51ce06a46191071d0db7f7d5ded538beceb31ade1dc1facd76ad55ee51a",
     "source": "https://www.ccel.org/ccel/c/catherine/dialog/cache/dialog.pdf",
     "path": "https://assets.acuity.institute/library/assets/e6c7e51ce06a46191071d0db7f7d5ded538beceb31ade1dc1facd76ad55ee51a.pdf"
+  },
+  {
+    "bookId": "eduard-lopez-hortelano-the-theological-underpinnings-of-ignatian-spirituality-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/40bfe48f860dfd9a8f2034787b20f707f810f69c398866bd352f5a986dcdff0e.pdf",
+    "bytes": 7639014,
+    "sha256": "40bfe48f860dfd9a8f2034787b20f707f810f69c398866bd352f5a986dcdff0e",
+    "source": "https://mdpi-res.com/bookfiles/book/13347/The_Theological_Underpinnings_of_Ignatian_Spirituality.pdf"
   },
   {
     "bookId": "forty-homilies-greek-1857",
@@ -784,6 +896,14 @@
     "path": "https://assets.acuity.institute/library/assets/b4ff7d5508390e54780e9f7fccda5c1a5157ac6f9a4a8f84cc334de9cb3225e5.epub"
   },
   {
+    "bookId": "l-nelstrop-h-appleton-art-and-mysticism-interfaces-in-the-medieval-and-modern-periods-2018",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/4beb31ce7341e52414e7190874b96b65bf7dbac9dcb0b14131115364275c187a.pdf",
+    "bytes": 470936,
+    "sha256": "4beb31ce7341e52414e7190874b96b65bf7dbac9dcb0b14131115364275c187a",
+    "source": "https://ora.ox.ac.uk/objects/uuid:6d5f416f-a33f-4d55-8807-3e9cba3a42df/files/mdd9907a6bb19469ec6d9f7f4f6655786"
+  },
+  {
     "bookId": "law-spirit-of-prayer-1823",
     "format": "pdf",
     "bytes": 16348280,
@@ -840,6 +960,14 @@
     "path": "https://assets.acuity.institute/library/assets/874612f3b5f4ef558d8895dbd0e1cc0f7ba132d0c3ef864eff0d39d00c42016c.epub"
   },
   {
+    "bookId": "markus-luber-the-emergence-of-intercultural-theology-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/91911e198b357ee46158861a7ba50ccffbd45b40241b2e1a5962500453019a42.pdf",
+    "bytes": 8335193,
+    "sha256": "91911e198b357ee46158861a7ba50ccffbd45b40241b2e1a5962500453019a42",
+    "source": "https://zenodo.org/records/21292378/files/The%20Emergence%20of%20Intercultural%20Theology%20In%20-%20Markus%20Luber.pdf"
+  },
+  {
     "bookId": "meister-eckhart-vol-1",
     "format": "pdf",
     "bytes": 47218478,
@@ -854,6 +982,14 @@
     "sha256": "65aad9f272632ea22f16b7ad2adc6a312b3ed1e925e52eeb2738a2023554af6e",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/65aad9f272632ea22f16b7ad2adc6a312b3ed1e925e52eeb2738a2023554af6e.epub"
+  },
+  {
+    "bookId": "mercer-nature-mysticism",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/cf8837ab6951c9e644af164cb8d4100164f55e20cb0a5ac134186855a340d4dd.epub",
+    "bytes": 221972,
+    "sha256": "cf8837ab6951c9e644af164cb8d4100164f55e20cb0a5ac134186855a340d4dd",
+    "source": "https://www.gutenberg.org/cache/epub/18539/pg18539.epub"
   },
   {
     "bookId": "mystics-of-the-church-underhill-1925",
@@ -902,6 +1038,14 @@
     "sha256": "4084a70f8ae7da3981b4c8481a3f6f0d789afce88e61f663ced507d96395c6aa",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/4084a70f8ae7da3981b4c8481a3f6f0d789afce88e61f663ced507d96395c6aa.epub"
+  },
+  {
+    "bookId": "pepwell-the-cell-of-self-knowledge",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/b98d2f50e6ccd00f90ad24a176ef91d4c3a63c399c103fe68f5ce3d17ed6f9b4.epub",
+    "bytes": 139249,
+    "sha256": "b98d2f50e6ccd00f90ad24a176ef91d4c3a63c399c103fe68f5ce3d17ed6f9b4",
+    "source": "https://www.gutenberg.org/cache/epub/4544/pg4544.epub"
   },
   {
     "bookId": "philokalia-greek-athens-1893",
@@ -1192,6 +1336,14 @@
     "path": "https://assets.acuity.institute/library/assets/ece8dcfff28a57d652838098eedbfe1f45bbbb32b6750479b44a23d306ba6ba4.epub"
   },
   {
+    "bookId": "tom-elwood-culham-ethics-education-of-business-leaders-emotional-intelligence-virtu-2013",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/1eddc6bf036472d60a116d4ca4c5d8ecec5fc3782e683fc19f2ee50f07ad9fca.pdf",
+    "bytes": 1847330,
+    "sha256": "1eddc6bf036472d60a116d4ca4c5d8ecec5fc3782e683fc19f2ee50f07ad9fca",
+    "source": "https://summit.sfu.ca/_flysystem/fedora/sfu_migrate/12118/etd7103_TCulham.pdf"
+  },
+  {
     "bookId": "traherne-centuries-dobell-1908",
     "format": "pdf",
     "bytes": 17776690,
@@ -1224,6 +1376,14 @@
     "path": "https://assets.acuity.institute/library/assets/291a7d9eb5a952c2554fd8070e63734c09ef4e5bdb3fd374ab83d1903ff466c2.epub"
   },
   {
+    "bookId": "william-ralph-inge-light-life-and-love-selections-from-the-german-mystics-of-the-mid",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/62435509a5797027e2572d040815a45ed1f397b9f21d86feb9e206bf78055a9f.epub",
+    "bytes": 219090,
+    "sha256": "62435509a5797027e2572d040815a45ed1f397b9f21d86feb9e206bf78055a9f",
+    "source": "https://www.gutenberg.org/cache/epub/4664/pg4664.epub"
+  },
+  {
     "bookId": "writings-of-saint-francis-of-assisi",
     "format": "pdf",
     "bytes": 7509041,
@@ -1254,6 +1414,14 @@
     "sha256": "8948c4b2405df0e178abfe435ef9365360c9b38028f0b1a2d855ac6aaf980172",
     "source": "https://archive.org/details/bub_gb_S-dWEySknaAC",
     "path": "https://assets.acuity.institute/library/assets/8948c4b2405df0e178abfe435ef9365360c9b38028f0b1a2d855ac6aaf980172.epub"
+  },
+  {
+    "bookId": "andreas-libavius-english-translation-of-alchemy-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/30d59d90e972b801748cbe79cbc2ea1b2ea6c37aa93c53535625981e4e298ee8.pdf",
+    "bytes": 7009372,
+    "sha256": "30d59d90e972b801748cbe79cbc2ea1b2ea6c37aa93c53535625981e4e298ee8",
+    "source": "https://zenodo.org/records/21472812/files/alchymia-comprehensive-treatise-on-alchemy-libavius-scholarly-v1.0.0.pdf"
   },
   {
     "bookId": "atalanta-fugiens-maier-1618",
@@ -1304,6 +1472,14 @@
     "path": "https://assets.acuity.institute/library/assets/2c1fdb6f06efc2e3bfc789c0e0b088ca6b68a2d3f524a192cb1979ce7b1b0196.epub"
   },
   {
+    "bookId": "basilius-valentinus-of-natural-and-supernatural-things-also-of-the-first-tincture-roo",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/202496f6100a817d3f1015808c7fc5adce3689617433bd8208040db8015fbd0f.epub",
+    "bytes": 141667,
+    "sha256": "202496f6100a817d3f1015808c7fc5adce3689617433bd8208040db8015fbd0f",
+    "source": "https://www.gutenberg.org/cache/epub/26340/pg26340.epub"
+  },
+  {
     "bookId": "browne-theophrastos-sacred-art-1920",
     "format": "pdf",
     "bytes": 962988,
@@ -1326,6 +1502,14 @@
     "sha256": "28830adc532d1c8b50401d6bcd0ace0eb125ddab99689e2e81480c76751ac6c4",
     "source": "https://archive.org/details/heroicenthusias00goog",
     "path": "https://assets.acuity.institute/library/assets/28830adc532d1c8b50401d6bcd0ace0eb125ddab99689e2e81480c76751ac6c4.epub"
+  },
+  {
+    "bookId": "charles-mackay-memoirs-of-extraordinary-popular-delusions-and-the-madness-of-cro",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/436961e1b11301b88d255c3ad018a487ce1b5e3420a07133b4bcd378d2ee177c.epub",
+    "bytes": 847885,
+    "sha256": "436961e1b11301b88d255c3ad018a487ce1b5e3420a07133b4bcd378d2ee177c",
+    "source": "https://www.gutenberg.org/cache/epub/24518/pg24518.epub"
   },
   {
     "bookId": "chymical-wedding-foxcroft-1690",
@@ -1358,6 +1542,22 @@
     "sha256": "0fbe9854f86bef0e2f1dc59b267740d117e1b347c6cff60f126148cfc5237811",
     "source": "https://archive.org/details/famafraternitati00andr",
     "path": "https://assets.acuity.institute/library/assets/0fbe9854f86bef0e2f1dc59b267740d117e1b347c6cff60f126148cfc5237811.epub"
+  },
+  {
+    "bookId": "geber-english-translation-of-books-of-alchemy-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/93929aab81dbcdc17e18bdf586846bd131b47bd4acfe9d4524cbe4028bd1d2a8.pdf",
+    "bytes": 5433776,
+    "sha256": "93929aab81dbcdc17e18bdf586846bd131b47bd4acfe9d4524cbe4028bd1d2a8",
+    "source": "https://zenodo.org/records/21472730/files/books-of-alchemy-geber-scholarly-v1.0.0.pdf"
+  },
+  {
+    "bookId": "georgiana-chapter-5-alchemy-potency-imagination-2018",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/b0560b827536294316208c9dd8bcb55eea6ef7ab0afdd4c5599d7aa5d36a1a67.pdf",
+    "bytes": 227032,
+    "sha256": "b0560b827536294316208c9dd8bcb55eea6ef7ab0afdd4c5599d7aa5d36a1a67",
+    "source": "https://openresearchlibrary.org/ext/api/media/7c8707a4-8049-4d22-83a7-f344d298126b/assets/external_content.pdf"
   },
   {
     "bookId": "hermes-divine-pymander-everard-1650",
@@ -1414,6 +1614,14 @@
     "sha256": "99d282c20a4ae6c55f7fae7b054ef16787b144e51cb6441088a5d7548d60a55d",
     "source": "https://archive.org/details/jstor-22599",
     "path": "https://assets.acuity.institute/library/assets/99d282c20a4ae6c55f7fae7b054ef16787b144e51cb6441088a5d7548d60a55d.pdf"
+  },
+  {
+    "bookId": "m-m-pattison-muir-the-story-of-alchemy-and-the-beginnings-of-chemistry",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/11b6a2a33f8253f4e4ee0ad0e4c502a39bb78343eecfd89b3097c48fe69b7d95.epub",
+    "bytes": 191324,
+    "sha256": "11b6a2a33f8253f4e4ee0ad0e4c502a39bb78343eecfd89b3097c48fe69b7d95",
+    "source": "https://www.gutenberg.org/cache/epub/14218/pg14218.epub"
   },
   {
     "bookId": "mead-apollonius-of-tyana-1901",
@@ -1494,6 +1702,14 @@
     "sha256": "448cf67aa5dbf059644fe608c2ab690d6e4bfeb1fff1cc78242ec38201fdc1e7",
     "source": "https://archive.org/details/hermeticalchemic00para",
     "path": "https://assets.acuity.institute/library/assets/448cf67aa5dbf059644fe608c2ab690d6e4bfeb1fff1cc78242ec38201fdc1e7.epub"
+  },
+  {
+    "bookId": "phelon-our-story-of-atlantis-1903",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/ca5949dd27977bc1f154a0477296c4e38aeae3d5953dca17ad41d1f98e41179d.epub",
+    "bytes": 1130439,
+    "sha256": "ca5949dd27977bc1f154a0477296c4e38aeae3d5953dca17ad41d1f98e41179d",
+    "source": "https://archive.org/download/ourstoryofatlant00phel/ourstoryofatlant00phel.epub"
   },
   {
     "bookId": "ruska-tabula-smaragdina-1926",
@@ -1595,6 +1811,14 @@
     "path": "https://assets.acuity.institute/library/assets/20d8b2ed0b4af1a11381f17327b83a0d488022e19041a5b89b8b7dc51ed589e8.epub"
   },
   {
+    "bookId": "various-english-translation-of-collection-of-alchemical-manuscripts-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/0f6aa6e37c2d8dca946c1716e5f8885a3c817e78f58098636c486f1e19d9d32b.pdf",
+    "bytes": 3187285,
+    "sha256": "0f6aa6e37c2d8dca946c1716e5f8885a3c817e78f58098636c486f1e19d9d32b",
+    "source": "https://zenodo.org/records/21472503/files/manly-palmer-hall-collection-of-alchemical-manuscripts-various-scholarly-v1.0.0.pdf"
+  },
+  {
     "bookId": "3-enoch-or-the-hebrew-book-of-enoch",
     "format": "pdf",
     "bytes": 46800299,
@@ -1611,6 +1835,30 @@
     "path": "https://assets.acuity.institute/library/assets/48dd58bf3c8c66b08d80cba7bcd5b5f66ab38b89d2ebbd63d6c4d1a3e3f3eba7.epub"
   },
   {
+    "bookId": "adolphe-franck-the-kabbalah-or-the-religious-philosophy-of-the-hebrews-1926",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/134f0d68b09305579f50e47574332ae2cfc22625a949600a7bd12f7332c29f6e.epub",
+    "bytes": 491238,
+    "sha256": "134f0d68b09305579f50e47574332ae2cfc22625a949600a7bd12f7332c29f6e",
+    "source": "https://archive.org/download/kabbalahorreligi00fran/kabbalahorreligi00fran.epub"
+  },
+  {
+    "bookId": "ali-qadir-mysticism-reloaded-2025",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/74e573d66ed312258d2c291f023f241c118c0a1c8fe0b9e1a314f55793065279.pdf",
+    "bytes": 2579086,
+    "sha256": "74e573d66ed312258d2c291f023f241c118c0a1c8fe0b9e1a314f55793065279",
+    "source": "https://mdpi-res.com/bookfiles/book/11731/Mysticism_Reloaded.pdf"
+  },
+  {
+    "bookId": "arthur-edward-waite-the-secret-doctrine-in-israel-a-study-of-the-zohar-and-its-connec-1900",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/fd8cf6500750daef3f4dd0099269c187c05519770f3c5b9c088c96db7da401cd.epub",
+    "bytes": 8567894,
+    "sha256": "fd8cf6500750daef3f4dd0099269c187c05519770f3c5b9c088c96db7da401cd",
+    "source": "https://archive.org/download/thesecretdoctrin00waituoft/thesecretdoctrin00waituoft.epub"
+  },
+  {
     "bookId": "bahya-duties-of-the-heart-collins-1905",
     "format": "pdf",
     "bytes": 2980703,
@@ -1625,6 +1873,14 @@
     "sha256": "06e84c26dc3539589934e00a58c22ae21c420e44d71796db68f5ce248317ad74",
     "source": "https://archive.org/details/dutiesofheart00bahy",
     "path": "https://assets.acuity.institute/library/assets/06e84c26dc3539589934e00a58c22ae21c420e44d71796db68f5ce248317ad74.epub"
+  },
+  {
+    "bookId": "cristobal-serran-pagan-y-fuent-mysticism-and-social-justice-2025",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/614ae40a959857d385c37ba06d9eedf4433478d87f6dee6d66622f394ef9b25f.pdf",
+    "bytes": 2585514,
+    "sha256": "614ae40a959857d385c37ba06d9eedf4433478d87f6dee6d66622f394ef9b25f",
+    "source": "https://mdpi-res.com/bookfiles/book/10571/Mysticism_and_Social_Justice.pdf"
   },
   {
     "bookId": "de-arte-cabalistica-reuchlin-1517",
@@ -1675,6 +1931,14 @@
     "path": "https://assets.acuity.institute/library/assets/aa2b251f7c77161bfd6610adcee52879c63c061c801a2ad5adeab1dc8e4eb7ad.pdf"
   },
   {
+    "bookId": "emma-lazarus-the-poems-of-emma-lazarus-volume-2-jewish-poems-translations",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/515c26fbc372a51477a032a06dac69e9b4b831abfa994adb1719da6648a779a4.epub",
+    "bytes": 228480,
+    "sha256": "515c26fbc372a51477a032a06dac69e9b4b831abfa994adb1719da6648a779a4",
+    "source": "https://www.gutenberg.org/cache/epub/3473/pg3473.epub"
+  },
+  {
     "bookId": "etz-chaim-the-tree-of-life",
     "format": "pdf",
     "bytes": 305816,
@@ -1723,12 +1987,68 @@
     "path": "https://assets.acuity.institute/library/assets/7d7def4193cf22b4e0532e54c85a53764923a20f9c9af96d7d5c5ea5d8a6178b.epub"
   },
   {
+    "bookId": "gustaf-dalman-jesus-christ-in-the-talmud-midrash-zohar-and-the-liturgy-of-the-s-1893",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/0b12bd8df69027a2fadb2954851e2f7851e499233cec54f21da9657c12418608.epub",
+    "bytes": 221953,
+    "sha256": "0b12bd8df69027a2fadb2954851e2f7851e499233cec54f21da9657c12418608",
+    "source": "https://archive.org/download/cu31924074488150/cu31924074488150.epub"
+  },
+  {
+    "bookId": "isaac-ben-abraham-ibn-latif-english-translation-of-collection-of-kabbalistic-treatises-isaac-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/def7ad695a3a84f5550d0acf7f45888cdecd41cc282d782441a326bbad484615.pdf",
+    "bytes": 9147366,
+    "sha256": "def7ad695a3a84f5550d0acf7f45888cdecd41cc282d782441a326bbad484615",
+    "source": "https://zenodo.org/records/21472200/files/recueil-de-traites-de-kabbale-isaac-ibn-latif-latif-scholarly-v1.0.0.pdf"
+  },
+  {
+    "bookId": "j-s-kruger-signposts-to-silence-metaphysical-mysticism-theoretical-map-and-h-2018",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/3ae6c71ce578eeaf4ff31fdfe5f43bb58376b03145791a6e8281708932f92aea.pdf",
+    "bytes": 7124652,
+    "sha256": "3ae6c71ce578eeaf4ff31fdfe5f43bb58376b03145791a6e8281708932f92aea",
+    "source": "https://books.aosis.co.za/index.php/ob/catalog/view/52/107/1683-1"
+  },
+  {
+    "bookId": "joseph-ben-abraham-gikatilla-english-translation-of-gates-of-righteousness-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/c5900ebd014f667eed9c5b37e65b595a26bd780e3347122b17438b7c6e330b35.pdf",
+    "bytes": 6510742,
+    "sha256": "c5900ebd014f667eed9c5b37e65b595a26bd780e3347122b17438b7c6e330b35",
+    "source": "https://zenodo.org/records/21472826/files/gates-of-righteousness-sha-arei-zedek-gikatilla-scholarly-v1.0.0.pdf"
+  },
+  {
+    "bookId": "josephus-the-life-of-flavius-josephus",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/6d5f5ef87019ae9f51e9bd30510c041badcc0c564b4e114ffbaa4c1bfabbf434.epub",
+    "bytes": 130517,
+    "sha256": "6d5f5ef87019ae9f51e9bd30510c041badcc0c564b4e114ffbaa4c1bfabbf434",
+    "source": "https://www.gutenberg.org/cache/epub/2846/pg2846.epub"
+  },
+  {
     "bookId": "kabbala-denudata-knorr-von-rosenroth-1677",
     "format": "pdf",
     "bytes": 26163944,
     "sha256": "fbdf7989a6cd1af6208794ee91929ea07534a36db3019a5e41102aeecb31b048",
     "source": "https://archive.org/details/bub_gb_Dbxj6jhuieoC",
     "path": "https://assets.acuity.institute/library/assets/fbdf7989a6cd1af6208794ee91929ea07534a36db3019a5e41102aeecb31b048.pdf"
+  },
+  {
+    "bookId": "lachlan-maclean-the-history-of-the-celtic-language-1840",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/315a9b480fe1db859c1ef474447e4c718b6bc972de7cafb1719a23dd1b5207eb.pdf",
+    "bytes": 10637089,
+    "sha256": "315a9b480fe1db859c1ef474447e4c718b6bc972de7cafb1719a23dd1b5207eb",
+    "source": "https://archive.org/download/historyofcelticl02macl/historyofcelticl02macl.pdf"
+  },
+  {
+    "bookId": "lon-milo-duquette-lon-milo-duquette-the-chicken-qabalah-of-rabbi-lamed-ben-clifford-2001",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/76ab249cc16f4e5a623567466f7be231956bb09862a930a82f444389eff549e6.pdf",
+    "bytes": 8759496,
+    "sha256": "76ab249cc16f4e5a623567466f7be231956bb09862a930a82f444389eff549e6",
+    "source": "https://archive.org/download/LonMiloDuquette-TheChickenQabalahOfRabbiLamedBenClifford-2001/DuquetteLonMilo-TheChickenQabalahOfRabbiLamedBenClifford-2001.pdf"
   },
   {
     "bookId": "margoliouth-ether-in-the-kabbalah-jqr-1908",
@@ -1745,6 +2065,14 @@
     "sha256": "7bcd21b9497804d250baebb4a701f807bd15b2cd04cf57adadbdb1213092ecad",
     "source": "https://archive.org/details/jstor-1450868",
     "path": "https://assets.acuity.institute/library/assets/7bcd21b9497804d250baebb4a701f807bd15b2cd04cf57adadbdb1213092ecad.epub"
+  },
+  {
+    "bookId": "maurice-h-harris-hebraic-literature-translations-from-the-talmud-midrashim-and-kab",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/08875bdc81c630ca430d07b70c2621a06e17b04577c69ece8bf8195d62e7c380.epub",
+    "bytes": 428351,
+    "sha256": "08875bdc81c630ca430d07b70c2621a06e17b04577c69ece8bf8195d62e7c380",
+    "source": "https://www.gutenberg.org/cache/epub/14368/pg14368.epub"
   },
   {
     "bookId": "neubauer-bahir-and-the-zohar-jqr-1892",
@@ -1833,6 +2161,14 @@
     "sha256": "55eb4ad9639b1f740e72a2e281d8a9653441d2b4eca655c868dcf3e8737c3d7b",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/55eb4ad9639b1f740e72a2e281d8a9653441d2b4eca655c868dcf3e8737c3d7b.epub"
+  },
+  {
+    "bookId": "sepharial-cosmic-symbolism",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/627a31a083f1eb0bedde3ee2972aefc9c294bd37dc67677ca70e3003a8e677e3.epub",
+    "bytes": 445160,
+    "sha256": "627a31a083f1eb0bedde3ee2972aefc9c294bd37dc67677ca70e3003a8e677e3",
+    "source": "https://www.gutenberg.org/cache/epub/70749/pg70749.epub"
   },
   {
     "bookId": "sepher-ha-zohar-le-livre-de-la-splendeur-vol-3-french-pauly-trans-1908",
@@ -2043,6 +2379,30 @@
     "path": "https://assets.acuity.institute/library/assets/38140f6055c18fab2e8e2e25460e74bef46b19e3be73fb7fb3c6ea832c3d38f9.epub"
   },
   {
+    "bookId": "thomas-henry-huxley-the-evolution-of-theology-an-anthropological-study-essay-8-from-s",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/1f90745afc386484011e6fedffef4f4d7d0258dbac44ce541939a4f648b201cb.epub",
+    "bytes": 125016,
+    "sha256": "1f90745afc386484011e6fedffef4f4d7d0258dbac44ce541939a4f648b201cb",
+    "source": "https://www.gutenberg.org/cache/epub/2634/pg2634.epub"
+  },
+  {
+    "bookId": "unknown-english-translation-of-the-book-of-the-angel-raziel-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/6c19629169184ced62dc06417c42c7b2e029fb8245b4432d27734c8840f428ac.pdf",
+    "bytes": 5917816,
+    "sha256": "6c19629169184ced62dc06417c42c7b2e029fb8245b4432d27734c8840f428ac",
+    "source": "https://zenodo.org/records/21471835/files/the-book-of-the-angel-raziel-scholarly-v1.0.0.pdf"
+  },
+  {
+    "bookId": "various-authors-spanish-mysticism-2021",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/6350d78b824fd549104a0c3ce2a1df857e6f6399383614f4d8a9cc05c34b2d49.pdf",
+    "bytes": 2025069,
+    "sha256": "6350d78b824fd549104a0c3ce2a1df857e6f6399383614f4d8a9cc05c34b2d49",
+    "source": "https://mdpi-res.com/bookfiles/book/4459/Spanish_Mysticism.pdf"
+  },
+  {
     "bookId": "agrippa-occult-philosophy-freake-1898",
     "format": "pdf",
     "bytes": 7633095,
@@ -2057,6 +2417,14 @@
     "sha256": "f38f1dee152d0b01d78a191d86ce55c67d17ef561b69adbb2f1f9ddfdc3b35f0",
     "source": "https://archive.org/details/cu31924028928236",
     "path": "https://assets.acuity.institute/library/assets/f38f1dee152d0b01d78a191d86ce55c67d17ef561b69adbb2f1f9ddfdc3b35f0.epub"
+  },
+  {
+    "bookId": "albert-gallatin-mackey-the-symbolism-of-freemasonry",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/0a6e8498874c5835b7fbed6e3a866419fafd6808012d82fd0ef5c93029564a8a.epub",
+    "bytes": 350915,
+    "sha256": "0a6e8498874c5835b7fbed6e3a866419fafd6808012d82fd0ef5c93029564a8a",
+    "source": "https://www.gutenberg.org/cache/epub/11937/pg11937.epub"
   },
   {
     "bookId": "alchemy-of-personal-transformation",
@@ -2089,6 +2457,14 @@
     "sha256": "050166f87a2f3a4a672aee2453e2897bd72e9d0e9e18254c05739e9628b413ec",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/050166f87a2f3a4a672aee2453e2897bd72e9d0e9e18254c05739e9628b413ec.epub"
+  },
+  {
+    "bookId": "anonymous-english-translation-of-occult-sciences-manuscript-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/e59490e94e1921619dfb956d2586866c8859e654c5c3031dc0ab0247de679779.pdf",
+    "bytes": 813520,
+    "sha256": "e59490e94e1921619dfb956d2586866c8859e654c5c3031dc0ab0247de679779",
+    "source": "https://zenodo.org/records/21471804/files/recueil-sur-les-sciences-occultes-occult-sciences-manuscript-anonymous-scholarly-v1.0.0.pdf"
   },
   {
     "bookId": "book-of-sacred-magic-abramelin-mathers-1898",
@@ -2139,6 +2515,38 @@
     "path": "https://assets.acuity.institute/library/assets/6a8b114b7cce66c6b4fe5f9b1a39b7d80fd185c5b5f26fe2dc9ac6d7741c4432.epub"
   },
   {
+    "bookId": "egil-asprem-the-problem-of-disenchantment-scientific-naturalism-and-esoteric-2014",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/5983c550a5b365b6edcf69f6b75b12fe684ffa653a6cb7ef848a6e0d32b5e550.pdf",
+    "bytes": 5343891,
+    "sha256": "5983c550a5b365b6edcf69f6b75b12fe684ffa653a6cb7ef848a6e0d32b5e550",
+    "source": "https://pure.uva.nl/ws/files/2010817/117215_thesis.pdf"
+  },
+  {
+    "bookId": "eliphas-levi-english-translation-of-transcendental-magic-volume-2-ritual-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/378c01e155dddfe4b4ca77c46a29cffaff54747cf1c7fd0ac8445938831aad91.pdf",
+    "bytes": 1680109,
+    "sha256": "378c01e155dddfe4b4ca77c46a29cffaff54747cf1c7fd0ac8445938831aad91",
+    "source": "https://zenodo.org/records/21461331/files/dogme-et-rituel-de-la-haute-magie-tome-2-rituel-levi-scholarly-v1.0.0.pdf"
+  },
+  {
+    "bookId": "harry-houdini-miracle-mongers-and-their-methods-a-complete-expose-of-the-modus",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/2a17c1eb6a66edf3c9418232fdeeab16ddea0fd4fd0ab7de4a0cb206ace843e9.epub",
+    "bytes": 174637,
+    "sha256": "2a17c1eb6a66edf3c9418232fdeeab16ddea0fd4fd0ab7de4a0cb206ace843e9",
+    "source": "https://www.gutenberg.org/cache/epub/435/pg435.epub"
+  },
+  {
+    "bookId": "havelock-ellis-studies-in-the-psychology-of-sex-volume-5-erotic-symbolism-the-me",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/eb99036723ccb98c5a5a7c984cf8afe04efd04dd149740687fea7b19ceb6bfb7.epub",
+    "bytes": 399373,
+    "sha256": "eb99036723ccb98c5a5a7c984cf8afe04efd04dd149740687fea7b19ceb6bfb7",
+    "source": "https://www.gutenberg.org/cache/epub/13614/pg13614.epub"
+  },
+  {
     "bookId": "how-to-win-or-sure-secrets-of-success",
     "format": "pdf",
     "bytes": 973120,
@@ -2153,6 +2561,62 @@
     "sha256": "f0d2844401b79621270eaa8d8c4a815b03f8338271e5dfabb23936eb15427e5b",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/f0d2844401b79621270eaa8d8c4a815b03f8338271e5dfabb23936eb15427e5b.epub"
+  },
+  {
+    "bookId": "james-dabney-mccabe-the-secrets-of-the-great-city-a-work-descriptive-of-the-virtues-a",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/3567e28ae2035e61339b0ce2db5c28cafcdf6f52d99b70aad2d8824ecfb1fb64.epub",
+    "bytes": 438228,
+    "sha256": "3567e28ae2035e61339b0ce2db5c28cafcdf6f52d99b70aad2d8824ecfb1fb64",
+    "source": "https://www.gutenberg.org/cache/epub/8856/pg8856.epub"
+  },
+  {
+    "bookId": "james-george-frazer-balder-the-beautiful-volume-i-a-study-in-magic-and-religion-the-g",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/7b085ccba18df7ffc59c8bb012323091184568581c3b98c1121fd1bb65366f09.epub",
+    "bytes": 512373,
+    "sha256": "7b085ccba18df7ffc59c8bb012323091184568581c3b98c1121fd1bb65366f09",
+    "source": "https://www.gutenberg.org/cache/epub/12261/pg12261.epub"
+  },
+  {
+    "bookId": "james-george-frazer-the-golden-bough-a-study-of-magic-and-religion",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/3113a47a78a27c8d77c02af7da980769de3bb2bf11ab3328c9b32cde1f7c475d.epub",
+    "bytes": 1044487,
+    "sha256": "3113a47a78a27c8d77c02af7da980769de3bb2bf11ab3328c9b32cde1f7c475d",
+    "source": "https://www.gutenberg.org/cache/epub/3623/pg3623.epub"
+  },
+  {
+    "bookId": "james-palaces-and-courts-of-the-exposition-a-handbook-of-the-architectu",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/46d338ad347209b9f0023ae9637d2f6a116ff1abaf9c7da9f7b06035bac6ab99.epub",
+    "bytes": 123595,
+    "sha256": "46d338ad347209b9f0023ae9637d2f6a116ff1abaf9c7da9f7b06035bac6ab99",
+    "source": "https://www.gutenberg.org/cache/epub/5620/pg5620.epub"
+  },
+  {
+    "bookId": "john-linwood-pitts-witchcraft-and-devil-lore-in-the-channel-islands-transcripts-from",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/9ec164313311ec1dc0c64f57a9e1d5ff726047918be8eebc7c16fae4e7de7420.epub",
+    "bytes": 122980,
+    "sha256": "9ec164313311ec1dc0c64f57a9e1d5ff726047918be8eebc7c16fae4e7de7420",
+    "source": "https://www.gutenberg.org/cache/epub/17203/pg17203.epub"
+  },
+  {
+    "bookId": "john-m-taylor-the-witchcraft-delusion-in-colonial-connecticut-1647-1697",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/c82265dc0b096601b78bf05abe16a4e794c29813992704dabc473132ad8cfce1.epub",
+    "bytes": 187574,
+    "sha256": "c82265dc0b096601b78bf05abe16a4e794c29813992704dabc473132ad8cfce1",
+    "source": "https://www.gutenberg.org/cache/epub/12288/pg12288.epub"
+  },
+  {
+    "bookId": "karolina-maria-kotkowska-massi-in-search-of-shambhala-konstantin-rudnev-s-esoteric-thought-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/f9f3e8c571a014d757c3cceb30a561f7afee12e5cdaaf2378d963b8e927899bc.pdf",
+    "bytes": 3838541,
+    "sha256": "f9f3e8c571a014d757c3cceb30a561f7afee12e5cdaaf2378d963b8e927899bc",
+    "source": "https://zenodo.org/records/24320173/files/In_Search_of_Shambhala_CESNUR_2026.pdf"
   },
   {
     "bookId": "key-of-solomon-mathers-1889",
@@ -2201,6 +2665,14 @@
     "sha256": "0e2d41985343bf5ec81d50b0170979acb7b3695ef6d71186e52ee0a63f7e23e1",
     "source": "https://archive.org/details/transcendentalma00leviuoft",
     "path": "https://assets.acuity.institute/library/assets/0e2d41985343bf5ec81d50b0170979acb7b3695ef6d71186e52ee0a63f7e23e1.epub"
+  },
+  {
+    "bookId": "mark-a-waddell-magic-science-and-religion-in-early-modern-europe-2021",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/3d034a469a458ea33608126437ee450094d3f8832b9245e39d8325f0c91bb002.pdf",
+    "bytes": 2382235,
+    "sha256": "3d034a469a458ea33608126437ee450094d3f8832b9245e39d8325f0c91bb002",
+    "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A34EAAD6820340AD3F27F1297127F506/9781108425285c1_13-43.pdf/hermeticism_the_cabala_and_the_search_for_ancient_wisdom.pdf"
   },
   {
     "bookId": "melchizedek-or-the-secret-doctrine-of-the-bible",
@@ -2507,6 +2979,38 @@
     "path": "https://assets.acuity.institute/library/assets/d86392a7335c4ce226b8fe500741d78e7fe23d72bf1e18da7f23ba287d45bc37.epub"
   },
   {
+    "bookId": "william-godwin-lives-of-the-necromancers",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/03ac85aeeebf701f0d9ff1dc54555941123de700d2ba490e9effc74dfa97e9f4.epub",
+    "bytes": 337330,
+    "sha256": "03ac85aeeebf701f0d9ff1dc54555941123de700d2ba490e9effc74dfa97e9f4",
+    "source": "https://www.gutenberg.org/cache/epub/7082/pg7082.epub"
+  },
+  {
+    "bookId": "c-h-a-bjerregaard-sufism-omar-khayyam-and-e-fitzgerald-1915",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/3741ed4fafb2c1a74b54c4c34a9856d02c18fea4d4bdae95eaa592c194c48118.epub",
+    "bytes": 2832753,
+    "sha256": "3741ed4fafb2c1a74b54c4c34a9856d02c18fea4d4bdae95eaa592c194c48118",
+    "source": "https://archive.org/download/sufismomarkhayya00bjeruoft/sufismomarkhayya00bjeruoft.epub"
+  },
+  {
+    "bookId": "carl-w-ernst-refractions-of-islam-in-india-2016",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/87ff19aa4b4348ca5d223413ed42db773b0d0c3e71ea44915bdc09f17386770e.pdf",
+    "bytes": 1952267,
+    "sha256": "87ff19aa4b4348ca5d223413ed42db773b0d0c3e71ea44915bdc09f17386770e",
+    "source": "https://zenodo.org/records/6349243/files/Ernst%202016.pdf"
+  },
+  {
+    "bookId": "christopher-melchert-before-sufism-early-islamic-renunciant-piety-2020",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/a287b90ce0a38f463f5f9ef022c6afc31e57e7f422ad51955a6f971c67297075.pdf",
+    "bytes": 251998,
+    "sha256": "a287b90ce0a38f463f5f9ef022c6afc31e57e7f422ad51955a6f971c67297075",
+    "source": "https://ora.ox.ac.uk/objects/uuid:99378c7a-07f3-4d95-9941-299f793fb947/files/rtt44pn12r"
+  },
+  {
     "bookId": "die-propaedeutik-der-araber-im-zehnten-jahrhundert-arabic-german-dieterici-1865-quartile-of-arithmetic-music",
     "format": "pdf",
     "bytes": 14875585,
@@ -2619,6 +3123,14 @@
     "path": "https://assets.acuity.institute/library/assets/ef53e3cc550d1c678fc27a4da07064d5b5d3e03ec0076b87a1aadb8eb7bff258.epub"
   },
   {
+    "bookId": "maniri-letters-from-a-sufi-teacher",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/ffd63f733b8a9431f0e419130f6d5cea06f15978c5f8dc99142b75d4d38b562e.epub",
+    "bytes": 200957,
+    "sha256": "ffd63f733b8a9431f0e419130f6d5cea06f15978c5f8dc99142b75d4d38b562e",
+    "source": "https://www.gutenberg.org/cache/epub/47749/pg47749.epub"
+  },
+  {
     "bookId": "mathnawi-nicholson-v3-1929",
     "format": "pdf",
     "bytes": 65478728,
@@ -2651,6 +3163,46 @@
     "path": "https://assets.acuity.institute/library/assets/588415214ec39ad0d92f68900a0bfd24772ed10840e1cab8dd2d512c20aac9b0.epub"
   },
   {
+    "bookId": "maulana-jalal-al-din-rumi-the-festival-of-spring-from-the-divan-of-jelaleddin-rendered-in-e",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/4a9dab793983bb3bd58f8ede953b54d55eaef9449668ebb5f3fcd10759b3a43c.epub",
+    "bytes": 135696,
+    "sha256": "4a9dab793983bb3bd58f8ede953b54d55eaef9449668ebb5f3fcd10759b3a43c",
+    "source": "https://www.gutenberg.org/cache/epub/57068/pg57068.epub"
+  },
+  {
+    "bookId": "maulana-jalal-al-din-rumi-the-persian-mystics-jalalu-d-din-rumi",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/8adb1a1741fa2c3c09b344d4e077a0cd781b345a5b1be434af8b63cb6deb7d08.epub",
+    "bytes": 115538,
+    "sha256": "8adb1a1741fa2c3c09b344d4e077a0cd781b345a5b1be434af8b63cb6deb7d08",
+    "source": "https://www.gutenberg.org/cache/epub/45159/pg45159.epub"
+  },
+  {
+    "bookId": "nina-ivanivna-bilokopytova-from-islamic-mysticism-to-the-theory-of-syntopotentialism-the-for-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/437746e8015d2377c46288f2c0851addde28efddafebb88d805f1a9bc131b227.pdf",
+    "bytes": 3620868,
+    "sha256": "437746e8015d2377c46288f2c0851addde28efddafebb88d805f1a9bc131b227",
+    "source": "https://doi.org/10.46299/979-8-90553-922-0"
+  },
+  {
+    "bookId": "omar-khayyam-the-sufistic-quatrains-of-omar-khayyam-in-definitive-form-1903",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/87ec6cc6470bec3ea20b8a6c684eff257800646c9af3e1e2105b586d35d49d2d.epub",
+    "bytes": 4545505,
+    "sha256": "87ec6cc6470bec3ea20b8a6c684eff257800646c9af3e1e2105b586d35d49d2d",
+    "source": "https://archive.org/download/sufisticquatrain00omaruoft/sufisticquatrain00omaruoft.epub"
+  },
+  {
+    "bookId": "omar-khayyam-the-sufistic-quatrains-of-omar-khayyam",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/cc5a02df2ef084728f74dfb0fd345ad74f2b5915e94ff87bfbc7a11b33d64dcf.epub",
+    "bytes": 341668,
+    "sha256": "cc5a02df2ef084728f74dfb0fd345ad74f2b5915e94ff87bfbc7a11b33d64dcf",
+    "source": "https://www.gutenberg.org/cache/epub/38511/pg38511.epub"
+  },
+  {
     "bookId": "poems-from-the-divan-of-hafiz",
     "format": "pdf",
     "bytes": 947081,
@@ -2665,6 +3217,14 @@
     "sha256": "0002d8c3c5ac9d7dacb834d9f05953db71bcf6e9978fa1e6c3ffb7bc69323a7d",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/0002d8c3c5ac9d7dacb834d9f05953db71bcf6e9978fa1e6c3ffb7bc69323a7d.epub"
+  },
+  {
+    "bookId": "qasim-mohammed-mikhlif-hammad-women-s-scientific-and-educational-contribution-to-islamic-sufism-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/b86ac86a49c051edd93cf819c9f7275fb3034170ea33eaea99b40ca84bd98aa4.pdf",
+    "bytes": 311392,
+    "sha256": "b86ac86a49c051edd93cf819c9f7275fb3034170ea33eaea99b40ca84bd98aa4",
+    "source": "https://revistadecineforum.com/index.php/cf/article/download/1786/1262"
   },
   {
     "bookId": "rumi-divani-shamsi-tabriz-nicholson-1898",
@@ -2809,6 +3369,14 @@
     "sha256": "be8c4137dbf61edfb50bd6cab652e80b975a4d9cb4831a2b30da4c6216298ecf",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/be8c4137dbf61edfb50bd6cab652e80b975a4d9cb4831a2b30da4c6216298ecf.epub"
+  },
+  {
+    "bookId": "vansittart-the-singing-caravan-a-sufi-tale",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/b9b9818f48d6919de19555cd1730287301727e0e0d041d075fbbd0cc0e1e7336.epub",
+    "bytes": 148238,
+    "sha256": "b9b9818f48d6919de19555cd1730287301727e0e0d041d075fbbd0cc0e1e7336",
+    "source": "https://www.gutenberg.org/cache/epub/49385/pg49385.epub"
   },
   {
     "bookId": "the-sexual-teachings-of-the-jade-dragon",
@@ -3083,6 +3651,30 @@
     "path": "https://assets.acuity.institute/library/assets/4a4b904e13cebf310e76820e952ccc9a4927b68cd7b405f9540cb319c6b1297e.epub"
   },
   {
+    "bookId": "bertrand-russell-the-analysis-of-mind",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/eeb68a3b6fdbc6e47f0394ca4dd11e20ee78ca171dcf1b83ef7f68e2b747438f.epub",
+    "bytes": 276143,
+    "sha256": "eeb68a3b6fdbc6e47f0394ca4dd11e20ee78ca171dcf1b83ef7f68e2b747438f",
+    "source": "https://www.gutenberg.org/cache/epub/2529/pg2529.epub"
+  },
+  {
+    "bookId": "charles-darwin-the-expression-of-the-emotions-in-man-and-animals",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/dbaf7553150e809f8ea4db8e11b6e98608e8634c3e32437c2cb76bdfe503365f.epub",
+    "bytes": 345019,
+    "sha256": "dbaf7553150e809f8ea4db8e11b6e98608e8634c3e32437c2cb76bdfe503365f",
+    "source": "https://www.gutenberg.org/cache/epub/1227/pg1227.epub"
+  },
+  {
+    "bookId": "christopher-gutland-deepening-consciousness-what-phenomenology-yogic-and-buddhist-med-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/539a26ed123cbe8e8f446af2e3ca3cf562e3175007b94927da725500d056265c.pdf",
+    "bytes": 12509080,
+    "sha256": "539a26ed123cbe8e8f446af2e3ca3cf562e3175007b94927da725500d056265c",
+    "source": "https://public-pages-files-2025.frontiersin.org/research-topics/64227/pdf"
+  },
+  {
     "bookId": "dirty-electricity",
     "format": "pdf",
     "bytes": 432577,
@@ -3099,6 +3691,94 @@
     "path": "https://assets.acuity.institute/library/assets/572d67efda45a3722be9e198ba66bd97958d392b96209c6741e54bf27a363533.epub"
   },
   {
+    "bookId": "dr-c-g-jung-psychology-of-the-unconscious-1916",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e47142aa115f38df2315d7e2f7c9aa7a77e57f08d656b7832b159cc804859a5f.epub",
+    "bytes": 947844,
+    "sha256": "e47142aa115f38df2315d7e2f7c9aa7a77e57f08d656b7832b159cc804859a5f",
+    "source": "https://archive.org/download/psychologyuncon00junggoog/psychologyuncon00junggoog.epub"
+  },
+  {
+    "bookId": "eleanour-sinclair-rohde-the-old-english-herbals",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/80043c0c1e8cd605bf625d134cf2c963ac6db12e0471d05756b7b94bf163dca5.epub",
+    "bytes": 331546,
+    "sha256": "80043c0c1e8cd605bf625d134cf2c963ac6db12e0471d05756b7b94bf163dca5",
+    "source": "https://www.gutenberg.org/cache/epub/33654/pg33654.epub"
+  },
+  {
+    "bookId": "ethel-puffer-howes-the-psychology-of-beauty",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/2023cfb576512c2bbc24a1e567e1226cf198b3ddcd8dabdd024b1fab2120eca3.epub",
+    "bytes": 223951,
+    "sha256": "2023cfb576512c2bbc24a1e567e1226cf198b3ddcd8dabdd024b1fab2120eca3",
+    "source": "https://www.gutenberg.org/cache/epub/3751/pg3751.epub"
+  },
+  {
+    "bookId": "guodong-zhang-mindfulness-mind-body-exercises-and-health-promotion-2025",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/7a0dec458b191e2f70ec52fc11be5db9e3e1be9c5d47b457993087b6f3678956.pdf",
+    "bytes": 12420823,
+    "sha256": "7a0dec458b191e2f70ec52fc11be5db9e3e1be9c5d47b457993087b6f3678956",
+    "source": "https://www.frontiersin.org/research-topics/53633/pdf"
+  },
+  {
+    "bookId": "gustave-le-bon-the-psychology-of-revolution",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/5968a457cbbd312ff561a1402ff5df1c8793494cc06d54e5cca8e859ea1b8f38.epub",
+    "bytes": 267980,
+    "sha256": "5968a457cbbd312ff561a1402ff5df1c8793494cc06d54e5cca8e859ea1b8f38",
+    "source": "https://www.gutenberg.org/cache/epub/448/pg448.epub"
+  },
+  {
+    "bookId": "j-sadger-sleep-walking-and-moon-walking-a-medico-literary-study",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/30212465bb9c351070d6c9422e5a0612c5bc04078d1c85be4c6496d6b1524fbc.epub",
+    "bytes": 235526,
+    "sha256": "30212465bb9c351070d6c9422e5a0612c5bc04078d1c85be4c6496d6b1524fbc",
+    "source": "https://www.gutenberg.org/cache/epub/30556/pg30556.epub"
+  },
+  {
+    "bookId": "james-j-walsh-psychotherapy-including-the-history-of-the-use-of-mental-influenc",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f3134ab3f8cfee704aa9a03d822e47563b03304719d9443f945f14ec617958ce.epub",
+    "bytes": 1209703,
+    "sha256": "f3134ab3f8cfee704aa9a03d822e47563b03304719d9443f945f14ec617958ce",
+    "source": "https://www.gutenberg.org/cache/epub/36450/pg36450.epub"
+  },
+  {
+    "bookId": "jean-henri-fabre-the-wonders-of-instinct-chapters-in-the-psychology-of-insects",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/d2315ebfd9092018dc9270ce1e46ba6b96843325ec17b0ebc41901136ca14127.epub",
+    "bytes": 278117,
+    "sha256": "d2315ebfd9092018dc9270ce1e46ba6b96843325ec17b0ebc41901136ca14127",
+    "source": "https://www.gutenberg.org/cache/epub/3754/pg3754.epub"
+  },
+  {
+    "bookId": "jessica-pykett-mindfulness-behaviour-change-and-decision-making-an-experimental-2016",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/077b0fb28611ce1f05add16cc028059166a2bb31f5c01bfc3b5ff24374264a1f.pdf",
+    "bytes": 939211,
+    "sha256": "077b0fb28611ce1f05add16cc028059166a2bb31f5c01bfc3b5ff24374264a1f",
+    "source": "https://www.pure.ed.ac.uk/ws/files/23596135/Mindfulness_Behaviour_Change_and_Decision_Making_Final_Report.pdf"
+  },
+  {
+    "bookId": "joy-bose-building-consciousness-buddhism-neuroscience-and-the-design-of-se-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/5a5c604ee2899133aa3fb183ecac602b2aacb5640761f3029b5212caa5733896.pdf",
+    "bytes": 3244447,
+    "sha256": "5a5c604ee2899133aa3fb183ecac602b2aacb5640761f3029b5212caa5733896",
+    "source": "https://zenodo.org/records/24286132/files/consciousness_book_v9_draft26.pdf"
+  },
+  {
+    "bookId": "jung-psychology-of-the-unconscious-1916",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/7d93a2f83cb65d64598a6f3d2d44e0875bb257fa1dddf460acae92e3ed74c618.epub",
+    "bytes": 8156862,
+    "sha256": "7d93a2f83cb65d64598a6f3d2d44e0875bb257fa1dddf460acae92e3ed74c618",
+    "source": "https://archive.org/download/psychologyofunco00junguoft/psychologyofunco00junguoft.epub"
+  },
+  {
     "bookId": "magnetic-brain",
     "format": "pdf",
     "bytes": 57926,
@@ -3113,6 +3793,22 @@
     "sha256": "4a8cec074139382168de2377aaff4d2422beec961c0c2e63376cabdd98040bbf",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/4a8cec074139382168de2377aaff4d2422beec961c0c2e63376cabdd98040bbf.epub"
+  },
+  {
+    "bookId": "masa-zvelc-gregor-zvelc-integrative-psychotherapy-a-mindfulness-and-compassion-oriented-a-2020",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/dc6db0866c08433bc915c04fe0ef842b05ff91f2abc80226a6d63c4ebad4e382.pdf",
+    "bytes": 16226900,
+    "sha256": "dc6db0866c08433bc915c04fe0ef842b05ff91f2abc80226a6d63c4ebad4e382",
+    "source": "https://library.oapen.org/bitstream/20.500.12657/92116/1/9781000318210.pdf"
+  },
+  {
+    "bookId": "merck-co-merck-s-1899-manual-of-the-materia-medica",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/4cf4fb6713fd5536883c1997601ba0d2effbe4a76ebead44cd2cbc6c91453a87.epub",
+    "bytes": 287243,
+    "sha256": "4cf4fb6713fd5536883c1997601ba0d2effbe4a76ebead44cd2cbc6c91453a87",
+    "source": "https://www.gutenberg.org/cache/epub/41697/pg41697.epub"
   },
   {
     "bookId": "principles-of-reiki-in-life",
@@ -3147,6 +3843,318 @@
     "path": "https://assets.acuity.institute/library/assets/55730b520c10f3dafdc3e0f6b5ac38bc96a9528a435939bd9e9b7e09cb034bcf.epub"
   },
   {
+    "bookId": "various-authors-the-journal-of-abnormal-psychology-volume-10",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/76f4d829a53ace9b381004a8a1d6266d5021d7fceb1cdd247ecdd12f4b626241.epub",
+    "bytes": 457963,
+    "sha256": "76f4d829a53ace9b381004a8a1d6266d5021d7fceb1cdd247ecdd12f4b626241",
+    "source": "https://www.gutenberg.org/cache/epub/1226/pg1226.epub"
+  },
+  {
+    "bookId": "w-wattles-the-science-of-being-well",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e92220ebd69b6797317aa629c763ce37f4fd308562d0da4219637c39187b168f.epub",
+    "bytes": 132399,
+    "sha256": "e92220ebd69b6797317aa629c763ce37f4fd308562d0da4219637c39187b168f",
+    "source": "https://www.gutenberg.org/cache/epub/33917/pg33917.epub"
+  },
+  {
+    "bookId": "walter-dill-scott-the-psychology-of-advertising-in-theory-and-practice-a-simple-exp-1921",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/ad256845e8165d3ccd10c5753bbe5b5e44ae6043f0fcac5184a77641678db280.epub",
+    "bytes": 22086144,
+    "sha256": "ad256845e8165d3ccd10c5753bbe5b5e44ae6043f0fcac5184a77641678db280",
+    "source": "https://archive.org/download/advertpshycho00scotrich/advertpshycho00scotrich.epub"
+  },
+  {
+    "bookId": "william-james-the-principles-of-psychology-1890",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/76455159128e44fbb2adb609b177cc841db9fb2590b78d7cbaa4a2769ea614f1.epub",
+    "bytes": 7514637,
+    "sha256": "76455159128e44fbb2adb609b177cc841db9fb2590b78d7cbaa4a2769ea614f1",
+    "source": "https://archive.org/download/theprinciplesofp01jameuoft/theprinciplesofp01jameuoft.epub"
+  },
+  {
+    "bookId": "william-walker-atkinson-the-hindu-yogi-science-of-breath",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/6aee0895f8aee98b12a8c331165b54f9193ba6dfadaa679db590107da75cf8b8.epub",
+    "bytes": 124236,
+    "sha256": "6aee0895f8aee98b12a8c331165b54f9193ba6dfadaa679db590107da75cf8b8",
+    "source": "https://www.gutenberg.org/cache/epub/13402/pg13402.epub"
+  },
+  {
+    "bookId": "428-bce-348-bce-plato-ion",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/4da308ba4c5161c2ef5173c757e3de4b5ae2c591f826faa3c8ac378fa668dbc4.epub",
+    "bytes": 69684,
+    "sha256": "4da308ba4c5161c2ef5173c757e3de4b5ae2c591f826faa3c8ac378fa668dbc4",
+    "source": "https://www.gutenberg.org/cache/epub/1635/pg1635.epub"
+  },
+  {
+    "bookId": "481-bce-421-bce-herodotus-an-account-of-egypt",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/9c0964edb57dc5377ba0439a812a02e4f6f0282d97ce0d2c9f52eaee4cf2bae3.epub",
+    "bytes": 147485,
+    "sha256": "9c0964edb57dc5377ba0439a812a02e4f6f0282d97ce0d2c9f52eaee4cf2bae3",
+    "source": "https://www.gutenberg.org/cache/epub/2131/pg2131.epub"
+  },
+  {
+    "bookId": "a-c-seward-darwin-and-modern-science",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/c272d5cc9077bdc91ddaacefcb2d873a2d15f2aa561f96cf2f1caadfadacf5a6.epub",
+    "bytes": 735313,
+    "sha256": "c272d5cc9077bdc91ddaacefcb2d873a2d15f2aa561f96cf2f1caadfadacf5a6",
+    "source": "https://www.gutenberg.org/cache/epub/1909/pg1909.epub"
+  },
+  {
+    "bookId": "a-i-samoilenko-musicological-discourse-and-problems-of-contemporary-semiology-2020",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/898b67263afd3cb497bb4e935bb6ac75ab806cd757b5318e16176c769416304f.pdf",
+    "bytes": 959205,
+    "sha256": "898b67263afd3cb497bb4e935bb6ac75ab806cd757b5318e16176c769416304f",
+    "source": "https://catalog.liha-pres.eu/index.php/liha-pres/catalog/download/104/1214/2722-1"
+  },
+  {
+    "bookId": "a-i-samoilenko-psychology-of-arts-contemporary-musicological-projections-2020",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/61fe2ff1fc8003760b82747627cdafff2c05c1494453a6fd4fe286e9f6d6468d.pdf",
+    "bytes": 1435698,
+    "sha256": "61fe2ff1fc8003760b82747627cdafff2c05c1494453a6fd4fe286e9f6d6468d",
+    "source": "https://catalog.liha-pres.eu/index.php/liha-pres/catalog/download/107/1252/2783-1"
+  },
+  {
+    "bookId": "aivaras-c-lileika-runes-from-historical-evidence-to-a-27-sign-architecture-of-actio-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/c25a2c98e92c3488406e2c1f25227d6837decc782e514e726487291af378753f.pdf",
+    "bytes": 7956185,
+    "sha256": "c25a2c98e92c3488406e2c1f25227d6837decc782e514e726487291af378753f",
+    "source": "https://zenodo.org/records/21458289/files/RUNES_Aivaras_Lileika_EN_Academia_2026.pdf"
+  },
+  {
+    "bookId": "albrechtsberger-j-g-albrechtsberger-s-collected-writings-on-thorough-bass-harmony-1855",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e51810d81b29f437af1b3206a76512cfe9b80d483b85065d16489b2f9fcedac8.epub",
+    "bytes": 23943322,
+    "sha256": "e51810d81b29f437af1b3206a76512cfe9b80d483b85065d16489b2f9fcedac8",
+    "source": "https://archive.org/download/jgalbrechtsberge01albruoft/jgalbrechtsberge01albruoft.epub"
+  },
+  {
+    "bookId": "alexander-francis-chamberlain-the-child-and-childhood-in-folk-thought-the-child-in-primitive-cu-1896",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/2443f66f4b5be8536399d002041a847125ed32ef1e47869c05455c355f19745b.pdf",
+    "bytes": 24271285,
+    "sha256": "2443f66f4b5be8536399d002041a847125ed32ef1e47869c05455c355f19745b",
+    "source": "https://archive.org/download/childchildhoodin00chamuoft/childchildhoodin00chamuoft.pdf"
+  },
+  {
+    "bookId": "alfred-russel-wallace-the-malay-archipelago-volume-1-the-land-of-the-orang-utan-and-the",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f18f03829ef2f0b941e7b8450c02e1ae7f9f235671ea588581e327afb878d1ac.epub",
+    "bytes": 343624,
+    "sha256": "f18f03829ef2f0b941e7b8450c02e1ae7f9f235671ea588581e327afb878d1ac",
+    "source": "https://www.gutenberg.org/cache/epub/2530/pg2530.epub"
+  },
+  {
+    "bookId": "alfred-russel-wallace-the-malay-archipelago-volume-2-the-land-of-the-orang-utan-and-the",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e596e31532040868b0f609f489086257dd0e93b786bfe64e61b79b30ca8bfd7c.epub",
+    "bytes": 335978,
+    "sha256": "e596e31532040868b0f609f489086257dd0e93b786bfe64e61b79b30ca8bfd7c",
+    "source": "https://www.gutenberg.org/cache/epub/2539/pg2539.epub"
+  },
+  {
+    "bookId": "alfred-trubner-nutt-studies-on-the-legend-of-the-holy-grail-with-especial-reference-t",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/bbcfb20fec8a2144b7c17c35f5534ca7b595aca14c4c1e37c9606ef977023777.epub",
+    "bytes": 389434,
+    "sha256": "bbcfb20fec8a2144b7c17c35f5534ca7b595aca14c4c1e37c9606ef977023777",
+    "source": "https://www.gutenberg.org/cache/epub/42205/pg42205.epub"
+  },
+  {
+    "bookId": "algirdas-julien-greimas-of-gods-and-men-studies-in-lithuanian-mythology-1992",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/729d7d41d5c77769cb2f062c782ea72e6590c0914b1fcf55db5de70072f1fb29.pdf",
+    "bytes": 14644454,
+    "sha256": "729d7d41d5c77769cb2f062c782ea72e6590c0914b1fcf55db5de70072f1fb29",
+    "source": "https://etalpykla.lituanistika.lt/fedora/objects/LT-LDB-0001:B.03~1992~1790148114351/datastreams/DS.001.1.01.BOOK/content"
+  },
+  {
+    "bookId": "anders-karlqvist-john-l-casti-complexity-language-and-life-mathematical-approaches-1986",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/9eb598154c6d308f4c1b4070ce29f6dc506898b6793490a27072ccbb1e71f08b.pdf",
+    "bytes": 6500943,
+    "sha256": "9eb598154c6d308f4c1b4070ce29f6dc506898b6793490a27072ccbb1e71f08b",
+    "source": "https://pure.iiasa.ac.at/id/eprint/2589/1/XB-85-406.pdf"
+  },
+  {
+    "bookId": "andrea-nanetti-computational-engineering-of-historical-memories-with-a-showcase-2022",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/010457ff3430d117c143bafd7b8ae0387a0042aac996840df6470569979d8dfa.pdf",
+    "bytes": 3533418,
+    "sha256": "010457ff3430d117c143bafd7b8ae0387a0042aac996840df6470569979d8dfa",
+    "source": "https://doi.org/10.4324/9781003310860"
+  },
+  {
+    "bookId": "andrea-zanella-museology-and-museography-of-musical-instruments-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/9f11e1165df4843d47ed7f0068fe7e368d11807e8ef8f4c7c65a355b01b5081f.pdf",
+    "bytes": 1986942,
+    "sha256": "9f11e1165df4843d47ed7f0068fe7e368d11807e8ef8f4c7c65a355b01b5081f",
+    "source": "https://www.biblionedizioni.it/wp-content/uploads/2026/05/Zanella_MuseologyMuseography_eBook_light.pdf"
+  },
+  {
+    "bookId": "andrew-lang-myth-ritual-and-religion-vol-1-of-2",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/5d8ddf0d89172bc98d363459999de70249a8aba4f012c5c2ef731dd1d1768c54.epub",
+    "bytes": 338713,
+    "sha256": "5d8ddf0d89172bc98d363459999de70249a8aba4f012c5c2ef731dd1d1768c54",
+    "source": "https://www.gutenberg.org/cache/epub/2832/pg2832.epub"
+  },
+  {
+    "bookId": "anon-myths-and-legends-of-all-nations-famous-stories-from-the-greek-ge",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/7ffdff6a370ec4b893dc603ca4f71bde0dafdbbf4c7a3701c53897385a613811.epub",
+    "bytes": 281865,
+    "sha256": "7ffdff6a370ec4b893dc603ca4f71bde0dafdbbf4c7a3701c53897385a613811",
+    "source": "https://www.gutenberg.org/cache/epub/20740/pg20740.epub"
+  },
+  {
+    "bookId": "anon-views-of-nature-1850",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/504f7fc54bf265b88f89dfd0e8d838f8472a7e2ec7206b8ceaea49c678bc4994.epub",
+    "bytes": 1309202,
+    "sha256": "504f7fc54bf265b88f89dfd0e8d838f8472a7e2ec7206b8ceaea49c678bc4994",
+    "source": "https://archive.org/download/viewsnatureorco00bohngoog/viewsnatureorco00bohngoog.epub"
+  },
+  {
+    "bookId": "antti-ville-karja-the-popular-and-the-sacred-in-music-2021",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/cc5b12d8ff49a5d24b4819d535e7640f85540ba6166bd9263731ae1722444371.pdf",
+    "bytes": 6487934,
+    "sha256": "cc5b12d8ff49a5d24b4819d535e7640f85540ba6166bd9263731ae1722444371",
+    "source": "https://doi.org/10.4324/9781003183648"
+  },
+  {
+    "bookId": "aristotle-aristotle-on-the-art-of-poetry",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/c3782b2b35f060a75c3054bc78da5a920d5471048761c1be4efec3bb9a6cba53.epub",
+    "bytes": 118669,
+    "sha256": "c3782b2b35f060a75c3054bc78da5a920d5471048761c1be4efec3bb9a6cba53",
+    "source": "https://www.gutenberg.org/cache/epub/6763/pg6763.epub"
+  },
+  {
+    "bookId": "arthur-e-p-brome-weigall-the-treasury-of-ancient-egypt-miscellaneous-chapters-on-ancient-e",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/0afd064206347ab0216e3bd316eab799081360aaa2f5a8c58c08aeb88d830db1.epub",
+    "bytes": 274711,
+    "sha256": "0afd064206347ab0216e3bd316eab799081360aaa2f5a8c58c08aeb88d830db1",
+    "source": "https://www.gutenberg.org/cache/epub/16160/pg16160.epub"
+  },
+  {
+    "bookId": "arthur-edward-heacox-keyboard-training-in-harmony-1917",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/3ccb874d70cb2a69ff5757c1465303abb742d47529e554adc68a873370ffa075.epub",
+    "bytes": 12506460,
+    "sha256": "3ccb874d70cb2a69ff5757c1465303abb742d47529e554adc68a873370ffa075",
+    "source": "https://archive.org/download/keyboardtraining00heacuoft/keyboardtraining00heacuoft.epub"
+  },
+  {
+    "bookId": "benjamin-l-d-ooge-latin-for-beginners",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/9687da9d01d284c2c7bd4c22aa3f0ed50cf8761b0d0db08addebef58aae8dd37.epub",
+    "bytes": 516256,
+    "sha256": "9687da9d01d284c2c7bd4c22aa3f0ed50cf8761b0d0db08addebef58aae8dd37",
+    "source": "https://www.gutenberg.org/cache/epub/18251/pg18251.epub"
+  },
+  {
+    "bookId": "byrne-the-first-six-books-of-the-elements-of-euclid-in-which-coloured-d-1847",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/ef65682ab2ac7eae570d73ac673b469ddc1d8cfa1d63b26eea27579a90fe32d6.epub",
+    "bytes": 8440282,
+    "sha256": "ef65682ab2ac7eae570d73ac673b469ddc1d8cfa1d63b26eea27579a90fe32d6",
+    "source": "https://archive.org/download/firstsixbooksofe00byrn/firstsixbooksofe00byrn.epub"
+  },
+  {
+    "bookId": "carl-lumholtz-through-central-borneo-an-account-of-two-years-travel-in-the-land",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/265bd80f19183eb3e12c0e5d969e3118a7a2986d90bcbe8b8f8cbbb98c25fc52.epub",
+    "bytes": 398581,
+    "sha256": "265bd80f19183eb3e12c0e5d969e3118a7a2986d90bcbe8b8f8cbbb98c25fc52",
+    "source": "https://www.gutenberg.org/cache/epub/7489/pg7489.epub"
+  },
+  {
+    "bookId": "charles-darwin-on-the-origin-of-species-by-means-of-natural-selection-or-the-pre",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/b274503ace45feb6cba77dc512525edaeecc6139d25ac7a34c18b5c042395472.epub",
+    "bytes": 466441,
+    "sha256": "b274503ace45feb6cba77dc512525edaeecc6139d25ac7a34c18b5c042395472",
+    "source": "https://www.gutenberg.org/cache/epub/1228/pg1228.epub"
+  },
+  {
+    "bookId": "charles-darwin-the-voyage-of-the-beagle",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/4e1e86c87dced97f28e099e39a33e5ff313ee0083f93bb1a6a7f831205cb8d6f.epub",
+    "bytes": 585312,
+    "sha256": "4e1e86c87dced97f28e099e39a33e5ff313ee0083f93bb1a6a7f831205cb8d6f",
+    "source": "https://www.gutenberg.org/cache/epub/944/pg944.epub"
+  },
+  {
+    "bookId": "charles-e-bennett-new-latin-grammar",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/8bbd735d822ac1cbe6809a86dcabca07f8c5cfa748db9c1fe0674887615f77ca.epub",
+    "bytes": 361910,
+    "sha256": "8bbd735d822ac1cbe6809a86dcabca07f8c5cfa748db9c1fe0674887615f77ca",
+    "source": "https://www.gutenberg.org/cache/epub/15665/pg15665.epub"
+  },
+  {
+    "bookId": "charles-hose-the-pagan-tribes-of-borneo-a-description-of-their-physical-moral",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/0e3f0b65fa8a0b81bde45d92aac7f19ae9a37c2c70ccc1eb33b0942afd4cce98.epub",
+    "bytes": 545337,
+    "sha256": "0e3f0b65fa8a0b81bde45d92aac7f19ae9a37c2c70ccc1eb33b0942afd4cce98",
+    "source": "https://www.gutenberg.org/cache/epub/3307/pg3307.epub"
+  },
+  {
+    "bookId": "charles-lang-freer-berthold-la-the-si-hia-language-1916",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/f44bb339d58d784c50d03ef9cab27815afc4e42012a11ccf1964a9381029539c.pdf",
+    "bytes": 9521266,
+    "sha256": "f44bb339d58d784c50d03ef9cab27815afc4e42012a11ccf1964a9381029539c",
+    "source": "https://archive.org/download/sihialanguage27lauf/sihialanguage27lauf.pdf"
+  },
+  {
+    "bookId": "charles-mills-gayley-the-classic-myths-in-english-literature-and-in-art-2nd-ed-1911-ba",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/03c6e6c00a338eedf842a9fe29403e023950ff4279b880f74400f451feb4687c.epub",
+    "bytes": 788390,
+    "sha256": "03c6e6c00a338eedf842a9fe29403e023950ff4279b880f74400f451feb4687c",
+    "source": "https://www.gutenberg.org/cache/epub/46063/pg46063.epub"
+  },
+  {
+    "bookId": "christophe-nihan-christian-fre-purity-and-the-forming-of-religious-traditions-in-the-ancient-med-2013",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/69a56cea458466692b0f272ce0905e640998e11c96218707f78c634d4c689511.pdf",
+    "bytes": 5638380,
+    "sha256": "69a56cea458466692b0f272ce0905e640998e11c96218707f78c634d4c689511",
+    "source": "https://library.oapen.org/bitstream/20.500.12657/53812/1/9789004232297.pdf"
+  },
+  {
+    "bookId": "clive-bell-art",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/b9c995df50188ea62a2e0e4c8ecdfb74b67835e1fbfe922fd8b6457dbc7a6ef1.epub",
+    "bytes": 195741,
+    "sha256": "b9c995df50188ea62a2e0e4c8ecdfb74b67835e1fbfe922fd8b6457dbc7a6ef1",
+    "source": "https://www.gutenberg.org/cache/epub/16917/pg16917.epub"
+  },
+  {
+    "bookId": "current-research-in-mythology-and-folklore-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/f0a521355e13c14418cfada57eb57d22b16ebac0b12a0874522d3ba2921fdbb2.pdf",
+    "bytes": 7058222,
+    "sha256": "f0a521355e13c14418cfada57eb57d22b16ebac0b12a0874522d3ba2921fdbb2",
+    "source": "https://doi.org/10.7592/sator.2026.28"
+  },
+  {
     "bookId": "curse-of-canaan",
     "format": "pdf",
     "bytes": 2153039,
@@ -3163,6 +4171,94 @@
     "path": "https://assets.acuity.institute/library/assets/c7f84a61eb8fb233c4128b672a6511fbd65e3cee8dc0710444cf74faf78ca1f7.epub"
   },
   {
+    "bookId": "d-arcy-wentworth-thompson-on-growth-and-form-1917",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/91a7422f926d1ce9381bebe18c8ec11f590a546b93635d2f6fc1af3bc064493d.epub",
+    "bytes": 26421962,
+    "sha256": "91a7422f926d1ce9381bebe18c8ec11f590a546b93635d2f6fc1af3bc064493d",
+    "source": "https://archive.org/download/ongrowthform1917thom/ongrowthform1917thom.epub"
+  },
+  {
+    "bookId": "didron-christian-iconography-or-the-history-of-christian-art-in-the-midd-1886",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/d37d4fff9e1f72f240d05f86ebfb5d3bad2f04697e688e0844a9625e0d314869.epub",
+    "bytes": 827483,
+    "sha256": "d37d4fff9e1f72f240d05f86ebfb5d3bad2f04697e688e0844a9625e0d314869",
+    "source": "https://archive.org/download/christianiconogr01didruoft/christianiconogr01didruoft.epub"
+  },
+  {
+    "bookId": "diego-kurilo-byblos-symbolic-architecture-proportion-geometry-and-cosmology-in-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/3f2bac4d74d52c6284b45d7105a4fafe9acd6b854f925e0a02fc9356e7adccdf.pdf",
+    "bytes": 9075223,
+    "sha256": "3f2bac4d74d52c6284b45d7105a4fafe9acd6b854f925e0a02fc9356e7adccdf",
+    "source": "https://zenodo.org/records/24204657/files/Symbolic%20architecture%20of%20Byblos.pdf"
+  },
+  {
+    "bookId": "emilie-k-baker-stories-from-northern-myths",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/c5afc530fe96c2851f650bc610837688f8104eb1c6cecb09d1e7745255432cfb.epub",
+    "bytes": 262505,
+    "sha256": "c5afc530fe96c2851f650bc610837688f8104eb1c6cecb09d1e7745255432cfb",
+    "source": "https://www.gutenberg.org/cache/epub/46288/pg46288.epub"
+  },
+  {
+    "bookId": "estonian-literary-museum-current-studies-udmurt-mythology-and-folklore-2021",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/aef0a00736004eddfb6dea270f20a1b41462cb0427cb5614e708b8587f74b8ed.pdf",
+    "bytes": 10450498,
+    "sha256": "aef0a00736004eddfb6dea270f20a1b41462cb0427cb5614e708b8587f74b8ed",
+    "source": "https://doi.org/10.7592/sator.2021.22"
+  },
+  {
+    "bookId": "eva-guillorel-rhythms-of-revolt-european-traditions-and-memories-of-social-conf-2017",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/edca9d4f0cb41fdd38457c37527811835a3018d52427a6e46e577c9ce70c96b8.pdf",
+    "bytes": 697473,
+    "sha256": "edca9d4f0cb41fdd38457c37527811835a3018d52427a6e46e577c9ce70c96b8",
+    "source": "https://ora.ox.ac.uk/objects/uuid:68215e06-d036-4435-a586-19da2fa4f4c1/files/m7613e8dadfd8f95ec1b1f9803b746fcf"
+  },
+  {
+    "bookId": "f-jevons-an-introduction-to-the-study-of-comparative-religion",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/558fd1af7a2e66e5f669b562ede35c5b0d00139075ee730e595c64236b63c6d5.epub",
+    "bytes": 232957,
+    "sha256": "558fd1af7a2e66e5f669b562ede35c5b0d00139075ee730e595c64236b63c6d5",
+    "source": "https://www.gutenberg.org/cache/epub/31875/pg31875.epub"
+  },
+  {
+    "bookId": "f-max-muller-a-sanskrit-grammar-for-beginners-1870",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e317361f8f351311fe1efbc7e6795c0a6222715a28423dc4208b3b11506a0326.epub",
+    "bytes": 6085400,
+    "sha256": "e317361f8f351311fe1efbc7e6795c0a6222715a28423dc4208b3b11506a0326",
+    "source": "https://archive.org/download/sanskritgrammarf00mluoft/sanskritgrammarf00mluoft.epub"
+  },
+  {
+    "bookId": "f-max-muller-chips-from-a-german-workshop-volume-1-essays-on-the-science-of-re",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/132965020e0d75483a9cea90fdc03d91586363bb70a9e74b5c61254df5bf6c30.epub",
+    "bytes": 369213,
+    "sha256": "132965020e0d75483a9cea90fdc03d91586363bb70a9e74b5c61254df5bf6c30",
+    "source": "https://www.gutenberg.org/cache/epub/24686/pg24686.epub"
+  },
+  {
+    "bookId": "f-tarbell-a-history-of-greek-art-with-an-introductory-chapter-on-art-in-egy",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e2409d65ab731a88778950567325020179f77f29c4feccc45011d30d40f744d5.epub",
+    "bytes": 194875,
+    "sha256": "e2409d65ab731a88778950567325020179f77f29c4feccc45011d30d40f744d5",
+    "source": "https://www.gutenberg.org/cache/epub/4390/pg4390.epub"
+  },
+  {
+    "bookId": "francis-barton-gummere-germanic-origins-a-study-in-primitive-culture-1892",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/2a5c185fd649bcfb24bf77a8d8ee2f2697a0f01be66ec65744a871fdf563d723.epub",
+    "bytes": 1733725,
+    "sha256": "2a5c185fd649bcfb24bf77a8d8ee2f2697a0f01be66ec65744a871fdf563d723",
+    "source": "https://archive.org/download/germanicoriginss00gummuoft/germanicoriginss00gummuoft.epub"
+  },
+  {
     "bookId": "free-energy",
     "format": "pdf",
     "bytes": 953370,
@@ -3177,6 +4273,526 @@
     "sha256": "6d77559b25644896dbb483921355583875a3c7904c5a8c3987266a94175c4541",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/6d77559b25644896dbb483921355583875a3c7904c5a8c3987266a94175c4541.epub"
+  },
+  {
+    "bookId": "g-maspero-manual-of-egyptian-archaeology-and-guide-to-the-study-of-antiquit",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/80aeae6bd9cf415b884d7b740ab08eba28e91452e3aa7c3fb54bda4e3fe9fe0f.epub",
+    "bytes": 320191,
+    "sha256": "80aeae6bd9cf415b884d7b740ab08eba28e91452e3aa7c3fb54bda4e3fe9fe0f",
+    "source": "https://www.gutenberg.org/cache/epub/14400/pg14400.epub"
+  },
+  {
+    "bookId": "garrett-putman-serviss-how-to-use-the-popular-science-library-history-of-science-general",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/3cee5fa331f3c84addfeb3e71e9de56c8b4b2fbd63fcf68daabb5045c5407969.epub",
+    "bytes": 552220,
+    "sha256": "3cee5fa331f3c84addfeb3e71e9de56c8b4b2fbd63fcf68daabb5045c5407969",
+    "source": "https://www.gutenberg.org/cache/epub/51133/pg51133.epub"
+  },
+  {
+    "bookId": "george-henry-calvert-essays-sthetical",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e1fa26a15cca650e90dd0c049dec72c37b70b630e62004a5f27bad56e86a48d4.epub",
+    "bytes": 203224,
+    "sha256": "e1fa26a15cca650e90dd0c049dec72c37b70b630e62004a5f27bad56e86a48d4",
+    "source": "https://www.gutenberg.org/cache/epub/12896/pg12896.epub"
+  },
+  {
+    "bookId": "george-rawlinson-ancient-egypt",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/5349d5d29cabfde20ce4da5e29e9452fffe0a9b3a9dee6296ab7592e186c112e.epub",
+    "bytes": 327579,
+    "sha256": "5349d5d29cabfde20ce4da5e29e9452fffe0a9b3a9dee6296ab7592e186c112e",
+    "source": "https://www.gutenberg.org/cache/epub/15663/pg15663.epub"
+  },
+  {
+    "bookId": "george-smith-history-of-assurbanipal-translated-from-the-cuneiform-inscription-1871",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/4518b0bdd4a3d6cac49b5c1f36d86c566406b5c5d58c60d23056556d68429ad3.epub",
+    "bytes": 435500,
+    "sha256": "4518b0bdd4a3d6cac49b5c1f36d86c566406b5c5d58c60d23056556d68429ad3",
+    "source": "https://archive.org/download/cu31924026807226/cu31924026807226.epub"
+  },
+  {
+    "bookId": "gesenius-gesenius-hebrew-grammar-1910",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/280500d077e0c3a538b46c0d5e6a9d4ed5ed876b9ec9673def8f6bb71eda0dba.epub",
+    "bytes": 3003249,
+    "sha256": "280500d077e0c3a538b46c0d5e6a9d4ed5ed876b9ec9673def8f6bb71eda0dba",
+    "source": "https://archive.org/download/geseniushebrewgr00geseuoft/geseniushebrewgr00geseuoft.epub"
+  },
+  {
+    "bookId": "gianfranco-minati-second-generation-general-system-theory-perspectives-in-philosoph-2017",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/8878ae9bc96375437facf862532971bb7b60606a7f228136bdc3641e36bd5b99.pdf",
+    "bytes": 6810921,
+    "sha256": "8878ae9bc96375437facf862532971bb7b60606a7f228136bdc3641e36bd5b99",
+    "source": "https://mdpi-res.com/bookfiles/book/325/Second_Generation_General_System_Theory_Perspectives_in_Philosophy_and_Approaches_in_Complex_Systems.pdf"
+  },
+  {
+    "bookId": "gilbert-white-the-natural-history-of-selborne",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/33a108880877ef2a809422adaa69e95f8bf1db73d14cc631def85aa899113dac.epub",
+    "bytes": 382662,
+    "sha256": "33a108880877ef2a809422adaa69e95f8bf1db73d14cc631def85aa899113dac",
+    "source": "https://www.gutenberg.org/cache/epub/1408/pg1408.epub"
+  },
+  {
+    "bookId": "gombert-etudes-mesopotamiennes-mesopotamian-studies-n3-2023-2023",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/b22cd7194efadb56b99b49e64b37cc01eddced6bcb28358904841d0082275c5a.pdf",
+    "bytes": 2329966,
+    "sha256": "b22cd7194efadb56b99b49e64b37cc01eddced6bcb28358904841d0082275c5a",
+    "source": "https://hal.science/hal-04199074/document"
+  },
+  {
+    "bookId": "green-a-practical-arabic-grammar-1887",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/e0b008c369f86feef20b3b554515141a3596309b6eef2acc279a73358df1f541.pdf",
+    "bytes": 17871692,
+    "sha256": "e0b008c369f86feef20b3b554515141a3596309b6eef2acc279a73358df1f541",
+    "source": "https://archive.org/download/pt2practicalarab00greeuoft/pt2practicalarab00greeuoft.pdf"
+  },
+  {
+    "bookId": "gyula-wojtilla-korosi-csoma-sandor-szanszkrit-magyar-szojegyzeke-a-list-of-words-1984",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/0f0c15ab159ff37c131c2de0b6fc611ddca2fd2561e3b64d19f7fa036d8156ea.pdf",
+    "bytes": 17812851,
+    "sha256": "0f0c15ab159ff37c131c2de0b6fc611ddca2fd2561e3b64d19f7fa036d8156ea",
+    "source": "https://real-eod.mtak.hu/72/1/KTOS_06.pdf"
+  },
+  {
+    "bookId": "haeckel-the-riddle-of-the-universe-at-the-close-of-the-nineteenth-century-1905",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/b2f0e0cc51245c41080b9c0ffc55b648a4fba9870870e28a4b62a4ee61abec11.epub",
+    "bytes": 1714412,
+    "sha256": "b2f0e0cc51245c41080b9c0ffc55b648a4fba9870870e28a4b62a4ee61abec11",
+    "source": "https://archive.org/download/riddleofuniverse00haecrich/riddleofuniverse00haecrich.epub"
+  },
+  {
+    "bookId": "harder-arabic-grammar-of-the-written-language-1922",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/8fba74feb064320215356bc8f4cfdba8a65e8f0adfbeafeaae9bd268adf951fd.epub",
+    "bytes": 446980,
+    "sha256": "8fba74feb064320215356bc8f4cfdba8a65e8f0adfbeafeaae9bd268adf951fd",
+    "source": "https://archive.org/download/arabicgrammarofw00hardiala/arabicgrammarofw00hardiala.epub"
+  },
+  {
+    "bookId": "harris-the-natural-history-of-the-bible-1824",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/bf9dcef5c7d7ab3dc93db71fc25ed3830963faa0c9ec9b1db1b1d5a5cad61ecc.epub",
+    "bytes": 3199852,
+    "sha256": "bf9dcef5c7d7ab3dc93db71fc25ed3830963faa0c9ec9b1db1b1d5a5cad61ecc",
+    "source": "https://archive.org/download/naturalhistoryof00harriala/naturalhistoryof00harriala.epub"
+  },
+  {
+    "bookId": "henriette-hafsaas-dotawo-a-journal-of-nubian-studies-8-2023",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/8a792fdc672ae61a2348fb805073cb4eb4c5aab65d6d57c74485c49c797c99bb.pdf",
+    "bytes": 22157768,
+    "sha256": "8a792fdc672ae61a2348fb805073cb4eb4c5aab65d6d57c74485c49c797c99bb",
+    "source": "https://books.punctumbooks.com/10.53288/0515.1.00.pdf"
+  },
+  {
+    "bookId": "henry-david-thoreau-walden-and-on-the-duty-of-civil-disobedience",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/657b0f7fcb603f4c386ea249b46b6282c0aded09ea2f65d324ec3d84e61d9b59.epub",
+    "bytes": 390266,
+    "sha256": "657b0f7fcb603f4c386ea249b46b6282c0aded09ea2f65d324ec3d84e61d9b59",
+    "source": "https://www.gutenberg.org/cache/epub/205/pg205.epub"
+  },
+  {
+    "bookId": "henry-smith-williams-a-history-of-science-volume-1",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e0412cef73ccd2e621a2e75ff1b0b6a8e98c4e02295ff728576a07fd44d7351e.epub",
+    "bytes": 277192,
+    "sha256": "e0412cef73ccd2e621a2e75ff1b0b6a8e98c4e02295ff728576a07fd44d7351e",
+    "source": "https://www.gutenberg.org/cache/epub/1705/pg1705.epub"
+  },
+  {
+    "bookId": "henry-smith-williams-a-history-of-science-volume-2",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/c6ad26d59252fe9daa46b8c05d33760bb618b6ecb5adc43fc0a45aceb28adfff.epub",
+    "bytes": 272143,
+    "sha256": "c6ad26d59252fe9daa46b8c05d33760bb618b6ecb5adc43fc0a45aceb28adfff",
+    "source": "https://www.gutenberg.org/cache/epub/1706/pg1706.epub"
+  },
+  {
+    "bookId": "henry-smith-williams-a-history-of-science-volume-3",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/78e80c66a5670dc3f70a45efc2aafd5e77d55e2d4c98678d5d944f3eec21bc2d.epub",
+    "bytes": 278375,
+    "sha256": "78e80c66a5670dc3f70a45efc2aafd5e77d55e2d4c98678d5d944f3eec21bc2d",
+    "source": "https://www.gutenberg.org/cache/epub/1707/pg1707.epub"
+  },
+  {
+    "bookId": "henry-smith-williams-a-history-of-science-volume-4",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/9ffa66bc8e28b5fc8c89bcae86ed7cd4068f2acbfa87f9478e33e95a60595fec.epub",
+    "bytes": 272913,
+    "sha256": "9ffa66bc8e28b5fc8c89bcae86ed7cd4068f2acbfa87f9478e33e95a60595fec",
+    "source": "https://www.gutenberg.org/cache/epub/1708/pg1708.epub"
+  },
+  {
+    "bookId": "henry-smith-williams-a-history-of-science-volume-5",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/c0035f32ec196d661a8c4361709deed8e5f283b189fe16f8613720bd96907139.epub",
+    "bytes": 258041,
+    "sha256": "c0035f32ec196d661a8c4361709deed8e5f283b189fe16f8613720bd96907139",
+    "source": "https://www.gutenberg.org/cache/epub/30495/pg30495.epub"
+  },
+  {
+    "bookId": "herbert-weir-smyth-a-greek-grammar-for-colleges-1920",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/71ee2277918ccfd3b9d672571b5767ece24372e747f6ae4e626edd971d656aa3.epub",
+    "bytes": 1454612,
+    "sha256": "71ee2277918ccfd3b9d672571b5767ece24372e747f6ae4e626edd971d656aa3",
+    "source": "https://archive.org/download/agreekgrammarfo02smytgoog/agreekgrammarfo02smytgoog.epub"
+  },
+  {
+    "bookId": "hovelacque-the-science-of-language-linguistics-philology-etymology-1877",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/ad4228c1bfe5868b285b81e299e73ca8a1bbbcf49620141b0c4cb174b45798c7.pdf",
+    "bytes": 21035108,
+    "sha256": "ad4228c1bfe5868b285b81e299e73ca8a1bbbcf49620141b0c4cb174b45798c7",
+    "source": "https://archive.org/download/scienceoflanguag00hove/scienceoflanguag00hove.pdf"
+  },
+  {
+    "bookId": "ian-young-robert-rezetko-historical-linguistics-and-biblical-hebrew-steps-toward-an-integr-2014",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/b0330598e3459f765b963c25a2f52e7f957587023cb8b3249e0f4afa40065b90.pdf",
+    "bytes": 10316938,
+    "sha256": "b0330598e3459f765b963c25a2f52e7f957587023cb8b3249e0f4afa40065b90",
+    "source": "https://repositorio.uca.edu.ar/bitstream/123456789/7995/1/historical-linguistics-biblical-hebrew.pdf"
+  },
+  {
+    "bookId": "iryna-konovalova-musical-art-historical-and-theoretical-discourse-2020",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/21d5b890c6cb6eb6a7eccc4b18df521ad158f9661939b9c7572c89e3b40ee770.pdf",
+    "bytes": 1763184,
+    "sha256": "21d5b890c6cb6eb6a7eccc4b18df521ad158f9661939b9c7572c89e3b40ee770",
+    "source": "https://catalog.liha-pres.eu/index.php/liha-pres/catalog/download/102/1192/2672-1"
+  },
+  {
+    "bookId": "j-estlin-carpenter-comparative-religion",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e2b98c75c373c0d6e096973df56a801cf994a666759140d9c3ccac4e02dc2d1a.epub",
+    "bytes": 232201,
+    "sha256": "e2b98c75c373c0d6e096973df56a801cf994a666759140d9c3ccac4e02dc2d1a",
+    "source": "https://www.gutenberg.org/cache/epub/43947/pg43947.epub"
+  },
+  {
+    "bookId": "james-endell-tyler-primitive-christian-worship-or-the-evidence-of-holy-scripture-and",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/69b51d1ee6830f8403ad0de730b4f14ef444722d47b01a61a5e451d4a6ac5600.epub",
+    "bytes": 387653,
+    "sha256": "69b51d1ee6830f8403ad0de730b4f14ef444722d47b01a61a5e451d4a6ac5600",
+    "source": "https://www.gutenberg.org/cache/epub/14072/pg14072.epub"
+  },
+  {
+    "bookId": "james-russell-lowell-my-garden-acquaintance",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/8dd11bb66265f72146504142652a73059affda93b3b7dd2394f3a37f62d55270.epub",
+    "bytes": 91804,
+    "sha256": "8dd11bb66265f72146504142652a73059affda93b3b7dd2394f3a37f62d55270",
+    "source": "https://www.gutenberg.org/cache/epub/880/pg880.epub"
+  },
+  {
+    "bookId": "james-strong-greek-in-a-nutshell",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/32955227dc80cde65187279f2c9c2069f39030fce062daedb299d6a62bade3f9.epub",
+    "bytes": 114399,
+    "sha256": "32955227dc80cde65187279f2c9c2069f39030fce062daedb299d6a62bade3f9",
+    "source": "https://www.gutenberg.org/cache/epub/11130/pg11130.epub"
+  },
+  {
+    "bookId": "jane-ellen-harrison-ancient-art-and-ritual",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/47d37811544131106c38632e6bd3f95e9123fd030e54cd273bc3157d993bfa74.epub",
+    "bytes": 206467,
+    "sha256": "47d37811544131106c38632e6bd3f95e9123fd030e54cd273bc3157d993bfa74",
+    "source": "https://www.gutenberg.org/cache/epub/17087/pg17087.epub"
+  },
+  {
+    "bookId": "jane-ellen-harrison-prolegomena-to-the-study-of-greek-religion-1908",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/bc585192f9428e7c4f1369810b96818220ecd632f6091b4bdf8004362e8e5a8c.epub",
+    "bytes": 1065329,
+    "sha256": "bc585192f9428e7c4f1369810b96818220ecd632f6091b4bdf8004362e8e5a8c",
+    "source": "https://archive.org/download/prolegomenatostu00harr/prolegomenatostu00harr.epub"
+  },
+  {
+    "bookId": "jeremiah-o-donovan-rossa-rossa-s-recollections-1838-to-1898-childhood-boyhood-manhood",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/c2909469d91436fcc32b6ab77b526c5d6221c7c0f10066290d1a0107c7480298.epub",
+    "bytes": 330474,
+    "sha256": "c2909469d91436fcc32b6ab77b526c5d6221c7c0f10066290d1a0107c7480298",
+    "source": "https://www.gutenberg.org/cache/epub/49978/pg49978.epub"
+  },
+  {
+    "bookId": "john-fiske-myths-and-myth-makers-old-tales-and-superstitions-interpreted-by",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/fe23490506bcfb53f4d6d0d07b248087bf442d0d088849efcb42fc83fed7929d.epub",
+    "bytes": 273964,
+    "sha256": "fe23490506bcfb53f4d6d0d07b248087bf442d0d088849efcb42fc83fed7929d",
+    "source": "https://www.gutenberg.org/cache/epub/1061/pg1061.epub"
+  },
+  {
+    "bookId": "john-sargeaunt-the-pronunciation-of-english-words-derived-from-the-latin-society",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/902f099418330864b1bd4eda3512d71223cb4601490ebe842e2ba7a42dc3117e.epub",
+    "bytes": 113934,
+    "sha256": "902f099418330864b1bd4eda3512d71223cb4601490ebe842e2ba7a42dc3117e",
+    "source": "https://www.gutenberg.org/cache/epub/15364/pg15364.epub"
+  },
+  {
+    "bookId": "john-wesley-powell-wyandot-government-a-short-study-of-tribal-society-bureau-of-amer",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/74e356aeaa7a573536f4b0b732f20b422a523b9bb31ce3eac3c97c44eedd5d33.epub",
+    "bytes": 76739,
+    "sha256": "74e356aeaa7a573536f4b0b732f20b422a523b9bb31ce3eac3c97c44eedd5d33",
+    "source": "https://www.gutenberg.org/cache/epub/16947/pg16947.epub"
+  },
+  {
+    "bookId": "jorg-jewanski-synesthesia-the-synthesis-of-arts-in-world-art-culture-2020",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/af0f41f4d215fb298f668f5b1381a91467dc2d969964d41b76b9cce9212e562a.pdf",
+    "bytes": 3922056,
+    "sha256": "af0f41f4d215fb298f668f5b1381a91467dc2d969964d41b76b9cce9212e562a",
+    "source": "https://repositorium.uni-muenster.de/document/miami/2587e8f4-5638-4c36-9800-09156e573241/buchblock_jewanski_bd4.pdf"
+  },
+  {
+    "bookId": "josef-eskhult-georg-stiernhielm-linguistic-works-volume-2-2023",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/5bc8b7dd83f7f904d24e2874cb4d17d381d4c38bcd27a448eb6195fb8525bc82.pdf",
+    "bytes": 6242520,
+    "sha256": "5bc8b7dd83f7f904d24e2874cb4d17d381d4c38bcd27a448eb6195fb8525bc82",
+    "source": "https://books.uu.se/uup/catalog/download/19/85/114"
+  },
+  {
+    "bookId": "kakuzo-okakura-the-book-of-tea-1919",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f907535e3ac23086f0763493559819d0392486f91dcdaa0f02263a173e8bbd32.epub",
+    "bytes": 8398444,
+    "sha256": "f907535e3ac23086f0763493559819d0392486f91dcdaa0f02263a173e8bbd32",
+    "source": "https://archive.org/download/bookofteajapanes00okakrich/bookofteajapanes00okakrich.epub"
+  },
+  {
+    "bookId": "kuban-choroev-omurbek-tekebaev-the-first-nomadic-civilization-of-eurasia-genesis-space-instituti-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/30ab1d264e97dad87b6bfa75b07b60338e03c0101057b29a3d9688939ef9af62.pdf",
+    "bytes": 1450582,
+    "sha256": "30ab1d264e97dad87b6bfa75b07b60338e03c0101057b29a3d9688939ef9af62",
+    "source": "https://zenodo.org/records/24592219/files/EN_book_A5_RGB%20(2).pdf"
+  },
+  {
+    "bookId": "l-w-king-first-steps-in-assyrian-1898",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/4fa28160a235cfab9d2eac934497489fd1e72cc655c94ec7097a1b88aab7fb05.epub",
+    "bytes": 3079985,
+    "sha256": "4fa28160a235cfab9d2eac934497489fd1e72cc655c94ec7097a1b88aab7fb05",
+    "source": "https://archive.org/download/firststepsinassy00kinguoft/firststepsinassy00kinguoft.epub"
+  },
+  {
+    "bookId": "l-w-king-history-of-egypt-chaldea-syria-babylonia-and-assyria-in-the-light",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e60058c984ad6577d079bf5fe47aa5ca1a5ed39917d69e248eba2d74f3ddeece.epub",
+    "bytes": 346388,
+    "sha256": "e60058c984ad6577d079bf5fe47aa5ca1a5ed39917d69e248eba2d74f3ddeece",
+    "source": "https://www.gutenberg.org/cache/epub/17321/pg17321.epub"
+  },
+  {
+    "bookId": "lady-gregory-gods-and-fighting-men-the-story-of-the-tuatha-de-danaan-and-of-th",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/20ab1a0cd688aceb9974036e6419b5cca5168b42f617781f496860d555e910ec.epub",
+    "bytes": 384713,
+    "sha256": "20ab1a0cd688aceb9974036e6419b5cca5168b42f617781f496860d555e910ec",
+    "source": "https://www.gutenberg.org/cache/epub/14465/pg14465.epub"
+  },
+  {
+    "bookId": "lang-s-i-modern-mythology-2025",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/5d981a036386519359197591ea1b8346b55c99f2e0715dc38dbf0e1b76d073f3.pdf",
+    "bytes": 4382087,
+    "sha256": "5d981a036386519359197591ea1b8346b55c99f2e0715dc38dbf0e1b76d073f3",
+    "source": "https://zenodo.org/records/18189672/files/Modern%20Mythology-Andrew%20Lang%20Online%20Edition.pdf"
+  },
+  {
+    "bookId": "libby-an-introduction-to-the-history-of-science",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/2101705ba157fc319ae0e0f88b4bb951d8d7f22bee593315704d15496254b1d6.epub",
+    "bytes": 288279,
+    "sha256": "2101705ba157fc319ae0e0f88b4bb951d8d7f22bee593315704d15496254b1d6",
+    "source": "https://www.gutenberg.org/cache/epub/40706/pg40706.epub"
+  },
+  {
+    "bookId": "lord-the-roman-pronunciation-of-latin-why-we-use-it-and-how-to-use-it",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e3e9f22a953a4d8254cfb26c86623e34fd9ea9196ada3ee01f8a80d0a50f97ea.epub",
+    "bytes": 115964,
+    "sha256": "e3e9f22a953a4d8254cfb26c86623e34fd9ea9196ada3ee01f8a80d0a50f97ea",
+    "source": "https://www.gutenberg.org/cache/epub/7528/pg7528.epub"
+  },
+  {
+    "bookId": "luc-gabolde-guide-to-the-writing-systems-of-ancient-egypt-2023",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/018a571c60ad8a39b7797a1eab13adf857813fbcf7d9436ed7f738e727d2717e.pdf",
+    "bytes": 15001539,
+    "sha256": "018a571c60ad8a39b7797a1eab13adf857813fbcf7d9436ed7f738e727d2717e",
+    "source": "https://hal.science/hal-04350692v1/file/Gabolde%20L.%20110.GuideWritingSystems%20only%20Gabolde.pdf"
+  },
+  {
+    "bookId": "marko-aleksic-music-theory-and-interdisciplinarity-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/ef6967a7ad41d349830a1ad6d103d05a94208d9d7cf94c1812c7285ef476818b.pdf",
+    "bytes": 2181932,
+    "sha256": "ef6967a7ad41d349830a1ad6d103d05a94208d9d7cf94c1812c7285ef476818b",
+    "source": "https://zenodo.org/records/17963854/files/Music%20theory%20and%20interdisciplinarity%20ONLINE.pdf"
+  },
+  {
+    "bookId": "martina-viljoen-a-passage-of-nostalgia-the-life-and-work-of-jacobus-kloppers-2020",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/feda4ebe2e7739968cf3fab3bb7f2a50afaa8c05e74c758b39f6716b4ba98ec1.pdf",
+    "bytes": 18673594,
+    "sha256": "feda4ebe2e7739968cf3fab3bb7f2a50afaa8c05e74c758b39f6716b4ba98ec1",
+    "source": "https://ujonlinepress.uj.ac.za/index.php/ujp/catalog/download/38/397/1366"
+  },
+  {
+    "bookId": "mary-austin-the-land-of-little-rain",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/085b5bae7bd03c4ca569f515ea9924a44f090680202422e2a9bd218cfe340fb2.epub",
+    "bytes": 158840,
+    "sha256": "085b5bae7bd03c4ca569f515ea9924a44f090680202422e2a9bd218cfe340fb2",
+    "source": "https://www.gutenberg.org/cache/epub/365/pg365.epub"
+  },
+  {
+    "bookId": "mary-h-foster-asgard-stories-tales-from-norse-mythology",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/3fb90ff8ed34e56be477495770765c2f13b9272de2a9bf77c54111e46d49ea9b.epub",
+    "bytes": 302409,
+    "sha256": "3fb90ff8ed34e56be477495770765c2f13b9272de2a9bf77c54111e46d49ea9b",
+    "source": "https://www.gutenberg.org/cache/epub/37488/pg37488.epub"
+  },
+  {
+    "bookId": "maxim-korolkov-institutions-and-environment-in-ancient-southern-east-asia-3000-b-2025",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/4ce4cfc0b4faf18399cab0cf84444acefabdea96acf2e2795569292b9cabd9a3.pdf",
+    "bytes": 4625866,
+    "sha256": "4ce4cfc0b4faf18399cab0cf84444acefabdea96acf2e2795569292b9cabd9a3",
+    "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CC39D2BB0C5D015C230983E4DB2E3728/9781009507264AR.pdf/institutions-and-environment-in-ancient-southern-east-asia-3000-bce-to-300-ce.pdf"
+  },
+  {
+    "bookId": "naama-pat-el-epigraphy-philology-and-the-hebrew-bible-2015",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/1f9a15f2d22f0f8818ff2815370e8cdc7a720d6cd673c1018b28720ba88154a7.pdf",
+    "bytes": 6452761,
+    "sha256": "1f9a15f2d22f0f8818ff2815370e8cdc7a720d6cd673c1018b28720ba88154a7",
+    "source": "https://repositorio.uca.edu.ar/bitstream/123456789/8000/1/epigraphy-philology-hebrew-bible.pdf"
+  },
+  {
+    "bookId": "nawa-raj-subba-reclaiming-ancient-nepal-kirat-indigenous-history-and-knowledge-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/c8e7c99811a628d2086554006d30e981de1aa10db985474e54481d269ed1f1b4.pdf",
+    "bytes": 1712436,
+    "sha256": "c8e7c99811a628d2086554006d30e981de1aa10db985474e54481d269ed1f1b4",
+    "source": "https://zenodo.org/records/18661599/files/Reclaiming_Ancient_Nepal_z2.pdf"
+  },
+  {
+    "bookId": "nicole-brisch-religion-and-power-divine-kingship-in-the-ancient-world-and-beyon-2008",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/762102aa3210f1ab13d6076ee008d2c13944b556da840e2a42dd7378eb7b643e.pdf",
+    "bytes": 3401502,
+    "sha256": "762102aa3210f1ab13d6076ee008d2c13944b556da840e2a42dd7378eb7b643e",
+    "source": "https://isac-assets.s3.amazonaws.com/isac-publications/ois4.pdf"
+  },
+  {
+    "bookId": "osler-the-evolution-of-modern-medicine-a-series-of-lectures-delivered-a",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/c9705734cf638f2a91ad24d5998db575a1b72b743a749c80da095b2a371ab526.epub",
+    "bytes": 249901,
+    "sha256": "c9705734cf638f2a91ad24d5998db575a1b72b743a749c80da095b2a371ab526",
+    "source": "https://www.gutenberg.org/cache/epub/1566/pg1566.epub"
+  },
+  {
+    "bookId": "percy-goetschius-exercises-in-melody-writing-1900",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/fe364558557c0a199cf6dd8595d5d56ec45a53e8077bd5098e28f313d5440376.epub",
+    "bytes": 7234107,
+    "sha256": "fe364558557c0a199cf6dd8595d5d56ec45a53e8077bd5098e28f313d5440376",
+    "source": "https://archive.org/download/exercisesinmelod00goet/exercisesinmelod00goet.epub"
+  },
+  {
+    "bookId": "pliny-pliny-s-natural-history-in-thirty-seven-books-1847",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/8f5a0bbc6824b0ef273863af348009a82ef7ccba4327bf69174d1efeb4813be4.epub",
+    "bytes": 5521284,
+    "sha256": "8f5a0bbc6824b0ef273863af348009a82ef7ccba4327bf69174d1efeb4813be4",
+    "source": "https://archive.org/download/plinysnaturalhis00plinrich/plinysnaturalhis00plinrich.epub"
+  },
+  {
+    "bookId": "r-campbell-thompson-the-devils-and-evil-spirits-of-babylonia-1903",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/5f9cc26c4ac6c4658044e493172374e607ef68e67f7518302ae1cac3ca39a68b.epub",
+    "bytes": 3998035,
+    "sha256": "5f9cc26c4ac6c4658044e493172374e607ef68e67f7518302ae1cac3ca39a68b",
+    "source": "https://archive.org/download/devilsevilspirit01thomuoft/devilsevilspirit01thomuoft.epub"
+  },
+  {
+    "bookId": "rawan-ghnemat-from-system-complexity-to-emergent-properties-2009",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/63a36260fa560cf6a403047ee5fc06fc0f041fb41fe0e23dde6191e70e91e49d.pdf",
+    "bytes": 281250,
+    "sha256": "63a36260fa560cf6a403047ee5fc06fc0f041fb41fe0e23dde6191e70e91e49d",
+    "source": "https://inria.hal.science/hal-00711624v1/file/Varenne_Models_Simulations_Complexity_Emergence_Springer_2009.pdf"
+  },
+  {
+    "bookId": "robert-dick-wilson-a-hebrew-grammar-for-beginners-1908",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/fc048b6bec2201d28488a5913cb2e568f3862d6b0248dd2d0e14127c1cc85b17.epub",
+    "bytes": 3507986,
+    "sha256": "fc048b6bec2201d28488a5913cb2e568f3862d6b0248dd2d0e14127c1cc85b17",
+    "source": "https://archive.org/download/hebrewgrammarfor00wils/hebrewgrammarfor00wils.epub"
+  },
+  {
+    "bookId": "roger-ascham-the-scholemaster",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/601c1864bbf7757cefd29aa9e7822693cd14c3a17a0163904b5e0253fc06878c.epub",
+    "bytes": 203358,
+    "sha256": "601c1864bbf7757cefd29aa9e7822693cd14c3a17a0163904b5e0253fc06878c",
+    "source": "https://www.gutenberg.org/cache/epub/1844/pg1844.epub"
+  },
+  {
+    "bookId": "ruskin-the-seven-lamps-of-architecture-1889",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/23b7727f80d5ef860c88d0231b043f5ce920b7d048022ac715791901e1748a72.epub",
+    "bytes": 26620745,
+    "sha256": "23b7727f80d5ef860c88d0231b043f5ce920b7d048022ac715791901e1748a72",
+    "source": "https://archive.org/download/lampsofarchseven00ruskrich/lampsofarchseven00ruskrich.epub"
+  },
+  {
+    "bookId": "sabina-leonelli-philosophy-of-open-science-2023",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/c10491a1dac7f52d5b6a8403e2c229367109ccfc562fa250a8f84d4b1ca7ad94.pdf",
+    "bytes": 2285067,
+    "sha256": "c10491a1dac7f52d5b6a8403e2c229367109ccfc562fa250a8f84d4b1ca7ad94",
+    "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0D049ECF635F3B676C03C6868873E406/9781009416399AR.pdf/philosophy-of-open-science.pdf"
+  },
+  {
+    "bookId": "t-g-tucker-life-in-the-roman-world-of-nero-and-st-paul",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f4a51310dd306e1a710c7d05af0860186c02dbd721cdd4a4039cd54e18e034d5.epub",
+    "bytes": 321824,
+    "sha256": "f4a51310dd306e1a710c7d05af0860186c02dbd721cdd4a4039cd54e18e034d5",
+    "source": "https://www.gutenberg.org/cache/epub/12875/pg12875.epub"
+  },
+  {
+    "bookId": "t-w-rolleston-the-high-deeds-of-finn-and-other-bardic-romances-of-ancient-irela",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/dc596c1789da5dc39f8e7eb5963f420001fdd04ad7f7a8eabb41fb469c95bd34.epub",
+    "bytes": 234409,
+    "sha256": "dc596c1789da5dc39f8e7eb5963f420001fdd04ad7f7a8eabb41fb469c95bd34",
+    "source": "https://www.gutenberg.org/cache/epub/14749/pg14749.epub"
   },
   {
     "bookId": "the-48-laws-of-power",
@@ -3257,6 +4873,150 @@
     "sha256": "74f0bbd5f0aa314450cb3f7cd9b6bd611ab917aa73365d6cbb066d2b809d7f45",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/74f0bbd5f0aa314450cb3f7cd9b6bd611ab917aa73365d6cbb066d2b809d7f45.epub"
+  },
+  {
+    "bookId": "thomas-henry-huxley-on-some-fossil-remains-of-man",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/3f8ca474df1283708c9fb1430eae16f0e256c6d09d09fc6733c5d3d2e8765a67.epub",
+    "bytes": 97346,
+    "sha256": "3f8ca474df1283708c9fb1430eae16f0e256c6d09d09fc6733c5d3d2e8765a67",
+    "source": "https://www.gutenberg.org/cache/epub/2933/pg2933.epub"
+  },
+  {
+    "bookId": "thomas-henry-huxley-on-the-reception-of-the-origin-of-species",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/3be994b79321be98ba64c2162440de656827f93336de97d9384d3206ab574555.epub",
+    "bytes": 91305,
+    "sha256": "3be994b79321be98ba64c2162440de656827f93336de97d9384d3206ab574555",
+    "source": "https://www.gutenberg.org/cache/epub/2089/pg2089.epub"
+  },
+  {
+    "bookId": "thomas-henry-huxley-on-the-relations-of-man-to-the-lower-animals",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/497df53533c4a747a10e8d7627a45ffac5148dd25b8728a1d7f945f60527472b.epub",
+    "bytes": 118047,
+    "sha256": "497df53533c4a747a10e8d7627a45ffac5148dd25b8728a1d7f945f60527472b",
+    "source": "https://www.gutenberg.org/cache/epub/2932/pg2932.epub"
+  },
+  {
+    "bookId": "thomas-pradeu-philosophy-of-immunology-2019",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/95893b9f036126ba29226c9faee971028ed369652a672b19f7efaed5be1e2f99.pdf",
+    "bytes": 3352456,
+    "sha256": "95893b9f036126ba29226c9faee971028ed369652a672b19f7efaed5be1e2f99",
+    "source": "https://hal.science/hal-02958021v1/file/philosophy_of_immunology.pdf"
+  },
+  {
+    "bookId": "thomas-themes-of-indigenous-acculturation-in-northwest-mexico-1981",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/d1b6b8fe96479bcacce9cdf5d3b927f1ee1b2af2badfc514f05134651cd5c6be.pdf",
+    "bytes": 11742565,
+    "sha256": "d1b6b8fe96479bcacce9cdf5d3b927f1ee1b2af2badfc514f05134651cd5c6be",
+    "source": "https://repository.arizona.edu/bitstreams/abba0de3-ad1e-4ff1-af4d-fe5de524b2b8/download"
+  },
+  {
+    "bookId": "thomas-thomson-the-history-of-chemistry-volume-1-of-2",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/998e808d4488d99184f5d5ecbe07f3bfc4ef1fcc3814e1912144ce923d5b003c.epub",
+    "bytes": 317172,
+    "sha256": "998e808d4488d99184f5d5ecbe07f3bfc4ef1fcc3814e1912144ce923d5b003c",
+    "source": "https://www.gutenberg.org/cache/epub/50565/pg50565.epub"
+  },
+  {
+    "bookId": "thomas-thomson-the-history-of-chemistry-volume-2-of-2",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/6f1775e7fd9283681ef57b0a8a2673890dfb352307c4699d36825e80629297cc.epub",
+    "bytes": 293073,
+    "sha256": "6f1775e7fd9283681ef57b0a8a2673890dfb352307c4699d36825e80629297cc",
+    "source": "https://www.gutenberg.org/cache/epub/51756/pg51756.epub"
+  },
+  {
+    "bookId": "tylor-primitive-culture-1920",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/caf71ad1ce4ef7b0ff9a3654f20fff2e0493644fc5e447ff9ee73627bfe2e05b.epub",
+    "bytes": 2330303,
+    "sha256": "caf71ad1ce4ef7b0ff9a3654f20fff2e0493644fc5e447ff9ee73627bfe2e05b",
+    "source": "https://archive.org/download/primitiveculture01tylouoft/primitiveculture01tylouoft.epub"
+  },
+  {
+    "bookId": "various-authors-fifty-years-of-the-archaeological-institut-of-the-hungarian-acade-2010",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/88e4ecaeef424ba2565619546fca223c8b0b67bd2f41e706af7083e90397c105.pdf",
+    "bytes": 1961163,
+    "sha256": "88e4ecaeef424ba2565619546fca223c8b0b67bd2f41e706af7083e90397c105",
+    "source": "https://real-eod.mtak.hu/20447/1/AI_HAS_Fifty_years_2010.pdf"
+  },
+  {
+    "bookId": "various-authors-reimagining-literatures-of-the-world-global-and-local-mainstreams-2024",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/a6ca2c32636b50bcaa8c9ac2f5de2ee9e158a5bcf74eaa3d23bcb14816659b44.pdf",
+    "bytes": 5251566,
+    "sha256": "a6ca2c32636b50bcaa8c9ac2f5de2ee9e158a5bcf74eaa3d23bcb14816659b44",
+    "source": "https://icla.openjournals.ge/index.php/icla/issue/download/930/458"
+  },
+  {
+    "bookId": "w-killen-the-ancient-church-its-history-doctrine-worship-and-constitution",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/271f90957effc00e7f86262ab416e094e016ca95388a690b69007024d3d3f874.epub",
+    "bytes": 646377,
+    "sha256": "271f90957effc00e7f86262ab416e094e016ca95388a690b69007024d3d3f874",
+    "source": "https://www.gutenberg.org/cache/epub/16700/pg16700.epub"
+  },
+  {
+    "bookId": "w-r-lethaby-architecture-mysticism-and-myth-1892",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/79699007f14bd1ae3d5ed707c3cb86de9f1e1684b371b83dacc22b2fc5e727f0.epub",
+    "bytes": 2862391,
+    "sha256": "79699007f14bd1ae3d5ed707c3cb86de9f1e1684b371b83dacc22b2fc5e727f0",
+    "source": "https://archive.org/download/cu31924008729349/cu31924008729349.epub"
+  },
+  {
+    "bookId": "w-sanday-the-gospels-in-the-second-century-an-examination-of-the-critical",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/6215fba6fda18141a1f62578cebbf4d09d12c9f0a52096848718f58002aaf138.epub",
+    "bytes": 339962,
+    "sha256": "6215fba6fda18141a1f62578cebbf4d09d12c9f0a52096848718f58002aaf138",
+    "source": "https://www.gutenberg.org/cache/epub/10955/pg10955.epub"
+  },
+  {
+    "bookId": "wassily-kandinsky-concerning-the-spiritual-in-art",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/6c29411b656258681c9302cb849130ff96473b18264a9de152a21a1cf1372036.epub",
+    "bytes": 131489,
+    "sha256": "6c29411b656258681c9302cb849130ff96473b18264a9de152a21a1cf1372036",
+    "source": "https://www.gutenberg.org/cache/epub/5321/pg5321.epub"
+  },
+  {
+    "bookId": "william-dwight-whitney-a-sanskrit-grammar-including-both-the-classical-language-and-the-1879",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/5b114d534d3278e0736bc90224a25d7251c108d6b4d2c018418ca596f4277858.epub",
+    "bytes": 4459102,
+    "sha256": "5b114d534d3278e0736bc90224a25d7251c108d6b4d2c018418ca596f4277858",
+    "source": "https://archive.org/download/sanskritgrammari00whituoft/sanskritgrammari00whituoft.epub"
+  },
+  {
+    "bookId": "william-dwight-whitney-the-roots-verb-forms-and-primary-derivatives-of-the-sanskrit-lang-1885",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/5c2911ad9a02868f23511da3eda75991255feca25d0c90ad68ec5b497e5426cc.epub",
+    "bytes": 4322011,
+    "sha256": "5c2911ad9a02868f23511da3eda75991255feca25d0c90ad68ec5b497e5426cc",
+    "source": "https://archive.org/download/rootsverbformspr00whitrich/rootsverbformspr00whitrich.epub"
+  },
+  {
+    "bookId": "william-lovelock-first-year-harmony-1900",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/cb714e835b7006c2138f54f70546c73890d5c9fc4e789ed7b6ed4d6efe5fc066.epub",
+    "bytes": 5494039,
+    "sha256": "cb714e835b7006c2138f54f70546c73890d5c9fc4e789ed7b6ed4d6efe5fc066",
+    "source": "https://archive.org/download/firstyearharmon00love/firstyearharmon00love.epub"
+  },
+  {
+    "bookId": "william-watson-goodwin-a-greek-grammar-1892",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/bf9f768fa0634ed7becd09d77998a6fab4a62ef48b2856cc51948e9adfe979e5.epub",
+    "bytes": 735542,
+    "sha256": "bf9f768fa0634ed7becd09d77998a6fab4a62ef48b2856cc51948e9adfe979e5",
+    "source": "https://archive.org/download/greekgrammar00gooduoft/greekgrammar00gooduoft.epub"
   },
   {
     "bookId": "a-quantum-coherence-corpus",
@@ -3371,6 +5131,14 @@
     "path": "https://assets.acuity.institute/library/assets/704df5a1e1422d786e92a9efcaa4c548906a718e13ed9b9f4322fe854c9d288e.epub"
   },
   {
+    "bookId": "antoine-fabre-d-olivet-the-golden-verses-of-pythagoras",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/fcc029a2693d313ea0c7d5939d0747e83ddda64b4149b0ef71dfd59c037304d4.epub",
+    "bytes": 479065,
+    "sha256": "fcc029a2693d313ea0c7d5939d0747e83ddda64b4149b0ef71dfd59c037304d4",
+    "source": "https://www.gutenberg.org/cache/epub/69174/pg69174.epub"
+  },
+  {
     "bookId": "aristotle-metaphysics-ross-vol-1-1924",
     "format": "pdf",
     "bytes": 32167482,
@@ -3411,6 +5179,38 @@
     "path": "https://assets.acuity.institute/library/assets/2902c69bbc9b0cd4f474707607b6e90e0a1c50298ab7c19007ef10db1ed56cf6.epub"
   },
   {
+    "bookId": "daniele-iozzia-the-vaulted-room-essays-on-aesthetics-2018",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/7b761fcd1a2909a53e0772431b370d5c5e25ded13525af562dfd2cd68e7680f7.pdf",
+    "bytes": 958446,
+    "sha256": "7b761fcd1a2909a53e0772431b370d5c5e25ded13525af562dfd2cd68e7680f7",
+    "source": "https://www.logos-verlag.de/ebooks/OA/978-3-8325-4678-6.pdf"
+  },
+  {
+    "bookId": "harrison-platonism-in-english-poetry-of-the-sixteenth-and-seventeenth-cent",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/1f02ac214a2ef107ebfb47429012ffe06caf17ab00dbb7066c9098c43a3bd963.epub",
+    "bytes": 294671,
+    "sha256": "1f02ac214a2ef107ebfb47429012ffe06caf17ab00dbb7066c9098c43a3bd963",
+    "source": "https://www.gutenberg.org/cache/epub/73049/pg73049.epub"
+  },
+  {
+    "bookId": "john-marshall-m-m-a-short-history-of-greek-philosophy-1786",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/1184247ac339ac367a88eed9a3435d06955b218e17b4b3643da1c778856c62bf.pdf",
+    "bytes": 14342884,
+    "sha256": "1184247ac339ac367a88eed9a3435d06955b218e17b4b3643da1c778856c62bf",
+    "source": "https://archive.org/download/AShortHistoryOfGreekPhilosophy/AShortHistoryOfGreekPhilosophy.pdf"
+  },
+  {
+    "bookId": "lutz-doering-michael-cover-philo-of-alexandria-and-philosophical-discourse-2024",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/fabd6ff8f85a341885c32e43bf525afb9ec0018499cd4b07eabbb72d7370cf2c.pdf",
+    "bytes": 3893450,
+    "sha256": "fabd6ff8f85a341885c32e43bf525afb9ec0018499cd4b07eabbb72d7370cf2c",
+    "source": "https://repositorium.uni-muenster.de/document/miami/7cb8409b-1d4a-4139-9950-4c2afecf2811/10.13109_9783666500978.pdf"
+  },
+  {
     "bookId": "plato-dialogues-jowett-v2-1892",
     "format": "pdf",
     "bytes": 28402216,
@@ -3425,6 +5225,14 @@
     "sha256": "a6bb42540798f540d49b29b0b792e039b72e3923d7bcf13811cdabb33248dd8e",
     "source": "https://archive.org/details/dialoguesofplato01platuoft",
     "path": "https://assets.acuity.institute/library/assets/a6bb42540798f540d49b29b0b792e039b72e3923d7bcf13811cdabb33248dd8e.pdf"
+  },
+  {
+    "bookId": "walter-pater-plato-and-platonism",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/d7d6306ccc694ebf4140ea1165d2670395e0be088e628fd54a8028a8a5d6f10b.epub",
+    "bytes": 253217,
+    "sha256": "d7d6306ccc694ebf4140ea1165d2670395e0be088e628fd54a8028a8a5d6f10b",
+    "source": "https://www.gutenberg.org/cache/epub/4095/pg4095.epub"
   },
   {
     "bookId": "asvaghosha-awakening-of-faith-suzuki-1900",
@@ -3473,6 +5281,30 @@
     "sha256": "daacd97470bb2680e63e69db9ad0eacb7a8bd5af7972bdafcff45118ceb72755",
     "source": "https://archive.org/details/outlinesofmahay00suzurich",
     "path": "https://assets.acuity.institute/library/assets/daacd97470bb2680e63e69db9ad0eacb7a8bd5af7972bdafcff45118ceb72755.epub"
+  },
+  {
+    "bookId": "eric-s-nelson-daoism-and-non-action-wuwei-in-europe-an-intercultural-journey-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/069f391dee97fb9e97d0cbeaead8ed8b6bee0ee1bc70ce4cd4ab7da64a152849.pdf",
+    "bytes": 2098136,
+    "sha256": "069f391dee97fb9e97d0cbeaead8ed8b6bee0ee1bc70ce4cd4ab7da64a152849",
+    "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D64B7A6F449F76EC3AB133C7A3E18F4/9781009787130AR.pdf/daoism-and-non-action-wuwei-in-europe.pdf"
+  },
+  {
+    "bookId": "j-j-m-de-groot-religion-in-china-universism-a-key-to-the-study-of-taoism-and-con-1912",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/b214de2184c9c3135789d95f9f50bc2a0b4bba1a5aef4ba23eb9709ac803bae6.pdf",
+    "bytes": 16250066,
+    "sha256": "b214de2184c9c3135789d95f9f50bc2a0b4bba1a5aef4ba23eb9709ac803bae6",
+    "source": "https://archive.org/download/religioninchinau00groo/religioninchinau00groo.pdf"
+  },
+  {
+    "bookId": "laozi-the-tao-teh-king-or-the-tao-and-its-characteristics",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/aa01f3c562b21e6392303e0757b8b7ae9349f8d03bbbdd77483d0af72bebd6c3.epub",
+    "bytes": 100857,
+    "sha256": "aa01f3c562b21e6392303e0757b8b7ae9349f8d03bbbdd77483d0af72bebd6c3",
+    "source": "https://www.gutenberg.org/cache/epub/216/pg216.epub"
   },
   {
     "bookId": "lieh-tzu-taoist-teachings-giles-1912",
@@ -3539,6 +5371,30 @@
     "path": "https://assets.acuity.institute/library/assets/44acb03dc0f31c5ae7176628648db3ff82d6f4567e224b632bb6947e6a821db3.epub"
   },
   {
+    "bookId": "1386-madhava-the-sarva-darsana-samgraha-or-review-of-the-different-systems-of",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/b06b2dd0411cd3128faf63d7fa303c00fa2c641229e5a6ec2d0cd1e8a9b2ec3a.epub",
+    "bytes": 368653,
+    "sha256": "b06b2dd0411cd3128faf63d7fa303c00fa2c641229e5a6ec2d0cd1e8a9b2ec3a",
+    "source": "https://www.gutenberg.org/cache/epub/34125/pg34125.epub"
+  },
+  {
+    "bookId": "denys-spirin-the-dying-god-the-philosophy-of-the-demiurge-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/fb99c3c27f21c0cae48916ab83d4e53e7c429977b4b4368ffa625a37413a2d5e.pdf",
+    "bytes": 462117,
+    "sha256": "fb99c3c27f21c0cae48916ab83d4e53e7c429977b4b4368ffa625a37413a2d5e",
+    "source": "https://works.hcommons.org/api/records/0ec9z-1yj13/files/the-dying-god-the-philosophy-of-the-demiurge.pdf/content"
+  },
+  {
+    "bookId": "edouard-le-roy-a-new-philosophy",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/3040c331680868d8c7928908a1ad0b109bff444d87f459358b80f6c066cbd263.epub",
+    "bytes": 177978,
+    "sha256": "3040c331680868d8c7928908a1ad0b109bff444d87f459358b80f6c066cbd263",
+    "source": "https://www.gutenberg.org/cache/epub/1347/pg1347.epub"
+  },
+  {
     "bookId": "halevi-kuzari-hirschfeld-1905",
     "format": "pdf",
     "bytes": 22088239,
@@ -3571,6 +5427,102 @@
     "path": "https://assets.acuity.institute/library/assets/704b4b2fd9a190a2ddc53fcd085b3b8bcc28347cb9884fc59f5850ac90ad1244.epub"
   },
   {
+    "bookId": "morny-joy-after-appropriation-explorations-in-intercultural-philosophy-and-2012",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/b76f89e8bbc51ad4b32432a0eab82afd2447bb41f68b46ee50fb92447812ce44.pdf",
+    "bytes": 3349070,
+    "sha256": "b76f89e8bbc51ad4b32432a0eab82afd2447bb41f68b46ee50fb92447812ce44",
+    "source": "https://ucalgary.scholaris.ca/bitstreams/94990dcb-6baa-4f23-933a-e3a330b370b1/download"
+  },
+  {
+    "bookId": "ruchi-sachan-schools-of-philosophy-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/69633217b548d3cfccfe9695a04948de70a638ee6d7435016ae1f01c62e65fb5.pdf",
+    "bytes": 4127266,
+    "sha256": "69633217b548d3cfccfe9695a04948de70a638ee6d7435016ae1f01c62e65fb5",
+    "source": "https://zenodo.org/records/19734872/files/FINAL%20SCHOOLS%20OF%20PHILOSOPHY%20MERGE.pdf"
+  },
+  {
+    "bookId": "428-bce-348-bce-plato-menexenus",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/c7cc8af318fd4c76deac30afdc2e12b0f0ebf0b462366e4deddcae21aa6419ff.epub",
+    "bytes": 89046,
+    "sha256": "c7cc8af318fd4c76deac30afdc2e12b0f0ebf0b462366e4deddcae21aa6419ff",
+    "source": "https://www.gutenberg.org/cache/epub/1682/pg1682.epub"
+  },
+  {
+    "bookId": "428-bce-348-bce-plato-parmenides",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/fde3beac23f01dd866a5e60bfe1e61326354b402e929e8fe8cd2695ca6684451.epub",
+    "bytes": 136455,
+    "sha256": "fde3beac23f01dd866a5e60bfe1e61326354b402e929e8fe8cd2695ca6684451",
+    "source": "https://www.gutenberg.org/cache/epub/1687/pg1687.epub"
+  },
+  {
+    "bookId": "428-bce-348-bce-plato-sophist",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/c36b9d1cc5794c49633aec189465a432e704d3d11c31f6bfcdfe1f875713a189.epub",
+    "bytes": 155834,
+    "sha256": "c36b9d1cc5794c49633aec189465a432e704d3d11c31f6bfcdfe1f875713a189",
+    "source": "https://www.gutenberg.org/cache/epub/1735/pg1735.epub"
+  },
+  {
+    "bookId": "aristotle-the-art-of-rhetoric-1926",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f507289769cfd0ba537cac09a5d07913b59182f3b58e36ce50b125976d56b4be.epub",
+    "bytes": 707947,
+    "sha256": "f507289769cfd0ba537cac09a5d07913b59182f3b58e36ce50b125976d56b4be",
+    "source": "https://archive.org/download/artofrhetoric00arisuoft/artofrhetoric00arisuoft.epub"
+  },
+  {
+    "bookId": "aristotle-the-categories",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/1191ebaef084e44f42327a0d0bbb892a1be33ed02605db773677eb76aa1b1557.epub",
+    "bytes": 91117,
+    "sha256": "1191ebaef084e44f42327a0d0bbb892a1be33ed02605db773677eb76aa1b1557",
+    "source": "https://www.gutenberg.org/cache/epub/2412/pg2412.epub"
+  },
+  {
+    "bookId": "arthur-quiller-couch-on-the-art-of-writing-lectures-delivered-in-the-university-of-cam",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/427c2d40d2d8fcb546c3bfa6f94c96b32567bb0cd24a9964aa301e8376af92de.epub",
+    "bytes": 247848,
+    "sha256": "427c2d40d2d8fcb546c3bfa6f94c96b32567bb0cd24a9964aa301e8376af92de",
+    "source": "https://www.gutenberg.org/cache/epub/17470/pg17470.epub"
+  },
+  {
+    "bookId": "arthur-schopenhauer-the-essays-of-arthur-schopenhauer-the-art-of-controversy",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e33384c897a06232a7528b5d3eb2fc081d24d99a892795dbc4fb63a634604387.epub",
+    "bytes": 132150,
+    "sha256": "e33384c897a06232a7528b5d3eb2fc081d24d99a892795dbc4fb63a634604387",
+    "source": "https://www.gutenberg.org/cache/epub/10731/pg10731.epub"
+  },
+  {
+    "bookId": "benedetto-croce-aesthetic-as-science-of-expression-and-general-linguistic",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/6b82ab495a2d3ca52a9cf6a166ecd09ea19bfde3128fbd9a4e27ebffb168ef68.epub",
+    "bytes": 304988,
+    "sha256": "6b82ab495a2d3ca52a9cf6a166ecd09ea19bfde3128fbd9a4e27ebffb168ef68",
+    "source": "https://www.gutenberg.org/cache/epub/9306/pg9306.epub"
+  },
+  {
+    "bookId": "bergson-time-and-free-will-an-essay-on-the-immediate-data-of-consciousnes-1910",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f04354fff3575abfc64085823c16a9a6995ab978a60012603893b9c535631515.epub",
+    "bytes": 342915,
+    "sha256": "f04354fff3575abfc64085823c16a9a6995ab978a60012603893b9c535631515",
+    "source": "https://archive.org/download/timeandfreewilla00berguoft/timeandfreewilla00berguoft.epub"
+  },
+  {
+    "bookId": "charles-a-eastman-the-soul-of-the-indian-an-interpretation",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/c8412177e9ab6a682fb3afeb573f9fb470c37ace53d068eef37d050b7865fa74.epub",
+    "bytes": 110227,
+    "sha256": "c8412177e9ab6a682fb3afeb573f9fb470c37ace53d068eef37d050b7865fa74",
+    "source": "https://www.gutenberg.org/cache/epub/340/pg340.epub"
+  },
+  {
     "bookId": "coomaraswamy-dance-of-siva-1918",
     "format": "pdf",
     "bytes": 10653490,
@@ -3585,6 +5537,22 @@
     "sha256": "d21e1199619118be2aea1c399d5b8c081dcd852873bdcabd6955bd7795959ac2",
     "source": "https://archive.org/details/danceofsivafourt00coomiala",
     "path": "https://assets.acuity.institute/library/assets/d21e1199619118be2aea1c399d5b8c081dcd852873bdcabd6955bd7795959ac2.epub"
+  },
+  {
+    "bookId": "cox-the-art-or-crafte-of-rhetoryke",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/b8e5d851f01ef88b35328cd9b64f21b40d76abfb780ce9d9a5e33d899ce53ba8.epub",
+    "bytes": 106375,
+    "sha256": "b8e5d851f01ef88b35328cd9b64f21b40d76abfb780ce9d9a5e33d899ce53ba8",
+    "source": "https://www.gutenberg.org/cache/epub/25612/pg25612.epub"
+  },
+  {
+    "bookId": "de-witt-h-parker-the-principles-of-aesthetics",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/1503b9eda424f514f1f0e2dc6ed34cb2e6d2ce72aa1bd901402a65ffdafa6379.epub",
+    "bytes": 313631,
+    "sha256": "1503b9eda424f514f1f0e2dc6ed34cb2e6d2ce72aa1bd901402a65ffdafa6379",
+    "source": "https://www.gutenberg.org/cache/epub/6366/pg6366.epub"
   },
   {
     "bookId": "emerson-essays-first-and-second-series-1883",
@@ -3603,6 +5571,126 @@
     "path": "https://assets.acuity.institute/library/assets/759954e4f38cbc184b6c949933db05678c5f64a6def8e65cacfc64a47c1c2f7c.epub"
   },
   {
+    "bookId": "frances-reynolds-an-enquiry-concerning-the-principles-of-taste-and-of-the-origin-o",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/aca7f9af74f976f55f9dbc8ca49430450e7b3fad6a64f6965faed332e77532cb.epub",
+    "bytes": 96071,
+    "sha256": "aca7f9af74f976f55f9dbc8ca49430450e7b3fad6a64f6965faed332e77532cb",
+    "source": "https://www.gutenberg.org/cache/epub/13485/pg13485.epub"
+  },
+  {
+    "bookId": "francis-bacon-the-advancement-of-learning",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/464942492947d6437c833291bce7e9380bfb4d698916833ff75adfde0225261e.epub",
+    "bytes": 262173,
+    "sha256": "464942492947d6437c833291bce7e9380bfb4d698916833ff75adfde0225261e",
+    "source": "https://www.gutenberg.org/cache/epub/5500/pg5500.epub"
+  },
+  {
+    "bookId": "friedrich-schiller-aesthetical-essays-of-friedrich-schiller",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/705175c853f49ba70738a0a3b9a28708dd4bd625816ae26574f947eaf7d69b9d.epub",
+    "bytes": 401572,
+    "sha256": "705175c853f49ba70738a0a3b9a28708dd4bd625816ae26574f947eaf7d69b9d",
+    "source": "https://www.gutenberg.org/cache/epub/6798/pg6798.epub"
+  },
+  {
+    "bookId": "gustavus-hindman-miller-ten-thousand-dreams-interpreted-or-what-s-in-a-dream-a-scientific",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/27eea96dab81ac5b44c8ca56a36106db1bce437b0d06275ad7e91889a85963f4.epub",
+    "bytes": 439199,
+    "sha256": "27eea96dab81ac5b44c8ca56a36106db1bce437b0d06275ad7e91889a85963f4",
+    "source": "https://www.gutenberg.org/cache/epub/926/pg926.epub"
+  },
+  {
+    "bookId": "henri-bergson-matter-and-memory-1911",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/4972b4699799e7bcd5e6cbc25e01da5a0376309b94c835d9a2443e73c556fe69.epub",
+    "bytes": 471254,
+    "sha256": "4972b4699799e7bcd5e6cbc25e01da5a0376309b94c835d9a2443e73c556fe69",
+    "source": "https://archive.org/download/matterandmemory00berguoft/matterandmemory00berguoft.epub"
+  },
+  {
+    "bookId": "henry-sidgwick-the-methods-of-ethics-1907",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/0afab266b54b63c6f2e7f1ebb6f221d85d58b51ddb97f477a9aa8f2635235bc9.epub",
+    "bytes": 5337622,
+    "sha256": "0afab266b54b63c6f2e7f1ebb6f221d85d58b51ddb97f477a9aa8f2635235bc9",
+    "source": "https://archive.org/download/methodsofethics00sidguoft/methodsofethics00sidguoft.epub"
+  },
+  {
+    "bookId": "john-dewey-democracy-and-education-1916",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/444e9056db45e130df72b4172cb17fc648da2219fa1e975c5f332cc444c65f2c.epub",
+    "bytes": 728579,
+    "sha256": "444e9056db45e130df72b4172cb17fc648da2219fa1e975c5f332cc444c65f2c",
+    "source": "https://archive.org/download/democracyandeduc00deweuoft/democracyandeduc00deweuoft.epub"
+  },
+  {
+    "bookId": "john-gilbert-cooper-essays-on-taste",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/201dd3e367b88fba93e613c1a200945429e98e593f31edebcf465026a489063e.epub",
+    "bytes": 90254,
+    "sha256": "201dd3e367b88fba93e613c1a200945429e98e593f31edebcf465026a489063e",
+    "source": "https://www.gutenberg.org/cache/epub/13464/pg13464.epub"
+  },
+  {
+    "bookId": "joseph-trapp-lectures-on-poetry-read-in-the-schools-of-natural-philosophy-at-o",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/d6717f1c0988d8991545ec1fbf979749f22040100100cad5aa9415828d36ca33.epub",
+    "bytes": 397737,
+    "sha256": "d6717f1c0988d8991545ec1fbf979749f22040100100cad5aa9415828d36ca33",
+    "source": "https://www.gutenberg.org/cache/epub/45420/pg45420.epub"
+  },
+  {
+    "bookId": "king-the-natural-philosophy-of-william-gilbert-and-his-predecessors",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f89abc59f9877480b5ebf49a119f15bb34b14650af0904f962f8c7b067b9848a.epub",
+    "bytes": 100990,
+    "sha256": "f89abc59f9877480b5ebf49a119f15bb34b14650af0904f962f8c7b067b9848a",
+    "source": "https://www.gutenberg.org/cache/epub/31999/pg31999.epub"
+  },
+  {
+    "bookId": "longinus-on-the-sublime",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e4650e06ee0ff0193224ee9d36fe19da3e44dd687f50542a93f7f357a6b951e6.epub",
+    "bytes": 166598,
+    "sha256": "e4650e06ee0ff0193224ee9d36fe19da3e44dd687f50542a93f7f357a6b951e6",
+    "source": "https://www.gutenberg.org/cache/epub/17957/pg17957.epub"
+  },
+  {
+    "bookId": "mrs-marcet-conversations-on-natural-philosophy-in-which-the-elements-of-that",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/0a8697651b1b0469418b9cff1e5baad7aef46d69d5509811919dcf8895b025a7.epub",
+    "bytes": 316268,
+    "sha256": "0a8697651b1b0469418b9cff1e5baad7aef46d69d5509811919dcf8895b025a7",
+    "source": "https://www.gutenberg.org/cache/epub/36691/pg36691.epub"
+  },
+  {
+    "bookId": "myers-human-personality-and-its-survival-of-bodily-death-1907",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/6d36cc754beb74c9c73f63665fbd196bac57f1c2c48607e477623bf83f536519.epub",
+    "bytes": 1778304,
+    "sha256": "6d36cc754beb74c9c73f63665fbd196bac57f1c2c48607e477623bf83f536519",
+    "source": "https://archive.org/download/humanpersonality00myer/humanpersonality00myer.epub"
+  },
+  {
+    "bookId": "remy-de-gourmont-the-natural-philosophy-of-love",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/ebf1fc43d8319aa397e7d0133c9a588d2963713946ddc71f759b09b0328e6e8f.epub",
+    "bytes": 221391,
+    "sha256": "ebf1fc43d8319aa397e7d0133c9a588d2963713946ddc71f759b09b0328e6e8f",
+    "source": "https://www.gutenberg.org/cache/epub/46428/pg46428.epub"
+  },
+  {
+    "bookId": "roe-english-prose-a-series-of-related-essays-for-the-discussion-and-p",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/6ca5be9d667da38b27ca4f02861b82b2c899de813594726f3c0302f9677b1e49.epub",
+    "bytes": 484000,
+    "sha256": "6ca5be9d667da38b27ca4f02861b82b2c899de813594726f3c0302f9677b1e49",
+    "source": "https://www.gutenberg.org/cache/epub/12025/pg12025.epub"
+  },
+  {
     "bookId": "schopenhauer-world-as-will-and-idea-vol-1-1909",
     "format": "pdf",
     "bytes": 36181978,
@@ -3619,6 +5707,62 @@
     "path": "https://assets.acuity.institute/library/assets/56d61ac9fd34a94d57385d955b2d32db9fa80b9f17d342458de14e1bbba5b4c5.epub"
   },
   {
+    "bookId": "sherwin-cody-the-art-of-writing-speaking-the-english-language-word-study-and-c",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/77fe794b7474fd50518d5da6d8b9f384fc7523378554f5d64b35a06567a91d6a.epub",
+    "bytes": 227901,
+    "sha256": "77fe794b7474fd50518d5da6d8b9f384fc7523378554f5d64b35a06567a91d6a",
+    "source": "https://www.gutenberg.org/cache/epub/19719/pg19719.epub"
+  },
+  {
+    "bookId": "swami-abhedananda-five-lectures-on-reincarnation",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/42a4076c0a854549c49a6eaaed3f5f2dcec4da57de39500d23765a9679986f6f.epub",
+    "bytes": 112781,
+    "sha256": "42a4076c0a854549c49a6eaaed3f5f2dcec4da57de39500d23765a9679986f6f",
+    "source": "https://www.gutenberg.org/cache/epub/7377/pg7377.epub"
+  },
+  {
+    "bookId": "walter-lippmann-public-opinion",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/4127301e3e3755ba735c9d89f89b3b130197e81234557ce6972d4ab4d6031a26.epub",
+    "bytes": 321332,
+    "sha256": "4127301e3e3755ba735c9d89f89b3b130197e81234557ce6972d4ab4d6031a26",
+    "source": "https://www.gutenberg.org/cache/epub/6456/pg6456.epub"
+  },
+  {
+    "bookId": "wilhelm-ostwald-natural-philosophy",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/cb811c1bd8f74e8a2e28f46a562ab6d642d3825eb6b04521cb828e95106908f5.epub",
+    "bytes": 177171,
+    "sha256": "cb811c1bd8f74e8a2e28f46a562ab6d642d3825eb6b04521cb828e95106908f5",
+    "source": "https://www.gutenberg.org/cache/epub/43791/pg43791.epub"
+  },
+  {
+    "bookId": "william-godwin-thoughts-on-man-his-nature-productions-and-discoveries-interspers",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/b6b060c26d7b875ce7f4dbfb6ae74f488a3940084ea1bc6ae8acad0d6e24702d.epub",
+    "bytes": 349707,
+    "sha256": "b6b060c26d7b875ce7f4dbfb6ae74f488a3940084ea1bc6ae8acad0d6e24702d",
+    "source": "https://www.gutenberg.org/cache/epub/743/pg743.epub"
+  },
+  {
+    "bookId": "confucius-the-analects-of-confucius-from-the-chinese-classics",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/19c421d9a1912c68b01bca49c77e5080e8657b93f02d4ac791d536c5e7f25ce1.epub",
+    "bytes": 132227,
+    "sha256": "19c421d9a1912c68b01bca49c77e5080e8657b93f02d4ac791d536c5e7f25ce1",
+    "source": "https://www.gutenberg.org/cache/epub/3330/pg3330.epub"
+  },
+  {
+    "bookId": "daisetz-teitaro-suzuki-a-brief-history-of-early-chinese-philosophy-1914",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/7568df60849376eac0c40aba641826383a9d400ed6d0e1839d87f42f2e550eb4.epub",
+    "bytes": 1782777,
+    "sha256": "7568df60849376eac0c40aba641826383a9d400ed6d0e1839d87f42f2e550eb4",
+    "source": "https://archive.org/download/briefhistoryofea00suzuuoft/briefhistoryofea00suzuuoft.epub"
+  },
+  {
     "bookId": "wang-yang-ming-philosophy-henke-1916",
     "format": "pdf",
     "bytes": 32133055,
@@ -3633,6 +5777,14 @@
     "sha256": "000df6aa3ebd30de46290e78485bc34b31373e89c9b82457c67d96ed391e5726",
     "source": "https://archive.org/details/thephilosophyofw00henkuoft",
     "path": "https://assets.acuity.institute/library/assets/000df6aa3ebd30de46290e78485bc34b31373e89c9b82457c67d96ed391e5726.epub"
+  },
+  {
+    "bookId": "250-330-iamblichus-iamblichus-life-of-pythagoras-or-pythagoric-life-accompanied-by-f",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/a3072b23643b8e216f705a56bc5d0ebdaec1a4edacc30ce3295abb172144e75f.epub",
+    "bytes": 312446,
+    "sha256": "a3072b23643b8e216f705a56bc5d0ebdaec1a4edacc30ce3295abb172144e75f",
+    "source": "https://www.gutenberg.org/cache/epub/63300/pg63300.epub"
   },
   {
     "bookId": "bentwich-philo-to-plotinus-jqr-1913",
@@ -3915,6 +6067,22 @@
     "path": "https://assets.acuity.institute/library/assets/6fd3f27d626a577f6aa5a80fda6882cd2f35d520836cf8c5238a0a16505791c0.epub"
   },
   {
+    "bookId": "inge-the-philosophy-of-plotinus-1918",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f0f3214753e54a8f9520dccc92fef456bdda4759de38cd3843851bc0cc50c975.epub",
+    "bytes": 2310420,
+    "sha256": "f0f3214753e54a8f9520dccc92fef456bdda4759de38cd3843851bc0cc50c975",
+    "source": "https://archive.org/download/philosophyofplot02ingeuoft/philosophyofplot02ingeuoft.epub"
+  },
+  {
+    "bookId": "jose-m-zamora-calvo-neoplatonic-questions-2014",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/dddeb74a7c41f9f8863948ca26cbed3e94e72ae8ea94800d9d24804020621d4f.pdf",
+    "bytes": 1815622,
+    "sha256": "dddeb74a7c41f9f8863948ca26cbed3e94e72ae8ea94800d9d24804020621d4f",
+    "source": "https://www.logos-verlag.de/ebooks/OA/978-3-8325-3663-3.pdf"
+  },
+  {
     "bookId": "monas-hieroglyphica-latin-1591",
     "format": "pdf",
     "bytes": 6781465,
@@ -3961,6 +6129,22 @@
     "sha256": "0269b8990aac7a1b1a830c6d9ebbebfd133e45eae64a0926864710b32479a238",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/0269b8990aac7a1b1a830c6d9ebbebfd133e45eae64a0926864710b32479a238.epub"
+  },
+  {
+    "bookId": "plotinus-the-enneads-plotinus-2018",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/b3d52e436475cf4908940af354e8d3576a454b23db6bb58631818a208b2cd4cf.pdf",
+    "bytes": 4297344,
+    "sha256": "b3d52e436475cf4908940af354e8d3576a454b23db6bb58631818a208b2cd4cf",
+    "source": "https://archive.org/download/the-six-enneads/The%20Enneads%20Plotinus.pdf"
+  },
+  {
+    "bookId": "rares-ilie-marinescu-proclus-on-aristotle-on-plato-a-case-study-on-motion-2025",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/fa57caba73ea0d1b23b692f8d515af7367432927a486c25cd0a5548dcef36d81.pdf",
+    "bytes": 3592200,
+    "sha256": "fa57caba73ea0d1b23b692f8d515af7367432927a486c25cd0a5548dcef36d81",
+    "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FBC05D2CE9E55B1058A1D5165E8942C7/9781009527620AR.pdf/Proclus_on_Aristotle_on_Plato.pdf"
   },
   {
     "bookId": "select-works-of-porphyry",
@@ -4123,12 +6307,76 @@
     "path": "https://assets.acuity.institute/library/assets/0500859ad4457b53bcc258c34e432d4ee6f3a769639a7c1709086af716dc8895.epub"
   },
   {
+    "bookId": "alfred-north-whitehead-science-and-the-modern-world-1926",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/19bb1e22b6b0d740fb24edfcad0294768834124c68314327dda6339a49298888.epub",
+    "bytes": 3827169,
+    "sha256": "19bb1e22b6b0d740fb24edfcad0294768834124c68314327dda6339a49298888",
+    "source": "https://archive.org/download/b29978531/b29978531.epub"
+  },
+  {
+    "bookId": "alfred-north-whitehead-the-concept-of-nature-the-tarner-lectures-delivered-in-trinity-co",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/d34da94195d103274067941565b1d9dff4e19b6eae1ff9c4b6d9d1f0e679ad1c.epub",
+    "bytes": 209484,
+    "sha256": "d34da94195d103274067941565b1d9dff4e19b6eae1ff9c4b6d9d1f0e679ad1c",
+    "source": "https://www.gutenberg.org/cache/epub/18835/pg18835.epub"
+  },
+  {
     "bookId": "bergson-creative-evolution-mitchell-1911",
     "format": "pdf",
     "bytes": 10866577,
     "sha256": "a2668fcff72015e06fbb7dd852f69610699ec080bb6c701a1955dec1ca352a4d",
     "source": "https://archive.org/details/creativeevoluti00mitcgoog",
     "path": "https://assets.acuity.institute/library/assets/a2668fcff72015e06fbb7dd852f69610699ec080bb6c701a1955dec1ca352a4d.pdf"
+  },
+  {
+    "bookId": "henri-bergson-laughter-an-essay-on-the-meaning-of-the-comic",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/44b32275224f345e7dba753718184546a58edeaf1ec7cec447868b358bf2103e.epub",
+    "bytes": 160648,
+    "sha256": "44b32275224f345e7dba753718184546a58edeaf1ec7cec447868b358bf2103e",
+    "source": "https://www.gutenberg.org/cache/epub/4352/pg4352.epub"
+  },
+  {
+    "bookId": "john-alexander-gunn-bergson-and-his-philosophy",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/675d83f55d870c8827837ff76c7acb150c1e9dc41ad8d621a10768cc835d8eab.epub",
+    "bytes": 215117,
+    "sha256": "675d83f55d870c8827837ff76c7acb150c1e9dc41ad8d621a10768cc835d8eab",
+    "source": "https://www.gutenberg.org/cache/epub/5717/pg5717.epub"
+  },
+  {
+    "bookId": "bertrand-russell-mysticism-and-logic-and-other-essays",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/a24a84168ea8e133cd2ee20f2e13e6f05c2800c96b39541d219ab1765762804f.epub",
+    "bytes": 253034,
+    "sha256": "a24a84168ea8e133cd2ee20f2e13e6f05c2800c96b39541d219ab1765762804f",
+    "source": "https://www.gutenberg.org/cache/epub/25447/pg25447.epub"
+  },
+  {
+    "bookId": "george-boole-an-investigation-of-the-laws-of-thought-microform-1854",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f89ca7add148daf529509d4f87c47c6acf29fe925e95176ae7e043d0ad60a212.epub",
+    "bytes": 5984696,
+    "sha256": "f89ca7add148daf529509d4f87c47c6acf29fe925e95176ae7e043d0ad60a212",
+    "source": "https://archive.org/download/investigationofl00boolrich/investigationofl00boolrich.epub"
+  },
+  {
+    "bookId": "harold-h-joachim-a-study-of-the-ethics-of-spinoza-ethica-ordine-geometrico-demonst-1901",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/e58c45de790ffa15e6d0d46ca8b562ece4d19749141311fb56a96a9440efd83d.epub",
+    "bytes": 3101769,
+    "sha256": "e58c45de790ffa15e6d0d46ca8b562ece4d19749141311fb56a96a9440efd83d",
+    "source": "https://archive.org/download/ethicsofspinoza00joacuoft/ethicsofspinoza00joacuoft.epub"
+  },
+  {
+    "bookId": "john-stuart-mill-a-system-of-logic-ratiocinative-and-inductive-being-a-connected-v-1900",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/273ef3f3f630478b370928c9518b9f70d7d98d5e07455fc3331d67060b8ac525.epub",
+    "bytes": 2989403,
+    "sha256": "273ef3f3f630478b370928c9518b9f70d7d98d5e07455fc3331d67060b8ac525",
+    "source": "https://archive.org/download/systemoflogicrat00milluoft/systemoflogicrat00milluoft.epub"
   },
   {
     "bookId": "leibniz-monadology-latta-1925",
@@ -4171,6 +6419,22 @@
     "path": "https://assets.acuity.institute/library/assets/9cd9dbdd79e17af9db15ffc58711700384c3abf3d0cf74f08a87c2a61d420fc2.pdf"
   },
   {
+    "bookId": "william-stanley-jevons-the-principles-of-science-1913",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/4ecec57c6924118bf11f1b4674828d6b4588a28966c095c1d3dc6f3c40000859.epub",
+    "bytes": 5592749,
+    "sha256": "4ecec57c6924118bf11f1b4674828d6b4588a28966c095c1d3dc6f3c40000859",
+    "source": "https://archive.org/download/theprinciplesof00jevoiala/theprinciplesof00jevoiala.epub"
+  },
+  {
+    "bookId": "edward-vernon-arnold-roman-stoicism-being-lectures-on-the-history-of-the-stoic-philoso",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/bf727bf9176f5533ea516c8e5bdbab490b13e2bf093581a21ec58e5231e81a57.epub",
+    "bytes": 717612,
+    "sha256": "bf727bf9176f5533ea516c8e5bdbab490b13e2bf093581a21ec58e5231e81a57",
+    "source": "https://www.gutenberg.org/cache/epub/64488/pg64488.epub"
+  },
+  {
     "bookId": "epictetus-discourses-long-1900",
     "format": "pdf",
     "bytes": 30641221,
@@ -4185,6 +6449,14 @@
     "sha256": "03026011239d53f9076999b103cdf5c682c81ed5487585fba0a2f8757580e357",
     "source": "https://archive.org/details/discoursesepicte00epiciala",
     "path": "https://assets.acuity.institute/library/assets/03026011239d53f9076999b103cdf5c682c81ed5487585fba0a2f8757580e357.epub"
+  },
+  {
+    "bookId": "marcus-aurelius-marcus-aurelius-antoninus-to-himself-1898",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/08b46593bfc9321517f3d16ff76575fc43145b45f929b67c1854f18a7fbe743c.epub",
+    "bytes": 3387646,
+    "sha256": "08b46593bfc9321517f3d16ff76575fc43145b45f929b67c1854f18a7fbe743c",
+    "source": "https://archive.org/download/marcusaureliusan00marcrich/marcusaureliusan00marcrich.epub"
   },
   {
     "bookId": "meditations",
@@ -4246,6 +6518,22 @@
     "path": "https://assets.acuity.institute/library/assets/9777f388e29c020e329b2a6731914379f316d3d75d0b6ae7435f519edc3817ee.epub"
   },
   {
+    "bookId": "dasgupta-a-history-of-indian-philosophy-volume-2-1922",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/35f05068fcdb6043d0b24dc8d53c817c58bc97d8148e006f6c32a9d6545f7f4f.epub",
+    "bytes": 3819209,
+    "sha256": "35f05068fcdb6043d0b24dc8d53c817c58bc97d8148e006f6c32a9d6545f7f4f",
+    "source": "https://archive.org/download/indianphilosophy02dasguoft/indianphilosophy02dasguoft.epub"
+  },
+  {
+    "bookId": "gaudapurnanandacakravarti-the-tattva-muktavali",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/533c9db260078cc8b9359e631568bf9889130e0ed19fdbb5adc288f76f68d714.epub",
+    "bytes": 93621,
+    "sha256": "533c9db260078cc8b9359e631568bf9889130e0ed19fdbb5adc288f76f68d714",
+    "source": "https://www.gutenberg.org/cache/epub/7175/pg7175.epub"
+  },
+  {
     "bookId": "gitanjali-tagore-1913",
     "format": "pdf",
     "bytes": 284662,
@@ -4260,6 +6548,38 @@
     "sha256": "e5d14c76344ca0b39d0c5f62a1d9198e7224c7874ce26d2d1018d685193d6096",
     "source": "https://archive.org/download/gitanjali-rabindranath-tagore/Gitanjali_Rabindranath%20Tagore.epub",
     "path": "https://assets.acuity.institute/library/assets/e5d14c76344ca0b39d0c5f62a1d9198e7224c7874ce26d2d1018d685193d6096.epub"
+  },
+  {
+    "bookId": "john-davies-hindu-philosophy-the-sankhya-karika-of-iswara-krishna-an-expositi-1881",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/70e07b5057bfc091cc358ca09a3f461251fe241ee7583eda2c27d45e9f0c2435.epub",
+    "bytes": 3963892,
+    "sha256": "70e07b5057bfc091cc358ca09a3f461251fe241ee7583eda2c27d45e9f0c2435",
+    "source": "https://archive.org/download/hinduphilosophys00davi/hinduphilosophys00davi.epub"
+  },
+  {
+    "bookId": "kenneth-morris-the-crest-wave-of-evolution-a-course-of-lectures-in-history-given",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/9d56c55db0170827f64c401a98df9cbf2ffa9ebeed5d76d118ace24099391b2d.epub",
+    "bytes": 649387,
+    "sha256": "9d56c55db0170827f64c401a98df9cbf2ffa9ebeed5d76d118ace24099391b2d",
+    "source": "https://www.gutenberg.org/cache/epub/14587/pg14587.epub"
+  },
+  {
+    "bookId": "krishna-mohan-banerjea-dialogues-on-the-hindu-philosophy-comprising-the-nyaya-the-sankhy-1861",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/22c851518413d91f84924c6324ec657dbb764c5ac2e5364b99f2dfe417d69720.epub",
+    "bytes": 3535239,
+    "sha256": "22c851518413d91f84924c6324ec657dbb764c5ac2e5364b99f2dfe417d69720",
+    "source": "https://archive.org/download/dialoguesonhindu00banerich/dialoguesonhindu00banerich.epub"
+  },
+  {
+    "bookId": "mukerji-the-doctrine-and-practice-of-yoga-including-the-practices-and-exe",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/bf22ec6aa618e806816732e547bd3fea5a9b921dc6d5ebdee76676ca68a04584.epub",
+    "bytes": 143930,
+    "sha256": "bf22ec6aa618e806816732e547bd3fea5a9b921dc6d5ebdee76676ca68a04584",
+    "source": "https://www.gutenberg.org/cache/epub/13300/pg13300.epub"
   },
   {
     "bookId": "muller-six-systems-of-indian-philosophy-1899",
@@ -4300,6 +6620,22 @@
     "sha256": "b22a33313204716a2c78e9ffc679005b5f0a5d04aefcb5651e00fa3a6856df16",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/b22a33313204716a2c78e9ffc679005b5f0a5d04aefcb5651e00fa3a6856df16.epub"
+  },
+  {
+    "bookId": "surendranath-dasgupta-a-history-of-indian-philosophy-volume-1",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/77f36b367d63c2d4eda82dfd9a81f5e280abdc441f3d8f5f99f7dadb34746934.epub",
+    "bytes": 567537,
+    "sha256": "77f36b367d63c2d4eda82dfd9a81f5e280abdc441f3d8f5f99f7dadb34746934",
+    "source": "https://www.gutenberg.org/cache/epub/12956/pg12956.epub"
+  },
+  {
+    "bookId": "surendranath-dasgupta-yoga-as-philosophy-and-religion",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/1cc19dc015774ef929c8569b13d1b25d17e8c8b8e9841c848a7af08bc4d2fe50.epub",
+    "bytes": 272814,
+    "sha256": "1cc19dc015774ef929c8569b13d1b25d17e8c8b8e9841c848a7af08bc4d2fe50",
+    "source": "https://www.gutenberg.org/cache/epub/74250/pg74250.epub"
   },
   {
     "bookId": "the-life-divine",
@@ -5294,12 +7630,36 @@
     "path": "https://assets.acuity.institute/library/assets/2712e8e425516975722b58e93b7ca7da561c83184ba0588d0af34d8b68ad63d0.epub"
   },
   {
+    "bookId": "eibert-j-c-tigchelaar-florenti-martinez-tigchelaar-the-dead-sea-scrolls-study-edition-1999",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/437d0ad9724aa1a5c527e2805d0902fcba577d57052dc32941db57a9399bf284.epub",
+    "bytes": 1851960,
+    "sha256": "437d0ad9724aa1a5c527e2805d0902fcba577d57052dc32941db57a9399bf284",
+    "source": "https://archive.org/download/TheDeadSeaScrollsStudyEditionMartinezTigchelaar1999/_The%20Dead%20Sea%20Scrolls%20Study%20Edition%2C%20Mart%C3%ADnez-Tigchelaar%201999.epub"
+  },
+  {
     "bookId": "james-apocryphal-new-testament-1924",
     "format": "pdf",
     "bytes": 35686647,
     "sha256": "52da0a34eff087b601398015197a3a8e30c9fe6b3f81e0ca802e19d084882bcd",
     "source": "https://archive.org/details/apocryphalnewtes0000mont",
     "path": "https://assets.acuity.institute/library/assets/52da0a34eff087b601398015197a3a8e30c9fe6b3f81e0ca802e19d084882bcd.pdf"
+  },
+  {
+    "bookId": "l-cranmer-byng-the-wisdom-of-the-apocrypha",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/1e304d209b9019a8fff054bf91a2188f6a055bf6a54a93b6e33a28ebd0dc050f.epub",
+    "bytes": 285712,
+    "sha256": "1e304d209b9019a8fff054bf91a2188f6a055bf6a54a93b6e33a28ebd0dc050f",
+    "source": "https://www.gutenberg.org/cache/epub/77250/pg77250.epub"
+  },
+  {
+    "bookId": "r-h-charles-the-apocrypha-and-pseudepigrapha-of-the-old-testament-in-english-1913",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/478b917bce8118fa6288cb37063ff97e2b40cc9c98b296435f75e1b365d29d88.epub",
+    "bytes": 5604723,
+    "sha256": "478b917bce8118fa6288cb37063ff97e2b40cc9c98b296435f75e1b365d29d88",
+    "source": "https://archive.org/download/apocryphapseudep01charuoft/apocryphapseudep01charuoft.epub"
   },
   {
     "bookId": "the-apocalypse-of-abraham",
@@ -5382,6 +7742,14 @@
     "path": "https://assets.acuity.institute/library/assets/62f212d341a5ca2a3a33751a64522f67daa4de119a96b2e4d69a32fdba721c93.epub"
   },
   {
+    "bookId": "samuel-graham-wilson-bahaism-and-its-claims-a-study-of-the-religion-promulgated-by-bah",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/b8b05f2af83816c04057a5dcf3bbb244f4fbcf84d2bae8be1d200ae7284e9264.epub",
+    "bytes": 298516,
+    "sha256": "b8b05f2af83816c04057a5dcf3bbb244f4fbcf84d2bae8be1d200ae7284e9264",
+    "source": "https://www.gutenberg.org/cache/epub/36585/pg36585.epub"
+  },
+  {
     "bookId": "selections-from-the-writings-of-the-bab",
     "format": "pdf",
     "bytes": 1268095,
@@ -5446,12 +7814,28 @@
     "path": "https://assets.acuity.institute/library/assets/c77aa34c29638aa7506655c2c08bc3f47365782a0121bea017b49d8551e7b9cf.epub"
   },
   {
+    "bookId": "ernest-m-bowden-the-essence-of-buddhism",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/fcf13325a36de44c3531ffc5f9999ccee7265d7a4adf6bb48529b550642eaac2.epub",
+    "bytes": 105667,
+    "sha256": "fcf13325a36de44c3531ffc5f9999ccee7265d7a4adf6bb48529b550642eaac2",
+    "source": "https://www.gutenberg.org/cache/epub/18223/pg18223.epub"
+  },
+  {
     "bookId": "evans-wentz-milarepa-1928",
     "format": "pdf",
     "bytes": 42404485,
     "sha256": "1f702d286042f299bfed963d9af78cad653db103827a39e486da0a92c560572c",
     "source": "https://archive.org/details/tibetsgreatyogimilarepaevanswentzw.y._435_f",
     "path": "https://assets.acuity.institute/library/assets/1f702d286042f299bfed963d9af78cad653db103827a39e486da0a92c560572c.pdf"
+  },
+  {
+    "bookId": "frederick-starr-korean-buddhism-historyconditionart",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/08161e40421d8064e22b732ea5abe2643bed4ecdf2be3b34063a71091909378f.epub",
+    "bytes": 120583,
+    "sha256": "08161e40421d8064e22b732ea5abe2643bed4ecdf2be3b34063a71091909378f",
+    "source": "https://www.gutenberg.org/cache/epub/47957/pg47957.epub"
   },
   {
     "bookId": "linked-discourses-volume-5-sujato",
@@ -5476,6 +7860,14 @@
     "sha256": "f13eba778aede20cb8bbc4023fe0078711a872f6ef2a65dc5b80824294fc4916",
     "source": "https://archive.org/download/pathoflight00santiala/pathoflight00santiala.pdf",
     "path": "https://assets.acuity.institute/library/assets/f13eba778aede20cb8bbc4023fe0078711a872f6ef2a65dc5b80824294fc4916.pdf"
+  },
+  {
+    "bookId": "paul-dahlke-buddhism-science",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/52692f80dff55ec4a4429421e7781df752819b7d4deafaefc0ae42aedf048de6.epub",
+    "bytes": 270579,
+    "sha256": "52692f80dff55ec4a4429421e7781df752819b7d4deafaefc0ae42aedf048de6",
+    "source": "https://www.gutenberg.org/cache/epub/77146/pg77146.epub"
   },
   {
     "bookId": "prayer-of-good-conduct-toh-4377",
@@ -5622,6 +8014,14 @@
     "path": "https://assets.acuity.institute/library/assets/530e4fe6c81d77c2cdd7c123c699ee960d8bdcaded65ac81d34eda1e202cdd92.pdf"
   },
   {
+    "bookId": "f-crawford-burkitt-evangelion-da-mepharreshe-1904",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/d31bcf061d9b568ad2d54168d05c9f91b5d376618945c70153ef2c0b9663f265.epub",
+    "bytes": 776285,
+    "sha256": "d31bcf061d9b568ad2d54168d05c9f91b5d376618945c70153ef2c0b9663f265",
+    "source": "https://archive.org/download/cu31924092359680/cu31924092359680.epub"
+  },
+  {
     "bookId": "geneva-bible-1560-part-1-pages-1-600",
     "format": "pdf",
     "bytes": 5839493,
@@ -5692,6 +8092,62 @@
     "sha256": "e74816320f6d0a5c948db8c8baea689fc433b48fb0330c4c37207513286b5fb1",
     "source": "https://ebible.org/bible/details.php?id=eng-web",
     "path": "https://assets.acuity.institute/library/assets/e74816320f6d0a5c948db8c8baea689fc433b48fb0330c4c37207513286b5fb1.pdf"
+  },
+  {
+    "bookId": "j-armitage-robinson-texts-and-studies-1891",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/464dfd3b3bf816b0611c21471b5aabd55ed32de1e3ccc40c74e6b20dbdcad03d.epub",
+    "bytes": 1058451,
+    "sha256": "464dfd3b3bf816b0611c21471b5aabd55ed32de1e3ccc40c74e6b20dbdcad03d",
+    "source": "https://archive.org/download/textsandstudies05unknuoft/textsandstudies05unknuoft.epub"
+  },
+  {
+    "bookId": "james-beaven-an-account-of-the-life-and-writings-of-s-irenus-bishop-of-lyons-a",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/b9b297e1b995aac2c5cb855b02294b86e6970ff2c80bfbd5320881d2b7168cd2.epub",
+    "bytes": 368004,
+    "sha256": "b9b297e1b995aac2c5cb855b02294b86e6970ff2c80bfbd5320881d2b7168cd2",
+    "source": "https://www.gutenberg.org/cache/epub/57119/pg57119.epub"
+  },
+  {
+    "bookId": "john-lothrop-motley-the-rise-of-the-dutch-republic-volume-01-introduction-i",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/52e7256dbc329da401c43f1e2845dceba87e61bc0633e2c82de12bbe8a7fe292.epub",
+    "bytes": 92201,
+    "sha256": "52e7256dbc329da401c43f1e2845dceba87e61bc0633e2c82de12bbe8a7fe292",
+    "source": "https://www.gutenberg.org/cache/epub/4801/pg4801.epub"
+  },
+  {
+    "bookId": "john-lothrop-motley-the-rise-of-the-dutch-republic-volume-02-introduction-ii",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/4775c58ecaec6275cdaa221664c79a202a4bf068c4855dbb695b35333444c2fe.epub",
+    "bytes": 123829,
+    "sha256": "4775c58ecaec6275cdaa221664c79a202a4bf068c4855dbb695b35333444c2fe",
+    "source": "https://www.gutenberg.org/cache/epub/4802/pg4802.epub"
+  },
+  {
+    "bookId": "john-lothrop-motley-the-rise-of-the-dutch-republic-volume-03-1555",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/b6d7942022d437107e2e5da78f382089ebf6fabf52b9b979a87f440e9fd2ea7f.epub",
+    "bytes": 92564,
+    "sha256": "b6d7942022d437107e2e5da78f382089ebf6fabf52b9b979a87f440e9fd2ea7f",
+    "source": "https://www.gutenberg.org/cache/epub/4803/pg4803.epub"
+  },
+  {
+    "bookId": "john-lothrop-motley-the-rise-of-the-dutch-republic-volume-04-1555-59",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/4398c7c9cea3e971de6920a4af33fd5b3d53cbfd8084c0de10085b8330e51418.epub",
+    "bytes": 136317,
+    "sha256": "4398c7c9cea3e971de6920a4af33fd5b3d53cbfd8084c0de10085b8330e51418",
+    "source": "https://www.gutenberg.org/cache/epub/4804/pg4804.epub"
+  },
+  {
+    "bookId": "lawrence-thomas-cole-the-basis-of-early-christian-theism",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/2b111f8ce681cf7d3c7b96bf94be7b6214a3825a8b77b9eb313bd7b65476a23e.epub",
+    "bytes": 115343,
+    "sha256": "2b111f8ce681cf7d3c7b96bf94be7b6214a3825a8b77b9eb313bd7b65476a23e",
+    "source": "https://www.gutenberg.org/cache/epub/24328/pg24328.epub"
   },
   {
     "bookId": "philippians-web-classic",
@@ -5774,6 +8230,14 @@
     "path": "https://assets.acuity.institute/library/assets/e39dcfa4efc8092ef1bfd15eb85af807ee725b33ba7956988785894b2599b05e.epub"
   },
   {
+    "bookId": "william-heaford-daubney-the-three-additions-to-daniel-a-study",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/ca93c64bd02fa22b1decfc4c5fbe4256713eaedf6b2322dea89a8aeba860be6f.epub",
+    "bytes": 271521,
+    "sha256": "ca93c64bd02fa22b1decfc4c5fbe4256713eaedf6b2322dea89a8aeba860be6f",
+    "source": "https://www.gutenberg.org/cache/epub/12420/pg12420.epub"
+  },
+  {
     "bookId": "world-english-bible-classic",
     "format": "epub",
     "bytes": 3560545,
@@ -5820,6 +8284,14 @@
     "sha256": "a63eed983984ebc0f4a2475dc71b4195c1327d7444c942c75e74d2ab04c1ea48",
     "source": "https://www.ccel.org/ccel/c/cassian/conferences/cache/conferences.pdf",
     "path": "https://assets.acuity.institute/library/assets/a63eed983984ebc0f4a2475dc71b4195c1327d7444c942c75e74d2ab04c1ea48.pdf"
+  },
+  {
+    "bookId": "matthijs-den-dulk-between-jews-and-heretics-refiguring-justin-martyrs-dialogue-with-2018",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/824748673c266d06eeac2b4a79ec45d87e216adccb2b074b2837d3a77b815506.pdf",
+    "bytes": 1349254,
+    "sha256": "824748673c266d06eeac2b4a79ec45d87e216adccb2b074b2837d3a77b815506",
+    "source": "https://doi.org/10.4324/9781351243490"
   },
   {
     "bookId": "nicene-post-nicene-fathers-second-series-vol-11",
@@ -5942,6 +8414,14 @@
     "path": "https://assets.acuity.institute/library/assets/76f5fd24cd194b2b03dde81ac5ff5521148ff67f853f9103fc38c40df3399db3.epub"
   },
   {
+    "bookId": "c-w-king-the-gnostics-and-their-remains-1887",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/45f3e03df27dfecb00f1a1afde0b60eb9c367b2186a0c39480dd7afee3a1fadd.epub",
+    "bytes": 5194507,
+    "sha256": "45f3e03df27dfecb00f1a1afde0b60eb9c367b2186a0c39480dd7afee3a1fadd",
+    "source": "https://archive.org/download/gnosticsandtheir00kinguoft/gnosticsandtheir00kinguoft.epub"
+  },
+  {
     "bookId": "das-johannesbuch-der-mand-er-german-lidzbarski-1915",
     "format": "pdf",
     "bytes": 55753250,
@@ -5956,6 +8436,14 @@
     "sha256": "e9e919205dc8e839a9104a448ae34b8113297188206cb3ee95ff5cfc50513519",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/e9e919205dc8e839a9104a448ae34b8113297188206cb3ee95ff5cfc50513519.epub"
+  },
+  {
+    "bookId": "g-r-s-mead-fragments-of-a-faith-forgotten-some-short-sketches-among-the-gnos-1906",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f25a2e408b0cb073b9d4f31518365b6b26a8ab063929258fda15816cdc1fe88b.epub",
+    "bytes": 2293995,
+    "sha256": "f25a2e408b0cb073b9d4f31518365b6b26a8ab063929258fda15816cdc1fe88b",
+    "source": "https://archive.org/download/fragmentsoffaith00meaduoft/fragmentsoffaith00meaduoft.epub"
   },
   {
     "bookId": "ginza-der-schatz-der-mandaer-german",
@@ -5982,6 +8470,14 @@
     "path": "https://assets.acuity.institute/library/assets/551cb0820422b7bb77f1cb7401e76ff46751236c0e63cc846c8404fa5bef5e8e.pdf"
   },
   {
+    "bookId": "jennings-phallicism-celestial-and-terrestrial-heathen-and-christian-its-co-1884",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/996ffe21df8969112c9be91b9d27edd25afa321daa0773df440c2b3eda866927.epub",
+    "bytes": 2205621,
+    "sha256": "996ffe21df8969112c9be91b9d27edd25afa321daa0773df440c2b3eda866927",
+    "source": "https://archive.org/download/phallicismcelest00jenn/phallicismcelest00jenn.epub"
+  },
+  {
     "bookId": "mand-ische-liturgien-german-lidzbarski-1920",
     "format": "pdf",
     "bytes": 19198075,
@@ -5996,6 +8492,14 @@
     "sha256": "7d830239703bf2e8d49a9a298f089ad30afda59b4f2ee390578d6f72ecd1f9c9",
     "source": "",
     "path": "https://assets.acuity.institute/library/assets/7d830239703bf2e8d49a9a298f089ad30afda59b4f2ee390578d6f72ecd1f9c9.epub"
+  },
+  {
+    "bookId": "paul-linjamaa-the-nag-hammadi-codices-and-their-ancient-readers-exploring-textu-2023",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/0f3020c0c384708a71699b823a426689b965d3c5bd49abc6b4674d675dca9130.pdf",
+    "bytes": 4026219,
+    "sha256": "0f3020c0c384708a71699b823a426689b965d3c5bd49abc6b4674d675dca9130",
+    "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9B2AEA9141B7E747BA33277AE8D9D187/9781009441469AR.pdf/The_Nag_Hammadi_Codices_and_their_Ancient_Readers.pdf"
   },
   {
     "bookId": "pistis-sophia",
@@ -6126,6 +8630,78 @@
     "path": "https://assets.acuity.institute/library/assets/410887a1917fda89b0fc86893905a5a559f95cf326742a63f5ce7b1a8db8abff.epub"
   },
   {
+    "bookId": "alessandro-vescovi-covert-hinduism-overt-secularism-a-postsecular-reading-of-the-ind-2024",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/8ea4114e87a2da4b46e297b84450f0cc1fffd3a7f5d94c05ae0f621f16ebb448.pdf",
+    "bytes": 3511347,
+    "sha256": "8ea4114e87a2da4b46e297b84450f0cc1fffd3a7f5d94c05ae0f621f16ebb448",
+    "source": "https://libri.unimi.it/index.php/milanoup/catalog/download/143/498/1415"
+  },
+  {
+    "bookId": "baha-i-international-community-century-of-light",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/b72a57b3bc8a3dd5ec47e8b78fb3045335248ca9f0935d2fc73ededb4ec10ac5.epub",
+    "bytes": 220853,
+    "sha256": "b72a57b3bc8a3dd5ec47e8b78fb3045335248ca9f0935d2fc73ededb4ec10ac5",
+    "source": "https://www.gutenberg.org/cache/epub/19267/pg19267.epub"
+  },
+  {
+    "bookId": "effendi-shoghi-god-passes-by",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/4d3b2e718fab7e35abddf2ec79d855325e570f89fa2ad470267d8c86720116b2.epub",
+    "bytes": 530862,
+    "sha256": "4d3b2e718fab7e35abddf2ec79d855325e570f89fa2ad470267d8c86720116b2",
+    "source": "https://www.gutenberg.org/cache/epub/19275/pg19275.epub"
+  },
+  {
+    "bookId": "effendi-shoghi-the-unfolding-destiny-of-the-british-baha-i-community",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f1d4480c1522c39e771b9959d7fbaf98fe92a3a5365de81063d394a792f8cb6b.epub",
+    "bytes": 521556,
+    "sha256": "f1d4480c1522c39e771b9959d7fbaf98fe92a3a5365de81063d394a792f8cb6b",
+    "source": "https://www.gutenberg.org/cache/epub/19297/pg19297.epub"
+  },
+  {
+    "bookId": "frank-f-ellinwood-oriental-religions-and-christianity-a-course-of-lectures-delivere",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/8100279b92106e41fdb14706c7b4a8a872bd01f3573c4bc7097ab93f566310e5.epub",
+    "bytes": 339454,
+    "sha256": "8100279b92106e41fdb14706c7b4a8a872bd01f3573c4bc7097ab93f566310e5",
+    "source": "https://www.gutenberg.org/cache/epub/14867/pg14867.epub"
+  },
+  {
+    "bookId": "hoover-the-zen-experience",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/aeed84c3d3e885312d8ad403666f7391bdee749edd99e3b66d0a717a4196c33e.epub",
+    "bytes": 332884,
+    "sha256": "aeed84c3d3e885312d8ad403666f7391bdee749edd99e3b66d0a717a4196c33e",
+    "source": "https://www.gutenberg.org/cache/epub/34325/pg34325.epub"
+  },
+  {
+    "bookId": "isaac-preston-cory-ancient-fragments-containing-what-remains-of-the-writings-of-sanc-1828",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/32f5a67d109a7018c2c368739a600b909e69c23b6b8ec87d8dd5e76c32b2dbc3.epub",
+    "bytes": 1790009,
+    "sha256": "32f5a67d109a7018c2c368739a600b909e69c23b6b8ec87d8dd5e76c32b2dbc3",
+    "source": "https://archive.org/download/ancientfragments00coryuoft/ancientfragments00coryuoft.epub"
+  },
+  {
+    "bookId": "j-murray-mitchell-two-old-faiths",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f1e5c87e1d4c1fe53cc5f281e4deeb75690f019befc2b1e04a1be71e48231b78.epub",
+    "bytes": 164299,
+    "sha256": "f1e5c87e1d4c1fe53cc5f281e4deeb75690f019befc2b1e04a1be71e48231b78",
+    "source": "https://www.gutenberg.org/cache/epub/16996/pg16996.epub"
+  },
+  {
+    "bookId": "june-mcdaniel-religious-experience-in-the-hindu-tradition-2019",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/e8c198d67ce54d93dc0e8e11590b7f99ac60de3d8a56fdb1053f8b3869572fdb.pdf",
+    "bytes": 4946052,
+    "sha256": "e8c198d67ce54d93dc0e8e11590b7f99ac60de3d8a56fdb1053f8b3869572fdb",
+    "source": "https://mdpi-res.com/bookfiles/book/1464/Religious_Experience_in_the_Hindu_Tradition.pdf"
+  },
+  {
     "bookId": "kabir-songs-tagore-1915",
     "format": "pdf",
     "bytes": 399154,
@@ -6140,6 +8716,54 @@
     "sha256": "95d5b6222da072e0761ae904780d53da7f937fa4eebcc1464f483f3d3d4f882e",
     "source": "https://archive.org/details/songs-of-kabir",
     "path": "https://assets.acuity.institute/library/assets/95d5b6222da072e0761ae904780d53da7f937fa4eebcc1464f483f3d3d4f882e.epub"
+  },
+  {
+    "bookId": "max-arthur-macauliffe-the-sikh-religion-vol-vi-1909",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/0a67438def3365230441d1722a0494516a99e554fbfcb86153c35192668c9091.pdf",
+    "bytes": 31488015,
+    "sha256": "0a67438def3365230441d1722a0494516a99e554fbfcb86153c35192668c9091",
+    "source": "https://archive.org/download/TheSikhReligionVolVI/TheSikhReligionVolVI.pdf"
+  },
+  {
+    "bookId": "padmaja-nair-masooda-bano-faith-based-organisations-in-south-asia-historical-evolution-curr-2007",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/e8c00d503a45d22969f49f3ae821d190585ca7446b643dfc48d8fdae33ed6436.pdf",
+    "bytes": 300284,
+    "sha256": "e8c00d503a45d22969f49f3ae821d190585ca7446b643dfc48d8fdae33ed6436",
+    "source": "https://epapers.bham.ac.uk/1547/1/Bano_FBOSouthAsia.pdf"
+  },
+  {
+    "bookId": "ram-lakhan-pandey-vimal-brahma-sutras-interpretations-in-dvi-paksadvaita-vedanta-and-inse-2026",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/7429427e085fbb47effbb8a865e0c96a7e6b5d3665c9659b864522f58e4e223c.pdf",
+    "bytes": 4633340,
+    "sha256": "7429427e085fbb47effbb8a865e0c96a7e6b5d3665c9659b864522f58e4e223c",
+    "source": "https://zenodo.org/records/20630833/files/2026-Vimal-Brahma_S%C5%ABtras-DPV_and_ICDAM_Bridging_Spirituality_and_Science-LVCR_21_1-BS426-442_Volume_30.pdf"
+  },
+  {
+    "bookId": "ramaswami-ayyangar-studies-in-south-indian-jainism-1922",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/0c31f09eed30fb2398b749eafef48ad42e7ddf7266e8bf8df4bd1f3c88229f25.epub",
+    "bytes": 2160489,
+    "sha256": "0c31f09eed30fb2398b749eafef48ad42e7ddf7266e8bf8df4bd1f3c88229f25",
+    "source": "https://archive.org/download/studiesinsouthin00ramarich/studiesinsouthin00ramarich.epub"
+  },
+  {
+    "bookId": "sinclair-stevenson-the-heart-of-jainism-1915",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/0c1a98fbc4185b800d99d646170990802f670019ccd20f85c0e80c9c704e15e7.epub",
+    "bytes": 495386,
+    "sha256": "0c1a98fbc4185b800d99d646170990802f670019ccd20f85c0e80c9c704e15e7",
+    "source": "https://archive.org/download/heartofjainism029660mbp/heartofjainism029660mbp.epub"
+  },
+  {
+    "bookId": "swami-medhananda-karma-and-rebirth-in-hinduism-2025",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/c70a4071a584a4d118310856be9b17563cce73a4976dc4dc1519b103a1ab2e73.pdf",
+    "bytes": 1271127,
+    "sha256": "c70a4071a584a4d118310856be9b17563cce73a4976dc4dc1519b103a1ab2e73",
+    "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/93C67F86CB4CA592A37E8BBD96F18018/9781009461177AR.pdf/karma-and-rebirth-in-hinduism.pdf"
   },
   {
     "bookId": "the-song-celestial-or-bhagavad-gita",
@@ -6220,6 +8844,14 @@
     "sha256": "8f69af7913d879bccb82458846d6853d1c5135c9b401b17f8e58cb6b2c804f0d",
     "source": "https://archive.org/search?query=title%3A%22Essays+and+miscellanies%22+AND+creator%3A%22Grace+Aguilar%22",
     "path": "https://assets.acuity.institute/library/assets/8f69af7913d879bccb82458846d6853d1c5135c9b401b17f8e58cb6b2c804f0d.pdf"
+  },
+  {
+    "bookId": "peter-schafer-elisabeth-muller-wege-mystischer-gotteserfahrung-mystical-approaches-to-god-judent-2006",
+    "format": "pdf",
+    "path": "https://assets.acuity.institute/library/assets/3038c58ab3800a6b8c4f4d78103729c0b20e23b5ab3d71e1f3857e210777c03b.pdf",
+    "bytes": 8465255,
+    "sha256": "3038c58ab3800a6b8c4f4d78103729c0b20e23b5ab3d71e1f3857e210777c03b",
+    "source": "https://www.historischeskolleg.de/wp-content/uploads/2006/08/Kolloquien65.pdf"
   },
   {
     "bookId": "philo-works-yonge-v2-1854",
@@ -6348,6 +8980,14 @@
     "sha256": "21164fee17c399ab7ead0226d26b0560d08b3969b773c574f3d563a0375f21e3",
     "source": "https://www.gutenberg.org/ebooks/216",
     "path": "https://assets.acuity.institute/library/assets/21164fee17c399ab7ead0226d26b0560d08b3969b773c574f3d563a0375f21e3.epub"
+  },
+  {
+    "bookId": "maneckji-nusservanji-dhalla-zoroastrian-theology-from-the-earliest-times-to-the-present-day-1914",
+    "format": "epub",
+    "path": "https://assets.acuity.institute/library/assets/f78d42524b02f46546d183cac278b870aa6647b8797e1b2c6a01cfde91cbdf8d.epub",
+    "bytes": 1527329,
+    "sha256": "f78d42524b02f46546d183cac278b870aa6647b8797e1b2c6a01cfde91cbdf8d",
+    "source": "https://archive.org/download/zoroastriantheol00dhaluoft/zoroastriantheol00dhaluoft.epub"
   },
   {
     "bookId": "zoroaster",
