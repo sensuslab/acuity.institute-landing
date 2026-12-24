@@ -19,6 +19,17 @@ import { publicLibraryCatalogue } from '../scripts/library-public-catalogue.mjs'
 const books = JSON.parse(fs.readFileSync('src/data/libraryCatalogue.json', 'utf8'));
 const [audioHeader, ...audioRows] = parseCsv(fs.readFileSync('content/library-audio.csv', 'utf8'));
 const [idColumn, typeColumn, urlColumn] = ['id', 'media_type', 'youtube_url'].map(name => audioHeader.indexOf(name));
+// Staged companions (content/library-audio-pending.csv) count as curated once their record exists.
+const pendingAudioPath = 'content/library-audio-pending.csv';
+if (fs.existsSync(pendingAudioPath)) {
+  const catalogueIds = new Set(books.map(book => book.id));
+  const [pendingHeader, ...pendingRows] = parseCsv(fs.readFileSync(pendingAudioPath, 'utf8'));
+  const pendingIdColumn = pendingHeader.indexOf('id');
+  for (const row of pendingRows) {
+    if (!catalogueIds.has(row[pendingIdColumn])) continue;
+    audioRows.push(audioHeader.map(name => row[pendingHeader.indexOf(name)] ?? ''));
+  }
+}
 const playableRows = audioRows.filter(row => row[urlColumn]);
 
 async function importTsModule(entryPoint) {

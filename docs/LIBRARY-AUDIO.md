@@ -44,3 +44,13 @@ When adding new texts or updating YouTube links:
 1. Add or update the corresponding row in `content/library-audio.csv` (preferring `audiobook_single` or `audiobook_playlist` over `explainer_overview`).
 2. Run `npm run catalogue:sync` (or `npm run build`) to regenerate `src/data/libraryCatalogue.json` and static pages.
 3. Run `npm test`, `npm run typecheck`, and `npm run lint` to validate all records, URLs, and UI views.
+
+
+## Staged companions for records awaiting ingestion (`content/library-audio-pending.csv`)
+
+`scripts/library-audio.mjs` rejects a playable row in `content/library-audio.csv` whose `id` is not yet in the catalogue. Companions researched for books that an ingestion batch has not published yet are therefore staged in [`content/library-audio-pending.csv`](../content/library-audio-pending.csv). It has the same columns as `content/library-audio.csv`, plus `source_sha256` (the SHA-256 of the book's source file).
+
+- [`scripts/build-library-audio-pending.py`](../scripts/build-library-audio-pending.py) builds the pending file from the enriched expansion sheet and the library-ingestion `plan.json`, keying each row by the plan's final Library `id`.
+- On every catalogue build, `mergePendingLibraryAudio` validates every pending row. It merges a row into the curated audio data in memory only once that `id` exists in the compiled catalogue. The row's `source_sha256` must then match one of the record's assets, and the `id` must not already have a curated row. `content/library-audio.csv` is never rewritten.
+- Because of this, the pending file can be merged before or after the ingestion release. The `library-ingestion` runner builds from a `git archive` of `main` and commits the regenerated catalogue, manifest and client catalogue, so staged companions are attached automatically when the books land. Nothing is clobbered in either order.
+- Once the staged records are live, the pending rows may optionally be moved into `content/library-audio.csv`. Remove them from the pending file in the same change, otherwise the duplicate check fails the build.

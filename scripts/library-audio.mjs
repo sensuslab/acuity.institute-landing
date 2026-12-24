@@ -178,3 +178,84 @@ export function attachLibraryAudio({ books, csvText }) {
     return audio ? { ...book, audio } : { ...book };
   });
 }
+
+const PENDING_SHA_RE = /^[a-f0-9]{64}$/;
+
+function csvRowsAsObjects(csvText, label) {
+  const rows = parseCsv(csvText);
+  if (!rows.length) return { header: [], records: [] };
+  const header = rows[0].map(col => col.trim());
+  const records = rows.slice(1).map((cells, index) => {
+    if (cells.length !== header.length) {
+      throw new Error(`${label} row ${index + 2} has ${cells.length} columns; expected ${header.length}`);
+    }
+    return Object.fromEntries(header.map((key, idx) => [key, cells[idx] ?? '']));
+  });
+  return { header, records };
+}
+
+function serializeCsvCell(value) {
+  const text = String(value ?? '');
+  return /[",\r\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
+}
+
+/**
+ * Stage audio companions for Library records that an ingestion release has not added yet.
+ *
+ * `content/library-audio-pending.csv` uses the `content/library-audio.csv` columns plus a
+ * `source_sha256` column. Every pending row is validated on every build, but a row is only
+ * merged into the curated audio CSV (in memory, never written back) once its `id` exists in
+ * the compiled catalogue, so the build stays green before and after an ingestion release.
+ * When the record exists, one of its asset SHA-256 values must match `source_sha256`, and a
+ * curated row for the same id is an error.
+ */
+export function mergePendingLibraryAudio({ books, csvText, pendingCsvText }) {
+  const pending = csvRowsAsObjects(pendingCsvText, 'Pending audio CSV');
+  if (!pending.records.length) return { csvText, applied: [], waiting: [] };
+  for (const column of ['id', 'source_sha256', 'media_type', 'youtube_url']) {
+    if (!pending.header.includes(column)) throw new Error(`Pending audio CSV is missing required column ${column}`);
+  }
+  const curated = csvRowsAsObjects(csvText, 'Audio CSV');
+  const curatedIds = new Set(curated.records.map(row => row.id.trim()));
+  const bookById = new Map(books.map(book => [book.id, book]));
+  const seen = new Set();
+  const applied = [];
+  const waiting = [];
+
+  for (const row of pending.records) {
+    const id = row.id.trim();
+    if (!id) throw new Error('Pending audio CSV row is missing an id');
+    if (seen.has(id)) throw new Error(`Duplicate pending audio CSV id: ${id}`);
+    seen.add(id);
+    const sha = row.source_sha256.trim().toLowerCase();
+    if (!PENDING_SHA_RE.test(sha)) throw new Error(`${id}: invalid source_sha256 in pending audio CSV`);
+
+    const mediaType = row.media_type.trim();
+    if (!PLAYABLE_TYPES.has(mediaType) && !NON_PLAYABLE_TYPES.has(mediaType)) {
+      throw new Error(`${id}: unknown media_type "${mediaType}"`);
+    }
+    if (NON_PLAYABLE_TYPES.has(mediaType)) {
+      if (row.youtube_url.trim()) throw new Error(`${id}: ${mediaType} record must not carry a youtube_url`);
+    } else {
+      parseYoutubeMedia(mediaType, row.youtube_url);
+      if (!cleanText(row.youtube_title)) throw new Error(`${id}: missing youtube_title`);
+      if (!cleanText(row.channel)) throw new Error(`${id}: missing channel`);
+    }
+
+    const target = bookById.get(id);
+    if (!target) {
+      waiting.push(id);
+      continue;
+    }
+    if (curatedIds.has(id)) throw new Error(`${id}: pending audio row duplicates a curated audio CSV row`);
+    const assetShas = (target.assets || []).map(asset => String(asset.sha256 || '').toLowerCase());
+    if (!assetShas.includes(sha)) throw new Error(`${id}: pending audio source_sha256 does not match the Library record assets`);
+    applied.push(row);
+  }
+
+  if (!applied.length) return { csvText, applied: [], waiting };
+  const appended = applied.map(row => curated.header.map(col => serializeCsvCell(row[col] ?? '')).join(','));
+  const base = csvText.replace(/(\r?\n)*$/, '');
+  const eol = csvText.includes('\r\n') ? '\r\n' : '\n';
+  return { csvText: [base, ...appended].join(eol) + eol, applied: applied.map(row => row.id.trim()), waiting };
+}

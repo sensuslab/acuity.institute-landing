@@ -6,7 +6,7 @@ import { createAssetRegistry } from './library-asset-registry.mjs';
 import { compileLibrary } from './library-catalogue.mjs';
 import { hydrateLibraryImports } from './fetch-library-imports.mjs';
 import { attachLibraryOverviews } from './library-overviews.mjs';
-import { attachLibraryAudio } from './library-audio.mjs';
+import { attachLibraryAudio, mergePendingLibraryAudio } from './library-audio.mjs';
 import { applyLibraryMcpAccess, applyLibraryRightsDefaults, buildLibraryManifestCsv } from './library-manifest.mjs';
 import { isPublicSourceUrl } from './library-seo.mjs';
 import { buildReaderGuide } from './build-reader-guide.mjs';
@@ -31,7 +31,14 @@ if(assetRegistry && fs.existsSync(path.join(root,'data/sources/ancient-wisdom-at
 }
 const audioCsvPath = path.join(root,'content/library-audio.csv');
 if (fs.existsSync(audioCsvPath)) {
-  result.books = attachLibraryAudio({books:result.books, csvText:fs.readFileSync(audioCsvPath,'utf8')});
+  let audioCsvText = fs.readFileSync(audioCsvPath,'utf8');
+  const pendingAudioCsvPath = path.join(root,'content/library-audio-pending.csv');
+  if (fs.existsSync(pendingAudioCsvPath)) {
+    const pending = mergePendingLibraryAudio({books:result.books, csvText:audioCsvText, pendingCsvText:fs.readFileSync(pendingAudioCsvPath,'utf8')});
+    audioCsvText = pending.csvText;
+    console.log("Pending audio companions: " + pending.applied.length + " attached, " + pending.waiting.length + " waiting for their Library record.");
+  }
+  result.books = attachLibraryAudio({books:result.books, csvText:audioCsvText});
 }
 applyLibraryRightsDefaults(result.books);
 if (assetRegistry) applyLibraryMcpAccess(result.books, assetRegistry.assets);
