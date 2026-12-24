@@ -20,7 +20,7 @@ export const pages = [
   { ...metadata['/skills/docs/'], component: SkillsDocs, standalone: true },
   { ...metadata['/skills/'], component: SkillsPage, standalone: true },
   { ...metadata['/library/mcp/'], component: LibraryMcpPage, standalone: true },
-  { ...metadata['/pathways/'], component: PathwaysPage, standalone: true },
+  { ...metadata['/pathways/'], component: PathwaysPage, standalone: true, noindex: true },
   { ...metadata['/tools/'], component: ToolsIndex },
   { ...metadata['/tools/agent/'], component: AgentPage },
   { ...metadata['/tools/codex/'], component: CodexPage },
