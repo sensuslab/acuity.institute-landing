@@ -5,22 +5,21 @@ import {
   ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, BookOpen,
   Download, Hexagon, Infinity as InfinityIcon, Plug, Sparkles,
 } from 'lucide-react';
+import { download, extensions, marketplace, release, setupPrompt } from '../data/extensions';
+import libraryCategories from '../data/libraryCategories.json';
 import '../components/library.css';
 import './libraryMcp.css';
 
-const endpoint = 'https://library-mcp.acuity.institute/mcp';
-const plugin = '/library/mcp/acuity-library-librarian-0.2.1.zip';
-const prompt = `Adopt the Acuity Library Librarian skill and install the free, read-only Acuity Library MCP connection in my AI chat app.
+const librarian = extensions.find((item) => item.skill?.id === 'library-librarian')!;
+const skill = librarian.skill!;
+const endpoint = skill.servers[0].url;
+const plugin = `/library/mcp/${skill.plugin}-${skill.version}.zip`;
+const prompt = setupPrompt(librarian);
 
-1. Check for an existing installation first. If needed, install the Librarian plugin from https://acuity.institute${plugin} and enable its library-librarian skill. If your app only supports standalone skills, import the skills/library-librarian folder and its references from the ZIP instead.
-
-2. Use the plugin’s bundled MCP connection if available. Otherwise add a remote MCP server named acuity-library at ${endpoint} using Streamable HTTP with no authentication or API key. Follow the app’s approval process.
-
-3. Verify the connection by calling get_library_stats through MCP. Report the catalogue release and record count it returns. Tell me separately whether the skill is installed and whether the MCP connection works.
-
-If you cannot complete a step, explain what remains and guide me through it in this app. Use https://acuity.institute/library/mcp/ for setup instructions. Only report success for steps you verified. If skill installation is unavailable, follow the Librarian guidance in this chat and tell me it won’t persist.
-
-Then ask what I’d like to explore. With every extract, show the supplied author and translator credit, the passage location and an explicit link to the Acuity Library card for the original rights and terms. If the author is unknown, say so. Keep your interpretation separate from the source text.`;
+const topCategories = libraryCategories.filter((c) => c.depth === 0);
+const totalRecords = topCategories.reduce((sum, c) => sum + c.count, 0);
+const presentationCount = topCategories.find((c) => c.key === 'Presentations')?.count ?? 0;
+const textCount = totalRecords - presentationCount;
 
 const examples = [
   {
@@ -116,15 +115,30 @@ export default function LibraryMcpPage() {
             <CopyButton text={prompt} label="Copy prompt" primary />
             <a href="#setup">Set up your chat <ArrowDown size={16} /></a>
           </div>
-          <div className="mcp-promise"><InfinityIcon size={20} /> <strong>Free, always.</strong> No Acuity account needed.</div>
+          <div className="mcp-promise"><InfinityIcon size={20} /> <strong>Free, always.</strong> {totalRecords.toLocaleString()} records ({textCount.toLocaleString()} texts · {presentationCount.toLocaleString()} presentations) · No account needed.</div>
         </div>
         <Conversation />
+      </section>
+
+      <section className="mcp-features" id="features" aria-labelledby="features-heading">
+        <div className="library-eyebrow">LIBRARY LIBRARIAN · v{skill.version} <span /></div>
+        <h2 id="features-heading">What you can do</h2>
+        <p>{skill.purpose}</p>
+        <dl>
+          {skill.features.map(([title, detail]) => (
+            <div key={title}>
+              <dt>{title}</dt>
+              <dd>{detail}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="mcp-note">{skill.limits}</p>
       </section>
 
       <section className="mcp-setup" id="setup" aria-labelledby="setup-heading">
         <div className="library-eyebrow">GET STARTED <span /></div>
         <h2 id="setup-heading">Bring the Library into your chat.</h2>
-        <p>Paste the prompt into your AI chat to ask it to install the Librarian skill, connect to the Library and test the connection. If your app requires manual setup, follow the steps below.</p>
+        <p>Paste the prompt into your AI chat to install {librarian.name} from the Acuity GitHub marketplace, connect to the Library and test the connection. If your app requires manual setup, follow the steps below.</p>
         <details className="mcp-preview">
           <summary>View the prompt</summary>
           <p>{prompt}</p>
@@ -153,19 +167,19 @@ export default function LibraryMcpPage() {
             </div>
           </article>
           <article id="chatgpt">
-            <div className="mcp-caption"><Sparkles size={19} /> ChatGPT plugin</div>
+            <div className="mcp-caption"><Sparkles size={19} /> Plugin &amp; standalone skill</div>
             <h3>Acuity Library Librarian</h3>
-            <p>Get the connection and a reading guide in one ZIP. The Librarian helps you choose editions, build reading lists and check sources.</p>
+            <p>Get the connection and reading guide in one ZIP. The Librarian helps you choose editions, build reading lists and check sources.</p>
             <div className="mcp-download">
               <a className="mcp-action" href={plugin} download><Download size={17} /> Download plugin</a>
-              <span>ZIP · v0.2.1</span>
+              <span>ZIP · v{skill.version}</span>
             </div>
             <ol>
               <li>Keep the ZIP intact. If you’re an admin with upload access, open <strong>Admin console</strong> on ChatGPT web. Select your workspace, then <strong>Plugins</strong>.</li>
               <li>Choose <strong>Add → Upload plugin</strong>, select the ZIP and review the connection. Enable it for your workspace.</li>
               <li>Open <strong>Plugins</strong>, install Acuity Library Librarian and select it with <strong>@</strong> in a new chat.</li>
             </ol>
-            <p className="mcp-note">Developer verification is pending before marketplace submission. If upload is unavailable, use the prompt above or ask your admin. <a href="https://help.openai.com/en/articles/20001256-plugins-in-chatgpt">ChatGPT help <ArrowUpRight size={13} /></a></p>
+            <p className="mcp-note">Prefer Codex, Claude Code or a standalone skill? Grab the <a href={download(skill.id)} download>standalone ZIP</a> or see the <Link to={`/skills/docs/#${skill.id}`}>installation guide</Link>. Matches <a href={`${marketplace}/tree/${release}`}>marketplace revision {release.slice(0, 7)} <ArrowUpRight size={13} /></a>.</p>
           </article>
         </div>
       </section>

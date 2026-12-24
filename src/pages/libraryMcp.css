@@ -140,6 +140,17 @@
 @keyframes mcp-appear { from { opacity: 0; translate: 0 8px; } }
 @keyframes mcp-drift { 50% { transform: translateY(-5px); } }
 
+.mcp-features { padding: 56px 0; border-top: 1px solid var(--line); }
+.mcp-features > p { max-width: 680px; }
+.mcp-features dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 24px 36px;
+  margin: 28px 0 24px;
+}
+.mcp-features dt { font-size: 16px; color: var(--gold); margin-bottom: 6px; font-weight: 500; }
+.mcp-features dd { font-size: 14px; line-height: 1.75; color: #c5c2ce; }
+.mcp-features .mcp-note { color: var(--muted); font-size: 13px; max-width: 720px; }
 .mcp-setup { padding: 66px 0; border-top: 1px solid var(--line); }
 .mcp-page h2 { margin: 18px 0; font-size: clamp(42px, 4.3vw, 66px); }
 .mcp-setup > p, .mcp-preview { max-width: 680px; }

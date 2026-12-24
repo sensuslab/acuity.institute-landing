@@ -49,10 +49,13 @@ test('Library MCP guide links a public, self-contained ChatGPT download', async 
   assert.ok((await (await fetch(origin + '/sitemap.xml')).text()).includes(`<loc>${canonical}</loc>`));
   const [,file] = html.match(/href="(\/library\/mcp\/[^"]+\.zip)"/);
   const [,prompt] = html.match(/<details class="mcp-preview">.*?<p>([\s\S]*?)<\/p>/);
-  assert.match(prompt, /Adopt the Acuity Library Librarian skill and install/);
-  assert.ok(prompt.includes('https://acuity.institute' + file));
-  assert.match(prompt, /Streamable HTTP with no authentication/);
+  assert.match(prompt, /Install only Library Librarian \(library-librarian\)/);
+  assert.ok(prompt.includes('https://github.com/ethanjamesfarrell/acuity-skills'));
+  assert.ok(prompt.includes('https://raw.githubusercontent.com/ethanjamesfarrell/acuity-skills/main/dist/library-librarian.zip'));
+  assert.match(prompt, /Streamable HTTP/);
   assert.match(prompt, /get_library_stats/);
+  assert.ok(html.replace(/<!--.*?-->/g, '').includes(`${books.length.toLocaleString()} records`));
+  assert.match(html, /What you can do/);
   const response = await fetch(origin + file);
   assert.equal(response.status, 200);
   assert.equal(response.headers.get('content-type'), 'application/zip');
@@ -70,7 +73,6 @@ test('Library MCP guide links a public, self-contained ChatGPT download', async 
   const skill = 'skills/library-librarian/';
   assert.match(await read(skill + 'SKILL.md'), /name: library-librarian/);
   assert.match(await read(skill + 'SKILL.md'), /library_card_url/);
-  assert.match(prompt, /With every extract.*rights/);
   for (const ref of ['catalogue', 'institute']) {
     assert.ok(zip.file(skill + 'references/' + ref + '.md'));
   }

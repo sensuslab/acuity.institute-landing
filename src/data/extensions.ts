@@ -30,7 +30,7 @@ Verify the source and available plugins in the app’s marketplace list (codex p
 
 If registration isn’t supported or fails, let me browse here instead. List skills with npx -y skills add ${marketplaceRepository} --list or read ${raw}/README.md and ${marketplace}/tree/main/skills. If blocked, ask me to upload the README. Summarize the available skills and ask which one I want. After I choose, install only that complete skills/<name>/ folder with npx skills add ${marketplaceRepository} --skill <name> or native file import. If limited to chat, read skills/<name>/SKILL.md and its references from GitHub or my upload. Clearly distinguish browsing, chat-only use and verified registration.`;
 
-export const release = '85a109a4483787c585d192b76b647bd19cb5ce2e';
+export const release = 'dc134923401abf041c85938a81ffc5e1fd0df8bf';
 const library = { name: 'acuity-library', url: 'https://library-mcp.acuity.institute/mcp', auth: 'Public', probe: 'get_library_stats' };
 const texts = { name: 'sacred-texts', url: 'https://texts.acuity.institute/mcp', auth: 'Acuity.Auth', probe: 'list_traditions' };
 const harmony = {
@@ -42,7 +42,7 @@ const harmony = {
 const sky = {
   name: 'myaeon',
   url: 'https://myaeon.acuity.institute/agent/mcp',
-  auth: 'API key',
+  auth: 'Acuity.Auth or API key',
   probe: 'get_sky for a specific date',
   optional: true,
 };
@@ -99,15 +99,15 @@ export const extensions: Extension[] = [
       features: [
         [
           'Find the right edition',
-          'Start with a title, a subject or a name you almost remember. Compare translators and see which edition has a readable text or a download.',
+          'Start with a title, a subject, a recent addition or a name you almost remember. Compare translators and see which edition has readable text or a download.',
         ],
         [
           'Check a quotation',
-          'Look up a line in a searchable book, read the sentences around it and take away a reference you can find again.',
+          'Look up a line in an indexed book (including EPUB-only and PDF-only editions), read the sentences around it and keep a reference you can find again.',
         ],
         [
           'Choose how to read',
-          'Ask for an ebook, an audio companion or a visual overview. Where slides are available, you can go straight to a particular slide.',
+          'Ask for an ebook, audiobook, explainer video or visual overview. Where presentation decks are available, you can go straight to a particular slide.',
         ],
         [
           'Plan a short introduction',
@@ -219,7 +219,7 @@ export const extensions: Extension[] = [
         ],
         [
           'Build a reading path',
-          'Choose a language, experience level and time budget. Try three short sessions to get oriented, read closely and compare perspectives.',
+          'Choose a language, experience level and time budget. Try three short sessions with verified editions, visual overviews, audiobooks or explainers.',
         ],
         [
           'Return to your place',
@@ -366,7 +366,7 @@ export const extensions: Extension[] = [
         'Yes. We can leave out the rising sign and houses. Some placements may also be uncertain if they changed that day.',
       ],
     ],
-    access: 'Live sky only · Separate key needed',
+    access: 'Live sky · Acuity.Auth or API key',
     skill: {
       id: 'myaeon',
       purpose:
@@ -380,7 +380,7 @@ export const extensions: Extension[] = [
         ],
         [
           'Explore a particular sky',
-          'With live access, choose a date or moment, check the time used for the calculation and open the sky view to see the positions.',
+          'With live access, choose a date or moment, check the time used for the calculation and view an inline sky wheel or SVG/PNG snapshot when supported.',
         ],
         [
           'Compare seven traditions',
@@ -388,17 +388,17 @@ export const extensions: Extension[] = [
         ],
         [
           'Keep a reflection journal',
-          'Try a brief daily question or a longer reading. Assistants with scheduling can offer a recurring check-in with your permission.',
+          'Try a brief daily question, a longer reading or opt-in narration when you ask to listen. Assistants with scheduling can offer a recurring check-in with your permission.',
         ],
       ],
       limits:
-        'You can learn concepts without sharing birth details. Live calculations need a separate key. A chart offers questions to consider and cannot predict your future.',
+        'You can learn concepts without sharing birth details. Live calculations need Acuity.Auth sign-in or a separate API key. A chart offers questions to consider and cannot predict your future.',
 
       plugin: 'acuity-myaeon',
       version: '0.2.0',
       servers: [sky],
       check:
-        'Automatic connection is disabled. For optional live calculations configure MYAEON_API_KEY as a bearer token in the host secret settings, then call get_sky for a specific date. Never paste keys into chat.',
+        'Automatic connection is disabled. For optional live calculations sign in with Acuity.Auth or configure MYAEON_API_KEY / ACUITY_API_KEY as a bearer token in host secret settings, then call get_sky for a specific date. Never paste keys into chat.',
     },
   },
   {
