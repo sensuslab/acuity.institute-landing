@@ -209,7 +209,7 @@ test('Published site copy and llms.txt match the real catalogue size', () => {
   const home = fs.readFileSync('dist/index.html', 'utf8');
   assert.ok(home.includes(`${books.length} texts and presentations (${texts} texts and ${presentations} research presentations)`));
   assert.doesNotMatch(home, /\{\{LIBRARY_/);
-  const textCounts = [...home.matchAll(/(\d{3}) (?:sacred, philosophical|wisdom) texts/g)];
+  const textCounts = [...home.matchAll(/(\d{3,}) (?:sacred, philosophical|wisdom) texts/g)];
   assert.ok(textCounts.length > 0);
   for (const [, count] of textCounts) assert.equal(Number(count), texts);
   const llms = fs.readFileSync('dist/llms.txt', 'utf8');

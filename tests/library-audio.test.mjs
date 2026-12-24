@@ -325,7 +325,7 @@ test('Cover timeline All time includes all records and experiential views expose
 
   const journeyDoc = open({ layout: 'journey', view: 'content' });
   assert.ok(journeyDoc.querySelector('.journey-all-works'));
-  assert.match(journeyDoc.querySelector('.journey-all-works')?.textContent || '', new RegExp(`Search all ${catalogue.length}`));
+  assert.match(journeyDoc.querySelector('.journey-all-works')?.textContent || '', new RegExp(`Search all ${catalogue.length.toLocaleString('en-US')}`));
 });
 
 test('First-time LibraryWalkthrough covers Browse, Read, Save, Companions and Explore views', async () => {
