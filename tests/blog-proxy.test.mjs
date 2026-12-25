@@ -5,7 +5,7 @@ import http from 'node:http';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { isBlogPath, toCard, createLatestHandler, blogConfig } from '../server-blog.mjs';
+import { isBlogPath, isBlogIndexPath, replaceBlogIndexSocialTags, toCard, createLatestHandler, blogConfig } from '../server-blog.mjs';
 
 const seen = [];
 let ghost; let ghostPort; let site; let bare;
@@ -102,6 +102,29 @@ test('Without Ghost configured, /blog stays a 404 and the homepage feed reports 
   assert.equal((await fetch(`http://127.0.0.1:${barePort}/blog/`)).status, 404);
   assert.deepEqual(await (await fetch(`http://127.0.0.1:${barePort}/api/blog/latest`)).json(), { posts: [], status: 'unconfigured' });
   assert.equal((await fetch(`http://127.0.0.1:${barePort}/`)).headers.get('x-robots-tag'), null);
+});
+
+test('Blog index replaces Ghost default social tags without affecting article pages', () => {
+  assert.equal(isBlogIndexPath('/blog'), true);
+  assert.equal(isBlogIndexPath('/blog/'), true);
+  assert.equal(isBlogIndexPath('/blog/first-light/'), false);
+  const sample = `<!doctype html><html><head><title>Updates | Acuity Institute</title>
+<meta property="og:site_name" content="Ghost Default" />
+<meta property="og:image" content="https://acuity.institute/blog/content/images/default-cover.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://acuity.institute/blog/content/images/default-cover.jpg" />
+<meta name="description" content="News, notes and new work from the Acuity Institute." />
+</head><body><h1>Updates</h1></body></html>`;
+  const updated = replaceBlogIndexSocialTags(sample);
+  assert.equal((updated.match(/property="og:image"/g) || []).length, 1);
+  assert.equal((updated.match(/name="twitter:image"/g) || []).length, 1);
+  assert.equal((updated.match(/property="og:site_name"/g) || []).length, 1);
+  assert.ok(updated.includes('content="https://acuity.institute/social/acuity-blog-og-1200x630.png"'));
+  assert.ok(updated.includes('content="https://acuity.institute/social/acuity-blog-x-1200x600.png"'));
+  assert.ok(updated.includes('content="Acuity.Institute Updates"'));
+  assert.ok(updated.includes('content="@acuitywisdom"'));
+  assert.ok(!updated.includes('default-cover.jpg'));
+  assert.ok(updated.includes('<meta name="description" content="News, notes and new work from the Acuity Institute." />'));
 });
 
 test('An unreachable Ghost degrades to an empty feed rather than an error', async () => {

@@ -7,12 +7,18 @@ const categories = JSON.parse(fs.readFileSync('src/data/libraryCategories.json',
 const registry = fs.existsSync('content/library-r2-registry.json') ? JSON.parse(fs.readFileSync('content/library-r2-registry.json', 'utf8')) : {assets: []};
 const verifiedAt = new Map(registry.assets.map(asset => [asset.sha256, asset.verifiedAt]));
 const escape = text => String(text).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+const pageMetadata = JSON.parse(fs.readFileSync('src/data/pageMetadata.json', 'utf8'));
 const indexPage = {
   path: '/library/',
-  title: 'Open Library | Ancient Wisdom & Philosophy | Acuity Institute',
-  description: 'Read and download PDF and EPUB editions of ancient wisdom, philosophy and esoteric traditions. Explore source editions in the Acuity open library.',
+  title: pageMetadata['/library/'].title,
+  description: pageMetadata['/library/'].description,
+  social: {
+    ogImage: ORIGIN + '/social/acuity-library-v2-og-1200x630.png',
+    twitterImage: ORIGIN + '/social/acuity-library-v2-x-1200x600.png',
+    alt: 'A library for the enquiring mind. The Acuity Open Library offers 1,126 free texts and presentations, PDF, EPUB, audio, timeline and Atlas of Ages.',
+  },
 };
-const timelinePage = JSON.parse(fs.readFileSync('src/data/pageMetadata.json', 'utf8'))['/library/timeline/'];
+const timelinePage = pageMetadata['/library/timeline/'];
 validateSlugs(books);
 const {hubs, byKey} = categoryHubs(books, categories);
 const texts = pageTexts(books);
@@ -22,12 +28,12 @@ let html = fs.readFileSync('dist/index.html', 'utf8');
 const homeGraph = JSON.parse(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/.exec(html)[1].replace(/<\\\//g, '</'));
 const baseGraph = {'@context':'https://schema.org','@graph':homeGraph['@graph'].filter(node => node['@id'] === 'https://acuity.institute/#organization' || node['@id'] === 'https://acuity.institute/#website')};
 html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(baseGraph).replace(/</g,'\\u003c')}</script>`)
-  .replace(/https:\/\/acuity\.institute\/og-agent\.jpg/g, 'https://acuity.institute/og.png')
+  .replace(/(<meta (?:property="og:image(?::secure_url)?"|name="twitter:image") content=")[^"]*/g, '$1https://acuity.institute/og.png')
   .replace(/(<meta property="og:image:type" content=")[^"]*/, '$1image/png')
   .replace(/(<meta (?:property="og:image:alt"|name="twitter:image:alt") content=")[^"]*/g, '$1Acuity Institute: Pathways to wisdom.');
-function writeLibraryPage({path, title, description}, body, structured) {
+function writeLibraryPage({path, title, description, social}, body, structured) {
   const canonical = ORIGIN + path;
-  const page = html.replace(/<title>.*?<\/title>/, () => `<title>${escape(title)}</title>`)
+  let page = html.replace(/<title>.*?<\/title>/, () => `<title>${escape(title)}</title>`)
     .replace(/(<meta name="description" content=")[^"]*/, (_match, tag) => tag + escape(description))
     .replace(/(<link rel="canonical" href=")[^"]*/, (_match, tag) => tag + canonical)
     .replace(/(<meta property="og:url" content=")[^"]*/, (_match, tag) => tag + canonical)
@@ -35,6 +41,12 @@ function writeLibraryPage({path, title, description}, body, structured) {
     .replace(/(<meta (?:property="og:description"|name="twitter:description") content=")[^"]*/g, (_match, tag) => tag + escape(description))
     .replace(/<div id="root">[\s\S]*?<\/div>/, () => `<div id="root">${body}</div>`)
     .replace('</head>', () => `<script type="application/ld+json">${JSON.stringify(structured).replace(/</g,'\\u003c')}</script></head>`);
+  if (social) {
+    page = page
+      .replace(/(<meta property="og:image(?::secure_url)?" content=")[^"]*/g, (_match, tag) => tag + social.ogImage)
+      .replace(/(<meta name="twitter:image" content=")[^"]*/, (_match, tag) => tag + social.twitterImage)
+      .replace(/(<meta (?:property="og:image:alt"|name="twitter:image:alt") content=")[^"]*/g, (_match, tag) => tag + escape(social.alt));
+  }
   fs.mkdirSync(`dist${path}`, {recursive: true});
   fs.writeFileSync(`dist${path}index.html`, withBrandIcons(page, 'library'));
 }

@@ -33,18 +33,77 @@ function forwardedHeaders(req, upstream) {
   return headers;
 }
 
-/** Stream one request to Ghost and its response back, unchanged apart from hop-by-hop headers. */
+const BLOG_INDEX_SOCIAL_HEAD = [
+  '<meta property="og:site_name" content="Acuity.Institute Updates" />',
+  '<meta property="og:type" content="website" />',
+  '<meta property="og:locale" content="en_GB" />',
+  '<meta property="og:url" content="https://acuity.institute/blog/" />',
+  '<meta property="og:title" content="Updates | Acuity Institute" />',
+  '<meta property="og:description" content="News, notes and new work from the Acuity Institute." />',
+  '<meta property="og:image" content="https://acuity.institute/social/acuity-blog-og-1200x630.png" />',
+  '<meta property="og:image:secure_url" content="https://acuity.institute/social/acuity-blog-og-1200x630.png" />',
+  '<meta property="og:image:type" content="image/png" />',
+  '<meta property="og:image:width" content="1200" />',
+  '<meta property="og:image:height" content="630" />',
+  '<meta property="og:image:alt" content="News from the Institute. Notes on the Acuity Library, Instruments of Clarity and work in progress, illustrated with gold editorial folios." />',
+  '<meta name="twitter:card" content="summary_large_image" />',
+  '<meta name="twitter:title" content="Updates | Acuity Institute" />',
+  '<meta name="twitter:description" content="News, notes and new work from the Acuity Institute." />',
+  '<meta name="twitter:image" content="https://acuity.institute/social/acuity-blog-x-1200x600.png" />',
+  '<meta name="twitter:image:alt" content="News from the Institute. Notes on the Acuity Library, Instruments of Clarity and work in progress, illustrated with gold editorial folios." />',
+  '<meta name="twitter:site" content="@acuitywisdom" />',
+  '<meta name="twitter:url" content="https://acuity.institute/blog/" />',
+].join('\n');
+
+export function isBlogIndexPath(pathname) {
+  return pathname === '/blog' || pathname === '/blog/';
+}
+
+export function replaceBlogIndexSocialTags(html) {
+  const headEnd = html.search(/<\/head>/i);
+  if (headEnd === -1) return html;
+  let head = html.slice(0, headEnd);
+  head = head.replace(/<meta\b[^>]*\b(?:property|name)\s*=\s*["'](?:og:(?:site_name|type|locale|url|title|description|image(?::[a-z_]+)?)|twitter:[a-z_:]+)["'][^>]*>\s*/gi, '');
+  return head + BLOG_INDEX_SOCIAL_HEAD + '\n' + html.slice(headEnd);
+}
+
+/** Stream one request to Ghost and its response back, unchanged apart from hop-by-hop headers.
+ * For the /blog/ index HTML response, replace Ghost's default publication-cover OG/X tags. */
 export function proxyToGhost(req, res, config) {
   const { upstream } = config;
   const client = upstream.protocol === 'https:' ? https : http;
+  const pathname = new URL(req.url || '/', 'http://localhost').pathname;
+  const rewriteIndex = req.method === 'GET' && isBlogIndexPath(pathname);
+  const headersToSend = forwardedHeaders(req, upstream);
+  if (rewriteIndex) delete headersToSend['accept-encoding'];
   const upstreamReq = client.request({
     protocol: upstream.protocol, hostname: upstream.hostname.replace(/^\[|\]$/g, ''), port: upstream.port || (upstream.protocol === 'https:' ? 443 : 80),
-    method: req.method, path: req.url, headers: forwardedHeaders(req, upstream), timeout: 60_000,
+    method: req.method, path: req.url, headers: headersToSend, timeout: 60_000,
   }, upstreamRes => {
     const headers = {};
     for (const [key, value] of Object.entries(upstreamRes.headers)) if (!HOP_BY_HOP.has(key) || key === 'transfer-encoding') headers[key] = value;
     delete headers['transfer-encoding'];
     if (config.noindex) headers['x-robots-tag'] = 'noindex, nofollow';
+    const contentType = String(upstreamRes.headers['content-type'] || '').toLowerCase();
+    const contentEncoding = String(upstreamRes.headers['content-encoding'] || '').toLowerCase();
+    if (rewriteIndex && upstreamRes.statusCode === 200 && contentType.includes('text/html') && !contentEncoding) {
+      const chunks = [];
+      let bytes = 0;
+      upstreamRes.on('data', chunk => {
+        bytes += chunk.length;
+        if (bytes > 5_000_000) { upstreamReq.destroy(new Error('Blog index response too large')); return; }
+        chunks.push(chunk);
+      });
+      upstreamRes.on('end', () => {
+        if (res.writableEnded) return;
+        const body = Buffer.from(replaceBlogIndexSocialTags(Buffer.concat(chunks).toString('utf8')), 'utf8');
+        headers['content-length'] = String(body.length);
+        res.writeHead(200, headers);
+        res.end(body);
+      });
+      upstreamRes.on('error', () => res.destroy());
+      return;
+    }
     res.writeHead(upstreamRes.statusCode || 502, headers);
     upstreamRes.pipe(res);
     upstreamRes.on('error', () => res.destroy());

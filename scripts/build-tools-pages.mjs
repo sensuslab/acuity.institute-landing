@@ -20,6 +20,23 @@ await build({
 const { pages, renderPage, renderHomeChrome } = await import(pathToFileURL(cachedRenderer).href);
 const template = await fs.readFile(path.join(dist, 'index.html'), 'utf8');
 const escape = value => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+const SOCIAL_CARDS = {
+  '/tools/': {
+    ogImage: 'https://acuity.institute/social/acuity-tools-og-1200x630.png',
+    twitterImage: 'https://acuity.institute/social/acuity-tools-x-1200x600.png',
+    alt: 'Acuity Institute: Knowledge, in constellation. The Library is open now, with connected research tools coming soon, represented by four gold symbols around a luminous portal.',
+  },
+  '/skills/': {
+    ogImage: 'https://acuity.institute/social/acuity-skills-og-1200x630.png',
+    twitterImage: 'https://acuity.institute/social/acuity-skills-x-1200x600.png',
+    alt: 'Bring Acuity into your AI chat. Explore Library Librarian, Sacred Texts, Discovery, LumenNous, LumenHarmony and myAeon for study and practice.',
+  },
+  '/library/mcp/': {
+    ogImage: 'https://acuity.institute/social/acuity-library-mcp-og-1200x630.png',
+    twitterImage: 'https://acuity.institute/social/acuity-library-mcp-x-1200x600.png',
+    alt: 'The Library, in your AI chat. Ask about a passage, compare translations or find your next book. Free read-only Acuity Library MCP with source links and citations; no Acuity account needed.',
+  },
+};
 
 for (const page of pages) {
   const title = escape(page.title);
@@ -30,7 +47,22 @@ for (const page of pages) {
     .replace(/(<meta name="description" content=")[^"]*(")/, '$1' + description + '$2')
     .replace(/(<link rel="canonical" href=")[^"]*(")/, '$1' + canonical + '$2')
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '');
-  for (const [key, value] of Object.entries({ 'og:title': title, 'og:description': description, 'og:url': canonical, 'twitter:title': title, 'twitter:description': description })) {
+  const social = SOCIAL_CARDS[page.path];
+  const metaUpdates = {
+    'og:title': title,
+    'og:description': description,
+    'og:url': canonical,
+    'twitter:title': title,
+    'twitter:description': description,
+    ...(social ? {
+      'og:image': social.ogImage,
+      'og:image:secure_url': social.ogImage,
+      'og:image:alt': escape(social.alt),
+      'twitter:image': social.twitterImage,
+      'twitter:image:alt': escape(social.alt),
+    } : {}),
+  };
+  for (const [key, value] of Object.entries(metaUpdates)) {
     html = html.replace(new RegExp('(<meta (?:property|name)="' + key + '" content=")[^"]*(")'), '$1' + value + '$2');
   }
   const structured = { '@context': 'https://schema.org', '@type': 'WebPage', name: page.name, description: page.description, url: canonical, isPartOf: { '@type': 'WebSite', name: 'Acuity.Institute', url: 'https://acuity.institute/' } };
