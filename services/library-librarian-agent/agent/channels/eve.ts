@@ -1,7 +1,9 @@
 import crypto from 'node:crypto';
-import { eveChannel, localDev, type AuthFn } from 'eve/channels/eve';
+import { eveChannel } from 'eve/channels/eve';
+import { localDev, type AuthFn } from 'eve/channels/auth';
 
-const proxyServiceAuth: AuthFn = async ({ request }) => {
+// eve passes the Request itself to a custom AuthFn (see node_modules/eve/docs/guides/auth-and-route-protection.md).
+const proxyServiceAuth: AuthFn<Request> = async request => {
   const expected = (process.env.LIBRARIAN_AGENT_SECRET || '').trim();
   const provided = (request.headers.get('x-acuity-librarian-secret') || '').trim();
   if (!expected || !provided) return null;
@@ -11,7 +13,9 @@ const proxyServiceAuth: AuthFn = async ({ request }) => {
   if (!crypto.timingSafeEqual(a, b)) return null;
 
   return {
+    authenticator: 'acuity-landing-proxy',
     principalId: 'acuity-landing-proxy',
+    principalType: 'service',
     issuer: 'acuity.institute',
     attributes: {
       surface: 'library-web',
