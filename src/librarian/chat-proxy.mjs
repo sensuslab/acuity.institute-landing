@@ -197,7 +197,10 @@ export async function handleChatProxy(req, res, pathname) {
     const controller = new AbortController();
     req.on('close', () => controller.abort());
     try {
-      const upstream = await fetch(`${base}/eve/v1/session/${encodeURIComponent(sessionId)}/stream`, {
+      // Follow-up turns resume from the client's cursor so earlier turns are not replayed.
+      const startIndex = new URL(req.url || '/', 'http://localhost').searchParams.get('startIndex');
+      const cursor = startIndex !== null && /^\d{1,9}$/.test(startIndex) ? `?startIndex=${startIndex}` : '';
+      const upstream = await fetch(`${base}/eve/v1/session/${encodeURIComponent(sessionId)}/stream${cursor}`, {
         method: 'GET',
         headers: agentHeaders({ Accept: 'application/x-ndjson' }),
         signal: controller.signal,
