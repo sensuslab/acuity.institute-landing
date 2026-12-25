@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2026",
   "editionNote": "Open-access scholarly PDF edition (2026).",
-  "description": "A scholarly research monograph by Joy Bose (2026) titled \"Building Consciousness: Buddhism, Neuroscience, and the Design of Sentient Machines\", curated for Acuity.Institute's Wellbeing collection to supplement primary texts in health contemplative wellbeing.",
+  "description": "Joy Bose challenges computational theories of mind by arguing that genuine consciousness is a temporally integrated, embodied, affectively grounded, and self-organizing process beyond the reach of standard digital AI. Weaving together Buddhist philosophy of mind, affective neuroscience, and systems design, this 2026 monograph investigates what architectural principles would be required to understand or engineer sentient machines.",
   "rights": "Open-access scholarly edition published under CC-BY-NC-ND license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://zenodo.org/records/24286132/files/consciousness_book_v9_draft26.pdf",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 344
+  "pages": 344,
+  "shortDescription": "Joy Bose synthesizes Buddhist philosophy of mind and neuroscience to critique computational AI and examine embodied, self-organizing consciousness."
 }

@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2023",
   "editionNote": "Open-access scholarly PDF edition (2023).",
-  "description": "A scholarly research monograph by Paul Linjamaa (2023) titled \"The Nag Hammadi Codices and their Ancient Readers: Exploring Textual Materiality and Reading Practice\", curated for Acuity.Institute's Gnostic collection to supplement primary texts in scripture biblical patristics gnostic.",
+  "description": "Published by Cambridge University Press (2023), Paul Linjamaa investigates the material construction, scribal curation, and lived reading practices surrounding the fourth-century Coptic Nag Hammadi codices. Rather than treating these Gnostic and Hermetic tractates in isolation, the monograph reconstructs how late antique Egyptian monks and spiritual communities bound, circulated, and contemplated them.",
   "rights": "Open-access edition (Open Access (other-oa)) made publicly available by its original publisher or repository. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9B2AEA9141B7E747BA33277AE8D9D187/9781009441469AR.pdf/The_Nag_Hammadi_Codices_and_their_Ancient_Readers.pdf",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 282
+  "pages": 282,
+  "shortDescription": "Paul Linjamaa's 2023 Cambridge study examining the material history, scribal curation, and ancient reading practices of the Nag Hammadi codices."
 }

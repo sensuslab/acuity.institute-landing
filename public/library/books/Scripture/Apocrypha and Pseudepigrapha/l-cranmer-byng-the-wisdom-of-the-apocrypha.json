@@ -4,7 +4,7 @@
   "author": "L Cranmer-Byng, Lawrence, C. E. [Author of introduction, etc.], S. A Kapadia",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #77250 public-domain EPUB edition.",
-  "description": "A scholarly reference work by L Cranmer-Byng, Lawrence, C. E. [Author of introduction, etc.], S. A Kapadia titled \"The wisdom of the Apocrypha\", curated for Acuity.Institute's Apocrypha and Pseudepigrapha collection to supplement primary texts in scripture biblical patristics gnostic.",
+  "description": "Issued in the Wisdom of the East series edited by L. Cranmer-Byng and S. A. Kapadia with an introduction by C. E. Lawrence (Project Gutenberg eBook #77250), this anthology presents the Wisdom of Solomon and Ecclesiasticus (Sirach) from the biblical Apocrypha. Highlighting Hellenistic Jewish reflections on divine Wisdom, righteousness, and moral counsel, it offers an accessible literary gateway to deuterocanonical scripture.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/77250/pg77250.epub",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Wisdom of the East anthology presenting the Wisdom of Solomon and Ecclesiasticus with an introduction by C. E. Lawrence (Gutenberg #77250)."
 }

@@ -4,7 +4,7 @@
   "author": "W Sanday",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #10955 public-domain EPUB edition.",
-  "description": "A scholarly research monograph by W Sanday titled \"The Gospels in the Second Century An Examination of the Critical Part of a Work Entitled 'Supernatural Religion'\", curated for Acuity.Institute's General collection to supplement primary texts in anthropology archaeology linguistics.",
+  "description": "Oxford biblical scholar William Sanday's 1876 critical monograph (Project Gutenberg eBook #10955) systematically examines citations of the four canonical Gospels in second-century patristic authors—from Justin Martyr and Marcion to Tatian and Irenaeus—written as a scholarly rejoinder to Walter Richard Cassels's controversial anonymous treatise Supernatural Religion.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/10955/pg10955.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Oxford scholar William Sanday's 1876 textual-critical study examining second-century patristic witnesses to the four canonical Gospels."
 }

@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2026",
   "editionNote": "Open-access scholarly PDF edition (2026).",
-  "description": "A analytical study by Nina Ivanivna Bilokopytova (2026) titled \"From Islamic Mysticism to the Theory of Syntopotentialism. The Formation of a New Philosophy of Possibilities\", curated for Acuity.Institute's Sufism collection to supplement primary texts in esoteric sufism islam.",
+  "description": "Nina Ivanivna Bilokopytova's 2026 monograph bridges classical Islamic mysticism and contemporary complexity theory, cognitive science, and philosophy of science to articulate a framework she terms syntopotentialism. Tracing how Sufi ontologies of divine unfolding and latent possibility resonate with modern theories of emergence and consciousness, the book proposes a twenty-first-century philosophy of human and cosmic potential.",
   "rights": "Open-access edition (Open Access (bronze)) made publicly available by its original publisher or repository. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://doi.org/10.46299/979-8-90553-922-0",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 146
+  "pages": 146,
+  "shortDescription": "Nina Ivanivna Bilokopytova's 2026 philosophical study linking classical Islamic mysticism with complexity theory and a new ontology of possibility."
 }

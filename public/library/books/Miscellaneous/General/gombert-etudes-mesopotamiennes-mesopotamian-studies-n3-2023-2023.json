@@ -5,7 +5,7 @@
   "language": "French and English",
   "period": "2023",
   "editionNote": "Open-access scholarly PDF edition (2023).",
-  "description": "A scholarly research monograph by Gombert, Bruno, Damien Agut‐Labordère (2023) titled \"Études Mésopotamiennes – Mesopotamian Studies N°3 – 2023\", curated for Acuity.Institute's General collection to supplement primary texts in sacred texts ancient near east egypt.",
+  "description": "Edited by Bruno Gombert and Damien Agut-Labordère with contributions including Christine Kepinski (2023), this third issue of Études Mésopotamiennes – Mesopotamian Studies explores the cultural, political, and religious imprint of empires across the ancient Near East. Bilingual French and English articles analyze Mesopotamian statecraft, scribal culture, urban traditions, and imperial ideology.",
   "rights": "Open-access edition (Open Access (other-oa)) made publicly available by its original publisher or repository. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://hal.science/hal-04199074/document",
   "tags": [
@@ -25,5 +25,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 14
+  "pages": 14,
+  "shortDescription": "Third volume of Études Mésopotamiennes (2023) examining the cultural, scribal, and political imprint of empires in the ancient Near East."
 }

@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2016",
   "editionNote": "Open-access scholarly PDF edition (2016).",
-  "description": "A analytical study by Carl W. Ernst (2016) titled \"Refractions of Islam in India\", curated for Acuity.Institute's Sufism collection to supplement primary texts in esoteric sufism islam.",
+  "description": "Carl W. Ernst's 2016 volume Refractions of Islam in India: Situating Sufism and Yoga collects landmark essays investigating the centuries-long intellectual and contemplative encounter between Islamic mysticism and Indian yogic traditions. Drawing on Persian, Arabic, and South Asian manuscripts, Ernst examines Sufi translations of hatha yoga, shrines, colonial historiography, and interreligious exchange.",
   "rights": "Open-access scholarly edition published under CC-BY license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://zenodo.org/records/6349243/files/Ernst%202016.pdf",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 515
+  "pages": 515,
+  "shortDescription": "Carl W. Ernst's 2016 collection examining the historical encounter between Sufism, Persianate literary culture, and Indian yoga traditions."
 }

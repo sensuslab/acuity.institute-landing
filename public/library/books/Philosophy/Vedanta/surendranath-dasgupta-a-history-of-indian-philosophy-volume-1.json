@@ -4,7 +4,7 @@
   "author": "Surendranath Dasgupta",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #12956 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Surendranath Dasgupta titled \"A History of Indian Philosophy, Volume 1\", curated for Acuity.Institute's Vedanta collection to supplement primary texts in philosophy eastern comparative modern.",
+  "description": "First published by Cambridge University Press in 1922 (Project Gutenberg eBook #12956), Volume 1 of Surendranath Dasgupta's comprehensive History of Indian Philosophy surveys the Vedas, Brāhmaṇas, Upaniṣads, early Buddhism, Jainism, and the six orthodox darśanas—Sāṃkhya, Yoga, Nyāya, Vaiśeṣika, Pūrva Mīmāṃsā, and Śaṅkara's Vedānta—grounded directly in primary Sanskrit sources.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/12956/pg12956.epub",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Volume 1 of Surendranath Dasgupta's Cambridge History of Indian Philosophy, surveying the Vedas, Upaniṣads, Buddhism, Jainism, and the six darśanas."
 }

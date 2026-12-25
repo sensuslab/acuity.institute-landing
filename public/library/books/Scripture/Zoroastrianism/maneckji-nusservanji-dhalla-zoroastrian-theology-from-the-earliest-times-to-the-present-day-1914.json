@@ -5,7 +5,7 @@
   "language": "English",
   "period": "1914",
   "editionNote": "Internet Archive digitized public-domain EPUB (1914 print edition).",
-  "description": "A scholarly reference work by Maneckji Nusservanji Dhalla (1914) titled \"Zoroastrian theology from the earliest times to the present day\", curated for Acuity.Institute's Zoroastrianism collection to supplement primary texts in scripture eastern religions.",
+  "description": "Written by Parsi High Priest and Columbia-trained Iranologist Dastur Maneckji Nusservanji Dhalla (1914), Zoroastrian Theology traces three millennia of Mazdean religious thought from Zarathushtra's Gāthās and the Younger Avesta through the Achaemenid, Sasanian Pahlavi, and modern Parsi eras—combining insider priestly devotion with rigorous historical-critical scholarship.",
   "rights": "Public domain edition (Public Domain (published 1914, pre-1930, Internet Archive)) sourced from Internet Archive. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/zoroastriantheol00dhaluoft/zoroastriantheol00dhaluoft.epub",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Parsi High Priest Maneckji Nusservanji Dhalla's landmark 1914 history of Zoroastrian theology from Zarathushtra's Gāthās to the modern era."
 }

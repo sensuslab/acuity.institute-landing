@@ -4,7 +4,7 @@
   "author": "J. Murray Mitchell, Muir, William, Sir",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #16996 public-domain EPUB edition.",
-  "description": "A scholarly reference work by J. Murray Mitchell, Muir, William, Sir titled \"Two old faiths\", curated for Acuity.Institute's Hinduism collection to supplement primary texts in scripture eastern religions.",
+  "description": "Co-authored by J. Murray Mitchell and Sir William Muir (Project Gutenberg eBook #16996), Two Old Faiths pairs two nineteenth-century introductory essays surveying the historical origins, sacred scriptures, doctrines, and social institutions of Hinduism and Islam. Written for Western general readers of the Chautauqua literary circle, it reflects Victorian comparative-religion perspectives on South Asian and Islamic heritage.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/16996/pg16996.epub",
   "tags": [
@@ -21,5 +21,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "J. Murray Mitchell and Sir William Muir's paired nineteenth-century introductory essays surveying the scriptures, beliefs, and histories of Hinduism and Islam."
 }

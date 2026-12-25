@@ -5,7 +5,7 @@
   "language": "English",
   "period": "1871",
   "editionNote": "Internet Archive digitized public-domain EPUB (1871 print edition).",
-  "description": "A scholarly reference work by George Smith (1871) titled \"History of Assurbanipal, translated from the cuneiform inscriptions\", curated for Acuity.Institute's General collection to supplement primary texts in sacred texts ancient near east egypt.",
+  "description": "Pioneering British Assyriologist George Smith's landmark 1871 volume presents the cuneiform texts, interlinear transliterations, and English translations of the royal annals of King Assurbanipal of Assyria (r. 669–631 BCE). Drawn from the clay cylinders of Nineveh in the British Museum, it chronicles military campaigns in Egypt, Elam, and Babylon alongside the king's famous library and temple restorations.",
   "rights": "Public domain edition (Public Domain (published 1871, pre-1930, Internet Archive)) sourced from Internet Archive. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/cu31924026807226/cu31924026807226.epub",
   "tags": [
@@ -25,5 +25,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Assyriologist George Smith's 1871 cuneiform edition and English translation of the royal annals of Assyrian king Assurbanipal from Nineveh."
 }

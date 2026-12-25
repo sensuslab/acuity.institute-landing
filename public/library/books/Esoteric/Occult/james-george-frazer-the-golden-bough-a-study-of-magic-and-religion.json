@@ -4,7 +4,7 @@
   "author": "James George Frazer",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #3623 public-domain EPUB edition.",
-  "description": "A analytical study by James George Frazer titled \"The Golden Bough: A Study of Magic and Religion\", curated for Acuity.Institute's Occult collection to supplement primary texts in esoteric occult theosophy.",
+  "description": "Sir James George Frazer's abridged 1922 classic The Golden Bough (Project Gutenberg eBook #3623) distills his sweeping comparative study of magic, taboo, sacred kingship, dying-and-reviving vegetation gods, and fertility rites across ancient Mediterranean and global indigenous traditions. Opening with the mysterious Priest of Nemi, it profoundly influenced twentieth-century anthropology, literature, and religious studies.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/3623/pg3623.epub",
   "tags": [
@@ -21,5 +21,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Sir James Frazer's landmark comparative study of magic, taboo, sacred kingship, and dying-and-rising vegetation myths across world traditions."
 }

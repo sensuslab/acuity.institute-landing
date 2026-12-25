@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2020",
   "editionNote": "Open-access scholarly PDF edition (2020).",
-  "description": "A analytical study by A. I. Samoilenko, Svitlana Viktorivna Osadcha, Ольга Вадимівна Оганезова-Григоренко (2020) titled \"MUSICOLOGICAL DISCOURSE AND PROBLEMS OF CONTEMPORARY SEMIOLOGY\", curated for Acuity.Institute's General collection to supplement primary texts in aesthetics music symbolism.",
+  "description": "Published in 2020 by Liha-Pres (Lviv-Toruń), this collective monograph edited by A. I. Samoilenko, Svitlana Osadcha, and Olha Ohanezova-Hryhorenko examines contemporary semiological approaches within Ukrainian and European musicology. The studies investigate musical sign systems, narrative meaning, interpretive discourse, and cultural codes across classical and modern compositions.",
   "rights": "Open-access edition (Open Access (gold)) made publicly available by its original publisher or repository. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://catalog.liha-pres.eu/index.php/liha-pres/catalog/download/104/1214/2722-1",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 144
+  "pages": 144,
+  "shortDescription": "2020 collective monograph edited by A. I. Samoilenko examining musical sign systems, interpretive discourse, and contemporary musicological semiology."
 }

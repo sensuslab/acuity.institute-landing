@@ -4,7 +4,7 @@
   "author": "F. Max Müller",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #24686 public-domain EPUB edition.",
-  "description": "A scholarly reference work by F. Max Müller titled \"Chips from a German Workshop, Volume 1 Essays on the Science of Religion\", curated for Acuity.Institute's General collection to supplement primary texts in sacred texts mythology comparative.",
+  "description": "Volume 1 of F. Max Müller's Chips from a German Workshop (Project Gutenberg eBook #24686) gathers foundational essays on the comparative science of religion, Vedic hymns, Zoroastrianism, Buddhism, Confucianism, and Semitic monotheism. Championing philological study of world scriptures as an essential branch of human history, Müller helped establish comparative religious studies as a modern academic discipline.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/24686/pg24686.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Volume 1 of F. Max Müller's essays on the comparative science of religion, exploring the Vedas, Zoroastrianism, Buddhism, and world scriptures."
 }

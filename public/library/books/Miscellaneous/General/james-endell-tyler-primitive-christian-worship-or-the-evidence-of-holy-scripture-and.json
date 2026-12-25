@@ -4,7 +4,7 @@
   "author": "James Endell Tyler",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #14072 public-domain EPUB edition.",
-  "description": "A scholarly research monograph by James Endell Tyler titled \"Primitive Christian Worship Or, The Evidence of Holy Scripture and the Church, Against the Invocation of Saints and Angels, and the Blessed Virgin Mary\", curated for Acuity.Institute's General collection to supplement primary texts in anthropology archaeology linguistics.",
+  "description": "Anglican clergyman and patristic researcher James Endell Tyler's 1840 historical treatise (Project Gutenberg eBook #14072) examines New Testament scripture and early Church Fathers of the first five centuries regarding prayer, liturgy, and the invocation of saints, angels, and the Virgin Mary. Written from a nineteenth-century Protestant historical-critical perspective, it compiles extensive patristic citations.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/14072/pg14072.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "James Endell Tyler's 1840 patristic study examining early Christian worship and the historical development of the invocation of saints and angels."
 }

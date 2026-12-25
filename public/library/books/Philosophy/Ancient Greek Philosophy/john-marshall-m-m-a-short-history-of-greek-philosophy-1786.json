@@ -5,7 +5,7 @@
   "language": "English",
   "period": "1786",
   "editionNote": "Internet Archive digitized public-domain PDF (1786 print edition).",
-  "description": "A scholarly reference work by John Marshall.M.M.,Oxon.,Ll (1786) titled \"A Short History Of Greek Philosophy\", curated for Acuity.Institute's Ancient Greek Philosophy collection to supplement primary texts in philosophy neoplatonism classical.",
+  "description": "John Marshall's concise historical survey of ancient Greek philosophy traces the development of Hellenic inquiry from the Ionian natural philosophers, Pythagoreans, and Eleatics through Socrates, Plato, Aristotle, and the Stoic and Epicurean schools. Written for students and general readers, this digitized Internet Archive edition offers a clear chronological guide to classical metaphysics and ethics.",
   "rights": "Public domain edition (Public Domain (published 1786, pre-1930, Internet Archive)) sourced from Internet Archive. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/AShortHistoryOfGreekPhilosophy/AShortHistoryOfGreekPhilosophy.pdf",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 253
+  "pages": 253,
+  "shortDescription": "John Marshall's concise chronological history of ancient Greek philosophy from the Pre-Socratics through Plato, Aristotle, and the Hellenistic schools."
 }

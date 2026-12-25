@@ -4,7 +4,7 @@
   "author": "Ernest M Bowden, Arnold, Edwin, Sir [Author of introduction, etc.], E Haldeman-Julius",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #18223 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Ernest M Bowden, Arnold, Edwin, Sir [Author of introduction, etc.], E Haldeman-Julius titled \"The Essence of Buddhism\", curated for Acuity.Institute's Buddhism collection to supplement primary texts in scripture eastern religions.",
+  "description": "Compiled by Ernest M. Bowden with an introduction by Sir Edwin Arnold (Project Gutenberg eBook #18223), The Essence of Buddhism arranges brief aphorisms and ethical sayings drawn from the Pali Canon, Dhammapada, and classical Buddhist scriptures into a daily calendar of contemplative reflection. Designed for Western readers encountering Buddhist thought, it highlights compassion, mindfulness, non-attachment, and moral clarity.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/18223/pg18223.epub",
   "tags": [
@@ -21,5 +21,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Ernest M. Bowden's daily anthology of Buddhist aphorisms and ethical sayings from classical scriptures, introduced by Sir Edwin Arnold."
 }

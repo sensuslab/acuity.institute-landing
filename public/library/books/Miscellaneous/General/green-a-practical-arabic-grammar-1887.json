@@ -5,7 +5,7 @@
   "language": "English",
   "period": "1887",
   "editionNote": "Internet Archive digitized public-domain PDF (1887 print edition).",
-  "description": "A scholarly reference work by Green, Arthur Octavius, 1847- (1887) titled \"A practical Arabic grammar\", curated for Acuity.Institute's General collection to supplement primary texts in sacred languages lexicons.",
+  "description": "Compiled by Colonel Arthur Octavius Green (1887), A Practical Arabic Grammar (Part II) offers a structured nineteenth-century manual for English-speaking learners mastering written and spoken Arabic. Featuring graded reading selections, classical and modern Arabic stories, proverbs, vocabulary, and grammatical keys, it bridges formal grammar with idiomatic comprehension.",
   "rights": "Public domain edition (Public Domain (published 1887, pre-1930, Internet Archive)) sourced from Internet Archive. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/pt2practicalarab00greeuoft/pt2practicalarab00greeuoft.pdf",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 300
+  "pages": 300,
+  "shortDescription": "Colonel Arthur O. Green's 1887 practical Arabic grammar featuring graded readings, Arabic stories, vocabulary, and grammatical exercises."
 }

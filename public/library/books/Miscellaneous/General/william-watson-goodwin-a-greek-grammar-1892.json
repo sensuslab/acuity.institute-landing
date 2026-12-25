@@ -5,7 +5,7 @@
   "language": "English",
   "period": "1892",
   "editionNote": "Internet Archive digitized public-domain EPUB (1892 print edition).",
-  "description": "A scholarly reference work by William Watson Goodwin (1892) titled \"A Greek grammar\", curated for Acuity.Institute's General collection to supplement primary texts in sacred languages lexicons.",
+  "description": "Harvard classicist William Watson Goodwin's widely used 1892 revised Greek Grammar presents a clear, systematic reference to Ancient Greek inflection, word formation, and syntax, celebrated especially for its lucid analysis of Greek moods and tenses. Designed for university students reading Attic prose and Homeric poetry, it stood alongside Smyth as a pillar of American Greek studies.",
   "rights": "Public domain edition (Public Domain (published 1892, pre-1930, Internet Archive)) sourced from Internet Archive. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/greekgrammar00gooduoft/greekgrammar00gooduoft.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Harvard scholar William Watson Goodwin's classic 1892 Ancient Greek reference grammar, renowned for its clear exposition of moods and tenses."
 }

@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2026",
   "editionNote": "Open-access scholarly PDF edition (2026).",
-  "description": "A analytical study by Andrea Zanella (2026) titled \"Museology and Museography of musical instruments\", curated for Acuity.Institute's General collection to supplement primary texts in aesthetics music symbolism.",
+  "description": "Edited by Andrea Zanella and produced under a European Union NextGenerationEU research initiative (2026), this scholarly volume examines the curation, conservation, acoustic documentation, and exhibition design of historical musical instruments. Contributions address organology, digital archiving, and museum display practices that preserve both the material craft and sonic heritage of musical collections.",
   "rights": "Open-access edition (Open Access (other-oa)) made publicly available by its original publisher or repository. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.biblionedizioni.it/wp-content/uploads/2026/05/Zanella_MuseologyMuseography_eBook_light.pdf",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 282
+  "pages": 282,
+  "shortDescription": "Edited 2026 volume by Andrea Zanella exploring the curation, conservation, organology, and exhibition design of historical musical instruments."
 }

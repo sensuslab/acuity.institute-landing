@@ -4,7 +4,7 @@
   "author": "Mercer, John Edward, 1857?-1922",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #18539 public-domain EPUB edition.",
-  "description": "A analytical study by Mercer, John Edward, 1857?-1922 titled \"Nature Mysticism\", curated for Acuity.Institute's Christian Mysticism collection to supplement primary texts in esoteric christian mysticism.",
+  "description": "Anglican Bishop John Edward Mercer's 1913 treatise Nature Mysticism (Project Gutenberg eBook #18539) explores how contemplative awe before the natural world—mountains, forests, skies, and living forms—mediates spiritual consciousness across poetry, philosophy, and religion. Distinguishing pantheistic absorption from sacramental perception, Mercer examines nature mysticism as a vital bridge between empirical science and religious wonder.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/18539/pg18539.epub",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Bishop John Edward Mercer's 1913 study exploring contemplative encounters with the natural world across religion, poetry, and philosophy."
 }

@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2012",
   "editionNote": "Open-access scholarly PDF edition (2012).",
-  "description": "A analytical study by Morny Joy (2012) titled \"After Appropriation: Explorations in Intercultural Philosophy and Religion\", curated for Acuity.Institute's Medieval Jewish Philosophy collection to supplement primary texts in philosophy eastern comparative modern.",
+  "description": "Edited by Morny Joy and published open-access by the University of Calgary Press (2012), After Appropriation gathers international philosophers and religious studies scholars grappling with the ethics and methodology of cross-cultural comparison. Moving beyond colonial appropriation, essays examine dialogue among Western, Indian, East Asian, and indigenous philosophical traditions.",
   "rights": "Open-access scholarly edition published under CC-BY-NC-ND license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://ucalgary.scholaris.ca/bitstreams/94990dcb-6baa-4f23-933a-e3a330b370b1/download",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 331
+  "pages": 331,
+  "shortDescription": "2012 University of Calgary Press volume edited by Morny Joy examining ethical cross-cultural dialogue in intercultural philosophy and religion."
 }

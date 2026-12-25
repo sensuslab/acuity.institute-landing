@@ -5,7 +5,7 @@
   "translator": "Thomas Taylor",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #63300 public-domain EPUB edition.",
-  "description": "A scholarly reference work by 250?-330? Iamblichus titled \"Iamblichus' Life of Pythagoras, or Pythagoric Life Accompanied by Fragments of the Ethical Writings of certain Pythagoreans in the Doric dialect; and a collection of Pythagoric Sen\", curated for Acuity.Institute's Neoplatonism collection to supplement primary texts in philosophy neoplatonism classical.",
+  "description": "Translated by pioneering English Neoplatonist Thomas Taylor (Project Gutenberg eBook #63300), fourth-century Syrian philosopher Iamblichus's On the Pythagorean Life portrays Pythagoras as a divine sage who united mathematics, musical harmony, contemplative austerity, and communal ethics. Accompanied by Doric ethical fragments and Pythagorean maxims, it is a primary classical source on ancient Pythagoreanism.",
   "rights": "Public domain edition distributed via Project Gutenberg. Translation credit: Thomas Taylor. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/63300/pg63300.epub",
   "tags": [
@@ -21,5 +21,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Thomas Taylor's translation of Iamblichus's Life of Pythagoras alongside Doric Pythagorean ethical fragments and ancient contemplative maxims."
 }
