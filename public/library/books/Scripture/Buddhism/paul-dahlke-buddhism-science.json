@@ -5,7 +5,7 @@
   "translator": "Bhikkhu Sīlāchāra",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #77146 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Paul Dahlke titled \"Buddhism & science\", curated for Acuity.Institute's Buddhism collection to supplement primary texts in scripture eastern religions.",
+  "description": "German physician and Buddhist thinker Paul Dahlke's Buddhism & Science, translated by Bhikkhu Sīlāchāra (Project Gutenberg eBook #77146), investigates the philosophical relationship between early Theravāda Buddhist thought and modern natural science. Examining causality, kamma, consciousness, and the limits of materialism, Dahlke argues that Buddhism offers a disciplined empirical path complementary to scientific inquiry.",
   "rights": "Public domain edition distributed via Project Gutenberg. Translation credit: Bhikkhu Sīlāchāra. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/77146/pg77146.epub",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Paul Dahlke's philosophical comparison of Theravāda Buddhism and modern science, translated by Bhikkhu Sīlāchāra, examining causality and mind."
 }

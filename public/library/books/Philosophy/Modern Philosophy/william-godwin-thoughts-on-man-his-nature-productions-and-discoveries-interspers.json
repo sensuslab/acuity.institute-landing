@@ -4,7 +4,7 @@
   "author": "William Godwin",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #743 public-domain EPUB edition.",
-  "description": "A analytical study by William Godwin titled \"Thoughts on Man, His Nature, Productions and Discoveries Interspersed with Some Particulars Respecting the Author\", curated for Acuity.Institute's Modern Philosophy collection to supplement primary texts in consciousness cognitive science.",
+  "description": "Published in 1831 as the late philosophical reflections of English political thinker William Godwin (Project Gutenberg eBook #743), Thoughts on Man collects twenty-three candid essays on human equality, intellectual talent, imagination, education, moral responsibility, and free will, interspersed with personal reminiscences of his long literary and radical career.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/743/pg743.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "William Godwin's 1831 essays reflecting on human nature, equality, talent, education, free will, and moral responsibility."
 }

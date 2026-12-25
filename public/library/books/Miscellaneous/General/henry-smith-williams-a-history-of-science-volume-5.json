@@ -4,7 +4,7 @@
   "author": "Henry Smith Williams, Edward Huntington Williams",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #30495 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Henry Smith Williams, Edward Huntington Williams titled \"A History of Science — Volume 5\", curated for Acuity.Institute's General collection to supplement primary texts in history of science sacred geometry.",
+  "description": "Concluding their five-volume survey (Project Gutenberg eBook #30495), Henry Smith Williams and Edward Huntington Williams examine late nineteenth- and early twentieth-century frontiers including low-temperature physics at the Royal Institution, radioactivity, wireless telegraphy, modern medicine, and the philosophical implications of contemporary science.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/30495/pg30495.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Volume 5 of Henry Smith Williams's History of Science, exploring late nineteenth-century physics, radioactivity, wireless technology, and modern medicine."
 }

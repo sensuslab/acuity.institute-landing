@@ -6,7 +6,7 @@
   "language": "English",
   "period": "1926",
   "editionNote": "Internet Archive digitized public-domain EPUB (1926 print edition).",
-  "description": "A scholarly reference work by Alfred North Whitehead (1926) titled \"Science and the modern world\", curated for Acuity.Institute's Process Philosophy collection to supplement primary texts in philosophy eastern comparative modern.",
+  "description": "Based on his 1925 Lowell Lectures at Harvard (1926 edition), mathematician and philosopher Alfred North Whitehead's Science and the Modern World traces how seventeenth-century mechanistic physics shaped modern culture while demonstrating how relativity and quantum theory overturn static materialism. Introducing his 'philosophy of organism,' Whitehead laid the foundation for twentieth-century process philosophy.",
   "rights": "Public domain edition (Public Domain (published 1926, pre-1930, Internet Archive)) sourced from Internet Archive. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/b29978531/b29978531.epub",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Alfred North Whitehead's landmark 1926 critique of scientific materialism, introducing his relational 'philosophy of organism' and process metaphysics."
 }

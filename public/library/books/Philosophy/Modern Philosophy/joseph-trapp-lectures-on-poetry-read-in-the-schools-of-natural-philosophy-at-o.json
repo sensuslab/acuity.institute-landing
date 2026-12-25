@@ -4,7 +4,7 @@
   "author": "Joseph Trapp",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #45420 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Joseph Trapp titled \"Lectures on Poetry Read in the Schools of Natural Philosophy at Oxford\", curated for Acuity.Institute's Modern Philosophy collection to supplement primary texts in history of science sacred geometry.",
+  "description": "Delivered at Oxford by Joseph Trapp, the university's first Professor of Poetry (1708–1718), and translated from Latin into English in 1742 (Project Gutenberg eBook #45420), these neoclassical lectures analyze the nature, dignity, genres, and rhetorical principles of epic, tragic, lyric, pastoral, and didactic verse, establishing early eighteenth-century British literary criticism.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/45420/pg45420.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Oxford's first Professor of Poetry Joseph Trapp's neoclassical lectures examining the nature, genres, and rhetorical art of classical and modern verse."
 }

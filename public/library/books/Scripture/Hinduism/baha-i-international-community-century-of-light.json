@@ -4,7 +4,7 @@
   "author": "Bahá'í International Community",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #19267 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Bahá'í International Community titled \"Century of Light\", curated for Acuity.Institute's Hinduism collection to supplement primary texts in scripture eastern religions.",
+  "description": "Commissioned by the Universal House of Justice and published in 2001 (Project Gutenberg eBook #19267), Century of Light reviews the dramatic social, political, and spiritual upheavals of the twentieth century from a Bahá'í historical perspective. Tracing the simultaneous collapse of old imperial orders and the global expansion of the Bahá'í community, it reflects on humanity's movement toward planetary unity.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/19267/pg19267.epub",
   "tags": [
@@ -21,5 +21,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "2001 Bahá'í International Community study interpreting twentieth-century global history and the worldwide growth of the Bahá'í Faith."
 }

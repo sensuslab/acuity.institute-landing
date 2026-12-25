@@ -4,7 +4,7 @@
   "author": "Francis Bacon, Henry Morley",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #5500 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Francis Bacon, Henry Morley titled \"The Advancement of Learning\", curated for Acuity.Institute's Modern Philosophy collection to supplement primary texts in ethics logic wisdom civics.",
+  "description": "Edited with an introduction by Henry Morley (Project Gutenberg eBook #5500), Sir Francis Bacon's 1605 manifesto The Advancement of Learning surveys the entire landscape of human knowledge, defends empirical inquiry against scholastic stagnation, and maps the divisions of history, poetry, and philosophy. Dedicated to King James I, it laid the philosophical blueprint for modern experimental science.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/5500/pg5500.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Sir Francis Bacon's 1605 philosophical manifesto (edited by Henry Morley) mapping all branches of human knowledge and championing empirical science."
 }

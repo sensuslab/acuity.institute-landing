@@ -14,5 +14,6 @@
   ],
   "accent": "sage",
   "sourceUrl": "https://ebible.org/bible/details.php?id=eng-web",
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "The full World English Bible Classic, a modern American English translation including the Apocrypha and Deuterocanon."
 }

@@ -6,7 +6,7 @@
   "language": "English",
   "period": "1854",
   "editionNote": "Internet Archive digitized public-domain EPUB (1854 print edition).",
-  "description": "A scholarly reference work by George Boole (1854) titled \"An investigation of the laws of thought [microform]\", curated for Acuity.Institute's Rationalism collection to supplement primary texts in ethics logic wisdom civics.",
+  "description": "English mathematician George Boole's revolutionary 1854 treatise An Investigation of the Laws of Thought formalized human deductive reasoning and probability theory as an algebraic calculus of classes and propositions. Creating what is now universally known as Boolean algebra, Boole laid the mathematical bedrock for symbolic logic, digital circuits, and modern computer science.",
   "rights": "Public domain edition (Public Domain (published 1854, pre-1930, Internet Archive)) sourced from Internet Archive. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/investigationofl00boolrich/investigationofl00boolrich.epub",
   "tags": [
@@ -25,5 +25,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "George Boole's foundational 1854 treatise introducing Boolean algebra to formalize deductive logic and probability—the mathematical root of computing."
 }

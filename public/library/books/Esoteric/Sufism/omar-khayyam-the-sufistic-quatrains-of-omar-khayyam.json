@@ -5,7 +5,7 @@
   "translator": "Edward FitzGerald, J Nicolas, E. H Whinfield",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #38511 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Omar Khayyam, Edward [Commentator] Heron-Allen, Arnot, Robert, 1860- titled \"The Sufistic Quatrains of Omar Khayyam\", curated for Acuity.Institute's Sufism collection to supplement primary texts in esoteric sufism islam.",
+  "description": "Compiled with commentary by Edward Heron-Allen and Robert Arnot (Project Gutenberg eBook #38511), this comparative anthology presents the Rubáiyát of Omar Khayyám across three major nineteenth-century renderings—Edward FitzGerald, E. H. Whinfield, and J. B. Nicolas—inviting readers to weigh literal, philosophical, and Sufi-allegorical readings of the medieval Persian poet-astronomer.",
   "rights": "Public domain edition distributed via Project Gutenberg. Translation credit: Edward FitzGerald, J Nicolas, E. H Whinfield. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/38511/pg38511.epub",
   "tags": [
@@ -21,5 +21,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Comparative edition (Gutenberg #38511) pairing FitzGerald, Whinfield, and Nicolas translations of Omar Khayyám's quatrains with Heron-Allen's notes."
 }

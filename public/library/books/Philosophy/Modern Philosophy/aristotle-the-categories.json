@@ -5,7 +5,7 @@
   "translator": "E. M Edghill",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #2412 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Aristotle titled \"The Categories\", curated for Acuity.Institute's Modern Philosophy collection to supplement primary texts in ethics logic wisdom civics.",
+  "description": "Translated by E. M. Edghill (Project Gutenberg eBook #2412), Aristotle's Categories opens the Organon by classifying everything that can be spoken of into ten fundamental kinds of being—beginning with primary and secondary substance, followed by quantity, quality, relation, place, time, position, state, action, and affection. Its distinctions shaped medieval scholasticism and Western logic for centuries.",
   "rights": "Public domain edition distributed via Project Gutenberg. Translation credit: E. M Edghill. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/2412/pg2412.epub",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "E. M. Edghill's translation of Aristotle's Categories, establishing the ten foundational classes of being and substance at the opening of the Organon."
 }

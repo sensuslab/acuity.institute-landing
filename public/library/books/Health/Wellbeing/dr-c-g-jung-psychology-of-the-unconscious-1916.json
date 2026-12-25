@@ -5,7 +5,7 @@
   "language": "English",
   "period": "1916",
   "editionNote": "Internet Archive digitized public-domain EPUB (1916 print edition).",
-  "description": "A analytical study by DR. C. G. JUNG (1916) titled \"PSYCHOLOGY OF THE UNCONSCIOUS\", curated for Acuity.Institute's Wellbeing collection to supplement primary texts in consciousness cognitive science.",
+  "description": "Carl Gustav Jung's pivotal 1916 English edition of Wandlungen und Symbole der Libido (Psychology of the Unconscious) marks his decisive intellectual departure from Freudian orthodoxy. Through comparative analysis of dreams, fantasies, and ancient solar and hero myths, Jung redefines libido as broad psychic energy and introduces archetypal patterns of the collective unconscious.",
   "rights": "Public domain edition (Public Domain (published 1916, pre-1930, Internet Archive)) sourced from Internet Archive. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/psychologyuncon00junggoog/psychologyuncon00junggoog.epub",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "C. G. Jung's landmark 1916 study of libido, dream imagery, and world mythology that launched analytical psychology and collective-unconscious theory."
 }

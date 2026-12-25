@@ -6,7 +6,7 @@
   "language": "English",
   "period": "1824",
   "editionNote": "Internet Archive digitized public-domain EPUB (1824 print edition).",
-  "description": "A analytical study by Harris, Thaddeus Mason, Chiswick Press (1824) titled \"The natural history of the Bible\", curated for Acuity.Institute's General collection to supplement primary texts in ecology systems nature.",
+  "description": "Thaddeus Mason Harris's 1824 Chiswick Press compendium The Natural History of the Bible offers an alphabetical descriptive dictionary of every quadruped, bird, fish, reptile, insect, tree, plant, flower, and mineral mentioned in the Old and New Testaments. Synthesizing early nineteenth-century botany, zoology, and Near Eastern travel accounts, it clarifies the natural world behind biblical imagery.",
   "rights": "Public domain edition (Public Domain (published 1824, pre-1930, Internet Archive)) sourced from Internet Archive. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/naturalhistoryof00harriala/naturalhistoryof00harriala.epub",
   "tags": [
@@ -25,5 +25,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Thaddeus Mason Harris's 1824 descriptive encyclopedia of the animals, plants, trees, and minerals referenced throughout the Bible."
 }

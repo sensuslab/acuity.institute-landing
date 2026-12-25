@@ -4,7 +4,7 @@
   "author": "Frances Reynolds, James L. [Commentator] Clifford",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #13485 public-domain EPUB edition.",
-  "description": "A analytical study by Frances Reynolds, James L. [Commentator] Clifford titled \"An Enquiry Concerning the Principles of Taste, and of the Origin of our Ideas of Beauty, etc\", curated for Acuity.Institute's Modern Philosophy collection to supplement primary texts in aesthetics music symbolism.",
+  "description": "Written in 1785 by painter Frances Reynolds—sister of Sir Joshua Reynolds and friend of Samuel Johnson—and edited with an introduction by James L. Clifford (Project Gutenberg eBook #13485), this rare eighteenth-century aesthetic essay investigates the psychological origins of taste, grace, and beauty, linking visual harmony to moral sensibility and intellectual refinement.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/13485/pg13485.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Frances Reynolds's 1785 treatise (introduced by James L. Clifford) exploring the psychological origins of aesthetic taste, grace, and moral beauty."
 }

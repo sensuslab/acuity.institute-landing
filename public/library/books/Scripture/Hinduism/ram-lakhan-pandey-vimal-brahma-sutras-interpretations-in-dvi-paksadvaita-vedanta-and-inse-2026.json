@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2026",
   "editionNote": "Open-access scholarly PDF edition (2026).",
-  "description": "A analytical study by Ram Lakhan Pandey Vimal (2026) titled \"Brahma Sūtras: Interpretations in Dvi-Pakṣādvaita Vedānta (द्विपक्षाद्वैत वेदान्त) and Inseparable-Complementary-Reflective Dual-Aspect Monism, Challenges, Resolutions, and Compari\", curated for Acuity.Institute's Hinduism collection to supplement primary texts in scripture eastern religions.",
+  "description": "Ram Lakhan Pandey Vimal examines Brahma Sūtras 3.4.1–17 through the framework of Dvi-Pakṣādvaita Vedānta and Inseparable-Complementary-Reflective Dual-Aspect Monism. Offering verse-by-verse interpretations, philosophical challenges, and comparative resolutions across classical Vedāntic schools and contemporary consciousness studies, this 2026 monograph bridges Indian metaphysical exegesis with dual-aspect philosophy of mind.",
   "rights": "Open-access scholarly edition published under CC-BY license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://zenodo.org/records/20630833/files/2026-Vimal-Brahma_S%C5%ABtras-DPV_and_ICDAM_Bridging_Spirituality_and_Science-LVCR_21_1-BS426-442_Volume_30.pdf",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 322
+  "pages": 322,
+  "shortDescription": "Ram Lakhan Pandey Vimal interprets Brahma Sūtras 3.4.1–17 through Dvi-Pakṣādvaita Vedānta and dual-aspect monist consciousness theory."
 }

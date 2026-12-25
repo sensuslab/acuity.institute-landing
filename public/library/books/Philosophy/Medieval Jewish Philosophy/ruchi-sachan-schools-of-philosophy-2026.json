@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2026",
   "editionNote": "Open-access scholarly PDF edition (2026).",
-  "description": "A analytical study by Ruchi Sachan, Ruqqia Hashmi, Sanjeev Tomar (2026) titled \"Schools of philosophy\", curated for Acuity.Institute's Medieval Jewish Philosophy collection to supplement primary texts in philosophy eastern comparative modern.",
+  "description": "Co-authored by Ruchi Sachan, Ruqqia Hashmi, and Sanjeev Tomar, this 2026 open-access textbook surveys major philosophical traditions and examines how foundational systems of metaphysics, epistemology, and ethics inform educational theory and pedagogy. Moving across classical and modern schools of thought, it equips students and educators with a structured framework for connecting philosophical inquiry to teaching practice.",
   "rights": "Open-access scholarly edition published under CC-BY license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://zenodo.org/records/19734872/files/FINAL%20SCHOOLS%20OF%20PHILOSOPHY%20MERGE.pdf",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 422
+  "pages": 422,
+  "shortDescription": "Survey of major philosophical schools by Ruchi Sachan, Ruqqia Hashmi, and Sanjeev Tomar examining their relevance to educational theory and practice."
 }

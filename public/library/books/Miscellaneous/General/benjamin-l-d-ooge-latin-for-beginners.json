@@ -4,7 +4,7 @@
   "author": "Benjamin L D'Ooge",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #18251 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Benjamin L D'Ooge titled \"Latin for Beginners\", curated for Acuity.Institute's General collection to supplement primary texts in sacred languages lexicons.",
+  "description": "Classicist Benjamin L. D'Ooge's widely adopted 1911 textbook Latin for Beginners (Project Gutenberg eBook #18251) introduces classical Latin grammar, syntax, vocabulary, and pronunciation through graded lessons, prose readings, and historical cultural notes. Designed to prepare learners directly for reading Caesar and classical Roman authors, it remains a clear, structured self-study manual.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/18251/pg18251.epub",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Benjamin L. D'Ooge's classic graded textbook introducing Latin grammar, syntax, vocabulary, and reading exercises for beginning students."
 }

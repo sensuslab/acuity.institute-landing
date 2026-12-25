@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2018",
   "editionNote": "Open-access scholarly PDF edition (2018).",
-  "description": "A scholarly research monograph by Matthijs den Dulk (2018) titled \"Between Jews and Heretics: Refiguring Justin Martyr’s Dialogue with Trypho\", curated for Acuity.Institute's Early Church Fathers collection to supplement primary texts in scripture biblical patristics gnostic.",
+  "description": "Matthijs den Dulk reexamines Justin Martyr's second-century Dialogue with Trypho in this 2018 Routledge monograph, arguing that Justin's arguments were shaped as much by intra-Christian disputes over Marcionism and demiurgical theology as by Jewish–Christian polemic. The study reframes early Christian heresiology, scriptural exegesis, and identity formation in the Roman Empire.",
   "rights": "Open-access scholarly edition published under CC-BY-NC-ND license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://doi.org/10.4324/9781351243490",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 183
+  "pages": 183,
+  "shortDescription": "Matthijs den Dulk's 2018 study reframing Justin Martyr's Dialogue with Trypho within second-century intra-Christian and Jewish-Christian debates."
 }

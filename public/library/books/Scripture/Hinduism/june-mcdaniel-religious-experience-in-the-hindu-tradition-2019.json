@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2019",
   "editionNote": "Open-access scholarly PDF edition (2019).",
-  "description": "A analytical study by June McDaniel (2019) titled \"Religious Experience in the Hindu Tradition\", curated for Acuity.Institute's Hinduism collection to supplement primary texts in scripture eastern religions.",
+  "description": "Edited by June McDaniel as a 2019 Religions open-access reprint, this scholarly collection investigates diverse forms of religious and mystical experience across Hindu traditions. Contributors examine bhakti devotion, tantric states, yogic absorption, ecstatic possession, and philosophical contemplation, highlighting both classical Sanskrit formulations and living ethnographic practices.",
   "rights": "Open-access scholarly edition published under CC-BY-NC-ND license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://mdpi-res.com/bookfiles/book/1464/Religious_Experience_in_the_Hindu_Tradition.pdf",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 198
+  "pages": 198,
+  "shortDescription": "2019 Religions volume edited by June McDaniel exploring bhakti, tantra, yoga, and mystical states of religious experience in Hindu traditions."
 }

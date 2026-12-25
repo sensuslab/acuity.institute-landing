@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2007",
   "editionNote": "Open-access scholarly PDF edition (2007).",
-  "description": "A scholarly research monograph by Timothy Hegedus (2007) titled \"Early Christianity and Ancient Astrology\", curated for Acuity.Institute's Astrology and Cosmology collection to supplement primary texts in esoteric astrology cosmology.",
+  "description": "Timothy Hegedus's 2007 monograph surveys how early Christian authors from the New Testament era through late antiquity engaged Greco-Roman astrology, astral fatalism, and celestial omens. Analyzing patristic polemics alongside Christian reinterpretations of the Star of Bethlehem, free will, and cosmic order, the book maps the complex boundary between early church theology and ancient astral science.",
   "rights": "Open-access scholarly edition published under CC-BY-NC-ND license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://library.oapen.org/bitstream/20.500.12657/59693/1/9781453906187.pdf",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 416
+  "pages": 416,
+  "shortDescription": "Timothy Hegedus's 2007 study analyzing how early Christian writers critiqued, adapted, and debated Greco-Roman astrology and astral fatalism."
 }
