@@ -120,7 +120,8 @@ export async function handleChatProxy(req, res, pathname) {
         headers: agentHeaders(),
         body: JSON.stringify({
           message,
-          ...(context ? { metadata: { libraryContext: context } } : {}),
+          // eve forwards clientContext to every model call in the turn; metadata is not an eve field.
+          ...(context ? { clientContext: { libraryContext: context } } : {}),
         }),
         signal: AbortSignal.timeout(15_000),
       });
@@ -167,7 +168,8 @@ export async function handleChatProxy(req, res, pathname) {
         headers: agentHeaders(),
         body: JSON.stringify({
           message,
-          ...(context ? { metadata: { libraryContext: context } } : {}),
+          // eve forwards clientContext to every model call in the turn; metadata is not an eve field.
+          ...(context ? { clientContext: { libraryContext: context } } : {}),
         }),
         signal: AbortSignal.timeout(15_000),
       });

@@ -1,6 +1,7 @@
 import crypto from 'node:crypto';
-import { eveChannel } from 'eve/channels/eve';
+import { defaultEveAuth, eveChannel } from 'eve/channels/eve';
 import { localDev, type AuthFn } from 'eve/channels/auth';
+import { buildLibraryContextNote, parseLibraryContext } from '../lib/view-context.js';
 
 // eve passes the Request itself to a custom AuthFn (see node_modules/eve/docs/guides/auth-and-route-protection.md).
 const proxyServiceAuth: AuthFn<Request> = async request => {
@@ -25,4 +26,14 @@ const proxyServiceAuth: AuthFn<Request> = async request => {
 
 export default eveChannel({
   auth: [proxyServiceAuth, localDev()],
+  // The chat proxy sends the visitor's Library page context as clientContext: { libraryContext }.
+  // Turn it into a readable note (plus enriched record details) that every model call in the turn sees.
+  // clientContext applies to one turn only, so the proxy sends it with every message.
+  async onMessage(ctx) {
+    const auth = defaultEveAuth(ctx);
+    const libraryContext = parseLibraryContext(ctx.eve.clientContext);
+    if (!libraryContext) return { auth };
+    const note = await buildLibraryContextNote(libraryContext);
+    return { auth, clientContext: [note] };
+  },
 });
