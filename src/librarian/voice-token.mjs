@@ -6,7 +6,36 @@ const MAX_CALL_SECONDS = Number(process.env.VOICE_MAX_CALL_SECONDS) || 300; // 5
 const IDLE_DISCONNECT_SECONDS = Number(process.env.VOICE_IDLE_SECONDS) || 60;
 const DAILY_SESSIONS_CAP = Number(process.env.VOICE_DAILY_SESSIONS_CAP) || 200;
 
-const checkBurst = createRateLimiter({ maxPerWindow: 4, windowMs: 10 * 60_000 });
+const SESSION_WINDOW_MS = 10 * 60_000;
+const MAX_SESSIONS_PER_WINDOW = Math.max(1, Number(process.env.VOICE_SESSIONS_PER_WINDOW) || 10);
+const checkRequestFlood = createRateLimiter({ maxPerWindow: 40, windowMs: SESSION_WINDOW_MS });
+
+// Per-IP count of voice-token requests that passed the human check, per 10-minute window.
+const sessionStarts = new Map();
+function sessionEntry(key, now) {
+  const entry = sessionStarts.get(key);
+  if (!entry || now - entry.start >= SESSION_WINDOW_MS) return null;
+  return entry;
+}
+function sessionQuotaExceeded(key) {
+  if (sessionStarts.size > 5000) {
+    const now = Date.now();
+    for (const [k, v] of sessionStarts) if (now - v.start >= SESSION_WINDOW_MS) sessionStarts.delete(k);
+  }
+  const entry = sessionEntry(key, Date.now());
+  return Boolean(entry && entry.count >= MAX_SESSIONS_PER_WINDOW);
+}
+function recordSessionStart(key) {
+  const now = Date.now();
+  let entry = sessionEntry(key, now);
+  if (!entry) {
+    entry = { start: now, count: 0 };
+    sessionStarts.set(key, entry);
+  }
+  if (entry.count >= MAX_SESSIONS_PER_WINDOW) return false;
+  entry.count += 1;
+  return true;
+}
 let budgetDay = '';
 let dailySessions = 0;
 
@@ -66,8 +95,10 @@ export async function handleVoiceToken(req, res) {
   }
 
   const client = requestClientKey(req);
-  if (!checkBurst(client)) {
-    sendJson(res, 429, { error: 'Too many voice sessions started. Please try again in a few minutes.' }, { cacheControl: 'no-store' });
+  // Coarse flood guard for every request (including failed human checks). The voice-session
+  // quota below is only consumed by requests that pass the human check.
+  if (!checkRequestFlood(client)) {
+    sendJson(res, 429, { error: 'Too many voice requests. Please try again in a few minutes.' }, { cacheControl: 'no-store' });
     return;
   }
 
@@ -78,6 +109,13 @@ export async function handleVoiceToken(req, res) {
     return;
   }
 
+  // Check the quota without consuming it, so a visitor who is rate limited is told so
+  // before their single-use Turnstile token is spent.
+  if (sessionQuotaExceeded(client)) {
+    sendJson(res, 429, { error: 'Too many voice sessions started. Please try again in a few minutes.' }, { cacheControl: 'no-store' });
+    return;
+  }
+
   const skipTurnstileDev = process.env.NODE_ENV !== 'production' && process.env.LIBRARIAN_ALLOW_LOCAL_DEV === '1';
   if (!skipTurnstileDev) {
     const ok = await verifyTurnstile(body?.turnstile, 'librarian_voice', clientIp(req));
@@ -85,6 +123,12 @@ export async function handleVoiceToken(req, res) {
       sendJson(res, 403, { error: HUMAN_CHECK_FAILED }, { cacheControl: 'no-store' });
       return;
     }
+  }
+
+  // Only requests that passed the human check count toward the per-IP voice-session quota.
+  if (!recordSessionStart(client)) {
+    sendJson(res, 429, { error: 'Too many voice sessions started. Please try again in a few minutes.' }, { cacheControl: 'no-store' });
+    return;
   }
 
   if (!checkDailyCap()) {

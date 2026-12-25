@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import {
   ArrowUpRight,
   Compass,
@@ -121,6 +121,39 @@ export default function LibrarianWidget() {
     if (feedRef.current) feedRef.current.scrollTop = feedRef.current.scrollHeight;
   }, [chat.messages, voice.transcript, voice.pinnedCards]);
 
+  // Turnstile tokens are single-use: once /voice-token has verified one, it can never be
+  // accepted again. Reset the widget (and clear the stored token) after every attempt and
+  // whenever a call ends or fails, so each retry gets a fresh token.
+  const resetTurnstile = useCallback(() => {
+    setTurnstileToken('');
+    const id = turnstileWidgetRef.current;
+    if (id && window.turnstile) {
+      try { window.turnstile.reset(id); } catch { /* widget already removed */ }
+    }
+  }, []);
+
+  const prevVoiceStateRef = useRef(voice.state);
+  useEffect(() => {
+    const prev = prevVoiceStateRef.current;
+    prevVoiceStateRef.current = voice.state;
+    const wasActive = prev === 'connecting' || prev === 'listening' || prev === 'thinking' || prev === 'speaking';
+    if (wasActive && (voice.state === 'ended' || voice.state === 'error' || voice.state === 'idle')) {
+      resetTurnstile();
+    }
+  }, [voice.state, resetTurnstile]);
+
+  const handleStartCall = async () => {
+    if (!turnstileToken) return;
+    const token = turnstileToken;
+    // The token is spent by this attempt whether it succeeds or fails.
+    setTurnstileToken('');
+    try {
+      await voice.startCall(context, token);
+    } finally {
+      resetTurnstile();
+    }
+  };
+
   // Lazily render invisible Turnstile only when the visitor enters Voice mode.
   useEffect(() => {
     if (!open || mode !== 'voice' || !turnstileRef.current) return;
@@ -135,6 +168,7 @@ export default function LibrarianWidget() {
         callback: (token: string) => setTurnstileToken(token),
         'expired-callback': () => setTurnstileToken(''),
         'error-callback': () => setTurnstileToken(''),
+        'timeout-callback': () => setTurnstileToken(''),
       });
     };
     if (window.turnstile) {
@@ -153,6 +187,7 @@ export default function LibrarianWidget() {
         window.turnstile.remove(turnstileWidgetRef.current);
         turnstileWidgetRef.current = null;
       }
+      setTurnstileToken('');
     };
   }, [open, mode]);
 
@@ -408,9 +443,17 @@ export default function LibrarianWidget() {
               <button
                 type="button"
                 className="librarian-voice-start"
-                onClick={() => void voice.startCall(context, turnstileToken || undefined)}
+                onClick={() => void handleStartCall()}
+                disabled={!turnstileToken}
+                aria-disabled={!turnstileToken}
+                title={turnstileToken ? undefined : 'Waiting for the human check to finish'}
               >
-                <Phone size={15} aria-hidden="true" /> {voice.state === 'ended' ? 'Call again' : 'Start voice call'}
+                <Phone size={15} aria-hidden="true" />{' '}
+                {!turnstileToken
+                  ? 'Verifying you’re human…'
+                  : voice.state === 'ended' || voice.state === 'error'
+                    ? 'Call again'
+                    : 'Start voice call'}
               </button>
             )}
           </div>
