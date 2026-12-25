@@ -10,8 +10,9 @@
   "sourceUrl": "https://archive.org/details/dialoguesofplato01platuoft",
   "tags": [
     "Ancient Greek Philosophy",
-    "Plato"
+    "plato"
   ],
   "accent": "sage",
-  "translator": "Benjamin Jowett"
+  "translator": "Benjamin Jowett",
+  "shortDescription": "Benjamin Jowett’s 1875 translation of Plato’s early and middle dialogues, including Charmides, Protagoras, Meno, Apology, Crito, Phaedo and Symposium."
 }

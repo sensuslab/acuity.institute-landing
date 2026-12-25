@@ -5,12 +5,12 @@
   "language": "English",
   "period": "2021",
   "editionNote": "Open-access scholarly PDF edition (2021).",
-  "description": "A scholarly research monograph by Antti-Ville Kärjä (2021) titled \"The Popular and the Sacred in Music\", curated for Acuity.Institute's General collection to supplement primary texts in sacred texts mythology comparative.",
+  "description": "Antti-Ville Kärjä (Routledge, 2021) challenges rigid binaries separating “popular” (commercial, secular) and “sacred” (religious, transcendent) music in a postsecular context. Examining origin myths, stardom, authenticity, moral ambiguity and political ideology across classical, folk, jazz and popular genres, the book analyzes the cultural politics behind labeling music sacred or popular.",
   "rights": "Open-access scholarly edition published under CC-BY-NC-ND license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://doi.org/10.4324/9781003183648",
   "tags": [
-    "miscellaneous",
-    "general",
+    "Miscellaneous",
+    "General",
     "scholarly findings",
     "sacred",
     "texts",
@@ -25,5 +25,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 211
+  "pages": 211,
+  "shortDescription": "Challenges the divide between popular and sacred music, exploring how labels of transcendence, authenticity and commerce are negotiated across genres."
 }

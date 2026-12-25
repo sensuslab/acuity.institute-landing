@@ -5,14 +5,14 @@
   "language": "English",
   "period": "2007",
   "editionNote": "Open-access scholarly PDF edition (2007).",
-  "description": "A scholarly research monograph by Timothy Hegedus (2007) titled \"Early Christianity and Ancient Astrology\", curated for Acuity.Institute's Astrology and Cosmology collection to supplement primary texts in esoteric astrology cosmology.",
+  "description": "Timothy Hegedus’s scholarly study (Peter Lang, 2007) examines how early Christian writers and communities in the first four centuries responded to Greco-Roman astrology as both a pervasive worldview and an intellectual rival. Moving beyond simple narratives of hostility, the book surveys both anti-fatalist and theological polemics against astrology and lesser-known instances where early Christians accommodated or adapted celestial and astrological imagery within their theology and cosmology.",
   "rights": "Open-access scholarly edition published under CC-BY-NC-ND license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://library.oapen.org/bitstream/20.500.12657/59693/1/9781453906187.pdf",
   "tags": [
-    "esoteric",
-    "astrology and cosmology",
+    "Esoteric",
+    "Astrology and Cosmology",
     "scholarly findings",
-    "astrology",
+    "Astrology",
     "cosmology",
     "open access"
   ],
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 416
+  "pages": 416,
+  "shortDescription": "Examines how early Christians both opposed Greco-Roman astrological fatalism and selectively adapted celestial imagery within their theology and cosmology."
 }

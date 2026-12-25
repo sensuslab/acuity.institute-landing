@@ -101,22 +101,21 @@
       "sourcePath": "texts/public-domain/aboriginal-australian/project-gutenberg/ethnological-studies-queensland-roth.md",
       "upstreamCommit": "07b52ea814bd96b0d6322ec684eeb555fe9dd10f",
       "sourceBodySha256": "28d70e3d9ffe9fdbd80c323f3066575f6979456398f72898814fbc28953f22b8",
-      "categoryKey": "Sacred-Texts/aboriginal-australian",
+      "categoryKey": "Sacred-Texts/australian-aboriginal",
       "categoryPath": [
         "Sacred Texts",
-        "Aboriginal Australian"
+        "Australian Aboriginal"
       ],
-      "categoryLabel": "Sacred Texts / Aboriginal Australian",
+      "categoryLabel": "Sacred Texts / Australian Aboriginal",
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "aboriginal australian",
-        "aboriginal_australian",
         "queensland",
         "corroboree",
         "myth",
-        "message_sticks",
+        "message sticks",
         "initiation"
       ],
       "assets": [
@@ -242,22 +241,22 @@
       "sourcePath": "texts/public-domain/african-akan/project-gutenberg/ashanti-rattray.md",
       "upstreamCommit": "07b52ea814bd96b0d6322ec684eeb555fe9dd10f",
       "sourceBodySha256": "930d7440293b6e9518552acd050a2556a4b9ab5d7c0e41a71409973d20d5cbf0",
-      "categoryKey": "Sacred-Texts/african-akan",
+      "categoryKey": "Sacred-Texts/akan",
       "categoryPath": [
         "Sacred Texts",
-        "African Akan"
+        "Akan"
       ],
-      "categoryLabel": "Sacred Texts / African Akan",
+      "categoryLabel": "Sacred Texts / Akan",
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "african akan",
         "ashanti",
         "asante",
         "akan",
-        "west_africa",
-        "ritual_texts"
+        "west africa",
+        "ritual texts"
       ],
       "assets": [
         {
@@ -388,7 +387,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "african bantu",
         "ila",
         "bantu",
@@ -527,7 +526,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "african bantu",
         "ila",
         "bantu",
@@ -666,12 +665,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "african bantu",
         "thonga",
         "tsonga",
         "bantu",
-        "southeast_africa"
+        "southeast africa"
       ],
       "assets": [
         {
@@ -806,7 +805,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "african bantu",
         "thonga",
         "tsonga",
@@ -951,11 +950,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "afro caribbean",
         "anansi",
         "jamaica",
-        "afro_caribbean",
         "trickster",
         "diaspora"
       ],
@@ -1097,12 +1095,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "ainu",
         "folklore",
-        "oral_tradition",
+        "oral tradition",
         "animals",
-        "cultural_context"
+        "cultural context"
       ],
       "assets": [
         {
@@ -1243,13 +1241,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "akan",
         "anansi",
         "ashanti",
         "trickster",
         "spider",
-        "west_africa"
+        "west africa"
       ],
       "assets": [
         {
@@ -1384,13 +1382,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "amazonian",
         "amazon",
         "witoto",
-        "bora",
-        "isolated_lineage",
-        "holdout_priority"
+        "bora"
       ],
       "assets": [
         {
@@ -1525,13 +1521,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "andamanese",
         "andaman",
-        "aka_bea",
-        "puluga",
-        "isolated_lineage",
-        "holdout_priority"
+        "aka bea",
+        "puluga"
       ],
       "assets": [
         {
@@ -1665,12 +1659,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "andamanese",
         "andaman",
-        "great_andamanese",
-        "isolated_lineage",
-        "holdout_priority"
+        "great andamanese"
       ],
       "assets": [
         {
@@ -1805,13 +1797,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "arctic inuit",
         "inuit",
         "netsilik",
         "iglulik",
-        "shamanism",
-        "isolated_lineage"
+        "shamanism"
       ],
       "assets": [
         {
@@ -1951,14 +1942,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "arctic inuit",
         "yupik",
         "inupiaq",
-        "eskimo_aleut",
+        "eskimo aleut",
         "arctic",
-        "bering_strait",
-        "holdout_priority"
+        "bering strait"
       ],
       "assets": [
         {
@@ -2093,13 +2083,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "arctic inuit",
         "inuit",
         "baffin",
-        "hudson_bay",
-        "sedna",
-        "isolated_lineage"
+        "hudson bay",
+        "sedna"
       ],
       "assets": [
         {
@@ -2232,12 +2221,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "arctic inuit",
         "inuit",
         "baffin",
-        "hudson_bay",
-        "isolated_lineage"
+        "hudson bay"
       ],
       "assets": [
         {
@@ -2376,14 +2364,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "arctic inuit",
         "inuit",
         "naskapi",
         "innu",
         "arctic",
         "subarctic",
-        "paraphrase_ethnography"
+        "paraphrase ethnography"
       ],
       "assets": [
         {
@@ -2518,13 +2506,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "arctic inuit",
         "inuit",
         "inughuit",
         "greenland",
-        "shamanism",
-        "isolated_lineage"
+        "shamanism"
       ],
       "assets": [
         {
@@ -2663,13 +2650,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "arctic inuit",
         "inuit",
         "labrador",
-        "eskimo_aleut",
-        "arctic",
-        "holdout_priority"
+        "eskimo aleut",
+        "arctic"
       ],
       "assets": [
         {
@@ -2811,7 +2797,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "armenian",
         "caucasus",
         "legends",
@@ -2960,12 +2946,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "arthurian",
-        "holy_grail",
+        "holy grail",
         "perlesvaus",
-        "grail_quest",
-        "fisher_king"
+        "grail quest",
+        "fisher king"
       ],
       "assets": [
         {
@@ -3107,13 +3093,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "australian aboriginal",
-        "australian_aboriginal",
         "dreamtime",
         "dreaming",
         "yuwaalaraay",
-        "animal_origin_tales",
+        "animal origin tales",
         "byamee"
       ],
       "assets": [
@@ -3255,12 +3240,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "australian aboriginal",
-        "australian_aboriginal",
         "euahlayi",
         "byamee",
-        "all_father",
+        "all father",
         "initiation",
         "totemism"
       ],
@@ -3403,14 +3387,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "australian aboriginal",
-        "australian_aboriginal",
         "dreamtime",
         "dreaming",
         "yuwaalaraay",
-        "animal_origin_tales",
-        "star_lore"
+        "animal origin tales",
+        "star lore"
       ],
       "assets": [
         {
@@ -3545,13 +3528,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "australian aboriginal",
         "australia",
         "arrernte",
         "alcheringa",
-        "dreaming",
-        "isolated_lineage"
+        "dreaming"
       ],
       "assets": [
         {
@@ -3685,12 +3667,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "australian aboriginal",
         "australia",
         "warumungu",
-        "dreaming",
-        "isolated_lineage"
+        "dreaming"
       ],
       "assets": [
         {
@@ -3833,7 +3814,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "basque",
         "euskadi",
         "legends",
@@ -3979,11 +3960,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "bavili",
         "kongo",
         "loango",
-        "sacred_kingship",
+        "sacred kingship",
         "cosmology",
         "nkisi"
       ],
@@ -4127,12 +4108,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "biblical",
-        "hebrew_bible",
+        "hebrew bible",
         "daniel",
         "apocalyptic",
-        "dream_interpretation",
+        "dream interpretation",
         "visions"
       ],
       "assets": [
@@ -4274,12 +4255,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "biblical",
-        "hebrew_bible",
+        "hebrew bible",
         "ezekiel",
-        "merkabah",
-        "chariot_vision",
+        "Merkabah",
+        "chariot vision",
         "exile"
       ],
       "assets": [
@@ -4421,13 +4402,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "biblical",
-        "hebrew_bible",
+        "hebrew bible",
         "isaiah",
         "prophecy",
-        "throne_vision",
-        "messianic_hope"
+        "throne vision",
+        "messianic hope"
       ],
       "assets": [
         {
@@ -4569,13 +4550,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "biblical",
-        "hebrew_bible",
+        "hebrew bible",
         "job",
         "theodicy",
-        "wisdom_literature",
-        "whirlwind_theophany"
+        "wisdom literature",
+        "whirlwind theophany"
       ],
       "assets": [
         {
@@ -4715,11 +4696,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "biblical",
-        "hebrew_bible",
+        "hebrew bible",
         "psalms",
-        "devotional_poetry",
+        "devotional poetry",
         "lament",
         "praise"
       ],
@@ -4863,13 +4844,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "biblical",
-        "new_testament",
+        "new testament",
         "revelation",
         "apocalypse",
-        "visionary_journey",
-        "cosmic_battle"
+        "visionary journey",
+        "cosmic battle"
       ],
       "assets": [
         {
@@ -5009,13 +4990,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "biblical",
         "apocrypha",
         "deuterocanon",
         "sirach",
-        "ben_sira",
-        "wisdom_instruction"
+        "ben sira",
+        "wisdom instruction"
       ],
       "assets": [
         {
@@ -5154,12 +5135,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "biblical",
         "apocrypha",
         "deuterocanon",
-        "wisdom_of_solomon",
-        "sophia",
+        "Wisdom of Solomon",
+        "Sophia",
         "immortality"
       ],
       "assets": [
@@ -5301,7 +5282,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "jewish christian",
         "law",
         "covenant",
@@ -5453,7 +5434,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "jewish christian",
         "liberation",
         "plagues",
@@ -5610,13 +5591,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "jewish christian",
         "creation",
         "flood",
         "covenant",
         "serpent",
-        "sibling_rivalry",
+        "sibling rivalry",
         "ancestry",
         "dreams"
       ],
@@ -5759,7 +5740,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "jewish christian",
         "sacrifice",
         "ritual",
@@ -5910,7 +5891,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "jewish christian",
         "wilderness",
         "census",
@@ -6057,9 +6038,9 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
-        "buddhism",
+        "Sacred Texts",
+        "Buddhist",
+        "Buddhism",
         "pali",
         "anthology",
         "karma",
@@ -6205,14 +6186,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
+        "Sacred Texts",
+        "Buddhist",
         "suttas",
-        "buddhism",
+        "Buddhism",
         "nirvana",
-        "four_truths",
+        "four truths",
         "meditation",
-        "buddha_death"
+        "buddha death"
       ],
       "assets": [
         {
@@ -6352,13 +6333,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
+        "Sacred Texts",
+        "Buddhist",
         "jataka",
-        "birth_stories",
+        "birth stories",
         "buddha",
-        "former_lives",
-        "morality_tales"
+        "former lives",
+        "morality tales"
       ],
       "assets": [
         {
@@ -6498,13 +6479,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
+        "Sacred Texts",
+        "Buddhist",
         "jataka",
-        "birth_stories",
+        "birth stories",
         "buddha",
-        "former_lives",
-        "morality_tales"
+        "former lives",
+        "morality tales"
       ],
       "assets": [
         {
@@ -6645,14 +6626,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
+        "Sacred Texts",
+        "Buddhist",
         "jataka",
-        "birth_stories",
+        "birth stories",
         "buddha",
         "vessantara",
         "generosity",
-        "former_lives"
+        "former lives"
       ],
       "assets": [
         {
@@ -6799,12 +6780,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
+        "Sacred Texts",
+        "Buddhist",
         "mahayana",
-        "diamond_sutra",
-        "heart_sutra",
-        "pure_land",
+        "diamond sutra",
+        "heart sutra",
+        "pure land",
         "buddhacarita",
         "emptiness"
       ],
@@ -6944,9 +6925,9 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
-        "buddhism",
+        "Sacred Texts",
+        "Buddhist",
+        "Buddhism",
         "ethics",
         "mind",
         "discipline",
@@ -7090,10 +7071,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
+        "Sacred Texts",
+        "Buddhist",
         "dhammapada",
-        "buddhism",
+        "Buddhism",
         "ethics",
         "mind",
         "path",
@@ -7236,9 +7217,9 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
-        "diamond_sutra",
+        "Sacred Texts",
+        "Buddhist",
+        "diamond sutra",
         "prajnaparamita",
         "mahayana",
         "zen",
@@ -7385,13 +7366,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
+        "Sacred Texts",
+        "Buddhist",
         "mahavamsa",
-        "sri_lanka",
+        "sri lanka",
         "theravada",
-        "buddhist_chronicle",
-        "relic_veneration"
+        "buddhist chronicle",
+        "relic veneration"
       ],
       "assets": [
         {
@@ -7530,13 +7511,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
+        "Sacred Texts",
+        "Buddhist",
         "milinda",
         "nagasena",
-        "no_self",
-        "chariot_simile",
-        "buddhist_philosophy"
+        "no self",
+        "chariot simile",
+        "Buddhist Philosophy"
       ],
       "assets": [
         {
@@ -7674,13 +7655,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
+        "Sacred Texts",
+        "Buddhist",
         "milinda",
         "nagasena",
         "dilemmas",
         "arahatship",
-        "buddhist_philosophy"
+        "Buddhist Philosophy"
       ],
       "assets": [
         {
@@ -7822,13 +7803,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
-        "lotus_sutra",
+        "Sacred Texts",
+        "Buddhist",
+        "lotus sutra",
         "mahayana",
-        "skillful_means",
+        "skillful means",
         "parables",
-        "buddha_nature"
+        "buddha nature"
       ],
       "assets": [
         {
@@ -7969,13 +7950,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
-        "sutta_nipata",
-        "pali_canon",
-        "khuddaka_nikaya",
-        "rhinoceros_sutta",
-        "atthaka_vagga"
+        "Sacred Texts",
+        "Buddhist",
+        "sutta nipata",
+        "pali canon",
+        "khuddaka nikaya",
+        "rhinoceros sutta",
+        "atthaka vagga"
       ],
       "assets": [
         {
@@ -8117,12 +8098,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
+        "Sacred Texts",
+        "Buddhist",
         "vinaya",
         "mahavagga",
-        "enlightenment_narrative",
-        "first_sermon",
+        "enlightenment narrative",
+        "first sermon",
         "sangha"
       ],
       "assets": [
@@ -8261,11 +8242,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
+        "Sacred Texts",
+        "Buddhist",
         "vinaya",
         "kullavagga",
-        "monastic_rule",
+        "monastic rule",
         "sangha"
       ],
       "assets": [
@@ -8406,13 +8387,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "buddhist",
+        "Sacred Texts",
+        "Buddhist",
         "vinaya",
         "kullavagga",
         "devadatta",
-        "first_council",
-        "nuns_order"
+        "first council",
+        "nuns order"
       ],
       "assets": [
         {
@@ -8552,12 +8533,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "burmese",
-        "buddhist",
-        "nat_worship",
+        "Buddhist",
+        "nat worship",
         "belief",
-        "southeast_asia"
+        "southeast asia"
       ],
       "assets": [
         {
@@ -8698,7 +8679,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "buryat mongol",
         "buryat",
         "mongol",
@@ -8845,13 +8826,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "caucasian",
         "caucasus",
-        "nart_sagas",
+        "nart sagas",
         "ossetian",
-        "georgian_folklore",
-        "mountain_spirits"
+        "georgian folklore",
+        "mountain spirits"
       ],
       "assets": [
         {
@@ -8995,14 +8976,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic",
         "irish",
-        "ulster_cycle",
+        "ulster cycle",
         "cuchulain",
-        "red_branch",
+        "red branch",
         "tain",
-        "heroic_saga"
+        "heroic saga"
       ],
       "assets": [
         {
@@ -9144,14 +9125,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic",
         "scottish",
         "gaelic",
         "highlands",
-        "folk_tale",
-        "oral_tradition",
-        "fairy_lore"
+        "folk tale",
+        "oral tradition",
+        "fairy lore"
       ],
       "assets": [
         {
@@ -9293,14 +9274,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic",
         "scottish",
         "gaelic",
         "highlands",
-        "folk_tale",
-        "oral_tradition",
-        "fairy_lore"
+        "folk tale",
+        "oral tradition",
+        "fairy lore"
       ],
       "assets": [
         {
@@ -9442,12 +9423,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic",
         "irish",
         "scottish",
         "welsh",
-        "fairy_tale",
+        "fairy tale",
         "folklore"
       ],
       "assets": [
@@ -9592,14 +9573,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic",
         "irish",
-        "tuatha_de_danaan",
+        "tuatha de danaan",
         "fianna",
-        "finn_mac_cool",
-        "mythological_cycle",
-        "fenian_cycle"
+        "finn mac cool",
+        "mythological cycle",
+        "fenian cycle"
       ],
       "assets": [
         {
@@ -9743,11 +9724,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic",
         "welsh",
         "mabinogion",
-        "four_branches",
+        "four branches",
         "pwyll",
         "arthurian",
         "romance"
@@ -9891,12 +9872,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic",
         "irish",
         "scottish",
         "welsh",
-        "fairy_tale",
+        "fairy tale",
         "folklore"
       ],
       "assets": [
@@ -10041,7 +10022,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic",
         "gaelic",
         "brythonic",
@@ -10191,7 +10172,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic",
         "irish",
         "welsh",
@@ -10341,10 +10322,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic irish",
         "irish",
-        "tuatha_de_danaan",
+        "tuatha de danaan",
         "fianna",
         "otherworld",
         "magic",
@@ -10493,7 +10474,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic irish",
         "irish",
         "etain",
@@ -10646,12 +10627,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic irish",
         "irish",
-        "ulster_cycle",
+        "ulster cycle",
         "tain",
-        "cattle_raid",
+        "cattle raid",
         "cuchulain",
         "medb",
         "war"
@@ -10793,12 +10774,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic irish",
-        "voyage_of_bran",
+        "voyage of bran",
         "immram",
-        "otherworld_voyage",
-        "land_of_women",
+        "otherworld voyage",
+        "land of women",
         "manannan"
       ],
       "assets": [
@@ -10943,7 +10924,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "celtic welsh",
         "welsh",
         "mabinogion",
@@ -11086,14 +11067,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "chaco amerindian",
         "chaco",
         "lengua",
         "enxet",
-        "paraguay",
-        "isolated_lineage",
-        "holdout_priority"
+        "paraguay"
       ],
       "assets": [
         {
@@ -11229,13 +11208,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "christian",
+        "Sacred Texts",
+        "Christian",
         "didache",
-        "koine_greek",
-        "early_christian",
-        "original_language",
-        "translator_effect_control"
+        "koine greek",
+        "early christian",
+        "original language"
       ],
       "assets": [
         {
@@ -11376,13 +11354,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "christian apocrypha",
-        "apocryphal_gospels",
-        "infancy_gospels",
-        "gospel_of_nicodemus",
+        "apocryphal gospels",
+        "infancy gospels",
+        "gospel of nicodemus",
         "protevangelion",
-        "harrowing_of_hell"
+        "harrowing of hell"
       ],
       "assets": [
         {
@@ -11525,14 +11503,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "confucian",
         "confucianism",
         "mencius",
-        "great_learning",
-        "doctrine_of_the_mean",
+        "great learning",
+        "doctrine of the mean",
         "virtue",
-        "self_cultivation"
+        "self cultivation"
       ],
       "assets": [
         {
@@ -11669,13 +11647,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "confucian",
         "analects",
         "confucius",
         "confucianism",
-        "original_language",
-        "translator_effect_control"
+        "original language"
       ],
       "assets": [
         {
@@ -11817,11 +11794,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "confucian",
         "ethics",
         "ritual",
-        "filial_piety",
+        "filial piety",
         "governance",
         "sagehood"
       ],
@@ -11965,13 +11942,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "confucian",
-        "i_ching",
-        "yi_king",
+        "i ching",
+        "yi king",
         "divination",
         "hexagrams",
-        "yin_yang",
+        "yin yang",
         "change"
       ],
       "assets": [
@@ -12112,13 +12089,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "confucian",
-        "li_ki",
-        "book_of_rites",
-        "mourning_rites",
+        "li ki",
+        "book of rites",
+        "mourning rites",
         "sacrifice",
-        "ritual_order"
+        "ritual order"
       ],
       "assets": [
         {
@@ -12259,13 +12236,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "confucian",
-        "li_ki",
-        "doctrine_of_the_mean",
-        "great_learning",
-        "music_and_rites",
-        "self_cultivation"
+        "li ki",
+        "doctrine of the mean",
+        "great learning",
+        "music and rites",
+        "self cultivation"
       ],
       "assets": [
         {
@@ -12411,13 +12388,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "confucian",
-        "shu_king",
-        "shih_king",
-        "mandate_of_heaven",
-        "ancestor_sacrifice",
-        "confucian_classics"
+        "shu king",
+        "shih king",
+        "mandate of heaven",
+        "ancestor sacrifice",
+        "confucian classics"
       ],
       "assets": [
         {
@@ -12552,22 +12529,22 @@
       "sourcePath": "texts/public-domain/daoist/project-gutenberg/chuang-tzu-giles.md",
       "upstreamCommit": "07b52ea814bd96b0d6322ec684eeb555fe9dd10f",
       "sourceBodySha256": "1a7e6fe0363a45392b18fa22e3c6d9a20776e724206f69b340f4477fa37d4508",
-      "categoryKey": "Sacred-Texts/daoist",
+      "categoryKey": "Sacred-Texts/taoist",
       "categoryPath": [
         "Sacred Texts",
-        "Daoist"
+        "Taoist"
       ],
-      "categoryLabel": "Sacred Texts / Daoist",
+      "categoryLabel": "Sacred Texts / Taoist",
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "daoist",
         "daoism",
         "transformation",
         "dream",
         "relativity",
-        "non_action",
+        "non action",
         "paradox",
         "freedom"
       ],
@@ -12700,21 +12677,21 @@
       "sourcePath": "texts/public-domain/daoist/project-gutenberg/tao-teh-king-legge.md",
       "upstreamCommit": "07b52ea814bd96b0d6322ec684eeb555fe9dd10f",
       "sourceBodySha256": "f81a48b40b2f10ef119f2d1d010deb2bb73d3b8ab5fd67b43c3046d194215b65",
-      "categoryKey": "Sacred-Texts/daoist",
+      "categoryKey": "Sacred-Texts/taoist",
       "categoryPath": [
         "Sacred Texts",
-        "Daoist"
+        "Taoist"
       ],
-      "categoryLabel": "Sacred Texts / Daoist",
+      "categoryLabel": "Sacred Texts / Taoist",
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "daoist",
         "dao",
         "tao",
         "virtue",
-        "non_action",
+        "non action",
         "paradox",
         "cosmology"
       ],
@@ -12862,10 +12839,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "egyptian",
-        "religious_thought",
-        "pyramid_texts",
+        "Sacred Texts",
+        "Egyptian",
+        "religious thought",
+        "pyramid texts",
         "ethics",
         "breasted"
       ],
@@ -13009,8 +12986,8 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "egyptian",
+        "Sacred Texts",
+        "Egyptian",
         "afterlife",
         "judgment",
         "osiris",
@@ -13160,14 +13137,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "egyptian",
+        "Sacred Texts",
+        "Egyptian",
         "amduat",
         "duat",
-        "solar_barque",
-        "night_journey",
-        "underworld_geography",
-        "funerary_text"
+        "solar barque",
+        "night journey",
+        "underworld geography",
+        "funerary text"
       ],
       "assets": [
         {
@@ -13310,14 +13287,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "egyptian",
-        "egyptian_afterlife",
+        "Sacred Texts",
+        "Egyptian",
+        "egyptian afterlife",
         "osiris",
         "resurrection",
-        "soul_ka_ba",
+        "soul ka ba",
         "judgment",
-        "funerary_religion"
+        "funerary religion"
       ],
       "assets": [
         {
@@ -13458,13 +13435,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "egyptian",
-        "westcar_papyrus",
-        "tales_of_the_magicians",
+        "Sacred Texts",
+        "Egyptian",
+        "westcar papyrus",
+        "tales of the magicians",
         "sinuhe",
-        "shipwrecked_sailor",
-        "egyptian_magic"
+        "shipwrecked sailor",
+        "egyptian magic"
       ],
       "assets": [
         {
@@ -13606,13 +13583,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "egyptian",
-        "two_brothers",
-        "anpu_and_bata",
+        "Sacred Texts",
+        "Egyptian",
+        "two brothers",
+        "anpu and bata",
         "setna",
-        "doomed_prince",
-        "forbidden_book"
+        "doomed prince",
+        "forbidden book"
       ],
       "assets": [
         {
@@ -13755,14 +13732,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "egyptian",
-        "egyptian_pantheon",
+        "Sacred Texts",
+        "Egyptian",
+        "egyptian pantheon",
         "creation",
-        "solar_theology",
+        "solar theology",
         "hymns",
         "cosmogony",
-        "divine_kingship"
+        "divine kingship"
       ],
       "assets": [
         {
@@ -13905,14 +13882,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "egyptian",
+        "Sacred Texts",
+        "Egyptian",
         "osiris",
         "isis",
         "horus",
         "underworld",
         "resurrection",
-        "divine_cycle"
+        "divine cycle"
       ],
       "assets": [
         {
@@ -14054,13 +14031,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "egyptian",
-        "isis_and_ra",
-        "secret_name",
-        "destruction_of_mankind",
-        "horus_legends",
-        "egyptian_myth"
+        "Sacred Texts",
+        "Egyptian",
+        "isis and ra",
+        "secret name",
+        "destruction of mankind",
+        "horus legends",
+        "egyptian myth"
       ],
       "assets": [
         {
@@ -14201,11 +14178,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "egyptian",
-        "pyramid_texts",
-        "coffin_texts",
-        "wisdom_literature",
+        "Sacred Texts",
+        "Egyptian",
+        "pyramid texts",
+        "coffin texts",
+        "wisdom literature",
         "tales",
         "hymns",
         "anthology"
@@ -14350,12 +14327,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "egyptian",
+        "Sacred Texts",
+        "Egyptian",
         "babylonian",
-        "comparative_religion",
-        "gifford_lectures",
-        "ancient_near_east"
+        "comparative religion",
+        "gifford lectures",
+        "ancient near east"
       ],
       "assets": [
         {
@@ -14495,13 +14472,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "ekoi",
         "ejagham",
         "nigeria",
-        "cross_river",
+        "cross river",
         "nsibidi",
-        "secret_societies"
+        "secret societies"
       ],
       "assets": [
         {
@@ -14642,13 +14619,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "estonian",
         "kalevipoeg",
-        "estonian_folklore",
+        "estonian folklore",
         "baltic",
-        "national_epic",
-        "underworld_journey"
+        "national epic",
+        "underworld journey"
       ],
       "assets": [
         {
@@ -14790,12 +14767,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "ethiopian christian",
-        "kebra_nagast",
-        "queen_of_sheba",
-        "solomon",
-        "ark_of_the_covenant",
+        "kebra nagast",
+        "queen of sheba",
+        "Solomon",
+        "ark of the covenant",
         "ethiopia"
       ],
       "assets": [
@@ -14936,7 +14913,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "fijian",
         "fiji",
         "melanesia",
@@ -15080,12 +15057,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "filipino",
-        "philippine_folklore",
+        "philippine folklore",
         "tinguian",
         "bagobo",
-        "creation_myths",
+        "creation myths",
         "austronesian"
       ],
       "assets": [
@@ -15227,13 +15204,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "finnic",
-        "finno_ugric",
+        "finno ugric",
         "siberian",
         "mythology",
         "shamanism",
-        "northern_eurasia"
+        "northern eurasia"
       ],
       "assets": [
         {
@@ -15373,11 +15350,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "finnic",
         "finland",
         "mythology",
-        "magic_song",
+        "magic song",
         "folklore"
       ],
       "assets": [
@@ -15518,9 +15495,9 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "finnic",
-        "magic_song",
+        "magic song",
         "incantation",
         "charm",
         "folklore"
@@ -15661,16 +15638,16 @@
       "sourcePath": "texts/public-domain/finnish-karelian/project-gutenberg/kalevala-crawford.md",
       "upstreamCommit": "07b52ea814bd96b0d6322ec684eeb555fe9dd10f",
       "sourceBodySha256": "9a6d9d069eb7823dcd7ab1751da1e94c078145eacdf13dfde22b3b58c7c2b513",
-      "categoryKey": "Sacred-Texts/finnish-karelian",
+      "categoryKey": "Sacred-Texts/finnic",
       "categoryPath": [
         "Sacred Texts",
-        "Finnish Karelian"
+        "Finnic"
       ],
-      "categoryLabel": "Sacred Texts / Finnish Karelian",
+      "categoryLabel": "Sacred Texts / Finnic",
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "finnish karelian",
         "kalevala",
         "epic",
@@ -15819,7 +15796,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "fjort",
         "kongo",
         "vili",
@@ -15966,7 +15943,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "ganda",
         "buganda",
         "uganda",
@@ -16116,11 +16093,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "georgian",
         "rustaveli",
         "epic",
-        "chivalric_romance",
+        "chivalric romance",
         "caucasus",
         "friendship"
       ],
@@ -16264,12 +16241,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "georgian",
         "caucasus",
-        "folk_tale",
+        "folk tale",
         "devi",
-        "oral_tradition",
+        "oral tradition",
         "kartvelian"
       ],
       "assets": [
@@ -16413,13 +16390,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "germanic",
         "grimm",
-        "deutsche_mythologie",
-        "comparative_mythology",
+        "deutsche mythologie",
+        "comparative mythology",
         "folklore",
-        "heathen_gods"
+        "heathen gods"
       ],
       "assets": [
         {
@@ -16562,11 +16539,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "germanic",
         "grimm",
-        "deutsche_mythologie",
-        "comparative_mythology",
+        "deutsche mythologie",
+        "comparative mythology",
         "folklore",
         "wights"
       ],
@@ -16711,11 +16688,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "germanic",
         "grimm",
-        "deutsche_mythologie",
-        "comparative_mythology",
+        "deutsche mythologie",
+        "comparative mythology",
         "folklore",
         "superstitions"
       ],
@@ -16860,11 +16837,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "germanic",
         "grimm",
-        "deutsche_mythologie",
-        "comparative_mythology",
+        "deutsche mythologie",
+        "comparative mythology",
         "supplement",
         "index"
       ],
@@ -17008,13 +16985,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "germanic",
         "beowulf",
-        "anglo_saxon",
-        "monster_slaying",
+        "anglo saxon",
+        "monster slaying",
         "dragon",
-        "heroic_death"
+        "heroic death"
       ],
       "assets": [
         {
@@ -17153,13 +17130,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "germanic",
         "grimm",
-        "fairy_tales",
-        "folk_tales",
+        "fairy tale",
+        "folk tale",
         "marchen",
-        "oral_tradition"
+        "oral tradition"
       ],
       "assets": [
         {
@@ -17301,12 +17278,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "germanic",
         "nibelungenlied",
         "siegfried",
         "kriemhild",
-        "cursed_treasure",
+        "cursed treasure",
         "revenge"
       ],
       "assets": [
@@ -17449,14 +17426,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "gnostic",
-        "gnosticism",
+        "Sacred Texts",
+        "Gnostic",
+        "Gnosticism",
         "valentinus",
         "basilides",
-        "pistis_sophia",
+        "pistis sophia",
         "aeons",
-        "christian_origins"
+        "christian origins"
       ],
       "assets": [
         {
@@ -17597,13 +17574,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "gnostic",
-        "pistis_sophia",
-        "gnosticism",
-        "sophia",
+        "Sacred Texts",
+        "Gnostic",
+        "pistis sophia",
+        "Gnosticism",
+        "Sophia",
         "aeons",
-        "post_resurrection_teaching"
+        "post resurrection teaching"
       ],
       "assets": [
         {
@@ -17743,12 +17720,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "aesop",
         "fables",
-        "moral_tales",
-        "animal_tales",
+        "moral tales",
+        "animal tales",
         "wisdom"
       ],
       "assets": [
@@ -17893,11 +17870,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "apollodorus",
         "mythography",
-        "greek_myth_handbook",
+        "greek myth handbook",
         "genealogy",
         "heroes",
         "theogony"
@@ -18045,13 +18022,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "argonautica",
-        "apollonius_rhodius",
+        "apollonius rhodius",
         "jason",
-        "golden_fleece",
-        "sea_voyage",
+        "golden fleece",
+        "sea voyage",
         "quest"
       ],
       "assets": [
@@ -18196,13 +18173,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "dionysus",
         "bacchae",
         "maenads",
-        "ecstatic_ritual",
-        "greek_tragedy",
+        "ecstatic ritual",
+        "greek tragedy",
         "possession"
       ],
       "assets": [
@@ -18347,14 +18324,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "pindar",
-        "victory_ode",
-        "myth_exempla",
+        "victory ode",
+        "myth exempla",
         "heroes",
         "immortality",
-        "choral_poetry"
+        "choral poetry"
       ],
       "assets": [
         {
@@ -18500,7 +18477,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "theogony",
         "hymns",
@@ -18651,9 +18628,9 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
-        "homeric_hymns",
+        "homeric hymns",
         "demeter",
         "persephone",
         "eleusinian",
@@ -18804,14 +18781,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "oresteia",
         "agamemnon",
         "furies",
-        "blood_guilt",
+        "blood guilt",
         "justice",
-        "curse_of_the_house"
+        "curse of the house"
       ],
       "assets": [
         {
@@ -18955,7 +18932,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "iliad",
         "homer",
@@ -19106,9 +19083,9 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
-        "modern_greek",
+        "modern greek",
         "folklore",
         "survivals",
         "nereids",
@@ -19255,12 +19232,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "odyssey",
         "homer",
         "nostos",
-        "sea_journey",
+        "sea journey",
         "homecoming",
         "underworld"
       ],
@@ -19405,12 +19382,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "pausanias",
-        "sacred_sites",
-        "local_cult",
-        "mystery_rites",
+        "sacred sites",
+        "local cult",
+        "mystery rites",
         "temples",
         "topography"
       ],
@@ -19552,14 +19529,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "plato",
         "socrates",
         "love",
         "soul",
         "rhetoric",
-        "divine_madness"
+        "divine madness"
       ],
       "assets": [
         {
@@ -19700,14 +19677,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "plutarch",
         "moralia",
         "ethics",
         "daemons",
         "superstition",
-        "philosophy_of_religion"
+        "philosophy of religion"
       ],
       "assets": [
         {
@@ -19850,10 +19827,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "prometheus",
-        "fire_theft",
+        "fire theft",
         "titan",
         "defiance",
         "suffering",
@@ -19997,13 +19974,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "plato",
         "socrates",
         "justice",
         "cave",
-        "philosopher_king",
+        "philosopher king",
         "soul"
       ],
       "assets": [
@@ -20145,7 +20122,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek",
         "plato",
         "socrates",
@@ -20293,9 +20270,9 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "greek roman",
-        "classical_myth",
+        "classical myth",
         "greek",
         "roman",
         "gods",
@@ -20433,7 +20410,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "guiana amerindian",
         "guiana",
         "arawak",
@@ -20580,14 +20557,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "guiana amerindian",
         "guiana",
         "warao",
         "carib",
         "arawak",
         "amazonia",
-        "bush_spirits"
+        "bush spirits"
       ],
       "assets": [
         {
@@ -20728,14 +20705,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "guiana amerindian",
         "guiana",
         "arawak",
         "carib",
         "warao",
         "amazonia",
-        "missionary_collection"
+        "missionary collection"
       ],
       "assets": [
         {
@@ -20874,13 +20851,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "guiana amerindian",
         "carib",
         "cariban",
         "guiana",
-        "amazonian",
-        "holdout_priority"
+        "amazonian"
       ],
       "assets": [
         {
@@ -21018,11 +20994,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "hausa",
         "nigeria",
         "bori",
-        "spirit_possession",
+        "spirit possession",
         "proverbs",
         "folklore"
       ],
@@ -21164,7 +21140,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "hawaiian",
         "polynesian",
         "pele",
@@ -21311,13 +21287,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "hermetic",
-        "hermes_trismegistus",
+        "hermes trismegistus",
         "hermetica",
         "gnosis",
-        "theosophy",
-        "egyptian_greek_religion",
+        "Theosophy",
+        "egyptian greek religion",
         "rebirth"
       ],
       "assets": [
@@ -21460,10 +21436,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "hermetic",
-        "corpus_hermeticum",
-        "hermes_trismegistus",
+        "Corpus Hermeticum",
+        "hermes trismegistus",
         "poemandres",
         "gnosis",
         "rebirth"
@@ -21607,8 +21583,8 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "manu",
         "dharmashastra",
         "law",
@@ -21756,10 +21732,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "purana",
-        "devi_mahatmya",
+        "devi mahatmya",
         "goddess",
         "markandeya"
       ],
@@ -21902,11 +21878,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "upanishads",
         "yoga",
-        "vedanta",
+        "Vedanta",
         "sannyasa",
         "self",
         "meditation"
@@ -22052,8 +22028,8 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "vedic",
         "rigveda",
         "hymns",
@@ -22199,8 +22175,8 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "vedic",
         "rigveda",
         "hymns",
@@ -22353,15 +22329,15 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "rigveda",
         "veda",
         "hymns",
         "agni",
         "indra",
         "soma",
-        "vedic_ritual"
+        "vedic ritual"
       ],
       "assets": [
         {
@@ -22502,8 +22478,8 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "mahabharata",
         "epic",
         "condensed",
@@ -22653,8 +22629,8 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "mahabharata",
         "epic",
         "dharma",
@@ -22806,8 +22782,8 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "mahabharata",
         "epic",
         "dharma",
@@ -22955,11 +22931,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "mahabharata",
         "epic",
-        "bhishma_parva",
+        "bhishma parva",
         "kurukshetra"
       ],
       "assets": [
@@ -23102,11 +23078,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "mahabharata",
         "epic",
-        "shanti_parva",
+        "shanti parva",
         "dharma"
       ],
       "assets": [
@@ -23248,8 +23224,8 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "mahabharata",
         "epic",
         "svargarohana",
@@ -23400,8 +23376,8 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "ramayana",
         "epic",
         "rama",
@@ -23553,8 +23529,8 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "ramayana",
         "rama",
         "sita",
@@ -23699,8 +23675,8 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "samkhya",
         "prakriti",
         "purusha",
@@ -23847,14 +23823,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
-        "bhagavad_gita",
+        "Sacred Texts",
+        "Hindu",
+        "bhagavad gita",
         "krishna",
         "arjuna",
         "yoga",
         "duty",
-        "self_realization"
+        "self realization"
       ],
       "assets": [
         {
@@ -23993,13 +23969,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "dharma",
         "yoga",
         "battle",
         "revelation",
-        "devotion"
+        "Devotion"
       ],
       "assets": [
         {
@@ -24142,11 +24118,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "upanishads",
-        "vedanta",
-        "atman",
+        "Vedanta",
+        "Atman",
         "brahman",
         "liberation",
         "wisdom"
@@ -24296,10 +24272,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "upanishads",
-        "vedanta",
+        "Vedanta",
         "chandogya",
         "kena",
         "aitareya",
@@ -24454,10 +24430,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "upanishads",
-        "vedanta",
+        "Vedanta",
         "katha",
         "mundaka",
         "brihadaranyaka",
@@ -24598,14 +24574,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "vishnu",
         "sahasranama",
         "sanskrit",
         "stotra",
-        "original_language",
-        "translator_effect_control"
+        "original language"
       ],
       "assets": [
         {
@@ -24748,9 +24723,9 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
-        "vishnu_purana",
+        "Sacred Texts",
+        "Hindu",
+        "vishnu purana",
         "purana",
         "cosmogony",
         "avatara",
@@ -24893,13 +24868,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hindu",
+        "Sacred Texts",
+        "Hindu",
         "yoga",
         "patanjali",
         "samadhi",
         "meditation",
-        "eight_limbs"
+        "eight limbs"
       ],
       "assets": [
         {
@@ -25038,8 +25013,8 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "hopi",
+        "Sacred Texts",
+        "Hopi",
         "pueblo",
         "emergence",
         "katsina",
@@ -25184,12 +25159,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "inca",
         "quechua",
         "viracocha",
         "prayers",
-        "andean_ritual",
+        "andean ritual",
         "huacas"
       ],
       "assets": [
@@ -25332,13 +25307,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "inca",
         "quechua",
         "andean",
-        "colonial_source",
-        "ritual",
-        "holdout_priority"
+        "colonial source",
+        "ritual"
       ],
       "assets": [
         {
@@ -25479,12 +25453,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "inca",
         "quechua",
         "andean",
-        "mestizo_chronicle",
-        "colonial_source"
+        "mestizo chronicle",
+        "colonial source"
       ],
       "assets": [
         {
@@ -25616,24 +25590,23 @@
       "sourcePath": "texts/public-domain/indigenous-australian/project-gutenberg/australian-legendary-tales-parker.md",
       "upstreamCommit": "07b52ea814bd96b0d6322ec684eeb555fe9dd10f",
       "sourceBodySha256": "811fdf7b481d2d2b1ba3e237083c7ded172b79ec539a64df1ba57293030a0584",
-      "categoryKey": "Sacred-Texts/indigenous-australian",
+      "categoryKey": "Sacred-Texts/australian-aboriginal",
       "categoryPath": [
         "Sacred Texts",
-        "Indigenous Australian"
+        "Australian Aboriginal"
       ],
-      "categoryLabel": "Sacred Texts / Indigenous Australian",
+      "categoryLabel": "Sacred Texts / Australian Aboriginal",
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "indigenous australian",
-        "indigenous_australian",
         "noongahburrah",
         "euahlayi",
-        "ancestral_beings",
+        "ancestral beings",
         "creation",
-        "colonial_collection",
-        "ethics_review"
+        "colonial collection",
+        "ethics review"
       ],
       "assets": [
         {
@@ -25765,22 +25738,22 @@
       "sourcePath": "texts/public-domain/inuit/project-gutenberg/central-eskimo-boas.md",
       "upstreamCommit": "07b52ea814bd96b0d6322ec684eeb555fe9dd10f",
       "sourceBodySha256": "51860ccca62f8693cc64477fa1e21068b4ff4c710647fddc32ee296bd8208818",
-      "categoryKey": "Sacred-Texts/inuit",
+      "categoryKey": "Sacred-Texts/arctic-inuit",
       "categoryPath": [
         "Sacred Texts",
-        "Inuit"
+        "Arctic Inuit"
       ],
-      "categoryLabel": "Sacred Texts / Inuit",
+      "categoryLabel": "Sacred Texts / Arctic Inuit",
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "inuit",
-        "baffin_island",
+        "baffin island",
         "sedna",
         "boas",
         "arctic",
-        "bureau_of_ethnology"
+        "bureau of ethnology"
       ],
       "assets": [
         {
@@ -25913,22 +25886,22 @@
       "sourcePath": "texts/public-domain/inuit/project-gutenberg/eskimo-folk-tales-rasmussen-worster.md",
       "upstreamCommit": "07b52ea814bd96b0d6322ec684eeb555fe9dd10f",
       "sourceBodySha256": "1711d0962db90fad4b52952021f9dc33744380b1820c4b2419b5102052ceb7ea",
-      "categoryKey": "Sacred-Texts/inuit",
+      "categoryKey": "Sacred-Texts/arctic-inuit",
       "categoryPath": [
         "Sacred Texts",
-        "Inuit"
+        "Arctic Inuit"
       ],
-      "categoryLabel": "Sacred Texts / Inuit",
+      "categoryLabel": "Sacred Texts / Arctic Inuit",
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "inuit",
         "greenland",
-        "eskimo_folk_tales",
+        "eskimo folk tales",
         "shamanism",
         "arctic",
-        "spirit_journey"
+        "spirit journey"
       ],
       "assets": [
         {
@@ -26060,22 +26033,22 @@
       "sourcePath": "texts/public-domain/inuit/project-gutenberg/tales-and-traditions-of-the-eskimo-rink.md",
       "upstreamCommit": "07b52ea814bd96b0d6322ec684eeb555fe9dd10f",
       "sourceBodySha256": "b4b21b2a3c0b6bbd1cbac05ab73535451ceba37eadc3f546b94845de091db76f",
-      "categoryKey": "Sacred-Texts/inuit",
+      "categoryKey": "Sacred-Texts/arctic-inuit",
       "categoryPath": [
         "Sacred Texts",
-        "Inuit"
+        "Arctic Inuit"
       ],
-      "categoryLabel": "Sacred Texts / Inuit",
+      "categoryLabel": "Sacred Texts / Arctic Inuit",
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "inuit",
         "greenland",
         "rink",
-        "folk_tales",
+        "folk tale",
         "arctic",
-        "kayak_culture"
+        "kayak culture"
       ],
       "assets": [
         {
@@ -26218,9 +26191,9 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "islamic",
-        "islam",
+        "Islam",
         "revelation",
         "prophecy",
         "law",
@@ -26369,9 +26342,9 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "islamic",
-        "islam",
+        "Islam",
         "revelation",
         "prophecy",
         "law",
@@ -26519,10 +26492,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "islamicate folklore",
-        "arabian_nights",
-        "frame_story",
+        "arabian nights",
+        "frame story",
         "jinn",
         "wonder",
         "voyage",
@@ -26667,7 +26640,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "jain",
         "jainism",
         "uttaradhyayana",
@@ -26816,10 +26789,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "jain",
         "acaranga",
-        "kalpa_sutra",
+        "kalpa sutra",
         "ahimsa",
         "mahavira",
         "asceticism"
@@ -26962,13 +26935,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "japanese",
-        "japanese_folklore",
-        "fairy_tales",
-        "urashima_taro",
+        "japanese folklore",
+        "fairy tale",
+        "urashima taro",
         "momotaro",
-        "moon_child"
+        "moon child"
       ],
       "assets": [
         {
@@ -27108,10 +27081,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "japanese",
         "kwaidan",
-        "ghost_tales",
+        "ghost tales",
         "japan",
         "supernatural",
         "folklore"
@@ -27256,12 +27229,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "jewish pseudepigrapha",
-        "1_enoch",
+        "1 enoch",
         "pseudepigrapha",
-        "watchers",
-        "heavenly_ascent",
+        "Watchers",
+        "heavenly ascent",
         "apocalyptic"
       ],
       "assets": [
@@ -27403,11 +27376,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "jewish pseudepigrapha",
         "jubilees",
         "pseudepigrapha",
-        "rewritten_bible",
+        "rewritten bible",
         "calendar",
         "angelology"
       ],
@@ -27551,11 +27524,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "khoekhoe",
         "nama",
-        "southern_africa",
-        "animal_fable",
+        "southern africa",
+        "animal fable",
         "trickster",
         "jackal"
       ],
@@ -27698,12 +27671,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "khoisan south african",
         "khoikhoi",
         "san",
-        "south_africa",
-        "animal_tales",
+        "south africa",
+        "animal tales",
         "jackal",
         "mantis"
       ],
@@ -27844,10 +27817,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "kikuyu",
         "kenya",
-        "east_africa",
+        "east africa",
         "initiation",
         "proverbs",
         "ritual"
@@ -27992,13 +27965,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "kimbundu",
         "angola",
         "folktales",
         "trickster",
-        "oral_tradition",
-        "bilingual_text"
+        "oral tradition",
+        "bilingual text"
       ],
       "assets": [
         {
@@ -28138,7 +28111,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "korean",
         "history",
         "religion",
@@ -28283,12 +28256,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "korean",
-        "folk_tale",
+        "folk tale",
         "ghost",
         "fairy",
-        "im_bang"
+        "im bang"
       ],
       "assets": [
         {
@@ -28428,11 +28401,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "korean",
-        "folk_tale",
+        "folk tale",
         "legend",
-        "east_asia",
+        "east asia",
         "allen"
       ],
       "assets": [
@@ -28573,11 +28546,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "malagasy",
         "madagascar",
         "proverbs",
-        "ancestor_cult",
+        "ancestor cult",
         "folklore",
         "kabary"
       ],
@@ -28712,7 +28685,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "malagasy",
         "madagascar",
         "merina",
@@ -28855,12 +28828,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "malay",
         "magic",
-        "folk_religion",
+        "folk religion",
         "charm",
-        "southeast_asia"
+        "southeast asia"
       ],
       "assets": [
         {
@@ -28998,12 +28971,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "malay",
-        "orang_asli",
+        "orang asli",
         "ethnography",
         "religion",
-        "southeast_asia"
+        "southeast asia"
       ],
       "assets": [
         {
@@ -29141,12 +29114,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "malay",
-        "orang_asli",
+        "orang asli",
         "ethnography",
         "folklore",
-        "southeast_asia"
+        "southeast asia"
       ],
       "assets": [
         {
@@ -29288,12 +29261,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "mangaian",
         "mangaia",
-        "cook_islands",
+        "cook islands",
         "polynesia",
-        "creation_myth",
+        "creation myth",
         "laments",
         "songs"
       ],
@@ -29436,13 +29409,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "maori",
-        "new_zealand",
+        "new zealand",
         "polynesia",
-        "hero_cycle",
+        "hero cycle",
         "maui",
-        "bilingual_text"
+        "bilingual text"
       ],
       "assets": [
         {
@@ -29586,10 +29559,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "maori",
         "polynesian",
-        "rangi_and_papa",
+        "rangi and papa",
         "maui",
         "tawhaki",
         "creation"
@@ -29730,9 +29703,9 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "maya",
-        "chilan_balam",
+        "chilan balam",
         "katun",
         "chronicles",
         "yucatan"
@@ -29873,11 +29846,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "melanesian",
         "oceania",
         "kinship",
-        "secret_society",
+        "secret society",
         "ethnography"
       ],
       "assets": [
@@ -30016,11 +29989,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "melanesian",
         "oceania",
         "religion",
-        "cult_of_the_dead",
+        "cult of the dead",
         "ethnography"
       ],
       "assets": [
@@ -30156,13 +30129,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "melanesian",
-        "new_guinea",
+        "new guinea",
         "massim",
         "motu",
-        "melanesia",
-        "isolated_lineage"
+        "melanesia"
       ],
       "assets": [
         {
@@ -30297,20 +30269,20 @@
       "sourcePath": "texts/public-domain/mesoamerican/project-gutenberg/popol-vuh-spence.md",
       "upstreamCommit": "07b52ea814bd96b0d6322ec684eeb555fe9dd10f",
       "sourceBodySha256": "1cb4db4be99e05069a9d6aa1e4b7dff3d04afa8ae7e1e5c2dda58af09c0faccf",
-      "categoryKey": "Sacred-Texts/maya-quiche",
+      "categoryKey": "Sacred-Texts/maya",
       "categoryPath": [
         "Sacred Texts",
-        "Maya Quiche"
+        "Maya"
       ],
-      "categoryLabel": "Sacred Texts / Maya Quiche",
+      "categoryLabel": "Sacred Texts / Maya",
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "maya quiche",
-        "popol_vuh",
+        "popol vuh",
         "creation",
-        "hero_twins",
+        "hero twins",
         "underworld",
         "maize",
         "ballgame"
@@ -30455,9 +30427,9 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "mesopotamian",
-        "creation_epic",
+        "Sacred Texts",
+        "Mesopotamian",
+        "creation epic",
         "flood",
         "gilgamesh",
         "hymns",
@@ -30607,14 +30579,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "mesopotamian",
-        "enuma_elish",
-        "creation_myth",
+        "Sacred Texts",
+        "Mesopotamian",
+        "enuma elish",
+        "creation myth",
         "marduk",
         "tiamat",
         "cosmogony",
-        "divine_combat"
+        "divine combat"
       ],
       "assets": [
         {
@@ -30757,11 +30729,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "mesopotamian",
-        "creation_myth",
+        "Sacred Texts",
+        "Mesopotamian",
+        "creation myth",
         "deluge",
-        "descent_of_ishtar",
+        "descent of ishtar",
         "adapa",
         "etana",
         "anthology"
@@ -30909,12 +30881,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "mesopotamian",
+        "Sacred Texts",
+        "Mesopotamian",
         "gilgamesh",
         "epic",
         "flood",
-        "immortality_quest",
+        "immortality quest",
         "friendship",
         "underworld"
       ],
@@ -31060,8 +31032,8 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "mesopotamian",
+        "Sacred Texts",
+        "Mesopotamian",
         "gilgamesh",
         "enkidu",
         "friendship",
@@ -31209,10 +31181,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "mesopotamian",
-        "babylonian_religion",
-        "assyrian_religion",
+        "Sacred Texts",
+        "Mesopotamian",
+        "babylonian religion",
+        "assyrian religion",
         "marduk",
         "pantheon",
         "incantation",
@@ -31351,13 +31323,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "micronesian",
         "micronesia",
         "pohnpei",
         "yap",
-        "nan_madol",
-        "isolated_lineage"
+        "nan madol"
       ],
       "assets": [
         {
@@ -31490,12 +31461,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "micronesian",
         "micronesia",
         "yap",
-        "stone_money",
-        "isolated_lineage"
+        "stone money"
       ],
       "assets": [
         {
@@ -31635,11 +31605,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "mongol",
-        "central_asia",
+        "central asia",
         "steppe",
-        "chingis_khan",
+        "chingis khan",
         "history"
       ],
       "assets": [
@@ -31783,13 +31753,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "mongol",
         "gesar",
         "geser",
         "epic",
         "steppe",
-        "heaven_sent_king"
+        "heaven sent king"
       ],
       "assets": [
         {
@@ -31930,12 +31900,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "mongol",
         "kalmyk",
-        "siddhi_kur",
-        "folk_tale",
-        "central_asia"
+        "siddhi kur",
+        "folk tale",
+        "central asia"
       ],
       "assets": [
         {
@@ -32077,7 +32047,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "nahua",
         "aztec",
         "hymns",
@@ -32226,12 +32196,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "nahua maya inca",
         "aztec",
         "maya",
         "inca",
-        "five_suns",
+        "five suns",
         "quetzalcoatl",
         "mictlan"
       ],
@@ -32372,13 +32342,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american california",
         "wintu",
         "yana",
         "california",
-        "creation_cosmology",
-        "holdout_priority"
+        "creation cosmology"
       ],
       "assets": [
         {
@@ -32518,14 +32487,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american california",
         "yana",
         "hokan",
         "california",
-        "language_isolate",
-        "verbatim_texts",
-        "holdout_priority"
+        "language isolate"
       ],
       "assets": [
         {
@@ -32664,13 +32631,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american great lakes",
         "menominee",
         "algonquian",
-        "great_lakes",
+        "great lakes",
         "ritual",
-        "community_sensitive"
+        "community sensitive"
       ],
       "assets": [
         {
@@ -32806,14 +32773,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american great lakes",
         "ojibwe",
         "chippewa",
         "midewiwin",
-        "song_texts",
-        "verbatim_texts",
-        "holdout_priority"
+        "song texts"
       ],
       "assets": [
         {
@@ -32947,12 +32912,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american great lakes",
         "ojibwe",
         "chippewa",
-        "song_texts",
-        "verbatim_texts"
+        "song texts"
       ],
       "assets": [
         {
@@ -33093,15 +33057,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american great lakes",
         "fox",
         "meskwaki",
         "algonquian",
-        "great_lakes",
-        "verbatim_texts",
-        "insider_collected",
-        "holdout_priority"
+        "great lakes",
+        "insider collected"
       ],
       "assets": [
         {
@@ -33236,13 +33198,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american great lakes",
         "hochunk",
         "winnebago",
-        "medicine_rite",
-        "great_lakes",
-        "verbatim_texts"
+        "medicine rite",
+        "great lakes"
       ],
       "assets": [
         {
@@ -33381,13 +33342,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american northeast woodlands",
         "cree",
         "saulteaux",
         "algonquian",
-        "subarctic",
-        "holdout_priority"
+        "subarctic"
       ],
       "assets": [
         {
@@ -33523,13 +33483,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american northeast woodlands",
         "seneca",
         "iroquois",
-        "northeast_woodlands",
-        "verbatim_texts",
-        "holdout_priority"
+        "northeast woodlands"
       ],
       "assets": [
         {
@@ -33668,13 +33626,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american northeast woodlands",
         "algonquin",
         "ojibwa",
         "algonquian",
-        "subarctic",
-        "holdout_priority"
+        "subarctic"
       ],
       "assets": [
         {
@@ -33808,12 +33765,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american northwest coast",
         "chinook",
-        "northwest_coast",
-        "verbatim_texts",
-        "holdout_priority"
+        "northwest coast"
       ],
       "assets": [
         {
@@ -33948,13 +33903,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american northwest coast",
         "kwakiutl",
         "kwakwakawakw",
-        "northwest_coast",
-        "verbatim_texts",
-        "holdout_priority"
+        "northwest coast"
       ],
       "assets": [
         {
@@ -34087,12 +34040,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american northwest coast",
         "kwakiutl",
         "kwakwakawakw",
-        "northwest_coast",
-        "verbatim_texts"
+        "northwest coast"
       ],
       "assets": [
         {
@@ -34226,13 +34178,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american northwest coast",
         "haida",
-        "northwest_coast",
-        "raven_cycle",
-        "verbatim_texts",
-        "holdout_priority"
+        "northwest coast",
+        "raven cycle"
       ],
       "assets": [
         {
@@ -34367,13 +34317,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american northwest coast",
         "nuxalk",
-        "bella_coola",
-        "northwest_coast",
-        "jesup_expedition",
-        "verbatim_texts"
+        "bella coola",
+        "northwest coast",
+        "jesup expedition"
       ],
       "assets": [
         {
@@ -34508,13 +34457,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american northwest coast",
         "tlingit",
-        "northwest_coast",
-        "raven_cycle",
-        "verbatim_texts",
-        "holdout_priority"
+        "northwest coast",
+        "raven cycle"
       ],
       "assets": [
         {
@@ -34649,13 +34596,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american northwest coast",
         "tsimshian",
-        "northwest_coast",
-        "raven_cycle",
-        "verbatim_texts",
-        "holdout_priority"
+        "northwest coast",
+        "raven cycle"
       ],
       "assets": [
         {
@@ -34794,13 +34739,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american northwest coast",
         "tsimshian",
         "smalgyax",
-        "northwest_coast",
-        "verbatim_texts",
-        "holdout_priority"
+        "northwest coast"
       ],
       "assets": [
         {
@@ -34940,13 +34883,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plains",
         "blackfoot",
         "niitsitapi",
         "algonquian",
         "plains",
-        "paraphrase_retelling"
+        "paraphrase retelling"
       ],
       "assets": [
         {
@@ -35086,14 +35029,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plains",
-        "gros_ventre",
+        "gros ventre",
         "aaninin",
         "algonquian",
-        "plains",
-        "verbatim_texts",
-        "holdout_priority"
+        "plains"
       ],
       "assets": [
         {
@@ -35235,15 +35176,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plains",
         "blackfoot",
         "niitsitapi",
         "algonquian",
         "plains",
-        "verbatim_texts",
-        "insider_collected",
-        "holdout_priority"
+        "insider collected"
       ],
       "assets": [
         {
@@ -35379,13 +35318,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plains",
         "crow",
         "apsaalooke",
-        "plains",
-        "verbatim_texts",
-        "holdout_priority"
+        "plains"
       ],
       "assets": [
         {
@@ -35526,14 +35463,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plains",
         "pawnee",
         "caddoan",
         "plains",
-        "star_lore",
-        "verbatim_texts",
-        "holdout_priority"
+        "star lore"
       ],
       "assets": [
         {
@@ -35671,15 +35606,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plains",
         "lakota",
         "sioux",
         "plains",
-        "sun_dance",
-        "song_texts",
-        "verbatim_texts",
-        "holdout_priority"
+        "sun dance",
+        "song texts"
       ],
       "assets": [
         {
@@ -35819,14 +35752,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plains",
         "assiniboine",
         "nakota",
         "siouan",
-        "plains",
-        "verbatim_texts",
-        "holdout_priority"
+        "plains"
       ],
       "assets": [
         {
@@ -35966,14 +35897,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plains",
         "omaha",
-        "dhegiha_siouan",
+        "dhegiha siouan",
         "plains",
         "ritual",
-        "insider_coauthored",
-        "holdout_priority"
+        "insider coauthored"
       ],
       "assets": [
         {
@@ -36107,12 +36037,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plains",
         "arikara",
         "plains",
         "caddoan",
-        "field_recorded"
+        "field recorded"
       ],
       "assets": [
         {
@@ -36251,13 +36181,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plains",
         "arapaho",
         "algonquian",
-        "plains",
-        "verbatim_texts",
-        "holdout_priority"
+        "plains"
       ],
       "assets": [
         {
@@ -36396,13 +36324,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plains",
         "caddo",
         "caddoan",
-        "southern_plains",
-        "verbatim_texts",
-        "holdout_priority"
+        "southern plains"
       ],
       "assets": [
         {
@@ -36537,13 +36463,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plains",
         "pawnee",
         "skidi",
         "plains",
-        "star_cult",
-        "field_recorded"
+        "star cult",
+        "field recorded"
       ],
       "assets": [
         {
@@ -36681,12 +36607,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plateau",
         "modoc",
-        "plateau_penutian",
-        "klamath_basin",
-        "holdout_priority"
+        "plateau penutian",
+        "klamath basin"
       ],
       "assets": [
         {
@@ -36827,14 +36752,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plateau",
         "thompson",
         "nlakapamux",
         "salishan",
-        "plateau",
-        "verbatim_texts",
-        "holdout_priority"
+        "plateau"
       ],
       "assets": [
         {
@@ -36973,13 +36896,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american plateau",
         "wishram",
         "chinookan",
-        "plateau",
-        "verbatim_texts",
-        "holdout_priority"
+        "plateau"
       ],
       "assets": [
         {
@@ -37112,11 +37033,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american southeast",
         "cherokee",
         "southeast",
-        "field_recorded"
+        "field recorded"
       ],
       "assets": [
         {
@@ -37250,12 +37171,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american southwest",
         "pima",
         "oodham",
         "southwest",
-        "single_narrator"
+        "single narrator"
       ],
       "assets": [
         {
@@ -37391,14 +37312,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american southwest",
         "apache",
         "jicarilla",
         "athabaskan",
-        "southwest",
-        "verbatim_texts",
-        "holdout_priority"
+        "southwest"
       ],
       "assets": [
         {
@@ -37535,14 +37454,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american southwest",
         "navajo",
         "chantway",
         "southwest",
-        "ceremonial_songs",
-        "verbatim_texts",
-        "holdout_priority"
+        "ceremonial songs"
       ],
       "assets": [
         {
@@ -37677,13 +37594,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american southwest",
         "apache",
-        "san_carlos",
+        "san carlos",
         "athabaskan",
-        "southwest",
-        "verbatim_texts"
+        "southwest"
       ],
       "assets": [
         {
@@ -37817,12 +37733,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american southwest",
         "pima",
         "oodham",
         "southwest",
-        "field_recorded"
+        "field recorded"
       ],
       "assets": [
         {
@@ -37958,13 +37874,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american southwest",
         "zia",
         "keresan",
         "pueblo",
-        "southwest",
-        "verbatim_texts"
+        "southwest"
       ],
       "assets": [
         {
@@ -38098,12 +38013,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american southwest",
-        "hopi",
+        "Hopi",
         "tusayan",
         "southwest",
-        "clan_migrations"
+        "clan migrations"
       ],
       "assets": [
         {
@@ -38240,14 +38155,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "native american southwest",
         "zuni",
         "pueblo",
         "southwest",
-        "kiva_ritual",
-        "verbatim_texts",
-        "holdout_priority"
+        "kiva ritual"
       ],
       "assets": [
         {
@@ -38390,13 +38303,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "navajo",
         "dine",
         "creation",
         "emergence",
-        "changing_woman",
-        "hero_twins"
+        "changing woman",
+        "hero twins"
       ],
       "assets": [
         {
@@ -38539,13 +38452,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "norse",
-        "eddic_poetry",
+        "eddic poetry",
         "voluspa",
         "havamal",
-        "mythological_lays",
-        "old_norse"
+        "mythological lays",
+        "old norse"
       ],
       "assets": [
         {
@@ -38689,11 +38602,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "norse",
-        "njals_saga",
-        "blood_feud",
-        "icelandic_law",
+        "njals saga",
+        "blood feud",
+        "icelandic law",
         "prophecy",
         "burning"
       ],
@@ -38836,13 +38749,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "norse",
-        "grettis_saga",
+        "grettis saga",
         "glam",
         "outlawry",
         "revenant",
-        "barrow_mound"
+        "barrow mound"
       ],
       "assets": [
         {
@@ -38985,10 +38898,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "norse",
-        "snorri_sturluson",
-        "kings_sagas",
+        "snorri sturluson",
+        "kings sagas",
         "norway",
         "odin",
         "ynglinga"
@@ -39134,10 +39047,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "norse",
         "icelandic",
-        "family_saga",
+        "family saga",
         "feud",
         "fate",
         "gudrun"
@@ -39282,7 +39195,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "norse",
         "eddas",
         "sagas",
@@ -39431,7 +39344,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "norse",
         "gods",
         "prophecy",
@@ -39580,12 +39493,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "norse",
-        "volsunga_saga",
+        "volsunga saga",
         "sigurd",
-        "dragon_slaying",
-        "cursed_treasure",
+        "dragon slaying",
+        "cursed treasure",
         "valkyrie"
       ],
       "assets": [
@@ -39729,12 +39642,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "norse",
-        "prose_edda",
-        "snorri_sturluson",
+        "prose edda",
+        "snorri sturluson",
         "gylfaginning",
-        "norse_cosmology",
+        "norse cosmology",
         "ragnarok"
       ],
       "assets": [
@@ -39876,14 +39789,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "oceanic",
         "oceania",
         "polynesia",
         "melanesia",
         "micronesia",
-        "comparative_mythology",
-        "secondary_source"
+        "comparative mythology",
+        "secondary source"
       ],
       "assets": [
         {
@@ -40026,7 +39939,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "persian",
         "sadi",
         "gulistan",
@@ -40176,7 +40089,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "persian",
         "shahnameh",
         "rubaiyat",
@@ -40329,11 +40242,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "persian",
         "shahnameh",
         "firdausi",
-        "persian_epic",
+        "persian epic",
         "pishdadian",
         "simurgh"
       ],
@@ -40478,13 +40391,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "persian",
         "shahnameh",
         "rustam",
         "suhrab",
         "siyawush",
-        "heroic_trials"
+        "heroic trials"
       ],
       "assets": [
         {
@@ -40620,13 +40533,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "roman",
         "aeneid",
         "vergil",
-        "latin",
-        "original_language",
-        "translator_effect_control"
+        "Latin",
+        "original language"
       ],
       "assets": [
         {
@@ -40768,12 +40680,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "roman",
         "aeneid",
         "virgil",
         "rome",
-        "founding_epic",
+        "founding epic",
         "underworld"
       ],
       "assets": [
@@ -40911,14 +40823,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "roman",
         "ovid",
         "fasti",
-        "roman_religion",
-        "latin",
-        "original_language",
-        "translator_effect_control"
+        "roman religion",
+        "Latin",
+        "original language"
       ],
       "assets": [
         {
@@ -41060,11 +40971,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "roman",
         "virgil",
         "georgics",
-        "orpheus",
+        "Orpheus",
         "eurydice",
         "bees",
         "agriculture"
@@ -41211,14 +41122,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "roman",
         "apuleius",
         "isis",
-        "mystery_initiation",
-        "cupid_and_psyche",
+        "mystery initiation",
+        "cupid and psyche",
         "metamorphosis",
-        "roman_novel"
+        "roman novel"
       ],
       "assets": [
         {
@@ -41360,14 +41271,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "roman",
         "mithra",
-        "mystery_cult",
+        "mystery cult",
         "initiation",
         "tauroctony",
-        "solar_religion",
-        "roman_empire"
+        "solar religion",
+        "roman empire"
       ],
       "assets": [
         {
@@ -41509,13 +41420,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "roman",
         "lucretius",
         "epicurean",
         "atomism",
-        "nature_of_soul",
-        "religion_and_fear",
+        "nature of soul",
+        "religion and fear",
         "death"
       ],
       "assets": [
@@ -41654,11 +41565,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "romanian",
-        "romanian_folklore",
-        "youth_without_age",
-        "fairy_tales",
+        "romanian folklore",
+        "youth without age",
+        "fairy tale",
         "balkan"
       ],
       "assets": [
@@ -41799,12 +41710,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "samoan",
         "samoa",
         "polynesia",
         "aitu",
-        "creation_myth",
+        "creation myth",
         "proverbs"
       ],
       "assets": [
@@ -41947,13 +41858,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "san",
         "bushman",
         "xam",
         "mantis",
-        "star_lore",
-        "first_people"
+        "star lore",
+        "first people"
       ],
       "assets": [
         {
@@ -42090,12 +42001,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "shan",
         "burma",
-        "nat_spirits",
-        "tai_folklore",
-        "buddhist_folk_practice"
+        "nat spirits",
+        "tai folklore",
+        "buddhist folk practice"
       ],
       "assets": [
         {
@@ -42239,13 +42150,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "shinto",
         "nihongi",
-        "nihon_shoki",
+        "nihon shoki",
         "kami",
-        "japanese_mythology",
-        "age_of_the_gods"
+        "japanese mythology",
+        "age of the gods"
       ],
       "assets": [
         {
@@ -42385,11 +42296,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "shinto",
         "nihongi",
-        "nihon_shoki",
-        "imperial_chronicle",
+        "nihon shoki",
+        "imperial chronicle",
         "kami"
       ],
       "assets": [
@@ -42530,7 +42441,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "siberian",
         "shamanism",
         "religion",
@@ -42671,14 +42582,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "siberian",
         "chukchee",
         "siberia",
-        "jesup_expedition",
-        "verbatim_texts",
-        "isolated_lineage",
-        "holdout_priority"
+        "jesup expedition"
       ],
       "assets": [
         {
@@ -42819,13 +42727,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "siberian",
         "koryak",
         "siberia",
         "kamchatka",
-        "raven_cycle",
-        "jesup_expedition",
+        "raven cycle",
+        "jesup expedition",
         "shamanism"
       ],
       "assets": [
@@ -42967,7 +42875,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "siberian",
         "yukaghir",
         "lamut",
@@ -43115,12 +43023,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "sikh",
-        "guru_nanak",
+        "Sacred Texts",
+        "Sikh",
+        "guru nanak",
         "japji",
-        "adi_granth",
-        "nam_simran"
+        "adi granth",
+        "nam simran"
       ],
       "assets": [
         {
@@ -43263,13 +43171,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "slavic",
         "byliny",
         "bogatyr",
-        "ilya_muromets",
-        "kiev_cycle",
-        "oral_epic"
+        "ilya muromets",
+        "kiev cycle",
+        "oral epic"
       ],
       "assets": [
         {
@@ -43410,13 +43318,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "slavic",
         "polish",
         "herdsmen",
-        "fairy_tale",
+        "fairy tale",
         "folklore",
-        "oral_tradition"
+        "oral tradition"
       ],
       "assets": [
         {
@@ -43554,11 +43462,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "slavic",
-        "slavic_folklore",
-        "magyar_folklore",
-        "folk_tales",
+        "slavic folklore",
+        "magyar folklore",
+        "folk tale",
         "shapeshifting",
         "quest"
       ],
@@ -43700,10 +43608,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "slavic",
-        "russian_folklore",
-        "baba_yaga",
+        "russian folklore",
+        "baba yaga",
         "koshchei",
         "firebird"
       ],
@@ -43847,13 +43755,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "slavic",
         "czech",
         "serbian",
         "bulgarian",
-        "folk_tale",
-        "oral_tradition"
+        "folk tale",
+        "oral tradition"
       ],
       "assets": [
         {
@@ -43995,13 +43903,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "sufi",
-        "conference_of_the_birds",
+        "conference of the birds",
         "attar",
         "simurgh",
-        "allegorical_journey",
-        "sufi_poetry"
+        "allegorical journey",
+        "sufi poetry"
       ],
       "assets": [
         {
@@ -44146,12 +44054,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "sufi",
         "ghazzali",
         "ghazali",
-        "sufism",
-        "philosophy",
+        "Sufism",
+        "Philosophy",
         "certainty",
         "skepticism",
         "illumination",
@@ -44297,13 +44205,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "sufi",
         "masnavi",
-        "rumi",
-        "sufi_poetry",
-        "spiritual_couplets",
-        "mystical_teaching"
+        "Rumi",
+        "sufi poetry",
+        "spiritual couplets",
+        "mystical teaching"
       ],
       "assets": [
         {
@@ -44451,16 +44359,16 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "sufi",
-        "sufism",
+        "Sufism",
         "saints",
         "rabia",
         "hallaj",
         "attar",
-        "rumi",
+        "Rumi",
         "ghazzali",
-        "divine_love",
+        "divine love",
         "asceticism"
       ],
       "assets": [
@@ -44606,16 +44514,16 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "sufi",
-        "sufism",
+        "Sufism",
         "path",
         "gnosis",
         "ecstasy",
-        "divine_love",
+        "divine love",
         "saints",
         "miracles",
-        "unitive_state"
+        "unitive state"
       ],
       "assets": [
         {
@@ -44755,14 +44663,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "sufi",
-        "omar_khayyam",
+        "omar khayyam",
         "rubaiyat",
-        "sufism",
+        "Sufism",
         "interpretation",
         "paradox",
-        "wine_symbolism"
+        "wine symbolism"
       ],
       "assets": [
         {
@@ -44903,11 +44811,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "taoist",
         "zhuangzi",
         "daoism",
-        "wu_wei",
+        "wu wei",
         "transformation",
         "dream",
         "freedom"
@@ -45051,14 +44959,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "taoist",
-        "tao_te_ching",
+        "tao te ching",
         "daoism",
         "laozi",
         "zhuangzi",
-        "wu_wei",
-        "the_way"
+        "wu wei",
+        "the way"
       ],
       "assets": [
         {
@@ -45199,14 +45107,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "taoist",
         "daoism",
         "zhuangzi",
-        "tai_shang",
+        "tai shang",
         "immortality",
-        "the_way",
-        "later_taoism"
+        "the way",
+        "later taoism"
       ],
       "assets": [
         {
@@ -45343,13 +45251,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "taoist",
         "daodejing",
         "laozi",
-        "taoism",
-        "original_language",
-        "translator_effect_control"
+        "Taoism",
+        "original language"
       ],
       "assets": [
         {
@@ -45490,9 +45397,9 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "temne",
-        "sierra_leone",
+        "sierra leone",
         "trickster",
         "spider",
         "folktales",
@@ -45636,7 +45543,7 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "tibetan buddhist",
         "tibetan",
         "ladakh",
@@ -45783,10 +45690,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "tibetan buddhist",
         "tibetan",
-        "buddhist",
+        "Buddhist",
         "lamaism",
         "ritual",
         "mythology"
@@ -45930,13 +45837,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "tibetan buddhist",
         "tibetan",
-        "buddhist",
+        "Buddhist",
         "bardo",
         "death",
-        "bardo_thodol"
+        "bardo thodol"
       ],
       "assets": [
         {
@@ -46076,13 +45983,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "tongan",
         "tonga",
         "polynesia",
         "myths",
         "tales",
-        "origin_story"
+        "origin story"
       ],
       "assets": [
         {
@@ -46222,13 +46129,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "vietnamese",
         "annam",
         "vietnam",
         "legends",
         "folklore",
-        "southeast_asia",
+        "southeast asia",
         "spirits"
       ],
       "assets": [
@@ -46368,11 +46275,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "xhosa",
-        "southern_africa",
+        "southern africa",
         "folktales",
-        "oral_tradition",
+        "oral tradition",
         "proverbs"
       ],
       "assets": [
@@ -46515,13 +46422,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "yoruba",
         "orisha",
         "ifa",
         "divination",
         "proverbs",
-        "west_africa"
+        "west africa"
       ],
       "assets": [
         {
@@ -46665,11 +46572,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "zoroastrian",
+        "Sacred Texts",
+        "Zoroastrian",
         "bundahishn",
-        "zoroastrianism",
-        "creation_myth",
+        "Zoroastrianism",
+        "creation myth",
         "apocalypse",
         "cosmology",
         "pahlavi"
@@ -46816,14 +46723,14 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "zoroastrian",
+        "Sacred Texts",
+        "Zoroastrian",
         "avesta",
         "vendidad",
-        "zoroastrianism",
-        "purity_law",
-        "ahura_mazda",
-        "angra_mainyu"
+        "Zoroastrianism",
+        "purity law",
+        "ahura mazda",
+        "angra mainyu"
       ],
       "assets": [
         {
@@ -46966,11 +46873,11 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "zoroastrian",
+        "Sacred Texts",
+        "Zoroastrian",
         "avesta",
         "yashts",
-        "zoroastrianism",
+        "Zoroastrianism",
         "hymns",
         "anahita",
         "mithra"
@@ -47115,12 +47022,12 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
-        "zoroastrian",
+        "Sacred Texts",
+        "Zoroastrian",
         "avesta",
         "yasna",
         "gathas",
-        "zoroastrianism",
+        "Zoroastrianism",
         "liturgy",
         "zarathushtra"
       ],
@@ -47263,13 +47170,13 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "zulu",
         "bantu",
-        "southern_africa",
+        "southern africa",
         "uthlakanyana",
-        "folk_tales",
-        "own_words"
+        "folk tale",
+        "own words"
       ],
       "assets": [
         {
@@ -47409,10 +47316,10 @@
       "kind": "book",
       "accent": "gold",
       "tags": [
-        "sacred texts",
+        "Sacred Texts",
         "zuni",
         "pueblo",
-        "folk_tales",
+        "folk tale",
         "kachina",
         "southwest"
       ],

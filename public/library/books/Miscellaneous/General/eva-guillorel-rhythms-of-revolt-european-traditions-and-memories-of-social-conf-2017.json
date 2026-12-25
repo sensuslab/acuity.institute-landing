@@ -5,12 +5,12 @@
   "language": "English",
   "period": "2017",
   "editionNote": "Open-access scholarly PDF edition (2017).",
-  "description": "A scholarly research monograph by Éva Guillorel, David M. Hopkin, William G. Pooley (2017) titled \"Rhythms of Revolt: European Traditions and Memories of Social Conflict in Oral Culture\", curated for Acuity.Institute's General collection to supplement primary texts in sacred texts mythology comparative.",
+  "description": "Edited by Éva Guillorel, David Hopkin and William G. Pooley (Routledge, 2017), this collection investigates how early modern and modern European communities preserved and mobilized memories of social conflict through oral culture. Using songs, legends and vernacular folklore across case studies from the German Peasants’ War to the late eighteenth century, the volume illustrates how popular memory shaped political identity and resistance.",
   "rights": "Open-access edition (Open Access (green)) made publicly available by its original publisher or repository. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://ora.ox.ac.uk/objects/uuid:68215e06-d036-4435-a586-19da2fa4f4c1/files/m7613e8dadfd8f95ec1b1f9803b746fcf",
   "tags": [
-    "miscellaneous",
-    "general",
+    "Miscellaneous",
+    "General",
     "scholarly findings",
     "sacred",
     "texts",
@@ -25,5 +25,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 36
+  "pages": 36,
+  "shortDescription": "Explores how early modern European communities preserved memories of revolt and social conflict through songs, legends and oral folklore."
 }

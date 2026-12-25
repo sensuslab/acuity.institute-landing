@@ -5,14 +5,14 @@
   "language": "English",
   "period": "2020",
   "editionNote": "Open-access scholarly PDF edition (2020).",
-  "description": "A analytical study by Christopher Melchert (2020) titled \"Before Sufism: Early Islamic renunciant piety\", curated for Acuity.Institute's Sufism collection to supplement primary texts in esoteric sufism islam.",
+  "description": "Christopher Melchert (De Gruyter, 2020) reconstructs the distinct landscape of early Islamic renunciant piety (zuhd) during the first two centuries of Islam, before the rise of classical Sufism. Drawing on biographical dictionaries, hadith collections and early books of renunciation, the study explores physical and moral austerities, scrupulosity, devotional practices, political disengagement and juristic opposition, tracing how this austere piety transitioned into Sufism in the ninth century.",
   "rights": "Open-access edition (Open Access (green)) made publicly available by its original publisher or repository. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://ora.ox.ac.uk/objects/uuid:99378c7a-07f3-4d95-9941-299f793fb947/files/rtt44pn12r",
   "tags": [
-    "esoteric",
-    "sufism",
+    "Esoteric",
+    "Sufism",
     "analysis",
-    "islam",
+    "Islam",
     "open access"
   ],
   "rightsMetadata": {
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 19
+  "pages": 19,
+  "shortDescription": "Reconstructs early Islamic renunciant piety (zuhd) prior to classical Sufism, analyzing austerities, devotion, social roles and its ninth-century transition."
 }

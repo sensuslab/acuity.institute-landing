@@ -4,14 +4,15 @@
   "author": "Traditional · Early Buddhism",
   "language": "English",
   "period": "1902",
-  "description": "The Udana, or The Solemn Utterances of the Buddha. 1902 (Major General D. M. Strong English translation, Luzac & Co., London).",
+  "description": "The first English translation of the Pali Udana, the third book of the Khuddaka Nikaya, rendered by Major-General D. M. Strong (Luzac & Co., 1902). Across eight chapters containing eighty discourses, each unit pairs a brief prose episode from the Buddha’s life with a spontaneous verse utterance on Nibbana, dependent origination, detachment and spiritual insight, including the parable of the blind men and the elephant.",
   "editionNote": "1902 (Major General D. M. Strong English translation, Luzac & Co., London)",
   "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
   "sourceUrl": "https://archive.org/details/in.gov.ignca.9263",
   "tags": [
     "Buddhism",
-    "Traditional · Early Buddhism"
+    "Early Buddhism"
   ],
   "accent": "gold",
-  "translator": "D. M. Strong"
+  "translator": "D. M. Strong",
+  "shortDescription": "D. M. Strong’s pioneering 1902 translation of eighty Pali discourses pairing prose narratives with the Buddha’s inspired verse utterances."
 }

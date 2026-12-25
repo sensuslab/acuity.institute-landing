@@ -4,7 +4,7 @@
   "author": "E. H. Palmer",
   "language": "English",
   "period": "1880",
-  "description": "The Sacred Books of the East - The Qur'an Part I (SBE Vol. VI). 1880 (E. H. Palmer, Sacred Books of the East vol. VI, Clarendon Press).",
+  "description": "Part I of E. H. Palmer’s English translation of the Qur’an, published in 1880 as Volume VI of Max Müller’s Sacred Books of the East series (Clarendon Press). It covers Surahs I–XVI (Al-Fatiha through An-Nahl) and opens with a substantial introduction outlining the life of Muhammad, pre-Islamic Arabian society and the composition of the text, aiming to reflect the rhetorical cadence of the original Arabic.",
   "editionNote": "1880 (E. H. Palmer, Sacred Books of the East vol. VI, Clarendon Press)",
   "rights": "Public-domain historical edition. Source credit and notices are retained. Rights can vary by country.",
   "sourceUrl": "https://archive.org/details/wg906",
@@ -13,5 +13,6 @@
     "E. H. Palmer"
   ],
   "accent": "gold",
-  "translator": "E. H. Palmer"
+  "translator": "E. H. Palmer",
+  "shortDescription": "Surahs I–XVI of the Qur’an in E. H. Palmer’s 1880 Sacred Books of the East translation, with an introduction on early Islam and pre-Islamic Arabia."
 }

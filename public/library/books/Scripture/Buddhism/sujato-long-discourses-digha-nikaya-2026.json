@@ -4,15 +4,16 @@
   "author": "Traditional · Early Buddhism",
   "language": "English",
   "period": "2026",
-  "description": "Long Discourses (Digha Nikaya, SuttaCentral Edition). 26 August 2026 (SuttaCentral CC0 digital EPUB edition).",
+  "description": "The Digha Nikaya (Long Discourses) is the first collection of the Sutta Pitaka in the Pali canon, containing thirty-four extended discourses divided into the Ethics, Great, and Pathika chapters. Through vivid dialogues with kings, brahmins, ascetics and laypeople, the Buddha maps out the gradual training, dependent origination, the four foundations of mindfulness, the sixty-two speculative views, his final days (Mahaparinibbana), and social ethics for lay life. Presented in Bhikkhu Sujato’s plain, consistent modern English translation (SuttaCentral CC0 edition).",
   "editionNote": "26 August 2026 (SuttaCentral CC0 digital EPUB edition)",
   "rights": "SuttaCentral publishes this edition under the Creative Commons CC0 1.0 Universal dedication.",
   "sourceUrl": "https://suttacentral.net/edition/dn/en/sujato",
   "tags": [
     "Buddhism",
-    "Traditional · Early Buddhism"
+    "Early Buddhism"
   ],
   "accent": "gold",
   "translator": "Bhikkhu Sujato",
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Thirty-four extended Pali discourses on ethics, mindfulness, dependent origination, the Buddha’s final days and social life, translated by Bhikkhu Sujato."
 }

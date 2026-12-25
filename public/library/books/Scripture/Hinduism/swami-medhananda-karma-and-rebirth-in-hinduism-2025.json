@@ -5,12 +5,12 @@
   "language": "English",
   "period": "2025",
   "editionNote": "Open-access scholarly PDF edition (2025).",
-  "description": "A analytical study by Swami Medhananda (2025) titled \"Karma and Rebirth in Hinduism\", curated for Acuity.Institute's Hinduism collection to supplement primary texts in scripture eastern religions.",
+  "description": "Swami Medhananda (Cambridge University Press, Elements in Global Philosophy of Religion, 2025) introduces the diversity of Hindu perspectives on karma and rebirth through an analytic, cross-cultural philosophical lens. Surveying debates across classical schools and contemporary scholarship—including what transmigrates, how karma operates, survival after death and objections from physicalism—the book evaluates and defends the rationality of accepting karma and rebirth.",
   "rights": "Open-access scholarly edition published under CC-BY-NC license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/93C67F86CB4CA592A37E8BBD96F18018/9781009461177AR.pdf/karma-and-rebirth-in-hinduism.pdf",
   "tags": [
-    "scripture",
-    "hinduism",
+    "Scripture",
+    "Hinduism",
     "analysis",
     "eastern",
     "religions",
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 80
+  "pages": 80,
+  "shortDescription": "An analytic introduction to Hindu doctrines of karma and rebirth, evaluating classical schools, contemporary arguments and debates in philosophy of mind."
 }

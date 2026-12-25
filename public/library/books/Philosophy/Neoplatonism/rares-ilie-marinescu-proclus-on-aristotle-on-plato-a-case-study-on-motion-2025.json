@@ -5,12 +5,12 @@
   "language": "English",
   "period": "2025",
   "editionNote": "Open-access scholarly PDF edition (2025).",
-  "description": "A analytical study by Rareş Ilie Marinescu (2025) titled \"Proclus on Aristotle on Plato: A Case Study on Motion\", curated for Acuity.Institute's Neoplatonism collection to supplement primary texts in philosophy neoplatonism classical.",
+  "description": "Rareș Ilie Marinescu (Cambridge University Press, 2025) challenges the thesis that late antique Neoplatonists forced an uncritical harmony between Plato and Aristotle, using Proclus’s analysis of motion (kinesis) as a case study. Examining Proclus’s Elements of Physics, his synthesis of Aristotle’s unmoved mover with Plato’s self-moving soul, and his defense of psychic self-motion against De Anima I.3, the book shows Proclus treating Aristotle as a critical interlocutor rather than an absolute authority.",
   "rights": "Open-access edition (Open Access (bronze)) made publicly available by its original publisher or repository. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FBC05D2CE9E55B1058A1D5165E8942C7/9781009527620AR.pdf/Proclus_on_Aristotle_on_Plato.pdf",
   "tags": [
-    "philosophy",
-    "neoplatonism",
+    "Philosophy",
+    "Neoplatonism",
     "analysis",
     "classical",
     "open access"
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 260
+  "pages": 260,
+  "shortDescription": "Challenges the Neoplatonic “harmony thesis” by showing how Proclus critically engages Aristotle’s physics and psychology of motion from a Platonic standpoint."
 }

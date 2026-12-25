@@ -4,15 +4,16 @@
   "author": "Traditional · Early Buddhism",
   "language": "English",
   "period": "2026",
-  "description": "Numbered Discourses (Anguttara Nikaya, SuttaCentral Edition). 26 August 2026 (SuttaCentral CC0 digital EPUB edition).",
+  "description": "The Anguttara Nikaya (Numbered Discourses) is the fourth primary collection of the Pali Sutta Pitaka, arranged numerically into eleven books progressing from sets of single factors to sets of eleven. Centered on human character, ethical archetypes, speech, emotional regulation and everyday lay life, it offers practical guidance alongside teachings on how the Dhamma is taught effectively. Presented in Bhikkhu Sujato’s plain, consistent modern English translation (SuttaCentral CC0 edition).",
   "editionNote": "26 August 2026 (SuttaCentral CC0 digital EPUB edition)",
   "rights": "SuttaCentral publishes this edition under the Creative Commons CC0 1.0 Universal dedication.",
   "sourceUrl": "https://suttacentral.net/edition/an/en/sujato",
   "tags": [
     "Buddhism",
-    "Traditional · Early Buddhism"
+    "Early Buddhism"
   ],
   "accent": "gold",
   "translator": "Bhikkhu Sujato",
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Eleven numerically ordered books of Pali discourses on human character, ethics, daily life and skillful teaching, translated by Bhikkhu Sujato."
 }

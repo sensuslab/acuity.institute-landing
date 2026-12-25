@@ -226,10 +226,10 @@
   },
   {
     "key": "Philosophy/Neo-Confucian Philosophy",
-    "label": "Neo Confucian Philosophy",
+    "label": "Neo-Confucian Philosophy",
     "path": [
       "Philosophy",
-      "Neo Confucian Philosophy"
+      "Neo-Confucian Philosophy"
     ],
     "depth": 1,
     "count": 3
@@ -313,26 +313,6 @@
     "count": 330
   },
   {
-    "key": "Sacred-Texts/aboriginal-australian",
-    "label": "Aboriginal Australian",
-    "path": [
-      "Sacred Texts",
-      "Aboriginal Australian"
-    ],
-    "depth": 1,
-    "count": 1
-  },
-  {
-    "key": "Sacred-Texts/african-akan",
-    "label": "African Akan",
-    "path": [
-      "Sacred Texts",
-      "African Akan"
-    ],
-    "depth": 1,
-    "count": 1
-  },
-  {
     "key": "Sacred-Texts/african-bantu",
     "label": "African Bantu",
     "path": [
@@ -370,7 +350,7 @@
       "Akan"
     ],
     "depth": 1,
-    "count": 1
+    "count": 2
   },
   {
     "key": "Sacred-Texts/amazonian",
@@ -400,7 +380,7 @@
       "Arctic Inuit"
     ],
     "depth": 1,
-    "count": 7
+    "count": 10
   },
   {
     "key": "Sacred-Texts/armenian",
@@ -430,7 +410,7 @@
       "Australian Aboriginal"
     ],
     "depth": 1,
-    "count": 5
+    "count": 7
   },
   {
     "key": "Sacred-Texts/basque",
@@ -573,16 +553,6 @@
     "count": 7
   },
   {
-    "key": "Sacred-Texts/daoist",
-    "label": "Daoist",
-    "path": [
-      "Sacred Texts",
-      "Daoist"
-    ],
-    "depth": 1,
-    "count": 2
-  },
-  {
     "key": "Sacred-Texts/egyptian",
     "label": "Egyptian",
     "path": [
@@ -650,17 +620,7 @@
       "Finnic"
     ],
     "depth": 1,
-    "count": 3
-  },
-  {
-    "key": "Sacred-Texts/finnish-karelian",
-    "label": "Finnish Karelian",
-    "path": [
-      "Sacred Texts",
-      "Finnish Karelian"
-    ],
-    "depth": 1,
-    "count": 1
+    "count": 4
   },
   {
     "key": "Sacred-Texts/fjort",
@@ -798,26 +758,6 @@
     "path": [
       "Sacred Texts",
       "Inca"
-    ],
-    "depth": 1,
-    "count": 3
-  },
-  {
-    "key": "Sacred-Texts/indigenous-australian",
-    "label": "Indigenous Australian",
-    "path": [
-      "Sacred Texts",
-      "Indigenous Australian"
-    ],
-    "depth": 1,
-    "count": 1
-  },
-  {
-    "key": "Sacred-Texts/inuit",
-    "label": "Inuit",
-    "path": [
-      "Sacred Texts",
-      "Inuit"
     ],
     "depth": 1,
     "count": 3
@@ -980,17 +920,7 @@
       "Maya"
     ],
     "depth": 1,
-    "count": 1
-  },
-  {
-    "key": "Sacred-Texts/maya-quiche",
-    "label": "Maya Quiche",
-    "path": [
-      "Sacred Texts",
-      "Maya Quiche"
-    ],
-    "depth": 1,
-    "count": 1
+    "count": 2
   },
   {
     "key": "Sacred-Texts/melanesian",
@@ -1280,7 +1210,7 @@
       "Taoist"
     ],
     "depth": 1,
-    "count": 4
+    "count": 6
   },
   {
     "key": "Sacred-Texts/temne",
