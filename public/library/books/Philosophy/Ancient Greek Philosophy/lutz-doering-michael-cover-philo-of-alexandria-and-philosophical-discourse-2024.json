@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2024",
   "editionNote": "Open-access scholarly PDF edition (2024).",
-  "description": "A analytical study by Lutz Doering Michael Cover (2024) titled \"Philo of Alexandria and Philosophical Discourse\", curated for Acuity.Institute's Ancient Greek Philosophy collection to supplement primary texts in philosophy neoplatonism classical.",
+  "description": "Edited by Lutz Doering and Michael Cover in the Institutum Judaicum Delitzschianum's Ioudaioi series (2024), this scholarly volume examines how the first-century Jewish thinker Philo of Alexandria engaged Greek philosophical schools. Contributors analyze Philo's allegorical exegesis of the Pentateuch alongside Middle Platonism, Stoicism, and Hellenistic rhetoric, illuminating ancient Jewish-Greek intellectual synthesis.",
   "rights": "Open-access scholarly edition published under CC-BY-NC-ND license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://repositorium.uni-muenster.de/document/miami/7cb8409b-1d4a-4139-9950-4c2afecf2811/10.13109_9783666500978.pdf",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 398
+  "pages": 398,
+  "shortDescription": "Edited 2024 volume analyzing Philo of Alexandria's engagement with Middle Platonism, Stoicism, and Hellenistic philosophical discourse."
 }

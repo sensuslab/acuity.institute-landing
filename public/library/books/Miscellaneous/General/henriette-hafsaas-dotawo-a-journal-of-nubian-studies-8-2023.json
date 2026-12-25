@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2023",
   "editionNote": "Open-access scholarly PDF edition (2023).",
-  "description": "A scholarly research monograph by Henriette Hafsaas (2023) titled \"Dotawo: A Journal of Nubian Studies 8\", curated for Acuity.Institute's General collection to supplement primary texts in anthropology archaeology linguistics.",
+  "description": "Edited by Henriette Hafsaas (2023), volume 8 of Dotawo: A Journal of Nubian Studies examines heritage, history, and scholarly perspectives amid the conflict in Sudan alongside research on ancient and medieval Nubia. Published by an international editorial board spanning Cambridge and Bergen, the issue bridges archaeological, philological, and contemporary cultural preservation concerns across the Middle Nile.",
   "rights": "Open-access scholarly edition published under CC-BY-NC-ND license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://books.punctumbooks.com/10.53288/0515.1.00.pdf",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 214
+  "pages": 214,
+  "shortDescription": "Volume 8 of Dotawo: A Journal of Nubian Studies (2023), edited by Henriette Hafsaas, focusing on Nubian heritage and scholarship amid war in Sudan."
 }

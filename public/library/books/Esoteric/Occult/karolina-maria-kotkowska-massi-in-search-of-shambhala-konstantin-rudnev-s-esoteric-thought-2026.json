@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2026",
   "editionNote": "Open-access scholarly PDF edition (2026).",
-  "description": "A analytical study by Karolina Maria Kotkowska Massimo Introvigne (2026) titled \"In Search of Shambhala: Konstantin Rudnev's Esoteric Thought\", curated for Acuity.Institute's Occult collection to supplement primary texts in esoteric occult theosophy.",
+  "description": "Edited and authored by five international scholars including Karolina Maria Kotkowska and Massimo Introvigne, this 2026 volume offers the first academic study dedicated to the esoteric writings of Russian spiritual teacher Konstantin Rudnev. Applying methodologies from religious studies and Western esotericism, the contributors analyze his cosmological narratives, Shambhala motifs, and post-Soviet spiritual milieu.",
   "rights": "Open-access scholarly edition published under CC-BY license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://zenodo.org/records/24320173/files/In_Search_of_Shambhala_CESNUR_2026.pdf",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 92
+  "pages": 92,
+  "shortDescription": "First scholarly volume analyzing Konstantin Rudnev's esoteric writings and Shambhala motifs through religious studies and esotericism research."
 }

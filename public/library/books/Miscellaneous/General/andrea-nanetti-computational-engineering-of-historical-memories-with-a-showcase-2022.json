@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2022",
   "editionNote": "Open-access scholarly PDF edition (2022).",
-  "description": "A scholarly research monograph by Andrea Nanetti (2022) titled \"Computational Engineering of Historical Memories: With a Showcase on Afro-Eurasia (ca 1100-1500 CE)\", curated for Acuity.Institute's General collection to supplement primary texts in anthropology archaeology linguistics.",
+  "description": "Andrea Nanetti outlines a computational methodology for combining artificial intelligence, machine learning, and structured ontologies to organize and analyze historical records at scale. Using Afro-Eurasia between roughly 1100 and 1500 CE as its primary showcase, this 2022 open-access monograph demonstrates how digital humanities engineering can connect multilingual chronicles, travel accounts, and archival memories into navigable historical knowledge graphs.",
   "rights": "Open-access scholarly edition published under CC-BY-NC-ND license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://doi.org/10.4324/9781003310860",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 187
+  "pages": 187,
+  "shortDescription": "Andrea Nanetti presents an AI-assisted methodology for structuring historical memory, showcased through Afro-Eurasian records from 1100 to 1500 CE."
 }

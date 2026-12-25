@@ -4,7 +4,7 @@
   "author": "Thomas Henry Huxley",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #2634 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Thomas Henry Huxley titled \"The Evolution of Theology: an Anthropological Study Essay #8 from \"Science and Hebrew Tradition\"\", curated for Acuity.Institute's Kabbalah collection to supplement primary texts in esoteric kabbalah.",
+  "description": "Essay #8 from Thomas Henry Huxley's Science and Hebrew Tradition (1886, Project Gutenberg eBook #2634), in which the eminent Victorian biologist applies comparative anthropology to the Books of Judges and Samuel. Tracing ancient Israelite religion from early localized spirit-beliefs and necromancy toward ethical monotheism, Huxley argues that theology evolves alongside human culture.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/2634/pg2634.epub",
   "tags": [
@@ -19,5 +19,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Thomas Henry Huxley's 1886 anthropological essay tracing the historical evolution of ancient Israelite theology in Judges and Samuel."
 }

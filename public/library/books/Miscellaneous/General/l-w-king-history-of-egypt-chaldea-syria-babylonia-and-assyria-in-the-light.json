@@ -4,7 +4,7 @@
   "author": "L. W King, H. R Hall",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #17321 public-domain EPUB edition.",
-  "description": "A scholarly research monograph by L. W King, H. R Hall titled \"History of Egypt, Chaldea, Syria, Babylonia, and Assyria in the Light of Recent Discovery\", curated for Acuity.Institute's General collection to supplement primary texts in sacred texts ancient near east egypt.",
+  "description": "Co-authored by British Museum specialists L. W. King and H. R. Hall (Project Gutenberg eBook #17321), this 1906 archaeological synthesis updates ancient Near Eastern history with the major excavations of the late nineteenth and early twentieth centuries. Surveying predynastic Egypt, Crete, Sumer, Babylon, Assyria, and the Hittites, it bridges Maspero's earlier histories with twentieth-century fieldwork.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/17321/pg17321.epub",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "L. W. King and H. R. Hall's 1906 archaeological synthesis updating ancient Egyptian, Mesopotamian, and Near Eastern history with new excavations."
 }

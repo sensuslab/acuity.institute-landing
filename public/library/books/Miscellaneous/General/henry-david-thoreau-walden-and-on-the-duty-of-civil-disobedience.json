@@ -4,7 +4,7 @@
   "author": "Henry David Thoreau",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #205 public-domain EPUB edition.",
-  "description": "A analytical study by Henry David Thoreau titled \"Walden, and On The Duty Of Civil Disobedience\", curated for Acuity.Institute's General collection to supplement primary texts in ecology systems nature.",
+  "description": "Henry David Thoreau's transcendentalist masterpiece Walden (1854) paired with his 1849 essay On the Duty of Civil Disobedience (Project Gutenberg eBook #205). Chronicling two years of deliberate, simplified living beside Walden Pond alongside a principled defense of moral conscience over unjust law, this dual volume remains a touchstone of contemplative naturalism and ethical philosophy.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/205/pg205.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Henry David Thoreau's Walden paired with Civil Disobedience, uniting contemplative life in nature with principled moral conscience (Gutenberg #205)."
 }

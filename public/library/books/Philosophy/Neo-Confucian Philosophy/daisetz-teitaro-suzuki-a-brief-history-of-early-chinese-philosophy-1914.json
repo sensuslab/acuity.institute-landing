@@ -5,7 +5,7 @@
   "language": "English",
   "period": "1914",
   "editionNote": "Internet Archive digitized public-domain EPUB (1914 print edition).",
-  "description": "A scholarly reference work by Daisetz Teitaro Suzuki (1914) titled \"A brief history of early Chinese philosophy\", curated for Acuity.Institute's Neo-Confucian Philosophy collection to supplement primary texts in philosophy eastern comparative modern.",
+  "description": "Published in London in 1914, renowned Buddhist scholar D. T. Suzuki's concise monograph surveys the formative era of Chinese thought from the Zhou dynasty through the Han, examining Confucian ethics, Daoist metaphysics, Mohist universal love, Legalist statecraft, and ancient cosmological concepts of Heaven, Yin-Yang, and the Five Elements.",
   "rights": "Public domain edition (Public Domain (published 1914, pre-1930, Internet Archive)) sourced from Internet Archive. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/briefhistoryofea00suzuuoft/briefhistoryofea00suzuuoft.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "D. T. Suzuki's 1914 historical overview of early Chinese philosophy, covering Confucianism, Daoism, Mohism, Legalism, and ancient cosmology."
 }

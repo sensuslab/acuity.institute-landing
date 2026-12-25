@@ -4,7 +4,7 @@
   "author": "Arthur E. P. Brome Weigall",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #16160 public-domain EPUB edition.",
-  "description": "A scholarly research monograph by Arthur E. P. Brome Weigall titled \"The Treasury of Ancient Egypt Miscellaneous Chapters on Ancient Egyptian History and Archaeology\", curated for Acuity.Institute's General collection to supplement primary texts in sacred texts ancient near east egypt.",
+  "description": "Written by Egyptologist and former Inspector-General of Antiquities Arthur E. P. Brome Weigall (Project Gutenberg eBook #16160), The Treasury of Ancient Egypt collects vivid essays on pharaonic history, tomb excavations, royal personalities, temple preservation, and archaeological ethics. Blending firsthand fieldwork along the Nile with accessible storytelling, Weigall brings ancient Egyptian daily life and heritage to general readers.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/16160/pg16160.epub",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Egyptologist Arthur Weigall's engaging essays on pharaonic archaeology, Nile fieldwork, tomb discoveries, and ancient Egyptian heritage."
 }

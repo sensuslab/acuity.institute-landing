@@ -4,7 +4,7 @@
   "author": "Harrison, John Smith, 1877-",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #73049 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Harrison, John Smith, 1877- titled \"Platonism in English poetry of the sixteenth and seventeenth centuries\", curated for Acuity.Institute's Ancient Greek Philosophy collection to supplement primary texts in philosophy neoplatonism classical.",
+  "description": "John Smith Harrison's classic 1903 literary-philosophical study (Project Gutenberg eBook #73049) traces how Renaissance Neoplatonism and Florentine Platonic ideals shaped English poetry across the sixteenth and seventeenth centuries. Analyzing Edmund Spenser, Philip Sidney, John Donne, Henry Vaughan, and the Cambridge Platonists, Harrison examines love, beauty, heavenly archetypes, and the ascent of the soul.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/73049/pg73049.epub",
   "tags": [
@@ -21,5 +21,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "John Smith Harrison's literary study tracing Renaissance Neoplatonism, heavenly beauty, and Platonic love in 16th- and 17th-century English poetry."
 }

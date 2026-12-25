@@ -4,7 +4,7 @@
   "author": "Agnes M Clerke",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #28247 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Agnes M Clerke titled \"A Popular History of Astronomy During the Nineteenth Century Fourth Edition\", curated for Acuity.Institute's Astrology and Cosmology collection to supplement primary texts in esoteric astrology cosmology.",
+  "description": "Agnes Mary Clerke's acclaimed fourth edition of A Popular History of Astronomy During the Nineteenth Century (Project Gutenberg eBook #28247) chronicles the transformation of observational astronomy into modern astrophysics. Detailing William Herschel's sidereal surveys, spectroscopy, solar physics, planetary discoveries, and celestial photography, Clerke combines scientific precision with vivid historical narrative.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/28247/pg28247.epub",
   "tags": [
@@ -21,5 +21,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Agnes M. Clerke's fourth-edition history of nineteenth-century astronomy, charting spectroscopy, astrophysics, and sidereal discovery."
 }

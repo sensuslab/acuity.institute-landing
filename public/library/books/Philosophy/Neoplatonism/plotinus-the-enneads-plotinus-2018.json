@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2018",
   "editionNote": "Internet Archive digitized public-domain PDF (2018 print edition).",
-  "description": "A scholarly reference work by Plotinus (2018) titled \"The Enneads Plotinus\", curated for Acuity.Institute's Neoplatonism collection to supplement primary texts in philosophy neoplatonism classical.",
+  "description": "Edited by Lloyd P. Gerson and translated by George Boys-Stones, John M. Dillon, Lloyd P. Gerson, R. A. H. King, Andrew Smith, and James Wilberding (Cambridge University Press, 2018), this landmark single-volume English edition renders all fifty-four treatises of Plotinus's Enneads with fresh philosophical precision, cross-references, and explanatory notes—standing as the modern scholarly gateway to Neoplatonism.",
   "rights": "Public domain edition (Open License (http://creativecommons.org/publicdomain/mark/1.0/)). Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/the-six-enneads/The%20Enneads%20Plotinus.pdf",
   "tags": [
@@ -21,5 +21,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 929
+  "pages": 929,
+  "shortDescription": "Lloyd P. Gerson's 2018 Cambridge University Press complete English translation of Plotinus's Enneads with scholarly apparatus and cross-references."
 }

@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2007",
   "editionNote": "Open-access scholarly PDF edition (2007).",
-  "description": "A analytical study by Padmaja Nair Masooda Bano (2007) titled \"Faith-based Organisations in South-Asia: Historical Evolution, Current Status and Nature of Interaction with the State\", curated for Acuity.Institute's Hinduism collection to supplement primary texts in scripture eastern religions.",
+  "description": "Authored by Masooda Bano (University of Oxford) with Padmaja Nair for the Religions and Development Research Programme (2007), this comparative report traces the historical evolution and modern civic role of Hindu, Islamic, Buddhist, Sikh, and Christian faith-based organizations across South Asia. It analyzes how religious charities, educational networks, and reform movements negotiate governance and social welfare with the state.",
   "rights": "Open-access edition (Open Access (green)) made publicly available by its original publisher or repository. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://epapers.bham.ac.uk/1547/1/Bano_FBOSouthAsia.pdf",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 46
+  "pages": 46,
+  "shortDescription": "2007 Oxford Religions and Development study by Masooda Bano and Padmaja Nair analyzing faith-based organizations and state relations in South Asia."
 }

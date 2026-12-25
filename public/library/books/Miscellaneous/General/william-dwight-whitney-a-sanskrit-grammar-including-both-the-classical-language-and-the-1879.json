@@ -5,7 +5,7 @@
   "language": "English",
   "period": "1879",
   "editionNote": "Internet Archive digitized public-domain EPUB (1879 print edition).",
-  "description": "A scholarly reference work by William Dwight Whitney (1879) titled \"A Sanskrit grammar; including both the classical language, and the older dialects, of Veda and Brahmana\", curated for Acuity.Institute's General collection to supplement primary texts in sacred languages lexicons.",
+  "description": "Yale philologist William Dwight Whitney's landmark 1879 Sanskrit Grammar approaches Sanskrit descriptively and historically rather than solely through traditional Paninian rules, covering both Classical Sanskrit and the archaic dialects of the Vedas and Brāhmaṇas. Renowned for its empirical clarity on phonology, declension, and verbal morphology, it remains a standard reference.",
   "rights": "Public domain edition (Public Domain (published 1879, pre-1930, Internet Archive)) sourced from Internet Archive. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/sanskritgrammari00whituoft/sanskritgrammari00whituoft.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "William Dwight Whitney's classic 1879 descriptive reference grammar covering both Classical Sanskrit and older Vedic and Brāhmaṇa dialects."
 }

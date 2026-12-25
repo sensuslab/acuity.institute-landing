@@ -4,7 +4,7 @@
   "author": "Merck & Co",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #41697 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Merck & Co titled \"Merck's 1899 Manual of the Materia Medica\", curated for Acuity.Institute's Wellbeing collection to supplement primary texts in health contemplative wellbeing.",
+  "description": "Published in New York in 1899 by Merck & Co. (Project Gutenberg eBook #41697), the very first edition of the famed Merck Manual provides a concise pocket reference for late nineteenth-century physicians—cataloging botanical and chemical materia medica, therapeutic indications, dosages, toxicology, and clinical formulas from the dawn of modern pharmacology.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/41697/pg41697.epub",
   "tags": [
@@ -20,5 +20,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "First 1899 edition of Merck's Manual of the Materia Medica, cataloging late nineteenth-century botanical drugs, dosages, and clinical therapeutics."
 }

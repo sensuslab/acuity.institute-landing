@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2024",
   "editionNote": "Open-access scholarly PDF edition (2024).",
-  "description": "A analytical study by Various Authors (2024) titled \"Re–Imagining Literatures of The World: Global and Local, Mainstreams and Margins\", curated for Acuity.Institute's General collection to supplement primary texts in aesthetics music symbolism.",
+  "description": "This 2024 edited collection brings together comparative literature scholars exploring the dynamic tensions between global literary circulation and local cultural specificity. Drawing on philosophical aesthetics—including Heideggerian ontology of art—alongside postcolonial and world-literature frameworks, contributors examine how marginalized voices, translation, and regional canons reshape contemporary literary mainstreams.",
   "rights": "Open-access edition (Open Access (gold)) made publicly available by its original publisher or repository. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://icla.openjournals.ge/index.php/icla/issue/download/930/458",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 402
+  "pages": 402,
+  "shortDescription": "2024 comparative literature collection examining intersections of global canons, local traditions, philosophical aesthetics, and marginal voices."
 }

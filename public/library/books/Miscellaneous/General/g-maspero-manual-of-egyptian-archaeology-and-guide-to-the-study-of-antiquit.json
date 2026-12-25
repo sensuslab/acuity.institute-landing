@@ -5,7 +5,7 @@
   "translator": "Amelia Edwards",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #14400 public-domain EPUB edition.",
-  "description": "A scholarly research monograph by G Maspero titled \"Manual of Egyptian Archaeology and Guide to the Study of Antiquities in Egypt\", curated for Acuity.Institute's General collection to supplement primary texts in sacred texts ancient near east egypt.",
+  "description": "French Egyptologist Gaston Maspero's classic handbook, translated into English by Amelia B. Edwards (Project Gutenberg eBook #14400), surveys ancient Egyptian civil and military architecture, temples, tombs, painting, sculpture, and decorative arts. Illustrated and structured for travelers and scholars alike, it provides a lucid foundational guide to pharaonic monuments and material culture.",
   "rights": "Public domain edition distributed via Project Gutenberg. Translation credit: Amelia Edwards. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/14400/pg14400.epub",
   "tags": [
@@ -25,5 +25,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Gaston Maspero's classic Manual of Egyptian Archaeology (tr. Amelia Edwards), surveying pharaonic temples, tombs, architecture, and visual arts."
 }

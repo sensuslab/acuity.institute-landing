@@ -5,7 +5,7 @@
   "translator": "Cloudesley Brereton, Fred Rothwell",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #4352 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Henri Bergson titled \"Laughter: An Essay on the Meaning of the Comic\", curated for Acuity.Institute's Process Philosophy collection to supplement primary texts in philosophy eastern comparative modern.",
+  "description": "Translated by Cloudesley Brereton and Fred Rothwell (Project Gutenberg eBook #4352), Henri Bergson's classic 1900 essay Le Rire investigates why human beings laugh. Defining the comic as 'something mechanical encrusted upon the living,' Bergson analyzes physical slapstick, wit, caricature, and social comedy as a collective corrective restoring vitality, flexibility, and attention to life.",
   "rights": "Public domain edition distributed via Project Gutenberg. Translation credit: Cloudesley Brereton, Fred Rothwell. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/4352/pg4352.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Henri Bergson's classic 1900 philosophy of humor (tr. Brereton and Rothwell), interpreting comedy as mechanical rigidity encrusted upon living vitality."
 }

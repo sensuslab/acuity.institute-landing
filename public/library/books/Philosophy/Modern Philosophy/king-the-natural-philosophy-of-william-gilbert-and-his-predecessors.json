@@ -4,7 +4,7 @@
   "author": "King, W. James, 1915-",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #31999 public-domain EPUB edition.",
-  "description": "A scholarly reference work by King, W. James, 1915- titled \"The Natural Philosophy of William Gilbert and His Predecessors\", curated for Acuity.Institute's Modern Philosophy collection to supplement primary texts in history of science sacred geometry.",
+  "description": "Historian of science W. James King's concise 1959 Smithsonian monograph (Project Gutenberg eBook #31999) examines Elizabethan physician William Gilbert's landmark treatise De Magnete (1600) alongside ancient and medieval theories of magnetism and electricity. Situating Gilbert's experimental method within Renaissance natural philosophy, it clarifies his role in launching modern physics.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/31999/pg31999.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "W. James King's Smithsonian study examining William Gilbert's De Magnete (1600) and ancient-to-Renaissance theories of magnetism and natural philosophy."
 }

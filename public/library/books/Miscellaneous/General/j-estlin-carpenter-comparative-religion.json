@@ -4,7 +4,7 @@
   "author": "J. Estlin Carpenter",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #43947 public-domain EPUB edition.",
-  "description": "A scholarly reference work by J. Estlin Carpenter titled \"Comparative Religion\", curated for Acuity.Institute's General collection to supplement primary texts in sacred texts mythology comparative.",
+  "description": "Unitarian scholar and Oxford principal J. Estlin Carpenter's concise 1913 Home University Library volume Comparative Religion (Project Gutenberg eBook #43947) surveys the world's religious traditions through shared themes of sacred spirits, ritual, morality, scripture, and salvation. Comparing ancient Near Eastern, Indian, East Asian, and Abrahamic faiths, Carpenter offers a sympathetic early synthesis of global religious history.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/43947/pg43947.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "J. Estlin Carpenter's concise 1913 survey comparing spirits, ritual, ethics, and salvation across ancient and living world religious traditions."
 }

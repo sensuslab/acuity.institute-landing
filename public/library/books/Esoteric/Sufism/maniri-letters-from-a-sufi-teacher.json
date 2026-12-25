@@ -5,7 +5,7 @@
   "translator": "Baijnath Singh",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #47749 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Maniri, Sharaf al-Din Ahmad ibn Yahya, -1380? titled \"Letters from a Sûfî Teacher\", curated for Acuity.Institute's Sufism collection to supplement primary texts in esoteric sufism islam.",
+  "description": "Translated from the Persian Maktubat-i-Sadi by Baijnath Singh (Project Gutenberg eBook #47749), this collection preserves spiritual letters written by fourteenth-century Indian Firdawsi Sufi master Shaykh Sharaf al-Din Ahmad ibn Yahya Maneri of Bihar. Offering practical counsel on repentance, remembrance of God, inner poverty, detachment, and spiritual wayfaring, it is a classic of South Asian Islamic mysticism.",
   "rights": "Public domain edition distributed via Project Gutenberg. Translation credit: Baijnath Singh. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/47749/pg47749.epub",
   "tags": [
@@ -21,5 +21,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Baijnath Singh's translation of fourteenth-century Indian Sufi master Shaykh Sharaf al-Din Maneri's Persian letters on devotion and spiritual wayfaring."
 }

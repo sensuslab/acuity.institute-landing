@@ -5,7 +5,7 @@
   "translator": "Logan Marshall",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #20740 public-domain EPUB edition.",
-  "description": "A scholarly reference work titled \"Myths and Legends of All Nations Famous Stories from the Greek, German, English, Spanish, Scandinavian, Danish, French, Russian, Bohemian, Italian and other sources\", curated for Acuity.Institute's General collection to supplement primary texts in sacred texts mythology comparative.",
+  "description": "Retold and translated by Logan Marshall (Project Gutenberg eBook #20740), Myths and Legends of All Nations gathers classic heroic, mythic, and folkloric tales from Greek, Norse, German, English, Spanish, French, Russian, Italian, and Eastern traditions. From Heracles and the Minotaur to Siegfried, King Arthur, and Robin Hood, the illustrated anthology introduces readers to world mythological storytelling.",
   "rights": "Public domain edition distributed via Project Gutenberg. Translation credit: Logan Marshall. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/20740/pg20740.epub",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Logan Marshall's wide-ranging anthology retelling famous myths and heroic legends from Greek, Norse, European, and global folk traditions."
 }

@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2021",
   "editionNote": "Open-access scholarly PDF edition (2021).",
-  "description": "A analytical study by Estonian Literary Museum, Anisimov Nikolai, Udmurt Institute for Research in History, Language and Literature (UdmFITs UrO RAN) et al. (2021) titled \"CURRENT STUDIES: Udmurt Mythology and Folklore\", curated for Acuity.Institute's General collection to supplement primary texts in sacred texts mythology comparative.",
+  "description": "Published in 2021 through collaboration between the Estonian Literary Museum and the Udmurt Institute for Research in History, Language and Literature, this pioneering English-language collection surveys Udmurt mythology, ritual songs, sacred groves, and vernacular religious traditions. Drawing on decades of Finno-Ugric folkloristics, it introduces international readers to the cosmological heritage of the Udmurt people.",
   "rights": "Open-access edition (Open Access (bronze)) made publicly available by its original publisher or repository. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://doi.org/10.7592/sator.2021.22",
   "tags": [
@@ -25,5 +25,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 568
+  "pages": 568,
+  "shortDescription": "First broad English-language scholarly survey of Udmurt mythology, sacred rituals, and Finno-Ugric folklore from the Estonian Literary Museum."
 }

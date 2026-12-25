@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2026",
   "editionNote": "Open-access scholarly PDF edition (2026).",
-  "description": "A scholarly research monograph by Unknown, Source Library, Google Gemini (2026) titled \"English Translation of Medical and Astrological Compendium\", curated for Acuity.Institute's Astrology and Cosmology collection to supplement primary texts in esoteric astrology cosmology.",
+  "description": "An English translation of a 1292 Latin medical-astrological compendium preserved in Bodleian Library MS Ashmole 399, known for its medieval anatomical illustrations and diagnostic lore. The treatise links humoral medicine, bodily organs, and therapeutic practice to celestial configurations and planetary influences. Issued in 2026 as a 26-page open-access Source Library edition, it opens a rare thirteenth-century Latin manuscript to modern readers.",
   "rights": "Open-access scholarly edition published under CC-BY-SA license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://zenodo.org/records/21471794/files/bodleian-library-ms-ashmole-399-scholarly-v1.0.0.pdf",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 23
+  "pages": 23,
+  "shortDescription": "English translation of the 1292 Latin Bodleian MS Ashmole 399 compendium uniting medieval anatomical illustration, humoral medicine, and astrology."
 }

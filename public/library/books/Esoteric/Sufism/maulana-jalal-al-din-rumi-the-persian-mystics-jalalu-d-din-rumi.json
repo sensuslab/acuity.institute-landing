@@ -4,7 +4,7 @@
   "author": "Maulana Jalal al-Din Rumi, F. Hadland Davis",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #45159 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Maulana Jalal al-Din Rumi, F. Hadland Davis titled \"The Persian Mystics: Jalálu'd-dín Rúmí\", curated for Acuity.Institute's Sufism collection to supplement primary texts in esoteric sufism islam.",
+  "description": "Published in the Wisdom of the East series by F. Hadland Davis (1907, Project Gutenberg eBook #45159), this accessible introduction surveys the life of Jalal al-Din Rumi, the founding of the Mevlevi whirling dervishes, and core Sufi themes of divine love, longing, and annihilation in God, illustrated with translated passages from the Masnavi and Divan.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/45159/pg45159.epub",
   "tags": [
@@ -20,5 +20,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "F. Hadland Davis's Wisdom of the East introduction to Jalal al-Din Rumi's life, Mevlevi Sufism, and selected passages from the Masnavi and Divan."
 }

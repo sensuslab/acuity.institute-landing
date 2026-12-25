@@ -4,7 +4,7 @@
   "author": "Mrs Marcet, Thomas P Jones",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #36691 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Mrs Marcet, Thomas P Jones titled \"Conversations on Natural Philosophy, in which the Elements of that Science are Familiarly Explained\", curated for Acuity.Institute's Modern Philosophy collection to supplement primary texts in history of science sacred geometry.",
+  "description": "Jane Marcet's beloved nineteenth-century science primer, edited with notes by Thomas P. Jones (Project Gutenberg eBook #36691), introduces mechanics, hydrostatics, pneumatics, optics, and astronomy through lively dialogues between a tutor and two inquisitive students. Celebrated for inspiring young readers—including Michael Faraday—it exemplifies early popular science education.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/36691/pg36691.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Jane Marcet's lively dialogue-format primer introducing mechanics, optics, pneumatics, and astronomy for young and general science readers."
 }

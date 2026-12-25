@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2025",
   "editionNote": "Open-access scholarly PDF edition (2025).",
-  "description": "A scholarly research monograph by Guodong Zhang (2025) titled \"Mindfulness, Mind-body Exercises, and Health Promotion\", curated for Acuity.Institute's Wellbeing collection to supplement primary texts in health contemplative wellbeing.",
+  "description": "Edited by Guodong Zhang (2025), this open-access collection synthesizes clinical and behavioral studies on mindfulness meditation, Tai Chi, Qigong, yoga, and related mind-body exercises in health promotion. Contributors evaluate physiological, cognitive, and emotional outcomes across diverse populations, demonstrating how contemplative movement supports preventive medicine and wellbeing.",
   "rights": "Open-access scholarly edition published under CC-BY license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.frontiersin.org/research-topics/53633/pdf",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 180
+  "pages": 180,
+  "shortDescription": "2025 collection edited by Guodong Zhang evaluating clinical and behavioral health benefits of mindfulness, yoga, and mind-body exercises."
 }

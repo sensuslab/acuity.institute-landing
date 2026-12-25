@@ -5,7 +5,7 @@
   "language": "English",
   "period": "1909",
   "editionNote": "Internet Archive digitized public-domain PDF (1909 print edition).",
-  "description": "A scholarly reference work by Max Arthur Macauliffe (1909) titled \"The Sikh Religion Vol-Vi\", curated for Acuity.Institute's Hinduism collection to supplement primary texts in scripture eastern religions.",
+  "description": "The sixth and concluding volume of Max Arthur Macauliffe's monumental 1909 Oxford study The Sikh Religion translates the devotional hymns and biographical traditions of the Bhagats—including Kabir, Namdev, Ravidas, Farid, and Jaidev—whose compositions are enshrined in the Guru Granth Sahib. Prepared in close collaboration with Sikh scholars in Amritsar, it remains a foundational English-language source on Sikh scripture.",
   "rights": "Public domain edition (Public Domain (published 1909, pre-1930, Internet Archive)) sourced from Internet Archive. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/TheSikhReligionVolVI/TheSikhReligionVolVI.pdf",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 459
+  "pages": 459,
+  "shortDescription": "Volume VI of Max Arthur Macauliffe's 1909 Oxford work translating the Bhagat hymns—including Kabir, Farid, and Ravidas—in the Guru Granth Sahib."
 }

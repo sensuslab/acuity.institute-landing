@@ -4,7 +4,7 @@
   "author": "Roger Ascham",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #1844 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Roger Ascham titled \"The Scholemaster\", curated for Acuity.Institute's General collection to supplement primary texts in sacred languages lexicons.",
+  "description": "Published posthumously in 1570 by Renaissance humanist and royal tutor Roger Ascham (Project Gutenberg eBook #1844), The Scholemaster presents an influential treatise on humane education, gentle discipline, and learning classical Latin through 'double translation.' Combining moral pedagogy with lively Elizabethan prose, it remains a landmark of English Renaissance humanism.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/1844/pg1844.epub",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Roger Ascham's classic 1570 Elizabethan treatise advocating humane education, gentle pedagogy, and classical Latin mastery by double translation."
 }

@@ -4,7 +4,7 @@
   "author": "Samuel Graham Wilson",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #36585 public-domain EPUB edition.",
-  "description": "A scholarly reference work by Samuel Graham Wilson titled \"Bahaism and Its Claims A Study of the Religion Promulgated by Baha Ullah and Abdul Baha\", curated for Acuity.Institute's Bahai collection to supplement primary texts in scripture eastern religions.",
+  "description": "Written by Presbyterian missionary Samuel Graham Wilson after three decades in Persia (Project Gutenberg eBook #36585), Bahaism and Its Claims offers an early twentieth-century critical examination of the Babi and Bahá'í movements founded by the Báb, Bahá'u'lláh, and 'Abdu'l-Bahá. Surveying Bahá'í history, doctrines, social ethics, and Western reception from an apologetic Christian perspective, it documents early interreligious debates.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/36585/pg36585.epub",
   "tags": [
@@ -21,5 +21,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Samuel Graham Wilson's early twentieth-century critical study of the history, doctrines, and Western reception of the Bahá'í movement."
 }

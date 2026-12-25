@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2026",
   "editionNote": "Open-access scholarly PDF edition (2026).",
-  "description": "A analytical study by Qasim Mohammed Mikhlif Hammad, Mohamed Tariq Hamoudi Najm Al-Jubouri (2026) titled \"Women's Scientific and Educational Contribution to Islamic Sufism: an Analytical Study\", curated for Acuity.Institute's Sufism collection to supplement primary texts in esoteric sufism islam.",
+  "description": "Authored by Qasim Mohammed Mikhlif Hammad and Mohamed Tariq Hamoudi Najm Al-Jubouri (2026), this historical and analytical study documents the intellectual, pedagogical, and spiritual roles played by Muslim women across the development of Islamic Sufism. Examining female mystics, teachers, and scholars from early ascetic circles through classical Sufi lineages, it highlights their contributions to Islamic learning and devotion.",
   "rights": "Open-access scholarly edition published under CC-BY-NC-SA license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://revistadecineforum.com/index.php/cf/article/download/1786/1262",
   "tags": [
@@ -22,5 +22,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 9
+  "pages": 9,
+  "shortDescription": "2026 analytical study documenting Muslim women's scholarly, pedagogical, and spiritual contributions across the history of Islamic Sufism."
 }

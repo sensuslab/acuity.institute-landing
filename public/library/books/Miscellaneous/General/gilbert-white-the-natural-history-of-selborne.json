@@ -4,7 +4,7 @@
   "author": "Gilbert White",
   "language": "English",
   "editionNote": "Project Gutenberg eBook #1408 public-domain EPUB edition.",
-  "description": "A analytical study by Gilbert White titled \"The Natural History of Selborne\", curated for Acuity.Institute's General collection to supplement primary texts in ecology systems nature.",
+  "description": "Eighteenth-century English parson-naturalist Gilbert White's enduring 1789 classic (Project Gutenberg eBook #1408) unfolds as a series of observant letters chronicling the birds, insects, trees, seasons, and antiquities of his Hampshire parish of Selborne. Celebrated as a cornerstone of modern ecology and nature writing, White's patient field journal inspired Darwin, Thoreau, and generations of naturalists.",
   "rights": "Public domain edition distributed via Project Gutenberg. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://www.gutenberg.org/cache/epub/1408/pg1408.epub",
   "tags": [
@@ -23,5 +23,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "Gilbert White's beloved 1789 epistolary natural history observing the birds, seasons, and living ecology of his English parish of Selborne."
 }

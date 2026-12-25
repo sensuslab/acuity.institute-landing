@@ -6,7 +6,7 @@
   "language": "English",
   "period": "1913",
   "editionNote": "Internet Archive digitized public-domain EPUB (1913 print edition).",
-  "description": "A scholarly reference work by R. H Charles (1913) titled \"The Apocrypha and Pseudepigrapha of the Old Testament in English\", curated for Acuity.Institute's Apocrypha and Pseudepigrapha collection to supplement primary texts in scripture biblical patristics gnostic.",
+  "description": "Edited by Oxford scholar R. H. Charles with a team of leading biblical philologists (1913), this monumental compilation translates the Old Testament Apocrypha and Pseudepigrapha into English with critical introductions and explanatory notes. Covering works such as 1 Enoch, Jubilees, the Testaments of the Twelve Patriarchs, and 2 Baruch, it remains a foundational source for intertestamental Jewish literature.",
   "rights": "Public domain edition (Public Domain (verified IA metadata)). Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/apocryphapseudep01charuoft/apocryphapseudep01charuoft.epub",
   "tags": [
@@ -24,5 +24,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "R. H. Charles's landmark 1913 annotated English edition of the Old Testament Apocrypha and Pseudepigrapha, including Enoch and Jubilees."
 }

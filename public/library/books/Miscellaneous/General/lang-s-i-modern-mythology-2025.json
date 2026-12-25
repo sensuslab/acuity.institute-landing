@@ -5,7 +5,7 @@
   "language": "English",
   "period": "2025",
   "editionNote": "Open-access scholarly PDF edition (2025).",
-  "description": "A analytical study by Lang S. I (2025) titled \"Modern Mythology\", curated for Acuity.Institute's General collection to supplement primary texts in sacred texts mythology comparative.",
+  "description": "This 2025 open-access edition revisits Andrew Lang's classic 1897 critique of late nineteenth-century mythological theory, which challenged Max Müller's solar-myth and nature-allegory school. Drawing on comparative folklore and anthropological evidence from worldwide oral traditions, Lang argues that myth cannot be reduced to linguistic decay or meteorological metaphors, laying groundwork for comparative folkloristics and anthropological approaches to religion.",
   "rights": "Open-access scholarly edition published under CC-BY license. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://zenodo.org/records/18189672/files/Modern%20Mythology-Andrew%20Lang%20Online%20Edition.pdf",
   "tags": [
@@ -25,5 +25,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "pages": 192
+  "pages": 192,
+  "shortDescription": "Open-access edition of Andrew Lang's critique of solar-myth theory, advancing comparative folklore and anthropological approaches to myth."
 }

@@ -6,7 +6,7 @@
   "language": "English",
   "period": "1900",
   "editionNote": "Internet Archive digitized public-domain EPUB (1900 print edition).",
-  "description": "A analytical study by William Lovelock (1900) titled \"First year harmony\", curated for Acuity.Institute's General collection to supplement primary texts in aesthetics music symbolism.",
+  "description": "British composer and music educator William Lovelock's practical textbook First Year Harmony introduces conservatory and self-study musicians to foundational four-part diatonic harmony, triads, inversions, cadences, voice-leading, and basic modulation. Structured with concise rules and progressive written exercises, it builds reliable command of traditional tonal part-writing.",
   "rights": "Public domain edition (Public Domain (published 1900, pre-1930, Internet Archive)) sourced from Internet Archive. Curated by Acuity.Institute for free personal study, download, and attributed MCP research extracts; Acuity.Institute claims no ownership, copyright, or licensing authority over this work. Consult the original source terms for redistribution.",
   "sourceUrl": "https://archive.org/download/firstyearharmon00love/firstyearharmon00love.epub",
   "tags": [
@@ -25,5 +25,6 @@
     "download": "allowed",
     "redistribution": "subject_to_source_terms"
   },
-  "primaryFormat": "epub"
+  "primaryFormat": "epub",
+  "shortDescription": "William Lovelock's classic music-theory textbook introducing diatonic four-part harmony, triads, cadences, voice-leading, and tonal exercises."
 }
