@@ -1,0 +1,70 @@
+name: Library TTS Sync
+
+on:
+  pull_request:
+    paths:
+      - 'content/library-manifest.csv'
+      - 'src/data/libraryCatalogue.json'
+      - 'scripts/generate-library-tts.py'
+  push:
+    branches: ['main']
+    paths:
+      - 'content/library-manifest.csv'
+      - 'src/data/libraryCatalogue.json'
+      - 'scripts/generate-library-tts.py'
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Optional limit on records to synthesize (0 = all pending)'
+        required: false
+        default: '0'
+      dry_run:
+        description: 'Dry run (estimate cost only, no API calls)'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  tts-dry-run:
+    if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.dry_run)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Estimate pending TTS generation
+        run: python3 scripts/generate-library-tts.py --field description --dry-run
+
+  tts-sync:
+    if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && !inputs.dry_run)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate and upload pending Aura-2 descriptions
+        env:
+          DEEPGRAM_API_KEY: ${{ secrets.DEEPGRAM_API_KEY }}
+          LIBRARY_INGEST_URL: ${{ vars.LIBRARY_INGEST_URL || 'https://library-ingest.acuity.institute' }}
+          LIBRARY_INGEST_TOKEN: ${{ secrets.LIBRARY_INGEST_TOKEN }}
+        run: |
+          if [ -z "$DEEPGRAM_API_KEY" ] || [ -z "$LIBRARY_INGEST_TOKEN" ]; then
+            echo "Skipping TTS upload: DEEPGRAM_API_KEY or LIBRARY_INGEST_TOKEN secret not configured."
+            python3 scripts/generate-library-tts.py --field description --dry-run
+            exit 0
+          fi
+          LIMIT="${{ inputs.limit || '0' }}"
+          python3 scripts/generate-library-tts.py --field description --concurrency 5 --limit "$LIMIT" --upload
+      - name: Commit updated TTS manifest
+        run: |
+          if [ -n "$(git status --porcelain content/library-tts.json)" ]; then
+            git config user.name "acuity-library-bot"
+            git config user.email "bot@acuity.institute"
+            git add content/library-tts.json
+            git commit -m "chore(library): update Aura-2 TTS description manifest"
+            git push
+          fi

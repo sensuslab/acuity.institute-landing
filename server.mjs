@@ -4,11 +4,16 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { handleFeedback } from './src/feedback/intake.mjs';
 import { handleEnquiry } from './src/enquiry/intake.mjs';
+import { createLibrarianApi } from './src/librarian/api.mjs';
+import { handleVoiceToken } from './src/librarian/voice-token.mjs';
+import { handleChatProxy } from './src/librarian/chat-proxy.mjs';
 import { blogConfig, createLatestHandler, isBlogPath, NOINDEX_ROBOTS, proxyToGhost } from './server-blog.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT) || 8080;
 const DIST = path.join(__dirname, 'dist');
+const SQLITE_PATH = process.env.LIBRARY_SQLITE_PATH || path.join(__dirname, 'data/catalogue.sqlite');
+const handleLibrarianApi = createLibrarianApi(SQLITE_PATH);
 const libraryRedirects = new Map(Object.entries(fs.existsSync(path.join(DIST, 'library/redirects.json')) ? JSON.parse(fs.readFileSync(path.join(DIST, 'library/redirects.json'), 'utf8')) : {}).map(([source, target]) => [decodeURIComponent(source), target]));
 const SHORTS_DIR = process.env.SHORTS_DIR || '/data/shorts';
 const BLOG = blogConfig();
@@ -20,7 +25,7 @@ const MIME = {
   '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.png': 'image/png',
   '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp',
   '.ico': 'image/x-icon', '.woff': 'font/woff', '.woff2': 'font/woff2',
-  '.mp4': 'video/mp4', '.webm': 'video/webm', '.pdf': 'application/pdf',
+  '.mp4': 'video/mp4', '.webm': 'video/webm', '.mp3': 'audio/mpeg', '.pdf': 'application/pdf',
   '.zip': 'application/zip',
   '.epub': 'application/epub+zip', '.pptx': 'application/vnd.openxmlformats-officedocument.presentationml.presentation', '.txt': 'text/plain; charset=utf-8',
   '.xml': 'application/xml; charset=utf-8', '.wasm': 'application/wasm',
@@ -250,6 +255,13 @@ const server = http.createServer((req, res) => {
   }
   if (pathname === '/api/feedback') { void handleFeedback(req, res); return; }
   if (pathname === '/api/enquiry') { void handleEnquiry(req, res); return; }
+  if (pathname === '/api/librarian/voice-token') { void handleVoiceToken(req, res); return; }
+  if (pathname.startsWith('/api/librarian/chat/')) { void handleChatProxy(req, res, pathname); return; }
+  if (pathname.startsWith('/api/librarian/')) {
+    const parsedUrl = new URL(req.url || '/', 'http://localhost');
+    void handleLibrarianApi(req, res, pathname, parsedUrl);
+    return;
+  }
   if (req.method === 'OPTIONS') {
     res.writeHead(204, { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET,HEAD,OPTIONS', 'Access-Control-Allow-Headers': 'Range' }).end(); return;
   }

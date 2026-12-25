@@ -42,6 +42,16 @@ if (fs.existsSync(audioCsvPath)) {
 }
 applyLibraryRightsDefaults(result.books);
 if (assetRegistry) applyLibraryMcpAccess(result.books, assetRegistry.assets);
+const ttsManifestPath = path.join(root, 'content/library-tts.json');
+if (fs.existsSync(ttsManifestPath)) {
+  const ttsItems = read(ttsManifestPath, { items: {} }).items || {};
+  for (const book of result.books) {
+    const ttsUrl = ttsItems[book.id]?.url;
+    if (typeof ttsUrl === 'string' && ttsUrl.startsWith('https://assets.acuity.institute/library/tts/')) {
+      book.ttsUrl = ttsUrl;
+    }
+  }
+}
 // Intake links (e.g. Dropbox shared links with access keys) stay in the authenticated R2
 // provenance release; they must never reach the browser bundle, static pages or public JSON.
 for (const book of result.books) if (book.sourceUrl && !isPublicSourceUrl(book.sourceUrl)) book.sourceUrl = '';
@@ -109,6 +119,7 @@ function toClientBook(book) {
         }
       : {}),
     ...(book.audio ? { audio: book.audio } : {}),
+    ...(book.ttsUrl ? { ttsUrl: book.ttsUrl } : {}),
   };
   return projected;
 }

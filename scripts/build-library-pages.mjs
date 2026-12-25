@@ -70,6 +70,7 @@ writeLibraryPage(timelinePage, `<main id="main" class="home-fallback" tabindex="
 });
 await build({ entryPoints: ['src/components/libraryShare.ts'], bundle: true, format: 'esm', minify: true, outfile: 'dist/library/share.js' });
 fs.copyFileSync('src/components/libraryShare.css', 'dist/library/share.css');
+await build({ entryPoints: ['src/components/librarian/librarianLauncher.ts'], bundle: true, format: 'esm', minify: true, outfile: 'dist/library/librarian-launcher.js' });
 
 // One server-rendered page per record, plus collection hubs.
 const sitemapEntries = [];

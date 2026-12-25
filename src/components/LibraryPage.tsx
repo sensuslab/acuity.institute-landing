@@ -1,5 +1,5 @@
 import { lazy, memo, startTransition, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, ArrowUpRight, Bookmark, BookOpen, CalendarRange, Compass, ExternalLink, Headphones, HelpCircle, Hexagon, LayoutGrid, List, MessageSquare, PlayCircle, Route, Search, Smartphone, X } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, Bookmark, BookOpen, CalendarRange, Compass, ExternalLink, Headphones, HelpCircle, Hexagon, LayoutGrid, List, MessageSquare, PlayCircle, Route, Search, Smartphone, Volume2, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import {
   audioActionLabel,
@@ -30,6 +30,7 @@ import { BookmarkButton, LibraryFormatActions, ShareArticleButton } from './Libr
 import LibraryInstallPrompt from './LibraryInstallPrompt';
 import LibraryOverviews from './LibraryOverviews';
 import LibraryWalkthrough from './LibraryWalkthrough';
+import { useOptionalLibrarian } from './librarian/LibrarianContext';
 import { useReadingList } from './useReadingList';
 const PdfReader = lazy(() => import('./PdfReader'));
 const EbookReader = lazy(() => import('./EbookReader'));
@@ -326,6 +327,51 @@ export default function LibraryPage() {
     window.history.pushState({}, '', url);
   }, []);
 
+  const librarian = useOptionalLibrarian();
+  const setLibrarianContext = librarian?.setContext;
+  const setLibrarianSuppressed = librarian?.setSuppressed;
+  const registerRecordHandler = librarian?.registerRecordHandler;
+
+  useEffect(() => {
+    if (!setLibrarianContext) return;
+    setLibrarianContext({
+      route: 'library-browse',
+      url: window.location.href,
+      view: scope === 'saved' ? 'saved' : layout,
+      collection: category === 'all' ? undefined : categories.find(c => c.key === category)?.label || category,
+      format: format === 'all' ? undefined : format,
+      searchQuery: deferredQuery.trim() || undefined,
+      record: selected
+        ? {
+            id: selected.id,
+            title: selected.title,
+            author: selected.author || undefined,
+            translator: selected.translator || undefined,
+            period: selected.period || undefined,
+            collection: selected.collection || undefined,
+            shortDescription: selected.shortDescription || selected.description.slice(0, 220),
+            ttsUrl: selected.ttsUrl,
+            hasAudio: Boolean(selected.audio),
+          }
+        : undefined,
+    });
+  }, [setLibrarianContext, scope, layout, category, categories, format, deferredQuery, selected]);
+
+  useEffect(() => {
+    if (!setLibrarianSuppressed) return;
+    setLibrarianSuppressed(Boolean(installPromptOpen || walkthroughOpen || readerOpen || audioBook));
+    return () => setLibrarianSuppressed(false);
+  }, [setLibrarianSuppressed, installPromptOpen, walkthroughOpen, readerOpen, audioBook]);
+
+  useEffect(() => {
+    if (!registerRecordHandler) return;
+    registerRecordHandler(id => {
+      const target = books.find(b => b.id === id);
+      if (target) choose(target);
+    });
+    return () => registerRecordHandler(undefined);
+  }, [registerRecordHandler, books, choose]);
+
   const closeDetails = () => {
     setSelectedId(null);
     setReading(undefined);
@@ -470,7 +516,7 @@ export default function LibraryPage() {
       </section>
       <section className="library-next"><span className="library-eyebrow">A FOUNDATION FOR DEEPER INQUIRY</span><h2>Begin with the source.</h2><p>This is the first chapter of the Acuity Library. Our next step is a workspace for asking questions across texts, comparing passages and tracing answers back to their sources.</p><span className="library-planned">AI-assisted inquiry · In development</span><a href={feedbackHref}>Suggest a text or share an idea <ArrowUpRight size={16} /></a></section>
     </main>
-    <footer className="library-footer"><span>© 2026 Acuity Institute</span><p>Historical texts invite interpretation, not unquestioning acceptance.</p><div className="flex flex-wrap justify-center gap-x-4 gap-y-2"><a href="https://acuity.institute/about/">About Acuity</a><a href={feedbackHref}>Feedback on Acuity</a><a href="https://acuity.institute/privacy/">Privacy</a></div></footer>
+    <footer className="library-footer"><span>© 2026 Acuity Institute</span><p>Historical texts invite interpretation, not unquestioning acceptance.</p><div className="flex flex-wrap justify-center gap-x-4 gap-y-2">{librarian?.dismissed && <button type="button" className="librarian-footer-restore" onClick={librarian.restorePill}>Librarian</button>}<a href="https://acuity.institute/about/">About Acuity</a><a href={feedbackHref}>Feedback on Acuity</a><a href="https://acuity.institute/privacy/">Privacy</a></div></footer>
     {!installPromptOpen && walkthroughOpen && <LibraryWalkthrough onClose={closeWalkthrough} onPractice={() => {
       closeWalkthrough();
       setReading({ mode: 'ebook', practice: true });
@@ -478,7 +524,21 @@ export default function LibraryPage() {
       closeWalkthrough();
       openAudio(book);
     }} />}
-    {!installPromptOpen && !walkthroughOpen && selected && !readerOpen && !audioBook && <BookDetails book={selected} bookmark={bookmark(selected, true)} onClose={closeDetails} onRead={mode => setReading({ mode })} onOverview={openOverview} onAudio={() => openAudio(selected)} />}
+    {!installPromptOpen && !walkthroughOpen && selected && !readerOpen && !audioBook && <BookDetails book={selected} bookmark={bookmark(selected, true)} onClose={closeDetails} onRead={mode => setReading({ mode })} onOverview={openOverview} onAudio={() => openAudio(selected)} onAskLibrarian={librarian ? () => {
+      const rec = {
+        id: selected.id,
+        title: selected.title,
+        author: selected.author || undefined,
+        translator: selected.translator || undefined,
+        period: selected.period || undefined,
+        collection: selected.collection || undefined,
+        shortDescription: selected.shortDescription || selected.description.slice(0, 220),
+        ttsUrl: selected.ttsUrl,
+        hasAudio: Boolean(selected.audio),
+      };
+      closeDetails();
+      librarian.openWidget({ mode: 'chat', record: rec });
+    } : undefined} />}
     {!installPromptOpen && !walkthroughOpen && selected && reading && readerOpen && <Suspense fallback={<div className="library-loading" role="status">Opening the reading room… <button onClick={closeReader}>Cancel</button></div>}>{reading.mode === 'ebook' && canReadEbook(selected) ? <EbookReader key={selected.id} book={selected} onClose={closeReader} onReadPdf={readPdf} /> : pdfDocument && <PdfReader key={activeOverview?.id || selected.id} book={pdfDocument} onClose={closeReader} initialPresentation={reading.mode === 'present'} documentLabel={activeOverview ? 'Visual overview · Companion slides' : undefined} onReadSource={activeOverview ? readSource : undefined} />}</Suspense>}
     {!installPromptOpen && !walkthroughOpen && <AudioPlayerModal book={audioBook} onClose={closeAudio} onOpenBook={b => { closeAudio(); choose(b); }} openBookLabel="Edition details" />}
     <LibraryInstallPrompt
@@ -490,15 +550,30 @@ export default function LibraryPage() {
   </div>;
 }
 
-function BookDetails({ book, bookmark, onClose, onRead, onOverview, onAudio }: { book: LibraryBook; bookmark: React.ReactNode; onClose: () => void; onRead: (mode: ReaderMode) => void; onOverview: (overview: LibraryOverview, present: boolean) => void; onAudio: () => void }) {
+function BookDetails({ book, bookmark, onClose, onRead, onOverview, onAudio, onAskLibrarian }: { book: LibraryBook; bookmark: React.ReactNode; onClose: () => void; onRead: (mode: ReaderMode) => void; onOverview: (overview: LibraryOverview, present: boolean) => void; onAudio: () => void; onAskLibrarian?: () => void }) {
   const [dialog, setDialog] = useState<HTMLDialogElement | null>(null);
-  useEffect(() => { dialog?.showModal(); return () => dialog?.close(); }, [dialog]);
+  const [ttsPlaying, setTtsPlaying] = useState(false);
+  const ttsRef = useRef<HTMLAudioElement | null>(null);
+  useEffect(() => { dialog?.showModal(); return () => { dialog?.close(); ttsRef.current?.pause(); }; }, [dialog]);
+  const toggleSynopsisTts = () => {
+    if (!book.ttsUrl) return;
+    if (!ttsRef.current) {
+      ttsRef.current = new Audio(book.ttsUrl);
+      ttsRef.current.addEventListener('ended', () => setTtsPlaying(false));
+    }
+    if (ttsPlaying) {
+      ttsRef.current.pause();
+      setTtsPlaying(false);
+    } else {
+      void ttsRef.current.play().then(() => setTtsPlaying(true)).catch(() => setTtsPlaying(false));
+    }
+  };
   const audio = book.audio;
   const explainer = isExplainerVideo(audio);
   return <dialog ref={setDialog} className="library-details" onCancel={event => { event.preventDefault(); onClose(); }} aria-labelledby="book-title">
     <button className="library-close" onClick={onClose} aria-label="Close book details" autoFocus><X /></button>
     <div className="library-eyebrow">{book.categoryLabel}{book.period && ` / ${book.period}`}</div><h2 id="book-title">{book.title}</h2><p className="library-byline">{book.author}{book.translator && ` · Translation by ${book.translator}`}</p><p>{book.description}</p>
-    <div className="library-detail-actions">{bookmark}<ShareArticleButton book={book} showLabel /></div>
+    <div className="library-detail-actions">{bookmark}<ShareArticleButton book={book} showLabel />{book.ttsUrl && <button type="button" className="librarian-ask-btn" onClick={toggleSynopsisTts}><Volume2 size={15} aria-hidden="true" /> {ttsPlaying ? 'Pause synopsis' : 'Listen to synopsis'}</button>}{onAskLibrarian && <button type="button" className="librarian-ask-btn" onClick={onAskLibrarian}><MessageSquare size={15} aria-hidden="true" /> Ask me about this record</button>}</div>
     <BookActions book={book} onRead={onRead} onAudio={onAudio} />
     {audio && <section className="library-audio-section" aria-labelledby="audio-heading">
       <h3 id="audio-heading">{explainer ? <PlayCircle size={18} aria-hidden="true" /> : <Headphones size={18} aria-hidden="true" />} {explainer ? 'Explainer video' : 'Audio version'}</h3>

@@ -48,6 +48,7 @@ export type LibraryBook = {
   direction?: 'ltr' | 'rtl';
   overviews?: LibraryOverview[];
   audio?: LibraryAudio;
+  ttsUrl?: string;
 };
 export type LibraryCategory = {key:string;label:string;path:string[];depth:number;count:number};
 export const books: LibraryBook[] = (catalogue as LibraryBook[]).map(book => ({

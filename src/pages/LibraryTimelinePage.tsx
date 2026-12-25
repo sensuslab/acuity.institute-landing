@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { BookOpen, CalendarDays, ChevronDown, Clock, Compass, Headphones, Hexagon, List, PlayCircle, Route, Search, X } from 'lucide-react';
+import { BookOpen, CalendarDays, ChevronDown, Clock, Compass, Headphones, Hexagon, List, MessageSquare, PlayCircle, Route, Search, X } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { audioActionLabel, audioBadgeLabel, books as bundledBooks, isExplainerVideo, mergeBundledAudio, mergeCatalogueWithBundled } from '../data/library';
 import { fetchPublicLibraryUpdate } from '../data/publicLibrary';
 import { buildTimeline, eras, featuredTimelineEntries, includeCodebaseRecords, matchesTimelineQuery, type TimelineEntry, type TimelineMode } from '../data/libraryTimeline';
 import AudioPlayerModal from '../components/AudioPlayerModal';
+import { useOptionalLibrarian } from '../components/librarian/LibrarianContext';
 import './libraryTimeline.css';
 import LibraryAges from './LibraryAges';
 import LibraryJourney from './LibraryJourney';
@@ -119,7 +120,7 @@ function EntryRow({ entry, onOpen, onPlayAudio }: { entry: TimelineEntry; onOpen
   </li>;
 }
 
-function ResearchDialog({ entry, onClose, onPlayAudio, showDescription }: { entry: TimelineEntry | undefined; onClose: () => void; onPlayAudio: (id: string) => void; showDescription: boolean }) {
+function ResearchDialog({ entry, onClose, onPlayAudio, showDescription, onAskLibrarian }: { entry: TimelineEntry | undefined; onClose: () => void; onPlayAudio: (id: string) => void; showDescription: boolean; onAskLibrarian?: (entry: TimelineEntry) => void }) {
   const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     const node = dialog.current;
@@ -164,6 +165,16 @@ function ResearchDialog({ entry, onClose, onPlayAudio, showDescription }: { entr
       </div>}
       <div className="timeline-dialog-actions">
         <Link className="timeline-primary" to={`/library/?book=${encodeURIComponent(entry.book.id)}`}><BookOpen size={17} aria-hidden="true" /> Open in the Library</Link>
+        {onAskLibrarian && <button
+          type="button"
+          className="librarian-ask-btn"
+          onClick={() => {
+            dialog.current?.close();
+            onAskLibrarian(entry);
+          }}
+        >
+          <MessageSquare size={15} aria-hidden="true" /> Ask me about this record
+        </button>}
         {audio && <button
           type="button"
           className="timeline-audio-action"
@@ -249,6 +260,68 @@ export default function LibraryTimelinePage() {
   const atlas = layout === 'atlas';
   const journey = layout === 'journey';
   const covers = layout === 'covers';
+  const librarian = useOptionalLibrarian();
+  const setLibrarianContext = librarian?.setContext;
+  const setLibrarianSuppressed = librarian?.setSuppressed;
+  const registerRecordHandler = librarian?.registerRecordHandler;
+
+  useEffect(() => {
+    if (!setLibrarianContext) return;
+    setLibrarianContext({
+      route: 'library-timeline',
+      url: window.location.href,
+      view: atlas ? 'atlas' : journey ? 'journey' : covers ? 'covers' : 'classic',
+      timelineMode: view,
+      period: activeEra === 'all' ? undefined : activeLabel,
+      collection: collection === 'all' ? undefined : collection,
+      searchQuery: query.trim() || undefined,
+      record: opened
+        ? {
+            id: opened.book.id,
+            title: opened.book.title,
+            author: opened.book.author || undefined,
+            translator: opened.book.translator || undefined,
+            period: opened.book.period || undefined,
+            collection: opened.collection || undefined,
+            shortDescription: opened.book.shortDescription || opened.book.description?.slice(0, 220),
+            ttsUrl: opened.book.ttsUrl,
+            hasAudio: Boolean(opened.book.audio),
+          }
+        : undefined,
+    });
+  }, [setLibrarianContext, atlas, journey, covers, view, activeEra, activeLabel, collection, query, opened]);
+
+  useEffect(() => {
+    if (!setLibrarianSuppressed) return;
+    setLibrarianSuppressed(Boolean(audioBook));
+    return () => setLibrarianSuppressed(false);
+  }, [setLibrarianSuppressed, audioBook]);
+
+  useEffect(() => {
+    if (!registerRecordHandler) return;
+    registerRecordHandler(id => setOpenedId(id));
+    return () => registerRecordHandler(undefined);
+  }, [registerRecordHandler]);
+
+  const askAboutEntry = librarian
+    ? (entry: TimelineEntry) => {
+        setOpenedId(undefined);
+        librarian.openWidget({
+          mode: 'chat',
+          record: {
+            id: entry.book.id,
+            title: entry.book.title,
+            author: entry.book.author || undefined,
+            translator: entry.book.translator || undefined,
+            period: entry.book.period || undefined,
+            collection: entry.collection || undefined,
+            shortDescription: entry.book.shortDescription || entry.book.description?.slice(0, 220),
+            ttsUrl: entry.book.ttsUrl,
+            hasAudio: Boolean(entry.book.audio),
+          },
+        });
+      }
+    : undefined;
   const layoutLink = (value: string) => {
     const next = new URLSearchParams(params);
     next.delete('undated');
@@ -264,7 +337,7 @@ export default function LibraryTimelinePage() {
   const atlasUrl = layoutLink('atlas');
   const journeyUrl = layoutLink('journey');
   const coversUrl = layoutLink('covers');
-  const recordDialog = <ResearchDialog entry={opened} showDescription={atlas || journey || covers} onClose={() => setOpenedId(undefined)} onPlayAudio={playAudio} />;
+  const recordDialog = <ResearchDialog entry={opened} showDescription={atlas || journey || covers} onClose={() => setOpenedId(undefined)} onPlayAudio={playAudio} onAskLibrarian={askAboutEntry} />;
   const audioModal = <AudioPlayerModal book={audioBook} onClose={() => setAudioBookId(undefined)} onOpenBook={b => { setAudioBookId(undefined); setOpenedId(b.id); }} openBookLabel="View timeline record" />;
 
   if (covers) return <div className="timeline-shell journey-shell">

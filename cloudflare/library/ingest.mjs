@@ -5,9 +5,12 @@ export default {async fetch(request,env) {
     const url = new URL(request.url);
     if (url.pathname.startsWith('/publish/')) {
       const key = url.pathname.slice('/publish/'.length);
-      if (request.method !== 'PUT' || !/^(library\/catalogues\/[a-z0-9.-]+\.json|library\/control\/(published-policy|policy-[a-z0-9.-]+)\.json)$/.test(key)) return new Response('Invalid publication target',{status:400});
+      const isTts = /^library\/tts\/[a-f0-9]{64}\.mp3$/.test(key);
+      if (request.method !== 'PUT' || (!isTts && !/^(library\/catalogues\/[a-z0-9.-]+\.json|library\/control\/(published-policy|policy-[a-z0-9.-]+)\.json)$/.test(key))) return new Response('Invalid publication target',{status:400});
       const hash = request.headers.get('X-Content-SHA256');
-      if (!/^[a-f0-9]{64}$/.test(hash || '') || Number(request.headers.get('Content-Length')) > 5000000) return new Response('Invalid publication identity',{status:400});
+      const maxBytes = isTts ? 10000000 : 5000000;
+      if (!/^[a-f0-9]{64}$/.test(hash || '') || Number(request.headers.get('Content-Length')) > maxBytes) return new Response('Invalid publication identity',{status:400});
+      if (isTts && key !== `library/tts/${hash}.mp3`) return new Response('TTS key must match content SHA-256',{status:400});
       const mutable = key.endsWith('/latest.json') || key.endsWith('/public-latest.json') || key.endsWith('/published-policy.json');
       if (!mutable) {
         const existing = await env.LIBRARY.head(key);
@@ -16,7 +19,8 @@ export default {async fetch(request,env) {
           return stored === hash ? Response.json({key,bytes:existing.size,sha256:hash,resumed:true}) : new Response('Immutable release differs',{status:409});
         }
       }
-      const result = await env.LIBRARY.put(key,request.body,{sha256:hash,onlyIf:mutable ? undefined : {etagDoesNotMatch:'*'},httpMetadata:{contentType:'application/json'},customMetadata:{sha256:hash}});
+      const contentType = isTts ? 'audio/mpeg' : 'application/json';
+      const result = await env.LIBRARY.put(key,request.body,{sha256:hash,onlyIf:mutable ? undefined : {etagDoesNotMatch:'*'},httpMetadata:{contentType},customMetadata:{sha256:hash}});
       return result ? Response.json({key,bytes:result.size,sha256:hash}) : new Response('Immutable release already exists',{status:409});
     }
     const digest = url.pathname.slice(1);

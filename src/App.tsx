@@ -11,6 +11,8 @@ const SkillsDocs = lazy(() => import('./pages/SkillsDocs'));
 const SkillsPage = lazy(() => import('./pages/SkillsPage'));
 const LibraryMcpPage = lazy(() => import('./pages/LibraryMcpPage'));
 const LibraryTimelinePage = lazy(() => import('./pages/LibraryTimelinePage'));
+const LibrarianWidget = lazy(() => import('./components/librarian/LibrarianWidget'));
+import { LibrarianProvider } from './components/librarian/LibrarianContext';
 const Navigation = lazy(() => import('./components/Navigation'));
 const Footer = lazy(() => import('./components/Footer'));
 const GrainOverlay = lazy(() => import('./components/GrainOverlay'));
@@ -58,7 +60,12 @@ function RoutePosition() {
 }
 
 function LibraryEntry() {
-  return <Suspense fallback={<main id="main" className="min-h-screen bg-[#09090f] p-12 text-starlight">Opening the Acuity Library…</main>}><LibraryPage /></Suspense>;
+  return (
+    <LibrarianProvider>
+      <Suspense fallback={<main id="main" className="min-h-screen bg-[#09090f] p-12 text-starlight">Opening the Acuity Library…</main>}><LibraryPage /></Suspense>
+      <Suspense fallback={null}><LibrarianWidget /></Suspense>
+    </LibrarianProvider>
+  );
 }
 
 export default function App() {
@@ -81,14 +88,20 @@ export default function App() {
         } />
         <Route path="/library" element={<LibraryEntry />} />
         <Route path="/library/mcp" element={
-          <Suspense fallback={<main id="main" className="min-h-screen bg-[#09090f] p-12 text-starlight">Opening the Library connection guide…</main>}>
-            <LibraryMcpPage />
-          </Suspense>
+          <LibrarianProvider>
+            <Suspense fallback={<main id="main" className="min-h-screen bg-[#09090f] p-12 text-starlight">Opening the Library connection guide…</main>}>
+              <LibraryMcpPage />
+            </Suspense>
+            <Suspense fallback={null}><LibrarianWidget /></Suspense>
+          </LibrarianProvider>
         } />
         <Route path="/library/timeline" element={
-          <Suspense fallback={<main id="main" className="min-h-screen bg-[#09090f] p-12 text-starlight">Opening the Library Timeline…</main>}>
-            <LibraryTimelinePage />
-          </Suspense>
+          <LibrarianProvider>
+            <Suspense fallback={<main id="main" className="min-h-screen bg-[#09090f] p-12 text-starlight">Opening the Library Timeline…</main>}>
+              <LibraryTimelinePage />
+            </Suspense>
+            <Suspense fallback={null}><LibrarianWidget /></Suspense>
+          </LibrarianProvider>
         } />
         <Route path="/feedback" element={
           <Suspense fallback={<main id="main" className="min-h-screen bg-[#09090f] p-12 text-starlight">Opening feedback…</main>}>
