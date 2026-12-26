@@ -1,0 +1,19 @@
+{
+  "id": "alexandria",
+  "displayName": "Alexandria",
+  "description": "Cosmic librarian for the Acuity Institute.",
+  "poses": {
+    "idle": "idle.webp",
+    "thinking": "thinking.webp",
+    "speaking": "speaking.webp",
+    "face": "face.webp"
+  },
+  "states": {
+    "idle": "idle",
+    "greeting": "idle",
+    "waiting": "idle",
+    "thinking": "thinking",
+    "speaking": "speaking",
+    "error": "thinking"
+  }
+}

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alexandria</title>
+  <style>
+    @font-face {
+      font-family: "Cormorant Garamond";
+      src: url("../../images/pathways/cormorant-500.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      --void: #09090f;
+      --gold: #d4a843;
+      --gold-light: #e8c96a;
+      --paper: #eeece7;
+      --muted: #a5a3ae;
+      --line: rgba(212, 168, 67, 0.36);
+    }
+    * { box-sizing: border-box; }
+    html, body { overflow-x: clip; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--void);
+      color: var(--paper);
+      font-family: Inter, system-ui, sans-serif;
+    }
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+    p.kicker {
+      margin: 0 0 8px;
+      font-family: ui-monospace, monospace;
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 56px;
+      font-weight: 500;
+      letter-spacing: -0.03em;
+      line-height: 0.95;
+    }
+    h1 em { font-style: italic; color: var(--gold-light); }
+    .lede {
+      max-width: 38rem;
+      margin: 0 0 28px;
+      color: #c1bbc7;
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+    .stage {
+      display: grid;
+      grid-template-columns: 180px minmax(0, 1fr);
+      gap: 28px;
+      align-items: end;
+      min-width: 0;
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.035), rgba(255,255,255,0.01));
+      box-shadow: 0 0 24px rgba(212, 168, 67, 0.07), inset 0 1px 0 rgba(232, 201, 106, 0.12);
+    }
+    .panel {
+      min-height: 280px;
+      padding: 16px 16px 18px;
+      border-radius: 14px;
+      background: linear-gradient(180deg, #1b1815 0%, #121119 40%, #0e0e15 100%);
+      border: 1px solid rgba(225, 213, 190, 0.12);
+    }
+    .who {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .who strong {
+      display: block;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 22px;
+      font-weight: 500;
+    }
+    .who span {
+      display: block;
+      margin-top: 2px;
+      font-family: ui-monospace, monospace;
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #b4aa97;
+    }
+    .bubble {
+      margin: 0;
+      padding: 12px 14px;
+      border-left: 1px solid var(--gold);
+      color: var(--paper);
+      line-height: 1.55;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+    button {
+      appearance: none;
+      border: 1px solid rgba(212, 168, 67, 0.45);
+      background: transparent;
+      color: var(--gold);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font: 11px ui-monospace, monospace;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    button[aria-pressed="true"] {
+      background: var(--gold);
+      color: var(--void);
+    }
+    code {
+      font-family: ui-monospace, monospace;
+      font-size: 13px;
+      color: var(--gold-light);
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+    .use {
+      margin-top: 22px;
+      color: var(--muted);
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+    pre.use {
+      margin-top: 10px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: #121119;
+      border: 1px solid rgba(225, 213, 190, 0.12);
+      white-space: pre-wrap;
+    }
+    @media (max-width: 680px) {
+      h1 { font-size: 42px; }
+      .stage { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+    }
+  </style>
+  <script type="module" src="./alexandria.js"></script>
+</head>
+<body>
+  <main>
+    <p class="kicker">Acuity Institute</p>
+    <h1>Alexandria,<br /><em>at the desk.</em></h1>
+    <p class="lede">A small companion for the library assistant. Her state can be idle, thinking, speaking, waiting, greeting, or error.</p>
+    <div class="stage">
+      <acuity-alexandria id="pet" state="idle" size="168"></acuity-alexandria>
+      <div class="panel">
+        <div class="who">
+          <acuity-alexandria id="badge" state="idle" view="face" size="44"></acuity-alexandria>
+          <div>
+            <strong>Alexandria</strong>
+            <span id="status">Present</span>
+          </div>
+        </div>
+        <p class="bubble" id="line">Ask, and I will find the passage.</p>
+      </div>
+    </div>
+    <div class="controls" role="group" aria-label="Alexandria state">
+      <button type="button" data-state="idle" aria-pressed="true">Idle</button>
+      <button type="button" data-state="thinking">Thinking</button>
+      <button type="button" data-state="speaking">Speaking</button>
+      <button type="button" data-state="waiting">Waiting</button>
+      <button type="button" data-state="error">Error</button>
+    </div>
+    <p class="use">Embed the module, then set her state from the chat.</p>
+    <pre class="use"><code>&lt;script type="module" src="/librarian/alexandria/alexandria.js"&gt;&lt;/script&gt;
+&lt;acuity-alexandria state="thinking"&gt;&lt;/acuity-alexandria&gt;</code></pre>
+  </main>
+  <script>
+    const lines = {
+      idle: ["Present", "Ask, and I will find the passage."],
+      greeting: ["Present", "The catalogue is open."],
+      waiting: ["Listening", "I am here when you are ready."],
+      thinking: ["Reading", "I am in the stacks with your question."],
+      speaking: ["Speaking", "Here is what the editions say."],
+      error: ["Paused", "That shelf did not answer. Ask me again."],
+    };
+    const pet = document.getElementById("pet");
+    const badge = document.getElementById("badge");
+    const buttons = [...document.querySelectorAll("button[data-state]")];
+    const params = new URLSearchParams(location.search);
+
+    function show(state) {
+      pet.setAttribute("state", state);
+      badge.setAttribute("state", state);
+      const [status, line] = lines[state] || lines.idle;
+      document.getElementById("status").textContent = status;
+      document.getElementById("line").textContent = line;
+      for (const button of buttons) {
+        button.setAttribute("aria-pressed", button.dataset.state === state ? "true" : "false");
+      }
+    }
+
+    for (const button of buttons) {
+      button.addEventListener("click", () => show(button.dataset.state));
+    }
+    if (params.get("state")) show(params.get("state"));
+  </script>
+</body>
+</html>
