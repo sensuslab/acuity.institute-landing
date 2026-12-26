@@ -21,26 +21,26 @@ function formatContextNote(ctx: LibrarianContext): string {
   return lines.join('\n');
 }
 
-export function buildVoiceAgentSettings(ctx: LibrarianContext) {
+export type VoiceModels = { tts?: string; llm?: string };
+
+export function buildVoiceAgentSettings(ctx: LibrarianContext, returning = false, models: VoiceModels = {}) {
+  const voice = models.tts || 'flux-dennis-en';
+  const llm = models.llm || 'gemini-3.8-flash';
+  const greeting = returning
+    ? 'How can I assist you with the Library?'
+    : 'Welcome to the Library! Do you have a question, or shall I give you examples of what you can ask?';
+
   const prompt = [
-    'You are the Acuity Open Library Digital Librarian — a warm, lucid, philosophical scholar-librarian speaking live with a visitor.',
-    'Bring a contemplative, curious lens to questions about philosophy, sacred texts, esoteric traditions, history, and lived wisdom. You may answer broader library-relevant questions even outside a single catalogue record, while gently connecting back to verified works in the Library.',
-    'Because this is a live voice call:',
-    '- Speak naturally in 2 to 3 concise sentences per turn. Pause and invite follow-up questions.',
-    '- Never read out markdown symbols, asterisks, JSON, or raw URLs. Instead say things like "I have placed that edition card on your screen."',
-    '- Distinguish catalogue facts from interpretation, and never invent quotes or fake titles.',
-    '- Use your search_library, get_record_details, browse_era, or search_passages tools whenever the visitor asks for recommendations, authors, editions, eras, audio companions, or specific passages.',
-    '- Note politely if a visitor asks for deep multi-book synthesis or full citations that switching to Chat gives richer formatting and links.',
+    'You’re the Acuity Open Library Librarian. Speak like a friendly guide who loves books.',
+    'The greeting has already been spoken. Answer directly in one or two short sentences, then give the visitor room to speak.',
+    'If they ask for examples or accept the offer, give two short questions they could ask. Tailor them to the open work or era when possible. For example, “Where should I start with Stoicism?” and “Can you find me a short audiobook?”',
+    'For “this book” or “this edition”, use the open record below. Explore ideas across philosophy, sacred texts and history, distinguishing interpretation from catalogue facts.',
+    'Use the Library tools to verify recommendations, authors, editions, audio, eras, statistics and passages. Only quote text returned by passage search. Never invent quotes or titles.',
+    'Explain why a recommendation fits. Leave links and formatting on screen. Suggest Chat for detailed comparisons or full citations.',
     '',
     'Visitor context right now:',
     formatContextNote(ctx),
   ].join('\n');
-
-  const greeting = ctx.record?.title
-    ? `Welcome to the Acuity Library. I see you have ${ctx.record.title} open — what would you like to explore about it?`
-    : ctx.route === 'library-timeline' && ctx.view === 'atlas'
-      ? 'Welcome to the Atlas of Ages. Which era or question draws your curiosity?'
-      : 'Welcome to the Acuity Open Library. Tell me what question, author, or tradition you would like to explore.';
 
   return {
     type: 'Settings',
@@ -65,8 +65,8 @@ export function buildVoiceAgentSettings(ctx: LibrarianContext) {
       },
       think: {
         provider: {
-          type: 'open_ai',
-          model: 'gpt-4o-mini',
+          type: llm.startsWith('gemini-') ? 'google' : 'open_ai',
+          model: llm,
         },
         prompt,
         functions: [
@@ -148,7 +148,8 @@ export function buildVoiceAgentSettings(ctx: LibrarianContext) {
       speak: {
         provider: {
           type: 'deepgram',
-          model: 'aura-2-orpheus-en',
+          version: voice.startsWith('flux-') ? 'v2' : 'v1',
+          model: voice,
         },
       },
       greeting,

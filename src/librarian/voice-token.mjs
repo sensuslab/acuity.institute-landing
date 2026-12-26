@@ -163,6 +163,10 @@ export async function handleVoiceToken(req, res) {
       200,
       {
         accessToken: grant.access_token,
+        models: {
+          tts: process.env.VOICE_TTS_MODEL?.trim() || undefined,
+          llm: process.env.VOICE_LLM_MODEL?.trim() || undefined,
+        },
         expiresIn: grant.expires_in ?? 30,
         maxCallSeconds: MAX_CALL_SECONDS,
         idleDisconnectSeconds: IDLE_DISCONNECT_SECONDS,

@@ -73,6 +73,15 @@ test('voice-token: valid Turnstile token returns a Deepgram grant token', async 
   assert.equal(grantCalls, 1);
 });
 
+test('voice-token: returns only the selected public model IDs alongside the grant', async t => {
+  const previous = process.env;
+  t.after(() => { process.env = previous; });
+  process.env = { ...previous, VOICE_TTS_MODEL: ' aura-2-thalia-en ', VOICE_LLM_MODEL: 'gpt-4.1-mini' };
+  const result = await voice({ ip: '198.51.100.62', body: { turnstile: 'good-token' } });
+  assert.equal(result.status, 200);
+  assert.deepEqual(result.body.models, { tts: 'aura-2-thalia-en', llm: 'gpt-4.1-mini' });
+});
+
 test('voice-token: failed human checks do not consume the voice-session quota', async () => {
   const ip = '198.51.100.2';
   siteverifyResult = () => ({ success: false, 'error-codes': ['timeout-or-duplicate'] });

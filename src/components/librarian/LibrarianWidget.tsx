@@ -276,7 +276,7 @@ export default function LibrarianWidget() {
           </div>
           <div>
             <h2>The Librarian</h2>
-            <p>{mode === 'voice' ? 'Voice guide · Aura-2' : 'Acuity Open Library'}</p>
+            <p>{mode === 'voice' ? 'Library voice guide' : 'Acuity Open Library'}</p>
           </div>
         </div>
         <div className="librarian-header-actions">

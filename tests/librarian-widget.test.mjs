@@ -44,6 +44,7 @@ async function mount(t) {
   t.after(async () => { await act(async () => root.unmount()); });
   await act(async () => root.render(createElement(Provider, null, createElement(App))));
   await act(async () => store.openWidget({ record }));
+  return root;
 }
 
 test('record prompt expands, streams safe Markdown without moving the reader, then appends cards', async t => {
@@ -84,7 +85,11 @@ test('record prompt expands, streams safe Markdown without moving the reader, th
   assert.equal(find('.librarian-body'), feed);
 });
 
-function voiceMocks(t) {
+const firstGreeting = 'Welcome to the Library! Do you have a question, or shall I give you examples of what you can ask?';
+const repeatGreeting = 'How can I assist you with the Library?';
+
+function voiceMocks(t, models) {
+  window.localStorage.clear();
   const grants = [];
   const sockets = [];
   const tracks = [];
@@ -126,7 +131,7 @@ function voiceMocks(t) {
     if (url.startsWith('/api/librarian/search?')) return Response.json({ records: [record] });
     assert.equal(url, '/api/librarian/voice-token');
     grants.push(JSON.parse(init.body).turnstile);
-    return Response.json({ accessToken: 'test-grant' });
+    return Response.json({ accessToken: 'test-grant', models });
   });
   return { grants, sockets, tracks, checkCount: () => checks };
 }
@@ -138,7 +143,12 @@ test('voice survives state transitions and only spends a fresh challenge on deli
   await click('.librarian-voice-start');
   const [ws] = sockets;
   ws.onopen();
-  assert.match(ws.sent[0].agent.greeting, /Tao Te Ching/);
+  const { agent } = ws.sent[0];
+  assert.deepEqual(agent.listen.provider, { type: 'deepgram', model: 'nova-3' });
+  assert.deepEqual(agent.speak.provider, { type: 'deepgram', version: 'v2', model: 'flux-dennis-en' });
+  assert.deepEqual(agent.think.provider, { type: 'google', model: 'gemini-3.8-flash' });
+  assert.equal(agent.greeting, firstGreeting);
+  assert.match(ws.sent[0].agent.think.prompt, /Tao Te Ching/);
   await ws.receive({ type: 'Welcome' });
   assert.match(find('.librarian-voice-status').textContent, /Connecting/);
   await ws.receive({ type: 'SettingsApplied' });
@@ -164,6 +174,8 @@ test('voice survives state transitions and only spends a fresh challenge on deli
   await click('.librarian-voice-start');
   await click('.librarian-voice-start');
   assert.deepEqual(grants, ['check-1', 'check-2']);
+  sockets[1].onopen();
+  assert.equal(sockets[1].sent[0].agent.greeting, repeatGreeting);
   await act(async () => ws.onclose({ code: 1000 }));
   assert.equal(sockets[1].readyState, 1);
   await act(async () => sockets[1].onclose({ code: 1006 }));
@@ -185,4 +197,30 @@ test('cancelling a pending microphone prompt stops a late stream without request
   assert.ok(tracks[0].stopped);
   assert.equal(grants.length, 0);
   assert.equal(sockets.length, 0);
+});
+
+test('the welcome survives failed setup and a new widget remembers a connected call', async t => {
+  const { sockets } = voiceMocks(t, { tts: 'aura-2-thalia-en', llm: 'gpt-4.1-mini' });
+  const root = await mount(t);
+  await click('.librarian-mode-btn');
+  await click('.librarian-voice-start');
+  sockets[0].onopen();
+  const { agent } = sockets[0].sent[0];
+  assert.equal(agent.greeting, firstGreeting);
+  assert.deepEqual(agent.speak.provider, { type: 'deepgram', version: 'v1', model: 'aura-2-thalia-en' });
+  assert.deepEqual(agent.think.provider, { type: 'open_ai', model: 'gpt-4.1-mini' });
+  assert.equal(agent.listen.provider.model, 'nova-3');
+  await sockets[0].receive({ type: 'Welcome' });
+  await sockets[0].receive({ type: 'Error', description: 'Settings rejected' });
+  await click('.librarian-voice-start');
+  await click('.librarian-voice-start');
+  sockets[1].onopen();
+  assert.equal(sockets[1].sent[0].agent.greeting, firstGreeting);
+  await sockets[1].receive({ type: 'SettingsApplied' });
+  await act(async () => root.unmount());
+  await mount(t);
+  await click('.librarian-mode-btn');
+  await click('.librarian-voice-start');
+  sockets[2].onopen();
+  assert.equal(sockets[2].sent[0].agent.greeting, repeatGreeting);
 });

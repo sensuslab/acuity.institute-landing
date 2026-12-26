@@ -33,6 +33,19 @@ Because a custom OpenAI-compatible model is not in the AI Gateway catalog, `agen
    - `DEEPGRAM_API_KEY` = rotated Deepgram key (used by `/api/librarian/voice-token`)
    - `VOICE_MAX_CALL_SECONDS=300` (5-minute max call)
 
+### Voice settings on `acuity-landing`
+
+Deepgram handles the live voice conversation separately from Eve text chat. The landing service reads these optional variables when issuing a voice grant. Use public model IDs only, since both values are sent to the browser.
+
+| Setting | Default | Purpose |
+| --- | --- | --- |
+| `VOICE_TTS_MODEL` | `flux-dennis-en` | Deepgram Flux Dennis (US English). Flux voices use v2 and Aura voices use v1. |
+| `VOICE_LLM_MODEL` | `gemini-3.8-flash` | Google Gemini 3.8 Flash for voice replies and tool calls. Gemini IDs select Google and GPT IDs select OpenAI. |
+
+Check the Deepgram project’s supported models before rollout. If it rejects a model, select a supported ID explicitly. Calls do not silently switch providers. Apply changes to the landing service and start a new call. Recognition uses Nova-3. A successful voice connection sets a single flag in local storage for the shorter greeting on later visits to the same origin.
+
+### Eve service build
+
 The Docker image installs from `package-lock.json` with `npm ci --omit=dev` and runs `npm run build` (`eve build`) so `eve start` has a built `.output/` server.
 
 ## Local Development

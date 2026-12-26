@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { buildVoiceAgentSettings } from './voiceConfig';
+import { buildVoiceAgentSettings, type VoiceModels } from './voiceConfig';
 import type { LibrarianContext, LibrarianRecordSummary, VoiceCallState } from './types';
 
 export type VoiceTranscriptEntry = {
@@ -11,6 +11,15 @@ export type VoiceTranscriptEntry = {
 const DEFAULT_MAX_CALL_SECONDS = 300; // 5-minute max call
 const DEFAULT_IDLE_SECONDS = 60;
 const TAB_HIDE_GRACE_MS = 15_000;
+const VOICE_VISIT_KEY = 'acuity.librarian.voice.connected.v1';
+
+function hasConnectedBefore() {
+  try {
+    return window.localStorage.getItem(VOICE_VISIT_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
 
 function floatToPcm16(input: Float32Array): ArrayBuffer {
   const out = new Int16Array(input.length);
@@ -136,6 +145,7 @@ export function useVoiceLibrarian() {
   const [transcript, setTranscript] = useState<VoiceTranscriptEntry[]>([]);
   const [pinnedCards, setPinnedCards] = useState<LibrarianRecordSummary[]>([]);
 
+  const connectedHere = useRef(false);
   const wsRef = useRef<WebSocket | null>(null);
   const mediaStreamRef = useRef<MediaStream | null>(null);
   const callRef = useRef<AbortController | null>(null);
@@ -278,6 +288,7 @@ export function useVoiceLibrarian() {
       let stream: MediaStream;
       let audio: AudioContext;
       let ws: WebSocket;
+      let models: VoiceModels | undefined;
       try {
         // Resume inside the click gesture, before permission and network awaits.
         audio = new AudioContext();
@@ -326,6 +337,7 @@ export function useVoiceLibrarian() {
         if (Number.isFinite(data.idleDisconnectSeconds)) {
           idleSecondsRef.current = data.idleDisconnectSeconds;
         }
+        models = data.models;
         ws = new WebSocket('wss://agent.deepgram.com/v1/agent/converse', ['bearer', data.accessToken]);
       } catch {
         fail('Unable to start the voice session. Please check your connection and try again.');
@@ -342,7 +354,9 @@ export function useVoiceLibrarian() {
         pendingCards.clear();
       };
       ws.onopen = () => {
-        if (!signal.aborted) ws.send(JSON.stringify(buildVoiceAgentSettings(context)));
+        if (signal.aborted) return;
+        const returning = connectedHere.current || hasConnectedBefore();
+        ws.send(JSON.stringify(buildVoiceAgentSettings(context, returning, models)));
       };
 
       const beginAudio = () => {
@@ -396,6 +410,13 @@ export function useVoiceLibrarian() {
           try {
             beginAudio();
             ready = true;
+            // Permission prompts and failed handshakes do not count as visits.
+            connectedHere.current = true;
+            try {
+              window.localStorage.setItem(VOICE_VISIT_KEY, '1');
+            } catch {
+              // Storage can be blocked. Calls in this widget still use the shorter greeting.
+            }
           } catch {
             fail('Could not start microphone streaming. Please try again.');
             return;
