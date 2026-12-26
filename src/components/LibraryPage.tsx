@@ -44,13 +44,27 @@ let shownThisSession = false;
 function shouldOpenLibraryWalkthrough() {
   if (window.location.hash === libraryWalkthroughAnchor) return true;
   const params = new URLSearchParams(window.location.search);
-  if (['book', 'q', 'format', 'overview', 'audio', 'install'].some(key => params.has(key))) return false;
+  if (['book', 'q', 'format', 'overview', 'audio', 'install', 'librarian', 'ask'].some(key => params.has(key))) return false;
   if (shownThisSession) return false;
   try {
     return window.localStorage.getItem(seenKey) !== 'seen';
   } catch {
     return true;
   }
+}
+
+function recordSummary(book: LibraryBook) {
+  return {
+    id: book.id,
+    title: book.title,
+    author: book.author || undefined,
+    translator: book.translator || undefined,
+    period: book.period || undefined,
+    collection: book.collection || undefined,
+    shortDescription: book.shortDescription || book.description.slice(0, 220),
+    ttsUrl: book.ttsUrl,
+    hasAudio: Boolean(book.audio),
+  };
 }
 
 function selectedIdFromUrl() {
@@ -208,7 +222,12 @@ export default function LibraryPage() {
   const [category, setCategory] = useState('all');
   const { savedIds, toggleBookmark, canSave } = useReadingList();
   const readingListTab = useRef<HTMLButtonElement>(null);
-  const [selectedId, setSelectedId] = useState(selectedIdFromUrl);
+  // The static edition pages link to the Librarian with a book, not a second open dialog.
+  const [launchRecord] = useState(() => {
+    const params = new URLSearchParams(window.location.search);
+    return ['open', 'voice'].includes(params.get('librarian') || '') ? params.get('book') : null;
+  });
+  const [selectedId, setSelectedId] = useState(() => launchRecord ? null : selectedIdFromUrl());
   const [audioBookId, setAudioBookId] = useState<string | null>(audioIdFromUrl);
   const [reading, setReading] = useState<{ mode: ReaderMode; overviewId?: string; practice?: boolean } | undefined>(readingFromUrl);
   const selected = reading?.practice || selectedId === readerGuide.id ? readerGuide : books.find(book => book.id === selectedId);
@@ -328,6 +347,18 @@ export default function LibraryPage() {
   }, []);
 
   const librarian = useOptionalLibrarian();
+  const openWidget = librarian?.openWidget;
+  useEffect(() => {
+    if (!launchRecord || !openWidget) return;
+    const record = books.find(book => book.id === launchRecord);
+    if (!record) return;
+    const url = new URL(window.location.href);
+    if (!url.searchParams.has('librarian')) return;
+    openWidget({ record: recordSummary(record) });
+    url.searchParams.delete('librarian');
+    url.searchParams.delete('book');
+    window.history.replaceState({}, '', url);
+  }, [launchRecord, openWidget, books]);
   const setLibrarianContext = librarian?.setContext;
   const setLibrarianSuppressed = librarian?.setSuppressed;
   const registerRecordHandler = librarian?.registerRecordHandler;
@@ -341,19 +372,7 @@ export default function LibraryPage() {
       collection: category === 'all' ? undefined : categories.find(c => c.key === category)?.label || category,
       format: format === 'all' ? undefined : format,
       searchQuery: deferredQuery.trim() || undefined,
-      record: selected
-        ? {
-            id: selected.id,
-            title: selected.title,
-            author: selected.author || undefined,
-            translator: selected.translator || undefined,
-            period: selected.period || undefined,
-            collection: selected.collection || undefined,
-            shortDescription: selected.shortDescription || selected.description.slice(0, 220),
-            ttsUrl: selected.ttsUrl,
-            hasAudio: Boolean(selected.audio),
-          }
-        : undefined,
+      record: selected ? recordSummary(selected) : undefined,
     });
   }, [setLibrarianContext, scope, layout, category, categories, format, deferredQuery, selected]);
 
@@ -525,19 +544,8 @@ export default function LibraryPage() {
       openAudio(book);
     }} />}
     {!installPromptOpen && !walkthroughOpen && selected && !readerOpen && !audioBook && <BookDetails book={selected} bookmark={bookmark(selected, true)} onClose={closeDetails} onRead={mode => setReading({ mode })} onOverview={openOverview} onAudio={() => openAudio(selected)} onAskLibrarian={librarian ? () => {
-      const rec = {
-        id: selected.id,
-        title: selected.title,
-        author: selected.author || undefined,
-        translator: selected.translator || undefined,
-        period: selected.period || undefined,
-        collection: selected.collection || undefined,
-        shortDescription: selected.shortDescription || selected.description.slice(0, 220),
-        ttsUrl: selected.ttsUrl,
-        hasAudio: Boolean(selected.audio),
-      };
       closeDetails();
-      librarian.openWidget({ mode: 'chat', record: rec });
+      librarian.openWidget({ mode: 'chat', record: recordSummary(selected) });
     } : undefined} />}
     {!installPromptOpen && !walkthroughOpen && selected && reading && readerOpen && <Suspense fallback={<div className="library-loading" role="status">Opening the reading room… <button onClick={closeReader}>Cancel</button></div>}>{reading.mode === 'ebook' && canReadEbook(selected) ? <EbookReader key={selected.id} book={selected} onClose={closeReader} onReadPdf={readPdf} /> : pdfDocument && <PdfReader key={activeOverview?.id || selected.id} book={pdfDocument} onClose={closeReader} initialPresentation={reading.mode === 'present'} documentLabel={activeOverview ? 'Visual overview · Companion slides' : undefined} onReadSource={activeOverview ? readSource : undefined} />}</Suspense>}
     {!installPromptOpen && !walkthroughOpen && <AudioPlayerModal book={audioBook} onClose={closeAudio} onOpenBook={b => { closeAudio(); choose(b); }} openBookLabel="Edition details" />}
@@ -573,7 +581,7 @@ function BookDetails({ book, bookmark, onClose, onRead, onOverview, onAudio, onA
   return <dialog ref={setDialog} className="library-details" onCancel={event => { event.preventDefault(); onClose(); }} aria-labelledby="book-title">
     <button className="library-close" onClick={onClose} aria-label="Close book details" autoFocus><X /></button>
     <div className="library-eyebrow">{book.categoryLabel}{book.period && ` / ${book.period}`}</div><h2 id="book-title">{book.title}</h2><p className="library-byline">{book.author}{book.translator && ` · Translation by ${book.translator}`}</p><p>{book.description}</p>
-    <div className="library-detail-actions">{bookmark}<ShareArticleButton book={book} showLabel />{book.ttsUrl && <button type="button" className="librarian-ask-btn" onClick={toggleSynopsisTts}><Volume2 size={15} aria-hidden="true" /> {ttsPlaying ? 'Pause synopsis' : 'Listen to synopsis'}</button>}{onAskLibrarian && <button type="button" className="librarian-ask-btn" onClick={onAskLibrarian}><MessageSquare size={15} aria-hidden="true" /> Ask me about this record</button>}</div>
+    <div className="library-detail-actions">{bookmark}<ShareArticleButton book={book} showLabel />{book.ttsUrl && <button type="button" className="librarian-ask-btn" onClick={toggleSynopsisTts}><Volume2 size={15} aria-hidden="true" /> {ttsPlaying ? 'Pause synopsis' : 'Listen to synopsis'}</button>}{onAskLibrarian && <button type="button" className="librarian-ask-btn" aria-haspopup="dialog" onClick={onAskLibrarian}><MessageSquare size={15} aria-hidden="true" /> Ask me about this record</button>}</div>
     <BookActions book={book} onRead={onRead} onAudio={onAudio} />
     {audio && <section className="library-audio-section" aria-labelledby="audio-heading">
       <h3 id="audio-heading">{explainer ? <PlayCircle size={18} aria-hidden="true" /> : <Headphones size={18} aria-hidden="true" />} {explainer ? 'Explainer video' : 'Audio version'}</h3>

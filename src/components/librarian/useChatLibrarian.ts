@@ -1,4 +1,4 @@
-import { useCallback, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { applyStreamLine, assistantText, createChatTurnState } from './chatStream';
 import type { LibrarianContext, LibrarianMessage } from './types';
 
@@ -18,100 +18,84 @@ export function useChatLibrarian() {
   // from here so earlier turns are not replayed.
   const streamIndexRef = useRef(0);
 
-  const reset = useCallback(() => {
-    streamAbortRef.current?.abort();
-    streamAbortRef.current = null;
-    sessionIdRef.current = null;
-    streamIndexRef.current = 0;
-    setMessages([]);
-    setBusy(false);
-    setError(null);
-  }, []);
+  useEffect(() => () => streamAbortRef.current?.abort(), []);
 
-  const readNdjsonStream = useCallback(async (sessionId: string, assistantMsgId: string) => {
-    streamAbortRef.current?.abort();
-    const controller = new AbortController();
-    streamAbortRef.current = controller;
-
-    const startIndex = streamIndexRef.current;
-    const query = startIndex > 0 ? '?startIndex=' + encodeURIComponent(String(startIndex)) : '';
-    const response = await fetch(
-      '/api/librarian/chat/session/' + encodeURIComponent(sessionId) + '/stream' + query,
-      {
-        method: 'GET',
-        headers: { Accept: 'application/x-ndjson' },
-        signal: controller.signal,
-      },
-    );
-    if (!response.ok || !response.body) {
-      throw new Error('Could not open response stream.');
-    }
-
-    const reader = response.body.getReader();
-    const decoder = new TextDecoder();
-    const turn = createChatTurnState(startIndex);
-    let buffer = '';
+  const readNdjsonStream = useCallback(async (sessionId: string, assistantMsgId: string, signal: AbortSignal) => {
+    const openStream = async (cursor: number) => {
+      const query = cursor > 0 ? '?startIndex=' + cursor : '';
+      const response = await fetch(
+        '/api/librarian/chat/session/' + encodeURIComponent(sessionId) + '/stream' + query,
+        { headers: { Accept: 'application/x-ndjson' }, signal },
+      );
+      if (!response.ok || !response.body) throw new Error('Could not open response stream.');
+      return response.body.getReader();
+    };
+    const turn = createChatTurnState(streamIndexRef.current);
 
     const patchAssistant = (patch: Partial<LibrarianMessage>) => {
       setMessages(prev => prev.map(m => (m.id === assistantMsgId ? { ...m, ...patch } : m)));
     };
 
-    const render = () => {
+    // Keep tool results in the turn until the explanation is complete. Batch
+    // progress within a network chunk so a burst of deltas renders only once.
+    let renderedText = '';
+    let renderedStatus = '';
+    const renderProgress = () => {
       const text = assistantText(turn);
-      patchAssistant({
-        ...(text ? { text } : {}),
-        ...(turn.cards.length ? { cards: turn.cards } : {}),
-        status: turn.settled ? undefined : turn.status ?? undefined,
-      });
+      const status = turn.status ?? '';
+      if (text === renderedText && status === renderedStatus) return;
+      renderedText = text;
+      renderedStatus = status;
+      patchAssistant({ text, status: status || undefined });
     };
 
-    let settled = false;
-    const handleLine = (line: string) => {
-      if (settled) return;
-      settled = applyStreamLine(turn, line);
-      render();
-    };
-
-    try {
-      while (!settled) {
-        const { value, done } = await reader.read();
-        if (done) break;
-        buffer += decoder.decode(value, { stream: true });
-        const parts = buffer.split('\n');
-        buffer = parts.pop() ?? '';
-        for (const part of parts) {
-          handleLine(part);
-          if (settled) break;
+    // An Eve lease can expire mid-answer. Resume the same turn at its stored
+    // line cursor rather than treating a partial reply as a completed message.
+    for (let attempt = 0; !turn.settled; attempt++) {
+      const before = turn.nextIndex;
+      const reader = await openStream(turn.nextIndex);
+      const decoder = new TextDecoder();
+      let buffer = '';
+      try {
+        while (!turn.settled) {
+          const { value, done } = await reader.read();
+          buffer += decoder.decode(value, { stream: !done });
+          const lines = buffer.split('\n');
+          buffer = done ? '' : lines.pop() ?? '';
+          for (const line of lines) {
+            if (applyStreamLine(turn, line)) break;
+          }
+          if (!turn.settled) renderProgress();
+          if (done) break;
         }
+      } finally {
+        try { await reader.cancel(); } catch { /* already closed */ }
       }
-      if (!settled && buffer.trim()) handleLine(buffer);
-    } finally {
-      // Stop following the session stream as soon as this turn has settled; eve otherwise keeps
-      // the connection open (heartbeats) until the ~60 s lease ends.
-      try { await reader.cancel(); } catch { /* already closed */ }
-      if (turn.nextIndex > streamIndexRef.current) streamIndexRef.current = turn.nextIndex;
+      if (!turn.settled && (attempt >= 3 || turn.nextIndex === before)) {
+        throw new Error('The response was interrupted. Please try again.');
+      }
     }
 
+    streamIndexRef.current = turn.nextIndex;
     const text = assistantText(turn);
-    if (!text) {
-      patchAssistant({
-        text: turn.error || FALLBACK_REPLY,
-        status: undefined,
-        ...(turn.cards.length ? { cards: turn.cards } : {}),
-      });
-    } else {
-      patchAssistant({ text, status: undefined, ...(turn.cards.length ? { cards: turn.cards } : {}) });
-    }
+    const failed = turn.error || (turn.outcome && turn.outcome !== 'completed');
+    patchAssistant({
+      text: failed ? turn.error || 'The Librarian could not finish this reply. Please try again.' : text || FALLBACK_REPLY,
+      status: undefined,
+      cards: !failed && text ? turn.cards : undefined,
+    });
   }, []);
 
   const sendMessage = useCallback(
     async (rawText: string, context: LibrarianContext) => {
       const text = rawText.trim();
-      if (!text || busy) return;
+      if (!text || streamAbortRef.current) return;
+      const controller = new AbortController();
+      streamAbortRef.current = controller;
       setError(null);
       setBusy(true);
 
-      const userMsg: LibrarianMessage = { id: makeId('u'), role: 'user', text, createdAt: Date.now() };
+      const userMsg: LibrarianMessage = { id: makeId('u'), role: 'user', text, recordTitle: context.record?.title, createdAt: Date.now() };
       const assistantMsgId = makeId('a');
       const placeholder: LibrarianMessage = {
         id: assistantMsgId,
@@ -130,6 +114,7 @@ export function useChatLibrarian() {
 
         const response = await fetch(endpoint, {
           method: 'POST',
+          signal: controller.signal,
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ message: text, context }),
         });
@@ -148,26 +133,29 @@ export function useChatLibrarian() {
         if (sid !== sessionIdRef.current) streamIndexRef.current = 0;
         sessionIdRef.current = sid;
 
-        await readNdjsonStream(sid, assistantMsgId);
+        await readNdjsonStream(sid, assistantMsgId, controller.signal);
       } catch (err) {
         if (err instanceof DOMException && err.name === 'AbortError') return;
         const msg = err instanceof Error ? err.message : 'Something went wrong.';
+        sessionIdRef.current = null;
+        streamIndexRef.current = 0;
         setError(msg);
         setMessages(prev =>
           prev.map(m =>
             m.id === assistantMsgId && !m.text
               ? { ...m, role: 'system', text: msg, status: undefined }
               : m.id === assistantMsgId
-                ? { ...m, status: undefined }
+                ? { ...m, status: msg }
                 : m,
           ),
         );
       } finally {
+        streamAbortRef.current = null;
         setBusy(false);
       }
     },
-    [busy, readNdjsonStream],
+    [readNdjsonStream],
   );
 
-  return { messages, busy, error, sendMessage, reset };
+  return { messages, busy, error, sendMessage };
 }

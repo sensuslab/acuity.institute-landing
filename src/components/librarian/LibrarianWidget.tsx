@@ -1,6 +1,10 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import {
+  ArrowDown,
   ArrowUpRight,
+  BookOpen,
+  Maximize2,
+  Minimize2,
   Compass,
   Headphones,
   MessageSquare,
@@ -16,7 +20,8 @@ import {
 import { describeLibrarianContext, starterPromptsFor, useLibrarian } from './LibrarianContext';
 import { useChatLibrarian } from './useChatLibrarian';
 import { useVoiceLibrarian } from './useVoiceLibrarian';
-import { TURNSTILE_SITE_KEY } from '../../lib/turnstile';
+import { AssistantReply } from './AssistantReply';
+import { useTurnstile } from '../../lib/turnstile';
 import type { LibrarianRecordSummary } from './types';
 import './librarian.css';
 
@@ -36,6 +41,7 @@ function RecordCard({
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const [playing, setPlaying] = useState(false);
 
+  const edition = '/library/' + encodeURIComponent(record.id) + '/';
   const toggleTts = () => {
     if (!record.ttsUrl) return;
     if (!audioRef.current) {
@@ -54,14 +60,14 @@ function RecordCard({
 
   return (
     <article className="librarian-card">
-      <a className="librarian-card-title" href={record.pageUrl || `/library/${encodeURIComponent(record.id)}/`}>
+      <a className="librarian-card-title" href={edition} target="_blank" rel="noopener noreferrer">
         {record.title}
       </a>
       <div className="librarian-card-meta">
         {[record.author, record.translator && `trans. ${record.translator}`, record.period].filter(Boolean).join(' · ')}
       </div>
       <div className="librarian-card-actions">
-        <a className="librarian-card-link" href={record.pageUrl || `/library/${encodeURIComponent(record.id)}/`}>
+        <a className="librarian-card-link" href={edition} target="_blank" rel="noopener noreferrer">
           View edition <ArrowUpRight size={12} aria-hidden="true" />
         </a>
         {onSelect && (
@@ -87,6 +93,8 @@ function RecordCard({
 export default function LibrarianWidget() {
   const {
     open,
+    expanded,
+    setExpanded,
     mode,
     dismissed,
     suppressed,
@@ -105,111 +113,93 @@ export default function LibrarianWidget() {
   const chat = useChatLibrarian();
   const voice = useVoiceLibrarian();
   const [draft, setDraft] = useState('');
-  const [turnstileToken, setTurnstileToken] = useState('');
-  const turnstileRef = useRef<HTMLDivElement>(null);
-  const turnstileWidgetRef = useRef<string | null>(null);
+  const [verifyCall, setVerifyCall] = useState(true);
+  const [askedRecord, setAskedRecord] = useState<LibrarianRecordSummary>();
+  const [moreBelow, setMoreBelow] = useState(false);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const composerRef = useRef<HTMLTextAreaElement>(null);
   const feedRef = useRef<HTMLDivElement>(null);
+  const voiceFeedRef = useRef<HTMLDivElement>(null);
+  const followVoice = useRef(true);
+  const voiceActive = ['connecting', 'listening', 'thinking', 'speaking'].includes(voice.state);
+  const checking = open && mode === 'voice' && !voiceActive && verifyCall;
+  const check = useTurnstile('librarian_voice', checking);
+  const showWelcome = !chat.messages.length || Boolean(pinnedRecord && askedRecord !== pinnedRecord);
+  const lastMessageId = chat.messages[chat.messages.length - 1]?.id;
 
-  // Auto-send queued prompts from "Ask me about this record" or URL ?ask=
-  useEffect(() => {
-    if (!open || mode !== 'chat' || !pendingPrompt) return;
-    const prompt = consumePendingPrompt();
-    if (prompt) void chat.sendMessage(prompt, context);
-  }, [open, mode, pendingPrompt, consumePendingPrompt, chat, context]);
+  useLayoutEffect(() => {
+    const panel = dialogRef.current;
+    if (!open || !panel) return;
+    if (expanded) panel.showModal();
+    else panel.show();
+    return () => panel.close();
+  }, [open, expanded]);
 
-  useEffect(() => {
-    if (feedRef.current) feedRef.current.scrollTop = feedRef.current.scrollHeight;
-  }, [chat.messages, voice.transcript, voice.pinnedCards]);
+  useLayoutEffect(() => {
+    if (open && mode === 'chat') composerRef.current?.focus({ preventScroll: true });
+  }, [open, mode, pinnedRecord, expanded]);
 
-  // Turnstile tokens are single-use: once /voice-token has verified one, it can never be
-  // accepted again. Reset the widget (and clear the stored token) after every attempt and
-  // whenever a call ends or fails, so each retry gets a fresh token.
-  const resetTurnstile = useCallback(() => {
-    setTurnstileToken('');
-    const id = turnstileWidgetRef.current;
-    if (id && window.turnstile) {
-      try { window.turnstile.reset(id); } catch { /* widget already removed */ }
+  useLayoutEffect(() => {
+    const input = composerRef.current;
+    if (!input) return;
+    input.style.height = 'auto';
+    input.style.height = input.scrollHeight + 'px';
+  }, [draft, expanded, open, mode]);
+
+  // Position each new question once. Token, status and card updates never move the reader.
+  useLayoutEffect(() => {
+    const feed = feedRef.current;
+    if (!feed) return;
+    const latest = feed.lastElementChild as HTMLElement | null;
+    if (latest) {
+      const top = latest.offsetTop - parseFloat(window.getComputedStyle(feed).paddingTop || '0');
+      const reply = latest.querySelector<HTMLElement>('.is-assistant');
+      // Leave the question visible unless it would push the answer below the fold.
+      feed.scrollTop = reply && reply.offsetTop - top > feed.clientHeight / 2 ? reply.offsetTop : top;
     }
-  }, []);
-
-  const prevVoiceStateRef = useRef(voice.state);
-  useEffect(() => {
-    const prev = prevVoiceStateRef.current;
-    prevVoiceStateRef.current = voice.state;
-    const wasActive = prev === 'connecting' || prev === 'listening' || prev === 'thinking' || prev === 'speaking';
-    if (wasActive && (voice.state === 'ended' || voice.state === 'error' || voice.state === 'idle')) {
-      resetTurnstile();
-    }
-  }, [voice.state, resetTurnstile]);
-
-  const handleStartCall = async () => {
-    if (!turnstileToken) return;
-    const token = turnstileToken;
-    // The token is spent by this attempt whether it succeeds or fails.
-    setTurnstileToken('');
-    try {
-      await voice.startCall(context, token);
-    } finally {
-      resetTurnstile();
-    }
-  };
-
-  // Lazily render invisible Turnstile only when the visitor enters Voice mode.
-  useEffect(() => {
-    if (!open || mode !== 'voice' || !turnstileRef.current) return;
-    let cancelled = false;
-    const mount = () => {
-      if (cancelled || !turnstileRef.current || !window.turnstile || turnstileWidgetRef.current) return;
-      turnstileWidgetRef.current = window.turnstile.render(turnstileRef.current, {
-        sitekey: TURNSTILE_SITE_KEY,
-        action: 'librarian_voice',
-        size: 'flexible',
-        theme: 'dark',
-        callback: (token: string) => setTurnstileToken(token),
-        'expired-callback': () => setTurnstileToken(''),
-        'error-callback': () => setTurnstileToken(''),
-        'timeout-callback': () => setTurnstileToken(''),
-      });
-    };
-    if (window.turnstile) {
-      mount();
-    } else {
-      const script = document.createElement('script');
-      script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
-      script.async = true;
-      script.defer = true;
-      script.onload = mount;
-      document.head.appendChild(script);
-    }
+    const update = () => setMoreBelow(feed.scrollHeight - feed.clientHeight - feed.scrollTop > 48);
+    const observer = new ResizeObserver(update);
+    observer.observe(feed);
+    if (latest) observer.observe(latest);
+    feed.addEventListener('scroll', update);
+    update();
     return () => {
-      cancelled = true;
-      if (turnstileWidgetRef.current && window.turnstile) {
-        window.turnstile.remove(turnstileWidgetRef.current);
-        turnstileWidgetRef.current = null;
-      }
-      setTurnstileToken('');
+      observer.disconnect();
+      feed.removeEventListener('scroll', update);
     };
-  }, [open, mode]);
+  }, [open, mode, lastMessageId, showWelcome, pinnedRecord]);
+
+  useEffect(() => {
+    const feed = voiceFeedRef.current;
+    if (feed && followVoice.current) feed.scrollTop = feed.scrollHeight;
+  }, [voice.transcript, voice.pinnedCards]);
+
+  useEffect(() => {
+    if (!open || mode !== 'chat' || !pendingPrompt || chat.busy) return;
+    const prompt = consumePendingPrompt();
+    if (prompt) {
+      setAskedRecord(pinnedRecord);
+      void chat.sendMessage(prompt, context);
+    }
+  }, [open, mode, pendingPrompt, consumePendingPrompt, chat, context, pinnedRecord]);
+
+  // A record action can switch the provider back to text outside this widget.
+  const { stopCall } = voice;
+  useEffect(() => {
+    if (voiceActive && (!open || mode !== 'voice')) stopCall();
+  }, [open, mode, voiceActive, stopCall]);
+
+  const handleStartCall = () => {
+    if (!check.token || voiceActive) return;
+    // Unmount the spent challenge. Only an explicit retry should request a fresh one.
+    setVerifyCall(false);
+    followVoice.current = true;
+    void voice.startCall(context, check.token);
+  };
 
   const switchMode = (next: 'chat' | 'voice') => {
-    if (next === 'chat' && (voice.state === 'connecting' || voice.state === 'listening' || voice.state === 'thinking' || voice.state === 'speaking')) {
-      voice.stopCall();
-    }
+    if (next === 'voice') setVerifyCall(true);
     setMode(next);
-  };
-
-  const handleClose = () => {
-    if (voice.state === 'connecting' || voice.state === 'listening' || voice.state === 'thinking' || voice.state === 'speaking') {
-      voice.stopCall();
-    }
-    closeWidget();
-  };
-
-  const handleDismiss = () => {
-    if (voice.state === 'connecting' || voice.state === 'listening' || voice.state === 'thinking' || voice.state === 'speaking') {
-      voice.stopCall();
-    }
-    dismissPill();
   };
 
   const handleSubmit = (e?: React.FormEvent) => {
@@ -217,6 +207,7 @@ export default function LibrarianWidget() {
     if (!draft.trim() || chat.busy) return;
     const text = draft;
     setDraft('');
+    setAskedRecord(pinnedRecord);
     void chat.sendMessage(text, context);
   };
 
@@ -235,7 +226,7 @@ export default function LibrarianWidget() {
         <button
           type="button"
           className="librarian-launcher-dismiss"
-          onClick={handleDismiss}
+          onClick={dismissPill}
           aria-label="Hide Digital Librarian"
           title="Hide Digital Librarian"
         >
@@ -246,11 +237,10 @@ export default function LibrarianWidget() {
   }
 
   const starters = starterPromptsFor(context);
-  const voiceActive =
-    voice.state === 'connecting' ||
-    voice.state === 'listening' ||
-    voice.state === 'thinking' ||
-    voice.state === 'speaking';
+  const openRecord = onSelectRecord && ((id: string) => {
+    closeWidget();
+    onSelectRecord(id);
+  });
 
   const voiceLabel =
     voice.state === 'connecting'
@@ -270,7 +260,15 @@ export default function LibrarianWidget() {
                 : 'Ready to speak';
 
   return (
-    <aside className="librarian-panel" role="dialog" aria-label="Acuity Digital Librarian">
+    <dialog
+      ref={dialogRef}
+      className={expanded ? 'librarian-panel is-expanded' : 'librarian-panel'}
+      aria-label="Acuity Digital Librarian"
+      onCancel={event => { event.preventDefault(); closeWidget(); }}
+      onKeyDown={event => {
+        if (!expanded && event.key === 'Escape') closeWidget();
+      }}
+    >
       <header className="librarian-header">
         <div className="librarian-identity">
           <div className="librarian-identity-badge" aria-hidden="true">
@@ -298,17 +296,21 @@ export default function LibrarianWidget() {
               </>
             )}
           </button>
-          <button type="button" className="librarian-icon-btn" onClick={handleClose} aria-label="Minimize Librarian">
+          <button type="button" className="librarian-icon-btn" onClick={() => setExpanded(!expanded)}
+            aria-label={expanded ? 'Return to compact chat' : 'Expand Librarian'} title={expanded ? 'Compact view' : 'Expand'}>
+            {expanded ? <Minimize2 size={16} /> : <Maximize2 size={16} />}
+          </button>
+          <button type="button" className="librarian-icon-btn" onClick={closeWidget} aria-label="Minimize Librarian">
             <Minus size={16} aria-hidden="true" />
           </button>
-          <button type="button" className="librarian-icon-btn" onClick={handleDismiss} aria-label="Dismiss Librarian">
+          <button type="button" className="librarian-icon-btn" onClick={dismissPill} aria-label="Dismiss Librarian">
             <X size={16} aria-hidden="true" />
           </button>
         </div>
       </header>
 
       <div className="librarian-context-bar">
-        <span>{describeLibrarianContext(context)}</span>
+        <span title={context.record?.title}>{describeLibrarianContext(context)}</span>
         {pinnedRecord && (
           <button
             type="button"
@@ -324,52 +326,76 @@ export default function LibrarianWidget() {
 
       {mode === 'chat' ? (
         <>
-          <div className="librarian-body" ref={feedRef}>
-            {chat.messages.length === 0 ? (
-              <div className="librarian-welcome">
-                <h3>Begin with a question.</h3>
-                <p>
-                  Ask across 1,126 texts, compare translations, trace an idea across traditions, or explore the work
-                  you have open.
-                </p>
-                <div className="librarian-starters">
-                  {starters.map(prompt => (
-                    <button
-                      key={prompt}
-                      type="button"
-                      className="librarian-starter"
-                      onClick={() => void chat.sendMessage(prompt, context)}
-                    >
-                      {prompt}
-                    </button>
-                  ))}
-                </div>
-              </div>
-            ) : (
-              chat.messages.map(msg => (
-                <div key={msg.id} className={`librarian-msg is-${msg.role}`}>
-                  {msg.text}
-                  {msg.status && <div className="librarian-msg-status">{msg.status}</div>}
-                  {msg.cards && msg.cards.length > 0 && (
-                    <div className="librarian-cards">
-                      {msg.cards.map(card => (
-                        <RecordCard key={card.id} record={card} onSelect={onSelectRecord} />
-                      ))}
+          <div className="librarian-thread">
+            <div className="librarian-body" ref={feedRef} tabIndex={0} aria-label="Conversation" role="region">
+              {chat.messages.map((msg, index) => {
+                if (msg.role !== 'user') return null;
+                const reply = chat.messages[index + 1];
+                return (
+                  <section key={msg.id} className="librarian-turn">
+                    <div className="librarian-msg is-user">
+                      {msg.recordTitle && <small>{msg.recordTitle}</small>}
+                      {msg.text}
                     </div>
+                    {reply && <div className={`librarian-msg is-${reply.role}`}>
+                      {reply.role === 'assistant' ? <AssistantReply text={reply.text} /> : reply.text}
+                      {reply.status && <div role="status" className="librarian-msg-status">{reply.status}</div>}
+                      {Boolean(reply.cards?.length) && (
+                        <div className="librarian-cards">
+                          <h4 className="librarian-section-label">From the catalogue</h4>
+                          {reply.cards?.map(card => <RecordCard key={card.id} record={card} onSelect={openRecord} />)}
+                        </div>
+                      )}
+                    </div>}
+                  </section>
+                );
+              })}
+              {showWelcome && (
+                <div className="librarian-welcome">
+                  {pinnedRecord ? (
+                    <>
+                      <div className="librarian-section-label"><BookOpen size={15} /> Ask about this edition</div>
+                      <h3>{pinnedRecord.title}</h3>
+                      <p>{[pinnedRecord.author, pinnedRecord.translator && 'Translated by ' + pinnedRecord.translator, pinnedRecord.period].filter(Boolean).join(' · ')}</p>
+                      <p>Choose a question or write your own. The Librarian will use this edition to answer.</p>
+                    </>
+                  ) : (
+                    <>
+                      <h3>Begin with a question.</h3>
+                      <p>Find a text, compare translations, or trace an idea across traditions.</p>
+                    </>
                   )}
+                  <div className="librarian-starters">
+                    {starters.map(prompt => (
+                      <button key={prompt} type="button" className="librarian-starter" disabled={chat.busy}
+                        onClick={() => {
+                          setAskedRecord(pinnedRecord);
+                          void chat.sendMessage(prompt, context);
+                        }}>
+                        {prompt} <ArrowUpRight size={15} aria-hidden="true" />
+                      </button>
+                    ))}
+                  </div>
                 </div>
-              ))
-            )}
+              )}
+            </div>
+            {moreBelow && <button type="button" className="librarian-jump" aria-label="Jump to latest"
+              onClick={() => { const feed = feedRef.current; if (feed) feed.scrollTop = feed.scrollHeight; }}>
+              <ArrowDown size={16} />
+            </button>}
           </div>
           <form className="librarian-composer" onSubmit={handleSubmit}>
             <div className="librarian-composer-row">
               <textarea
+                ref={composerRef}
                 rows={1}
-                placeholder="Ask about a text, author, or idea…"
+                maxLength={2000}
+                aria-label="Message the Librarian"
+                placeholder={pinnedRecord ? 'Ask a question about this edition…' : 'Ask about a text, author, or idea…'}
                 value={draft}
                 onChange={e => setDraft(e.target.value)}
                 onKeyDown={e => {
-                  if (e.key === 'Enter' && !e.shiftKey) {
+                  if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
                     e.preventDefault();
                     handleSubmit();
                   }
@@ -384,8 +410,8 @@ export default function LibrarianWidget() {
                 <Send size={15} aria-hidden="true" />
               </button>
             </div>
-            <p className="librarian-footnote">
-              Catalogue facts and interpretive thoughts are kept distinct. Switch to Call for voice discovery.
+            <p className="librarian-footnote" role="status">
+              {chat.busy ? 'The Librarian is responding…' : 'Check quotations and references against the original edition.'}
             </p>
           </form>
         </>
@@ -396,7 +422,7 @@ export default function LibrarianWidget() {
               className={`librarian-orb${voice.state === 'listening' ? ' is-listening' : ''}${voice.state === 'speaking' ? ' is-speaking' : ''}${voice.state === 'thinking' ? ' is-thinking' : ''}`}
               aria-hidden="true"
             />
-            <p className="librarian-voice-status">{voiceLabel}</p>
+            <p role="status" className="librarian-voice-status">{voiceLabel}</p>
             {(voiceActive || voice.elapsedSeconds > 0) && (
               <p className="librarian-voice-timer">
                 {formatTimer(voice.elapsedSeconds)} / {formatTimer(voice.maxCallSeconds)}
@@ -404,7 +430,8 @@ export default function LibrarianWidget() {
             )}
           </div>
 
-          <div className="librarian-voice-transcript" ref={feedRef}>
+          <div className="librarian-voice-transcript" ref={voiceFeedRef} role="log" aria-label="Call transcript"
+            onScroll={({ currentTarget: feed }) => { followVoice.current = feed.scrollHeight - feed.clientHeight - feed.scrollTop < 48; }}>
             {voice.error && <div className="librarian-msg is-system">{voice.error}</div>}
             {!voiceActive && !voice.transcript.length && !voice.error && (
               <p className="librarian-voice-note">
@@ -420,13 +447,13 @@ export default function LibrarianWidget() {
             {voice.pinnedCards.length > 0 && (
               <div className="librarian-cards">
                 {voice.pinnedCards.map(card => (
-                  <RecordCard key={card.id} record={card} onSelect={onSelectRecord} />
+                  <RecordCard key={card.id} record={card} onSelect={openRecord} />
                 ))}
               </div>
             )}
           </div>
 
-          <div className="librarian-turnstile-slot" ref={turnstileRef} />
+          {checking && <div className="librarian-turnstile-slot" ref={check.containerRef} />}
 
           <div className="librarian-voice-controls">
             {voiceActive ? (
@@ -439,26 +466,21 @@ export default function LibrarianWidget() {
                   <PhoneOff size={15} aria-hidden="true" /> End call
                 </button>
               </>
+            ) : check.failed && checking ? (
+              <button type="button" className="librarian-voice-start" onClick={check.reset}>Retry human check</button>
+            ) : !checking ? (
+              <button type="button" className="librarian-voice-start" onClick={() => setVerifyCall(true)}>
+                <Phone size={15} /> Call again
+              </button>
             ) : (
-              <button
-                type="button"
-                className="librarian-voice-start"
-                onClick={() => void handleStartCall()}
-                disabled={!turnstileToken}
-                aria-disabled={!turnstileToken}
-                title={turnstileToken ? undefined : 'Waiting for the human check to finish'}
-              >
-                <Phone size={15} aria-hidden="true" />{' '}
-                {!turnstileToken
-                  ? 'Verifying you’re human…'
-                  : voice.state === 'ended' || voice.state === 'error'
-                    ? 'Call again'
-                    : 'Start voice call'}
+              <button type="button" className="librarian-voice-start" onClick={handleStartCall} disabled={!check.token}>
+                <Phone size={15} aria-hidden="true" />
+                {check.token ? 'Start voice call' : 'Verifying you’re human…'}
               </button>
             )}
           </div>
         </div>
       )}
-    </aside>
+    </dialog>
   );
 }

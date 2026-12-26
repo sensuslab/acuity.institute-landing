@@ -30,6 +30,8 @@ function writeDismissed(value: boolean) {
 
 type LibrarianStore = {
   open: boolean;
+  expanded: boolean;
+  setExpanded: (value: boolean) => void;
   mode: LibrarianMode;
   dismissed: boolean;
   suppressed: boolean;
@@ -57,6 +59,7 @@ const defaultContext: LibrarianContext = {
 const LibrarianReactContext = createContext<LibrarianStore | null>(null);
 
 export function LibrarianProvider({ children }: { children: ReactNode }) {
+  const [expanded, setExpanded] = useState(false);
   const [open, setOpen] = useState(false);
   const [mode, setMode] = useState<LibrarianMode>('chat');
   const [dismissed, setDismissed] = useState<boolean>(() => (typeof window !== 'undefined' ? readDismissed() : false));
@@ -85,7 +88,10 @@ export function LibrarianProvider({ children }: { children: ReactNode }) {
       setDismissed(false);
       writeDismissed(false);
       if (opts?.mode) setMode(opts.mode);
-      if (opts?.record) setPinnedRecord(opts.record);
+      if (opts?.record) {
+        setPinnedRecord(opts.record);
+        setExpanded(true);
+      }
       if (opts?.prompt) setPendingPrompt(opts.prompt);
       setOpen(true);
     },
@@ -126,6 +132,8 @@ export function LibrarianProvider({ children }: { children: ReactNode }) {
   const value = useMemo<LibrarianStore>(
     () => ({
       open,
+      expanded,
+      setExpanded,
       mode,
       dismissed,
       suppressed,
@@ -146,6 +154,8 @@ export function LibrarianProvider({ children }: { children: ReactNode }) {
     }),
     [
       open,
+      expanded,
+      setExpanded,
       mode,
       dismissed,
       suppressed,
@@ -201,9 +211,9 @@ export function describeLibrarianContext(ctx: LibrarianContext): string {
 export function starterPromptsFor(ctx: LibrarianContext): string[] {
   if (ctx.record?.title) {
     return [
-      `Why does ${ctx.record.title} still matter today?`,
-      `What should I read after ${ctx.record.title}?`,
-      `Summarize the key ideas in ${ctx.record.title}`,
+      'What are the key ideas in this work?',
+      'What should I know about this edition before reading?',
+      'Which related work should I read next, and why?',
     ];
   }
   if (ctx.route === 'library-timeline' && ctx.view === 'atlas') {

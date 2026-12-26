@@ -24,11 +24,10 @@ function readRecordMeta(): { id: string; title: string; author?: string; shortDe
   return { id: match[1], title: heading.textContent.trim() };
 }
 
-function launchInLibrary(recordId?: string, ask?: string, voice = false) {
+function launchInLibrary(recordId?: string) {
   const target = new URL('/library/', window.location.origin);
   if (recordId) target.searchParams.set('book', recordId);
-  target.searchParams.set('librarian', voice ? 'voice' : 'open');
-  if (ask) target.searchParams.set('ask', ask);
+  target.searchParams.set('librarian', 'open');
   window.location.href = target.toString();
 }
 
@@ -40,7 +39,7 @@ function mountStaticLauncher() {
   for (const btn of document.querySelectorAll<HTMLButtonElement>('[data-librarian-ask]')) {
     btn.hidden = false;
     btn.addEventListener('click', () => {
-      launchInLibrary(record?.id, record ? `Tell me about ${record.title} and where it fits in the Library.` : undefined);
+      launchInLibrary(record?.id);
     });
   }
 

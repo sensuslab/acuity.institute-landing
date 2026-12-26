@@ -46,10 +46,12 @@ export function useTurnstile(action: string, active = true) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const widgetId = useRef<string | null>(null);
   const [token, setToken] = useState('');
+  const [attempt, setAttempt] = useState(0);
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     if (!active) return undefined;
+    setFailed(false);
     let cancelled = false;
     loadTurnstile()
       .then(() => {
@@ -57,11 +59,13 @@ export function useTurnstile(action: string, active = true) {
         widgetId.current = window.turnstile.render(containerRef.current, {
           sitekey: TURNSTILE_SITE_KEY,
           action,
+          ...(action === 'librarian_voice' ? { size: 'flexible' } : {}),
           theme: 'dark',
           'response-field': false,
-          callback: (value: string) => { setToken(value); setFailed(false); },
-          'expired-callback': () => setToken(''),
-          'error-callback': () => { setToken(''); setFailed(true); },
+          callback: (value: string) => { if (cancelled) return; setToken(value); setFailed(false); },
+          'expired-callback': () => { if (!cancelled) setToken(''); },
+          'timeout-callback': () => { if (!cancelled) { setToken(''); setFailed(true); } },
+          'error-callback': () => { if (cancelled) return; setToken(''); setFailed(true); },
         });
       })
       .catch(() => { if (!cancelled) setFailed(true); });
@@ -71,11 +75,13 @@ export function useTurnstile(action: string, active = true) {
       widgetId.current = null;
       setToken('');
     };
-  }, [action, active]);
+  }, [action, active, attempt]);
 
   const reset = useCallback(() => {
     setToken('');
+    setFailed(false);
     if (widgetId.current && window.turnstile) window.turnstile.reset(widgetId.current);
+    else setAttempt(value => value + 1);
   }, []);
 
   return { containerRef, token, failed, reset };

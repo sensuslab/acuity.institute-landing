@@ -31,6 +31,7 @@ export type LibrarianMessage = {
   id: string;
   role: 'user' | 'assistant' | 'system';
   text: string;
+  recordTitle?: string;
   cards?: LibrarianRecordSummary[];
   status?: string;
   createdAt: number;

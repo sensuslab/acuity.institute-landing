@@ -168,6 +168,7 @@ function ResearchDialog({ entry, onClose, onPlayAudio, showDescription, onAskLib
         {onAskLibrarian && <button
           type="button"
           className="librarian-ask-btn"
+          aria-haspopup="dialog"
           onClick={() => {
             dialog.current?.close();
             onAskLibrarian(entry);

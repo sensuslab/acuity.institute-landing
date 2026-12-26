@@ -22,7 +22,7 @@ export function shouldShowInstallPrompt(): boolean {
   const params = new URLSearchParams(window.location.search);
   if (params.get('install') === '1') return true;
   if (window.location.hash === '#library-guide') return false;
-  if (['book', 'q', 'format', 'overview', 'audio'].some(key => params.has(key))) return false;
+  if (['book', 'q', 'format', 'overview', 'audio', 'librarian', 'ask'].some(key => params.has(key))) return false;
   try {
     return window.localStorage.getItem(PROMPT_SEEN_KEY) !== 'dismissed';
   } catch {

@@ -36,6 +36,7 @@ async function runVoiceTool(
   name: string,
   args: Record<string, unknown>,
   onCards: (records: LibrarianRecordSummary[]) => void,
+  signal: AbortSignal,
 ): Promise<string> {
   try {
     if (name === 'search_library') {
@@ -46,7 +47,7 @@ async function runVoiceTool(
       if (typeof args.format === 'string') qs.set('format', args.format);
       if (args.has_audio === true) qs.set('has_audio', 'true');
       qs.set('limit', String(Math.min(6, Math.max(1, Number(args.limit) || 4))));
-      const res = await fetch(`/api/librarian/search?${qs.toString()}`);
+      const res = await fetch(`/api/librarian/search?${qs.toString()}`, { signal });
       if (!res.ok) throw new Error('Search unavailable');
       const data = await res.json();
       const records: LibrarianRecordSummary[] = Array.isArray(data.records) ? data.records : [];
@@ -68,7 +69,7 @@ async function runVoiceTool(
 
     if (name === 'get_record_details') {
       const id = String(args.record_id || '').trim();
-      const res = await fetch(`/api/librarian/record/${encodeURIComponent(id)}`);
+      const res = await fetch(`/api/librarian/record/${encodeURIComponent(id)}`, { signal });
       if (!res.ok) throw new Error('Record not found');
       const record = await res.json();
       onCards([record]);
@@ -92,7 +93,7 @@ async function runVoiceTool(
       if (typeof args.mode === 'string') qs.set('mode', args.mode);
       if (typeof args.collection === 'string') qs.set('collection', args.collection);
       qs.set('limit', String(Math.min(6, Math.max(1, Number(args.limit) || 4))));
-      const res = await fetch(`/api/librarian/era?${qs.toString()}`);
+      const res = await fetch(`/api/librarian/era?${qs.toString()}`, { signal });
       if (!res.ok) throw new Error('Era browse unavailable');
       const data = await res.json();
       const records: LibrarianRecordSummary[] = Array.isArray(data.records) ? data.records : [];
@@ -105,13 +106,13 @@ async function runVoiceTool(
       if (typeof args.query === 'string') qs.set('q', args.query);
       if (typeof args.record_id === 'string') qs.set('record_id', args.record_id);
       qs.set('limit', '2');
-      const res = await fetch(`/api/librarian/passages?${qs.toString()}`);
+      const res = await fetch(`/api/librarian/passages?${qs.toString()}`, { signal });
       if (!res.ok) throw new Error('Passage search unavailable');
       return JSON.stringify(await res.json());
     }
 
     if (name === 'get_library_stats') {
-      const res = await fetch('/api/librarian/stats');
+      const res = await fetch('/api/librarian/stats', { signal });
       if (!res.ok) throw new Error('Stats unavailable');
       return JSON.stringify(await res.json());
     }
@@ -137,8 +138,8 @@ export function useVoiceLibrarian() {
 
   const wsRef = useRef<WebSocket | null>(null);
   const mediaStreamRef = useRef<MediaStream | null>(null);
-  const inputCtxRef = useRef<AudioContext | null>(null);
-  const outputCtxRef = useRef<AudioContext | null>(null);
+  const callRef = useRef<AbortController | null>(null);
+  const audioCtxRef = useRef<AudioContext | null>(null);
   const processorRef = useRef<ScriptProcessorNode | null>(null);
   const nextPlayTimeRef = useRef(0);
   const activeSourcesRef = useRef<AudioBufferSourceNode[]>([]);
@@ -154,12 +155,14 @@ export function useVoiceLibrarian() {
       try { src.stop(); } catch { /* already stopped */ }
     }
     activeSourcesRef.current = [];
-    if (outputCtxRef.current) {
-      nextPlayTimeRef.current = outputCtxRef.current.currentTime;
+    if (audioCtxRef.current) {
+      nextPlayTimeRef.current = audioCtxRef.current.currentTime;
     }
   }, []);
 
   const teardown = useCallback((nextState: VoiceCallState = 'ended') => {
+    callRef.current?.abort();
+    callRef.current = null;
     if (timerRef.current !== null) {
       window.clearInterval(timerRef.current);
       timerRef.current = null;
@@ -171,19 +174,16 @@ export function useVoiceLibrarian() {
     clearPlayback();
     try { wsRef.current?.close(); } catch { /* ignore */ }
     wsRef.current = null;
+    if (processorRef.current) processorRef.current.onaudioprocess = null;
     try { processorRef.current?.disconnect(); } catch { /* ignore */ }
     processorRef.current = null;
     if (mediaStreamRef.current) {
       for (const track of mediaStreamRef.current.getTracks()) track.stop();
       mediaStreamRef.current = null;
     }
-    if (inputCtxRef.current) {
-      void inputCtxRef.current.close().catch(() => {});
-      inputCtxRef.current = null;
-    }
-    if (outputCtxRef.current) {
-      void outputCtxRef.current.close().catch(() => {});
-      outputCtxRef.current = null;
+    if (audioCtxRef.current) {
+      void audioCtxRef.current.close().catch(() => {});
+      audioCtxRef.current = null;
     }
     setState(nextState);
   }, [clearPlayback]);
@@ -203,7 +203,7 @@ export function useVoiceLibrarian() {
   // Auto-disconnect when the browser tab stays hidden to prevent idle billing.
   useEffect(() => {
     const onVis = () => {
-      if (state === 'idle' || state === 'ended' || state === 'error') return;
+      if (!callRef.current) return;
       if (document.hidden) {
         hideTimerRef.current = window.setTimeout(() => teardown('ended'), TAB_HIDE_GRACE_MS);
       } else if (hideTimerRef.current !== null) {
@@ -216,10 +216,10 @@ export function useVoiceLibrarian() {
       document.removeEventListener('visibilitychange', onVis);
       teardown('idle');
     };
-  }, [state, teardown]);
+  }, [teardown]);
 
   const playPcm24k = useCallback((buffer: ArrayBuffer) => {
-    const ctx = outputCtxRef.current;
+    const ctx = audioCtxRef.current;
     if (!ctx) return;
     const pcm = new Int16Array(buffer);
     if (!pcm.length) return;
@@ -246,7 +246,8 @@ export function useVoiceLibrarian() {
   }, []);
 
   const startCall = useCallback(
-    async (context: LibrarianContext, turnstileToken?: string) => {
+    async (context: LibrarianContext, turnstileToken: string) => {
+      if (callRef.current || !turnstileToken) return;
       setError(null);
       setTranscript([]);
       setPinnedCards([]);
@@ -261,28 +262,63 @@ export function useVoiceLibrarian() {
         return;
       }
 
+      // Each attempt owns its resources. Late permission grants, tool responses and
+      // socket events from a stopped call must never affect the next call.
+      const call = new AbortController();
+      callRef.current = call;
+      const { signal } = call;
+      const fail = (message: string) => {
+        if (signal.aborted) return;
+        setError(message);
+        teardown('error');
+      };
+      const timeout = window.setTimeout(() => fail('Voice setup timed out. Please try again.'), 45000);
+      signal.addEventListener('abort', () => window.clearTimeout(timeout), { once: true });
+
       let stream: MediaStream;
+      let audio: AudioContext;
+      let ws: WebSocket;
+      try {
+        // Resume inside the click gesture, before permission and network awaits.
+        audio = new AudioContext();
+        audioCtxRef.current = audio;
+        await audio.resume();
+        if (signal.aborted) return;
+        nextPlayTimeRef.current = audio.currentTime;
+      } catch {
+        fail('Audio could not start in this browser. Please use Chat instead.');
+        return;
+      }
       try {
         stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      } catch {
-        setError('Microphone permission was declined. You can still explore with Chat.');
-        setState('error');
+      } catch (err) {
+        fail(err instanceof DOMException && err.name === 'NotAllowedError'
+          ? 'Microphone access was denied. Allow access in your browser and try again.'
+          : 'Could not open a microphone. Check the device and try again.');
+        return;
+      }
+      if (signal.aborted) {
+        stream.getTracks().forEach(track => track.stop());
         return;
       }
       mediaStreamRef.current = stream;
+      for (const track of stream.getAudioTracks()) {
+        track.addEventListener('ended', () => fail('Microphone disconnected.'), { signal });
+      }
 
-      let accessToken = '';
       try {
         const res = await fetch('/api/librarian/voice-token', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(turnstileToken ? { turnstile: turnstileToken } : {}),
+          body: JSON.stringify({ turnstile: turnstileToken }),
+          signal,
         });
         const data = await res.json().catch(() => ({}));
+        if (signal.aborted) return;
         if (!res.ok || !data?.accessToken) {
-          throw new Error(data?.error || 'Voice librarian is not available right now.');
+          fail(data?.error || 'Voice librarian is not available right now.');
+          return;
         }
-        accessToken = data.accessToken;
         if (Number.isFinite(data.maxCallSeconds)) {
           maxSecondsRef.current = data.maxCallSeconds;
           setMaxCallSeconds(data.maxCallSeconds);
@@ -290,40 +326,47 @@ export function useVoiceLibrarian() {
         if (Number.isFinite(data.idleDisconnectSeconds)) {
           idleSecondsRef.current = data.idleDisconnectSeconds;
         }
-      } catch (err) {
-        teardown('error');
-        setError(err instanceof Error ? err.message : 'Unable to start voice session.');
+        ws = new WebSocket('wss://agent.deepgram.com/v1/agent/converse', ['bearer', data.accessToken]);
+      } catch {
+        fail('Unable to start the voice session. Please check your connection and try again.');
         return;
       }
-
-      const outputCtx = new AudioContext({ sampleRate: 24000 });
-      outputCtxRef.current = outputCtx;
-      nextPlayTimeRef.current = outputCtx.currentTime;
-
-      const ws = new WebSocket('wss://agent.deepgram.com/v1/agent/converse', ['bearer', accessToken]);
       ws.binaryType = 'arraybuffer';
       wsRef.current = ws;
-
+      let ready = false;
+      // Keep tool results off screen until the spoken explanation is available.
+      const pendingCards = new Map<string, LibrarianRecordSummary>();
+      const publishCards = () => {
+        if (!pendingCards.size) return;
+        mergeCards(Array.from(pendingCards.values()));
+        pendingCards.clear();
+      };
       ws.onopen = () => {
+        if (!signal.aborted) ws.send(JSON.stringify(buildVoiceAgentSettings(context)));
+      };
+
+      const beginAudio = () => {
+        window.clearTimeout(timeout);
         lastActivityRef.current = Date.now();
-        ws.send(JSON.stringify(buildVoiceAgentSettings(context)));
-        const inputCtx = new AudioContext();
-        inputCtxRef.current = inputCtx;
-        const source = inputCtx.createMediaStreamSource(stream);
-        const processor = inputCtx.createScriptProcessor(4096, 1, 1);
+        const source = audio.createMediaStreamSource(stream);
+        const processor = audio.createScriptProcessor(4096, 1, 1);
         processorRef.current = processor;
         processor.onaudioprocess = evt => {
-          if (mutedRef.current || ws.readyState !== WebSocket.OPEN) return;
-          const down = downsampleTo16k(evt.inputBuffer.getChannelData(0), inputCtx.sampleRate);
+          if (signal.aborted || mutedRef.current || ws.readyState !== WebSocket.OPEN) return;
+          const down = downsampleTo16k(evt.inputBuffer.getChannelData(0), audio.sampleRate);
           ws.send(floatToPcm16(down));
         };
         source.connect(processor);
-        processor.connect(inputCtx.destination);
+        processor.connect(audio.destination);
 
         const startedAt = Date.now();
         timerRef.current = window.setInterval(() => {
+          if (signal.aborted) return;
           const elapsed = Math.floor((Date.now() - startedAt) / 1000);
           setElapsedSeconds(elapsed);
+          if (mutedRef.current && elapsed > 0 && elapsed % 5 === 0 && ws.readyState === WebSocket.OPEN) {
+            ws.send(JSON.stringify({ type: 'KeepAlive' }));
+          }
           const idleSec = (Date.now() - lastActivityRef.current) / 1000;
           if (elapsed >= maxSecondsRef.current || idleSec >= idleSecondsRef.current) {
             teardown('ended');
@@ -332,6 +375,7 @@ export function useVoiceLibrarian() {
       };
 
       ws.onmessage = async evt => {
+        if (signal.aborted) return;
         if (evt.data instanceof ArrayBuffer) {
           lastActivityRef.current = Date.now();
           playPcm24k(evt.data);
@@ -341,11 +385,26 @@ export function useVoiceLibrarian() {
         try { msg = JSON.parse(String(evt.data)); } catch { return; }
         const type = typeof msg.type === 'string' ? msg.type : '';
 
-        if (type === 'SettingsApplied' || type === 'Welcome') {
+        if (type === 'Error') {
+          fail(typeof msg.description === 'string' ? msg.description : 'Voice connection encountered an error.');
+          return;
+        }
+        // Welcome acknowledges the socket only. Never transmit audio until
+        // Deepgram confirms the settings and client-side library functions.
+        if (!ready && type !== 'SettingsApplied') return;
+        if (type === 'SettingsApplied' && !ready) {
+          try {
+            beginAudio();
+            ready = true;
+          } catch {
+            fail('Could not start microphone streaming. Please try again.');
+            return;
+          }
           setState('listening');
         } else if (type === 'UserStartedSpeaking') {
           lastActivityRef.current = Date.now();
           clearPlayback();
+          pendingCards.clear();
           setState('listening');
         } else if (type === 'AgentThinking') {
           lastActivityRef.current = Date.now();
@@ -354,12 +413,14 @@ export function useVoiceLibrarian() {
           lastActivityRef.current = Date.now();
           setState('speaking');
         } else if (type === 'AgentAudioDone') {
+          publishCards();
           setState('listening');
         } else if (type === 'ConversationText') {
           lastActivityRef.current = Date.now();
           const role = msg.role === 'user' ? 'user' : 'assistant';
           const text = typeof msg.content === 'string' ? msg.content.trim() : '';
           if (text) {
+            if (role === 'assistant') publishCards();
             setTranscript(prev => [
               ...prev.slice(-24),
               { id: `${Date.now()}-${Math.random().toString(36).slice(2, 6)}`, role, text },
@@ -370,6 +431,8 @@ export function useVoiceLibrarian() {
           const fns = Array.isArray(msg.functions) ? msg.functions : [];
           for (const rawFn of fns) {
             const fn = rawFn as Record<string, unknown>;
+            if (signal.aborted || ws.readyState !== WebSocket.OPEN) return;
+            if (fn.client_side === false) continue;
             const fnId = String(fn.id || '');
             const fnName = String(fn.name || '');
             let parsedArgs: Record<string, unknown> = {};
@@ -380,26 +443,27 @@ export function useVoiceLibrarian() {
             }
             if (fnName === 'end_call') {
               ws.send(JSON.stringify({ type: 'FunctionCallResponse', id: fnId, name: fnName, content: '{"ended":true}' }));
-              window.setTimeout(() => teardown('ended'), 1200);
+              window.setTimeout(() => { if (!signal.aborted) teardown('ended'); }, 1200);
               continue;
             }
-            const content = await runVoiceTool(fnName, parsedArgs, mergeCards);
-            if (ws.readyState === WebSocket.OPEN) {
+            const content = await runVoiceTool(fnName, parsedArgs, cards => {
+              if (!signal.aborted) for (const card of cards) pendingCards.set(card.id, card);
+            }, signal);
+            if (!signal.aborted && ws.readyState === WebSocket.OPEN) {
               ws.send(JSON.stringify({ type: 'FunctionCallResponse', id: fnId, name: fnName, content }));
             }
           }
-        } else if (type === 'Error') {
-          setError(typeof msg.description === 'string' ? msg.description : 'Voice connection encountered an error.');
-          teardown('error');
         }
       };
 
-      ws.onerror = () => {
-        setError('Could not connect to the voice service. Please try Chat instead.');
-        teardown('error');
-      };
-      ws.onclose = () => {
-        setState(prev => (prev === 'error' ? 'error' : 'ended'));
+      ws.onerror = () => fail('Could not connect to the voice service. Please try again.');
+      ws.onclose = event => {
+        if (signal.aborted) return;
+        if (!ready || event.code !== 1000) {
+          fail(`The voice service disconnected (code ${event.code}). Please try again.`);
+        } else {
+          teardown('ended');
+        }
       };
     },
     [clearPlayback, mergeCards, playPcm24k, teardown],

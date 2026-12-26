@@ -147,10 +147,17 @@ export async function handleVoiceToken(req, res) {
       signal: AbortSignal.timeout(8_000),
     });
     if (!upstream.ok) {
+      // Keep diagnostics useful on Railway without logging tokens or response bodies.
+      console.warn('[librarian] Deepgram grant declined, HTTP', upstream.status);
       sendJson(res, 502, { error: 'Unable to open a voice session right now.' }, { cacheControl: 'no-store' });
       return;
     }
     const grant = await upstream.json();
+    if (typeof grant?.access_token !== 'string' || !grant.access_token.trim()) {
+      console.warn('[librarian] Deepgram returned no grant token');
+      sendJson(res, 502, { error: 'Unable to open a voice session right now.' }, { cacheControl: 'no-store' });
+      return;
+    }
     sendJson(
       res,
       200,

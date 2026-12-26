@@ -152,3 +152,18 @@ test('chat proxy forwards a numeric startIndex cursor to the eve agent and drops
     'http://librarian.internal:8080/eve/v1/session/wrun_abc/stream',
   ]);
 });
+
+test('voice-token: a declined or malformed grant fails safely without logging credentials', async t => {
+  const original = globalThis.fetch;
+  let response;
+  t.mock.method(globalThis, 'fetch', (url, init) =>
+    String(url).includes('api.deepgram.com') ? response : original(url, init));
+  for (const status of [401, 200]) {
+    response = Response.json({ detail: 'private provider response' }, { status });
+    const result = await voice({ ip: '198.51.100.27', body: { turnstile: 'one-time-' + status } });
+    assert.equal(result.status, 502);
+    assert.equal(result.body.accessToken, undefined);
+    assert.doesNotMatch(JSON.stringify([warnings, result.body]), /private provider response|test-deepgram-key|one-time-/);
+  }
+  assert.match(JSON.stringify(warnings), /401/);
+});
