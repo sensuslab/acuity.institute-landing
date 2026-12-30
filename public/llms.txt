@@ -1,24 +1,29 @@
 # Acuity Institute
 
-> The Acuity Institute is an independent UK project founded by Ethan James Farrell, dedicated to truth and the expansion of accurate knowledge. It offers an open library of wisdom texts, free contemplative and astrology apps, an open Sacred Texts MCP server for AI assistants, and is developing Acuity.Agent.
+> The Acuity Institute is an independent UK project founded by Ethan James Farrell (Est. 2026), dedicated to truth and the expansion of accurate knowledge. It is not affiliated with the Lean Six Sigma Acuity Institute (acuityinstitute.com). It offers an open library of wisdom texts, free contemplative and astrology apps (LumenNous, LumenHarmony and myAeon), two free MCP servers for AI assistants, and is developing Acuity.Agent.
 
 Key facts:
-- Every library text is free to read in the browser and to download as PDF, EPUB or both. No account is required.
-- Corpus distinction: the Acuity Open Library catalogue (acuity.institute/library/) holds 699+ curated source editions and research presentations as downloadable PDFs and EPUBs; the free Sacred Texts MCP server (texts.acuity.institute) currently indexes 343 core wisdom texts from that catalogue for structured full-text passage retrieval in AI assistants.
+- Every library text is free to read in the browser and to download. No account is required and nothing is tracked.
+- Library size (as of 24 Dec 2026): 1,126 records — 1,029 texts and 97 research presentations across eight collections (Sacred Texts, Esoteric, Philosophy, Miscellaneous, Scripture, Presentations, Health, Original Works).
+- Download formats (as of 24 Dec 2026): EPUB on most texts (887 of 1,126 records), PDF on about half (558 of 1,126; 461 of 1,029 texts), Markdown for Sacred Texts (323 records; 322 of 330 Sacred Texts are Markdown + EPUB), and all 97 research presentations as PDF slide decks.
+- Two MCP servers:
+  - Sacred Texts MCP (https://texts.acuity.institute/mcp): free with Acuity sign-in (OAuth 2.1) or acy_ API key; indexes 343 core wisdom works across 57 traditions (138,852 passages) for full-text semantic and keyword passage retrieval with verifiable citations.
+  - Acuity Library MCP (https://library-mcp.acuity.institute/mcp): free, no account required, read-only; covers all 1,126 catalogue records in the Acuity Open Library (docs at https://acuity.institute/library/mcp/).
 - Acuity.Agent is pre-release and available by waitlist only. It searches a knowledge library of more than 20,000 sacred texts and answers with traceable source references.
 - Instruments of Clarity is under development and not yet available. It is planned as one interface with five facets: The Archive, The Lens, myVault, Context Spheres and Studio.
 - Contact: hello@acuity.institute
 
 ## Available now
 - [Home](https://acuity.institute/): overview of the Library, Acuity.Agent, Instruments of Clarity, Acuity Apps, FAQ and contact.
-- [Library](https://acuity.institute/library/): catalogue of source editions with in-browser PDF and EPUB reading and downloads. Search covers titles, subtitles, authors, translators, collections, categories and tags (metadata), not full text. Search URL: https://acuity.institute/library/?q={query}
-- [Sacred Texts MCP](https://texts.acuity.institute/): free Model Context Protocol (MCP) server and AI research assistant indexing 343 wisdom texts for full-text passage search and citation (drawn from the 699+ Acuity Open Library catalogue).
+- [Library](https://acuity.institute/library/): catalogue of 1,126 records (1,029 texts + 97 research presentations, as of 24 Dec 2026) with in-browser reading and EPUB, PDF and Markdown downloads. Search covers titles, subtitles, authors, translators, collections, categories and tags (metadata), not full text. Search URL: https://acuity.institute/library/?q={query}
+- [Acuity Library MCP](https://acuity.institute/library/mcp/): free, no-account read-only MCP server at https://library-mcp.acuity.institute/mcp covering all 1,126 catalogue records.
+- [Sacred Texts MCP](https://texts.acuity.institute/): free Model Context Protocol (MCP) server and AI research assistant (endpoint https://texts.acuity.institute/mcp; free Acuity sign-in via OAuth 2.1 or API key) indexing 343 wisdom works across 57 traditions for full-text passage search and citation.
 - [Acuity Updates (Blog)](https://acuity.institute/blog/): news, essays and release notes from the Acuity Institute.
-- [About](https://acuity.institute/about/): the Institute and its founder, Ethan James Farrell.
-- [LumenNous](https://lumennous.acuity.institute/): an open contemplative library of daily prayers, affirmations, three-minute coherence prayer sessions, guided practices and sacred listening.
-- [LumenHarmony](https://lumenharmony.acuity.institute/): 263 guided contemplative prayer, breath and sound-harmony practices.
-- [myAeon](https://myaeon.acuity.institute/): a reflective astrology app with personal AI-generated readings, natal and transit charts, an interactive 3D solar system and conversations with Zeus.
-- [Acuity.One](https://one.acuity.institute/): unified membership workspace connecting Acuity Institute's research tools and apps.
+- [About](https://acuity.institute/about/): the Institute and its founder, Ethan James Farrell (not affiliated with acuityinstitute.com).
+- [LumenNous](https://lumennous.acuity.institute/): live, free contemplative library of daily prayers, affirmations, three-minute coherence prayer sessions, guided practices and sacred listening. No account required.
+- [LumenHarmony](https://lumenharmony.acuity.institute/): live listening companion by LumenNous with 263 guided contemplative prayer, breath and sound-harmony practices.
+- [myAeon](https://myaeon.acuity.institute/): live reflective astrology app with personal AI-generated readings, natal and transit charts, an interactive 3D solar system and conversations with Zeus.
+- [Acuity.One](https://one.acuity.institute/): forthcoming unified membership workspace connecting Acuity Institute's research tools and apps.
 - [Acuity.Codex](https://codex.acuity.institute/): study and citation workspace for comparing passages and recording reflections.
 - [Tools overview](https://acuity.institute/tools/): the Acuity tools and how they fit together, with pages for [Acuity.Agent](https://acuity.institute/tools/agent/), [Acuity.Codex](https://acuity.institute/tools/codex/), [the Library](https://acuity.institute/tools/library/), [Acuity.Search](https://acuity.institute/tools/search/) and [WisdomVault](https://acuity.institute/tools/wisdomvault/).
 - [Privacy policy](https://acuity.institute/privacy/)

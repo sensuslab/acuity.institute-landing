@@ -52,7 +52,7 @@ export default function EcosystemMap() {
       }} aria-pressed={active === id} aria-controls={prefix + '-details'} aria-describedby={prefix + '-tip-' + id} aria-label={'About ' + item.name}>
         <span className="eco-node-art" aria-hidden="true"><EcosystemGlyph kind={id} /></span><span className="eco-node-name">{item.name}</span><span className="eco-node-short">{item.short}</span>
       </button>
-      <div className="eco-node-foot"><span className={id === 'library' ? 'eco-live' : ''}>{id === 'library' ? 'Live now' : id === 'media' ? 'Watch & learn' : id === 'wisdomvault' ? 'In development' : 'Coming soon'}</span>{item.href ? destination(item.href, 'Explore', 'eco-node-link') : <span className="eco-node-unavailable">On the horizon</span>}</div>
+      <div className="eco-node-foot"><span className={id === 'library' || id === 'lumennous' || id === 'myaeon' ? 'eco-live' : ''}>{id === 'library' ? 'Live now' : id === 'lumennous' || id === 'myaeon' ? 'Live' : id === 'media' ? 'Watch & learn' : id === 'wisdomvault' ? 'In development' : 'Coming soon'}</span>{item.href ? destination(item.href, 'Explore', 'eco-node-link') : <span className="eco-node-unavailable">On the horizon</span>}</div>
       <div className="eco-node-tip" id={prefix + '-tip-' + id} role="tooltip"><strong>{item.role}</strong><p>{item.description}</p></div>
     </article>;
   }
@@ -72,7 +72,7 @@ export default function EcosystemMap() {
       <div className="eco-vault-row"><div><Vault size={20} strokeWidth={1.1} aria-hidden="true" /><span>Beyond the constellation<small>The knowledge library in your own applications</small></span></div>{node('wisdomvault')}</div>
     </div>
     <div className="eco-detail tool-wrap" id={prefix + '-details'} role="region" tabIndex={-1} aria-label="Selected instrument details" aria-live="polite" aria-atomic="true">
-      <div className="eco-detail-heading"><p className="tool-eyebrow">{selected.role}</p><h3>{selected.name}</h3><span className={'eco-detail-status' + (active === 'library' ? ' eco-live' : '')}>{selected.status}</span>{selected.href ? destination(selected.href, selected.cta, 'tool-text-link') : <span className="eco-detail-status">A future connection</span>}</div>
+      <div className="eco-detail-heading"><p className="tool-eyebrow">{selected.role}</p><h3>{selected.name}</h3><span className={'eco-detail-status' + (active === 'library' || active === 'lumennous' || active === 'myaeon' ? ' eco-live' : '')}>{selected.status}</span>{selected.href ? destination(selected.href, selected.cta, 'tool-text-link') : <span className="eco-detail-status">A future connection</span>}</div>
       <div><p className="eco-detail-description">{selected.description}</p><ul className="eco-detail-points">{selected.points.map(point=><li key={point}><Sparkles size={11} aria-hidden="true" />{point}</li>)}</ul><div className="eco-related-paths"><span>Connected pathways</span>{related.map(edge=><span key={edge.from+edge.to}>{ecosystem[edge.from === active ? edge.to : edge.from].name}<small>{edge.label}</small></span>)}</div></div>
     </div>
     <p className="eco-caption tool-wrap">A map of the Acuity vision. The Library is open now; connected services are coming soon. Luminous paths show ways to explore, study and practise.</p>
