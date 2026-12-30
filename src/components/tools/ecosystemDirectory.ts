@@ -32,13 +32,13 @@ export const ecosystem = {
     href: '/tools/codex', cta: 'Explore Acuity.Codex',
   },
   lumennous: {
-    name: 'LumenNous', role: 'The practice', short: 'Prayer, reflection & daily practice', status: 'Companion service · coming soon',
+    name: 'LumenNous', role: 'The practice', short: 'Prayer, reflection & daily practice', status: 'Companion service · Live',
     description: 'Bring reflection into the rhythm of daily life through prayer, affirmations, guided practice and sacred listening, with celestial perspectives as an invitation to contemplation.',
     points: ['Prayer and affirmations', 'Guided practice and listening', 'Personal reflection, day by day'],
     href: 'https://lumennous.acuity.institute', cta: 'Visit LumenNous',
   },
   myaeon: {
-    name: 'myAeon', role: 'The perspective', short: 'Personal celestial perspectives', status: 'Companion service · coming soon',
+    name: 'myAeon', role: 'The perspective', short: 'Personal celestial perspectives', status: 'Companion service · Live',
     description: 'Explore your sky as a language for self-understanding. An interactive celestial workspace brings personal chart perspectives, reflective readings and narrated listening into view.',
     points: ['Explore the celestial landscape', 'Personal chart perspectives', 'Reflection rather than prediction'],
     href: 'https://myaeon.acuity.institute', cta: 'Visit myAeon',

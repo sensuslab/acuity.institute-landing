@@ -57,8 +57,18 @@ export default function AppsSection() {
             }`}
             style={{ transitionDelay: '250ms' }}
           >
-            Companion applications from the Institute, each carrying what the Library
-            preserves into a quiet, everyday practice.
+            Companion applications from the Institute — including LumenNous, its
+            listening companion{' '}
+            <a
+              href="https://lumenharmony.acuity.institute/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gold/80 underline underline-offset-4 hover:text-gold"
+            >
+              LumenHarmony
+            </a>
+            , and myAeon — each carrying what the Library preserves into a quiet,
+            everyday practice.
           </p>
         </div>
 

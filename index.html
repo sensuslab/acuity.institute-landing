@@ -46,6 +46,7 @@
    "logo": "https://acuity.institute/icon-512.png",
    "image": "https://acuity.institute/og-agent.jpg",
    "email": "hello@acuity.institute",
+   "foundingDate": "2026",
    "founder": {
     "@type": "Person",
     "@id": "https://acuity.institute/#founder",
@@ -55,6 +56,9 @@
    "description": "The Acuity Institute is dedicated to truth and the expansion of accurate knowledge, enlightening pathways of understanding across all areas of life.",
    "disambiguatingDescription": "Independent UK philosophical, sacred-text and contemplative research institute founded by Ethan James Farrell; unaffiliated with acuityinstitute.com (Lean Six Sigma training).",
    "sameAs": [
+    "https://www.youtube.com/@Acuity.Institute",
+    "https://www.tiktok.com/@acuity.institute",
+    "https://www.linkedin.com/company/acuity-institute-pathways",
     "https://github.com/sensuslab",
     "https://github.com/ejfsensus",
     "https://www.linkedin.com/in/ethanjamesfarrell",
@@ -134,7 +138,7 @@
      "name": "What does the Library contain?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "The Library holds {{LIBRARY_RECORDS}} texts and presentations ({{LIBRARY_TEXTS}} texts and {{LIBRARY_PRESENTATIONS}} research presentations) across eight collections: Sacred Texts, Esoteric, Presentations, Scripture, Philosophy, Original Works, Health and Miscellaneous. Each text is available as PDF, EPUB or both, and the Sacred Texts collection also includes Markdown sources."
+      "text": "The Library holds {{LIBRARY_RECORDS}} texts and presentations ({{LIBRARY_TEXTS}} texts and {{LIBRARY_PRESENTATIONS}} research presentations) across eight collections: Sacred Texts, Esoteric, Presentations, Scripture, Philosophy, Original Works, Health and Miscellaneous. EPUB is available for most texts (887 of 1,126 records as of 24 Dec 2026), PDF for about half (558 of 1,126 records; 461 of 1,029 texts), Markdown for Sacred Texts (323 records), and all 97 research presentations are PDF slide decks."
      }
     },
     {
@@ -151,6 +155,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "No. The Instruments of Clarity are under development. They are planned as a single interface, with The Archive, The Lens, myVault, Context Spheres and Studio as its facets, building on the Library and Acuity.Agent."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Acuity Institute have MCP servers for AI assistants?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, two free MCP servers. Acuity Library MCP (https://library-mcp.acuity.institute/mcp) requires no account and provides read-only access to all 1,126 catalogue records. Sacred Texts MCP (https://texts.acuity.institute/mcp) uses a free Acuity account (OAuth 2.1 or acy_ API key) and indexes 343 wisdom works across 57 traditions (138,852 passages) for full-text semantic search and citation."
      }
     },
     {
@@ -191,18 +203,20 @@
         <h2>Instruments of Clarity (under development)</h2>
         <p>A single future interface for self-exploration and creation, building on the Library and Acuity.Agent. Its facets: The Archive (discover and read the curated corpus), The Lens (ask questions, compare sources, inspect evidence), myVault (personal workspaces, notes, conversations and outputs), Context Spheres (visually organise and explore a workspace) and Studio (summaries, study material and audio from selected sources). None is available yet.</p>
         <h2>Acuity Apps</h2>
-        <p><a href="https://lumennous.acuity.institute/">LumenNous</a>: an open contemplative library of daily prayers, affirmations, guided practices and sacred listening. <a href="https://myaeon.acuity.institute/">myAeon</a>: an interactive solar system and reflective birth-chart workspace.</p>
+        <p><a href="https://lumennous.acuity.institute/">LumenNous</a>: an open contemplative library of daily prayers, affirmations, guided practices and sacred listening. <a href="https://lumenharmony.acuity.institute/">LumenHarmony</a>: guided contemplative prayer, breath and sound-harmony listening companion by LumenNous. <a href="https://myaeon.acuity.institute/">myAeon</a>: an interactive solar system and reflective birth-chart workspace.</p>
         <h2>Frequently asked questions</h2>
         <h3>What is the Acuity Institute?</h3>
         <p>The Acuity Institute is an independent project, founded by Ethan James Farrell, dedicated to truth and the expansion of accurate knowledge. Its first offering is the Acuity Library, an open reading library of wisdom traditions.</p>
         <h3>Is the Acuity Library free to use?</h3>
         <p>Yes. Every text in the Library is free to read in the browser and to download. No account is needed and nothing is tracked.</p>
         <h3>What does the Library contain?</h3>
-        <p>The Library holds {{LIBRARY_RECORDS}} texts and presentations ({{LIBRARY_TEXTS}} texts and {{LIBRARY_PRESENTATIONS}} research presentations) across eight collections: Sacred Texts, Esoteric, Presentations, Scripture, Philosophy, Original Works, Health and Miscellaneous. Each text is available as PDF, EPUB or both, and the Sacred Texts collection also includes Markdown sources.</p>
+        <p>The Library holds {{LIBRARY_RECORDS}} texts and presentations ({{LIBRARY_TEXTS}} texts and {{LIBRARY_PRESENTATIONS}} research presentations) across eight collections: Sacred Texts, Esoteric, Presentations, Scripture, Philosophy, Original Works, Health and Miscellaneous. EPUB is available for most texts (887 of 1,126 records as of 24 Dec 2026), PDF for about half (558 of 1,126 records; 461 of 1,029 texts), Markdown for Sacred Texts (323 records), and all 97 research presentations are PDF slide decks.</p>
         <h3>What is Acuity.Agent?</h3>
         <p>Acuity.Agent is the Institute&#x27;s AI knowledge assistant for exploring sacred texts, philosophy and spiritual traditions. It searches a library of more than 20,000 sacred texts, reads the relevant passages and develops answers with traceable source references. It is not yet open to the public; you can join the waitlist on the Acuity.Agent page at acuity.institute/tools/agent.</p>
         <h3>Are the Instruments of Clarity available yet?</h3>
         <p>No. The Instruments of Clarity are under development. They are planned as a single interface, with The Archive, The Lens, myVault, Context Spheres and Studio as its facets, building on the Library and Acuity.Agent.</p>
+        <h3>Does Acuity Institute have MCP servers for AI assistants?</h3>
+        <p>Yes, two free MCP servers. <a href="/library/mcp/">Acuity Library MCP</a> (<code>https://library-mcp.acuity.institute/mcp</code>) requires no account and provides read-only access to all 1,126 catalogue records. <a href="https://texts.acuity.institute/">Sacred Texts MCP</a> (<code>https://texts.acuity.institute/mcp</code>) uses a free Acuity account (OAuth 2.1 or <code>acy_</code> API key) and indexes 343 wisdom works across 57 traditions (138,852 passages) for full-text semantic search and citation.</p>
         <h3>Does the e-book reader remember my place?</h3>
         <p>In the reader’s Settings, choose &quot;Remember my place on this device&quot; to save your text font, size and reading position in this browser. Unticking the option removes the saved entry.</p>
         <h2>A quiet inquiry.</h2>
