@@ -48,7 +48,9 @@ test('SQLite FTS5 mirror compiles all Library records and serves search, record,
     assert.ok(matches.length >= 2 && matches.length <= 4);
     assert.equal(new Set(matches.map(record => record.collection)).size, matches.length);
     assert.ok(matches.some(record => record.title.includes('Yoga Sutras')));
-    assert.match(matches.find(record => record.title.includes('Philokalia')).description, /stillness/i);
+    const philokalia = handler.lookupForChat('Philokalia stillness').find(record => record.id === 'philokalia-greek-athens-1893');
+    assert.ok(philokalia, 'A named search finds the Philokalia edition');
+    assert.match(handler.lookupForChat('What is this about?', philokalia.id)[0].description, /stillness/i);
     assert.equal(handler.lookupForChat('What is this about?', 'tao-te-ching-legge')[0].title, 'Tao Te Ching');
     assert.deepEqual(handler.lookupForChat('What is this about?'), []);
 

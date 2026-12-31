@@ -1,0 +1,30 @@
+{
+  "id": "immanuel-kant-critique-of-pure-reason-meiklejohn",
+  "title": "Critique of Pure Reason",
+  "author": "Immanuel Kant",
+  "translator": "J. M. D. Meiklejohn",
+  "language": "English",
+  "period": "1781 / 1787 (trans. 1855)",
+  "editionNote": "Translated by J. M. D. Meiklejohn. Edition dated 1855. Publisher: London : H.G. Bohn. EPUB from Project Gutenberg eBook #4280.",
+  "description": "First published in 1781, Immanuel Kant’s Critique of Pure Reason reshaped Western philosophy by investigating the conditions and limits of human knowledge—arguing that space, time, and the categories of understanding actively structure experience while guarding a disciplined boundary between phenomena and what lies beyond empirical proof.",
+  "shortDescription": "J. M. D. Meiklejohn’s classic English translation of Kant’s landmark inquiry into human reason, space, time, and knowledge.",
+  "accent": "gold",
+  "rights": "Public-domain edition retrieved from Project Gutenberg. Translation credit: J. M. D. Meiklejohn. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/4280",
+  "tags": [
+    "Modern philosophy",
+    "epistemology",
+    "metaphysics",
+    "Kant",
+    "transcendental idealism"
+  ],
+  "rightsMetadata": {
+    "status": "public_domain",
+    "notes": "Public-domain edition retrieved from Project Gutenberg. Translation credit: J. M. D. Meiklejohn. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+    "personal_use": "allowed",
+    "download": "allowed",
+    "redistribution": "subject_to_source_terms"
+  },
+  "sourceId": 4280,
+  "primaryFormat": "epub"
+}

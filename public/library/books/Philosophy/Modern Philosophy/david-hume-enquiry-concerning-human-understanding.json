@@ -1,0 +1,29 @@
+{
+  "id": "david-hume-enquiry-concerning-human-understanding",
+  "title": "An Enquiry Concerning Human Understanding",
+  "author": "David Hume",
+  "language": "English",
+  "period": "1748",
+  "editionNote": "Edition dated 1900. Publisher: Chicago, The Open court publishing co.; [etc., etc.]. EPUB from Project Gutenberg eBook #9662. PDF scan retrieved from Internet Archive item \"enquiryconcernin01hume\" (8.0 MB) (https://archive.org/details/enquiryconcernin01hume).",
+  "description": "Recasting Book I of his youthful Treatise into polished essays in 1748, David Hume’s Enquiry Concerning Human Understanding posed the decisive questions on causation, inductive inference, probability, and testimony that famously awakened Immanuel Kant from his dogmatic slumber.",
+  "shortDescription": "David Hume’s 1748 investigation of impressions, causation, inductive habit, liberty and necessity, and the limits of reason.",
+  "accent": "gold",
+  "rights": "Public-domain edition retrieved from Project Gutenberg and the Internet Archive. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/9662",
+  "tags": [
+    "empiricism",
+    "skepticism",
+    "causation",
+    "epistemology",
+    "Enlightenment"
+  ],
+  "rightsMetadata": {
+    "status": "public_domain",
+    "notes": "Public-domain edition retrieved from Project Gutenberg and the Internet Archive. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+    "personal_use": "allowed",
+    "download": "allowed",
+    "redistribution": "subject_to_source_terms"
+  },
+  "sourceId": 9662,
+  "pages": 228
+}

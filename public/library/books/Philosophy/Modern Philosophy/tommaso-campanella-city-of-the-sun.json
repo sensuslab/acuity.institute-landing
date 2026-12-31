@@ -1,0 +1,29 @@
+{
+  "id": "tommaso-campanella-city-of-the-sun",
+  "title": "The City of the Sun (Civitas Solis)",
+  "author": "Tommaso Campanella",
+  "language": "English",
+  "period": "1602 (trans. 1885)",
+  "editionNote": "Project Gutenberg eBook #2816. The supplied EPUB does not credit a translator.",
+  "description": "Written while imprisoned in Naples by Dominican philosopher Tommaso Campanella, The City of the Sun imagines an ideal concentric city whose seven circuit walls display all natural sciences and celestial harmonies—a classic bridge between Renaissance cosmology and social ethics.",
+  "shortDescription": "Tommaso Campanella’s 1602 philosophical dialogue envisioning a solar city organized by wisdom, harmony, and shared learning.",
+  "accent": "gold",
+  "rights": "Public-domain edition retrieved from Project Gutenberg. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2816",
+  "tags": [
+    "ethics",
+    "society",
+    "Renaissance",
+    "utopia",
+    "cosmology"
+  ],
+  "rightsMetadata": {
+    "status": "public_domain",
+    "notes": "Public-domain edition retrieved from Project Gutenberg. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+    "personal_use": "allowed",
+    "download": "allowed",
+    "redistribution": "subject_to_source_terms"
+  },
+  "sourceId": 2816,
+  "primaryFormat": "epub"
+}

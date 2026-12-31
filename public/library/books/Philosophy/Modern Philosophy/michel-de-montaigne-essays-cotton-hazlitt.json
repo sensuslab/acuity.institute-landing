@@ -1,0 +1,30 @@
+{
+  "id": "michel-de-montaigne-essays-cotton-hazlitt",
+  "title": "The Essays of Michel de Montaigne",
+  "author": "Michel de Montaigne",
+  "translator": "Charles Cotton",
+  "language": "English",
+  "period": "1580–1592 (ed. 1877)",
+  "editionNote": "Translated by Charles Cotton. Edited by William Carew Hazlitt. EPUB from Project Gutenberg eBook #3600.",
+  "description": "Retiring to his tower library in Perigord in 1571 to ask \"Que sais-je?\" (\"What do I know?\"), Michel de Montaigne invented the modern personal essay—blending classical quotations from Plutarch, Seneca, and Lucretius with disarmingly honest self-observation, cultural tolerance, and humane wisdom.",
+  "shortDescription": "Complete Charles Cotton / W. C. Hazlitt edition of Montaigne’s pioneering Renaissance essays on self-examination, friendship, and humility.",
+  "accent": "gold",
+  "rights": "Public-domain edition retrieved from Project Gutenberg. Translation credit: Charles Cotton. Editorial credit: William Carew Hazlitt. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/3600",
+  "tags": [
+    "Renaissance humanism",
+    "self-knowledge",
+    "essays",
+    "tolerance",
+    "practical wisdom"
+  ],
+  "rightsMetadata": {
+    "status": "public_domain",
+    "notes": "Public-domain edition retrieved from Project Gutenberg. Translation credit: Charles Cotton. Editorial credit: William Carew Hazlitt. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+    "personal_use": "allowed",
+    "download": "allowed",
+    "redistribution": "subject_to_source_terms"
+  },
+  "sourceId": 3600,
+  "primaryFormat": "epub"
+}

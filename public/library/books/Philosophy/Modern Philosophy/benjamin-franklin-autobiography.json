@@ -1,0 +1,29 @@
+{
+  "id": "benjamin-franklin-autobiography",
+  "title": "The Autobiography of Benjamin Franklin",
+  "author": "Benjamin Franklin",
+  "language": "English",
+  "period": "1771–1790",
+  "editionNote": "Edition dated 1906. Publisher: Boston and New York, Houghton, Mifflin & co. EPUB from Project Gutenberg eBook #20203. PDF scan retrieved from Internet Archive item \"autobiobenfran00miffrich\" (15.2 MB) (https://archive.org/details/autobiobenfran00miffrich).",
+  "description": "Addressed initially to his son, Benjamin Franklin’s Autobiography chronicles his rise from Boston printer’s apprentice to scientist, civic organizer, and statesman—featuring his famous daily examen of thirteen moral virtues, the Junto mutual-improvement club, and the founding of the first public subscription library.",
+  "shortDescription": "Benjamin Franklin’s classic memoir of self-education, practical moral discipline, scientific inquiry, and public service.",
+  "accent": "gold",
+  "rights": "Public-domain edition retrieved from Project Gutenberg and the Internet Archive. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/20203",
+  "tags": [
+    "autobiography",
+    "self-cultivation",
+    "virtue ethics",
+    "civic life",
+    "Enlightenment"
+  ],
+  "rightsMetadata": {
+    "status": "public_domain",
+    "notes": "Public-domain edition retrieved from Project Gutenberg and the Internet Archive. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+    "personal_use": "allowed",
+    "download": "allowed",
+    "redistribution": "subject_to_source_terms"
+  },
+  "sourceId": 20203,
+  "pages": 268
+}

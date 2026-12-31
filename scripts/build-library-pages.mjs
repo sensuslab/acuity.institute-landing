@@ -15,7 +15,7 @@ const indexPage = {
   social: {
     ogImage: ORIGIN + '/social/acuity-library-v2-og-1200x630.png',
     twitterImage: ORIGIN + '/social/acuity-library-v2-x-1200x600.png',
-    alt: 'A library for the enquiring mind. The Acuity Open Library offers 1,126 free texts and presentations, PDF, EPUB, audio, timeline and Atlas of Ages.',
+    alt: `A library for the enquiring mind. The Acuity Open Library offers ${books.length.toLocaleString('en')} free texts and presentations, PDF, EPUB, audio, timeline and Atlas of Ages.`,
   },
 };
 const timelinePage = pageMetadata['/library/timeline/'];

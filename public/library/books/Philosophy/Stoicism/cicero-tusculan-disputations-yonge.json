@@ -1,0 +1,30 @@
+{
+  "id": "cicero-tusculan-disputations-yonge",
+  "title": "Tusculan Disputations",
+  "author": "Marcus Tullius Cicero",
+  "translator": "C. D. Yonge",
+  "language": "English",
+  "period": "45 BCE (trans. 1877)",
+  "editionNote": "C. D. Yonge’s English translation, including the companion treatises listed in the Gutenberg edition. Project Gutenberg eBook #14988.",
+  "description": "Composed in 45 BCE during his grief after the death of his daughter Tullia, Cicero’s five Tusculan Disputations deploy Stoic and Platonic philosophy as practical therapy of the soul—examining courage before death, endurance of suffering, mastery of turbulent passions, and inner peace.",
+  "shortDescription": "Five philosophical conversations at Tusculum on facing mortality, enduring pain, healing grief, and the sufficiency of virtue.",
+  "accent": "gold",
+  "rights": "Public-domain edition retrieved from Project Gutenberg. Translation credit: C. D. Yonge. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/14988",
+  "tags": [
+    "Stoicism",
+    "ethics",
+    "grief and resilience",
+    "virtue",
+    "Roman philosophy"
+  ],
+  "rightsMetadata": {
+    "status": "public_domain",
+    "notes": "Public-domain edition retrieved from Project Gutenberg. Translation credit: C. D. Yonge. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+    "personal_use": "allowed",
+    "download": "allowed",
+    "redistribution": "subject_to_source_terms"
+  },
+  "sourceId": 14988,
+  "primaryFormat": "epub"
+}

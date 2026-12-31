@@ -93,7 +93,7 @@ export function buildVoiceAgentSettings(ctx: LibrarianContext, returning = false
           {
             name: 'search_library',
             description:
-              'Search the enriched Acuity Open Library catalogue (1,126 works) by topic, title, author, tag, or philosophy. Also displays matching clickable edition cards on the visitor screen.',
+              'Search the enriched Acuity Open Library catalogue by topic, title, author, tag, or philosophy. Also displays matching clickable edition cards on the visitor screen.',
             parameters: {
               type: 'object',
               properties: {

@@ -6,7 +6,7 @@
       "Esoteric"
     ],
     "depth": 0,
-    "count": 275
+    "count": 309
   },
   {
     "key": "Esoteric/Astrology and Cosmology",
@@ -16,7 +16,7 @@
       "Astrology and Cosmology"
     ],
     "depth": 1,
-    "count": 39
+    "count": 56
   },
   {
     "key": "Esoteric/Christian Mysticism",
@@ -26,7 +26,7 @@
       "Christian Mysticism"
     ],
     "depth": 1,
-    "count": 66
+    "count": 75
   },
   {
     "key": "Esoteric/Hermeticism",
@@ -46,7 +46,7 @@
       "Kabbalah"
     ],
     "depth": 1,
-    "count": 47
+    "count": 51
   },
   {
     "key": "Esoteric/Occult",
@@ -66,7 +66,7 @@
       "Sufism"
     ],
     "depth": 1,
-    "count": 31
+    "count": 35
   },
   {
     "key": "Esoteric/Taoist Practice",
@@ -114,7 +114,7 @@
       "Miscellaneous"
     ],
     "depth": 0,
-    "count": 135
+    "count": 146
   },
   {
     "key": "Miscellaneous/General",
@@ -124,7 +124,7 @@
       "General"
     ],
     "depth": 1,
-    "count": 135
+    "count": 146
   },
   {
     "key": "Original Works",
@@ -152,7 +152,7 @@
       "Philosophy"
     ],
     "depth": 0,
-    "count": 140
+    "count": 199
   },
   {
     "key": "Philosophy/Ancient Greek Philosophy",
@@ -162,7 +162,7 @@
       "Ancient Greek Philosophy"
     ],
     "depth": 1,
-    "count": 11
+    "count": 16
   },
   {
     "key": "Philosophy/Buddhist Philosophy",
@@ -172,7 +172,7 @@
       "Buddhist Philosophy"
     ],
     "depth": 1,
-    "count": 3
+    "count": 6
   },
   {
     "key": "Philosophy/Daoist Philosophy",
@@ -182,7 +182,7 @@
       "Daoist Philosophy"
     ],
     "depth": 1,
-    "count": 5
+    "count": 7
   },
   {
     "key": "Philosophy/Islamic Philosophy",
@@ -192,7 +192,7 @@
       "Islamic Philosophy"
     ],
     "depth": 1,
-    "count": 2
+    "count": 7
   },
   {
     "key": "Philosophy/Kashmir Shaivism",
@@ -202,7 +202,7 @@
       "Kashmir Shaivism"
     ],
     "depth": 1,
-    "count": 1
+    "count": 2
   },
   {
     "key": "Philosophy/Medieval Jewish Philosophy",
@@ -212,7 +212,7 @@
       "Medieval Jewish Philosophy"
     ],
     "depth": 1,
-    "count": 7
+    "count": 10
   },
   {
     "key": "Philosophy/Modern Philosophy",
@@ -222,7 +222,7 @@
       "Modern Philosophy"
     ],
     "depth": 1,
-    "count": 35
+    "count": 56
   },
   {
     "key": "Philosophy/Neo-Confucian Philosophy",
@@ -232,7 +232,7 @@
       "Neo-Confucian Philosophy"
     ],
     "depth": 1,
-    "count": 3
+    "count": 7
   },
   {
     "key": "Philosophy/Neoplatonism",
@@ -242,7 +242,7 @@
       "Neoplatonism"
     ],
     "depth": 1,
-    "count": 36
+    "count": 37
   },
   {
     "key": "Philosophy/Process Philosophy",
@@ -252,7 +252,7 @@
       "Process Philosophy"
     ],
     "depth": 1,
-    "count": 5
+    "count": 6
   },
   {
     "key": "Philosophy/Rationalism",
@@ -262,7 +262,7 @@
       "Rationalism"
     ],
     "depth": 1,
-    "count": 8
+    "count": 10
   },
   {
     "key": "Philosophy/Stoicism",
@@ -272,7 +272,7 @@
       "Stoicism"
     ],
     "depth": 1,
-    "count": 6
+    "count": 10
   },
   {
     "key": "Philosophy/Vedanta",
@@ -282,7 +282,7 @@
       "Vedanta"
     ],
     "depth": 1,
-    "count": 18
+    "count": 25
   },
   {
     "key": "Presentations",
@@ -310,7 +310,7 @@
       "Sacred Texts"
     ],
     "depth": 0,
-    "count": 330
+    "count": 343
   },
   {
     "key": "Sacred-Texts/african-bantu",
@@ -500,7 +500,7 @@
       "Celtic Irish"
     ],
     "depth": 1,
-    "count": 4
+    "count": 5
   },
   {
     "key": "Sacred-Texts/celtic-welsh",
@@ -560,7 +560,7 @@
       "Egyptian"
     ],
     "depth": 1,
-    "count": 13
+    "count": 16
   },
   {
     "key": "Sacred-Texts/ekoi",
@@ -680,7 +680,7 @@
       "Greek"
     ],
     "depth": 1,
-    "count": 17
+    "count": 18
   },
   {
     "key": "Sacred-Texts/greek-roman",
@@ -720,7 +720,7 @@
       "Hawaiian"
     ],
     "depth": 1,
-    "count": 1
+    "count": 2
   },
   {
     "key": "Sacred-Texts/hermetic",
@@ -800,7 +800,7 @@
       "Japanese"
     ],
     "depth": 1,
-    "count": 2
+    "count": 3
   },
   {
     "key": "Sacred-Texts/jewish-christian",
@@ -940,7 +940,7 @@
       "Mesopotamian"
     ],
     "depth": 1,
-    "count": 7
+    "count": 10
   },
   {
     "key": "Sacred-Texts/micronesian",
@@ -1110,7 +1110,7 @@
       "Roman"
     ],
     "depth": 1,
-    "count": 7
+    "count": 9
   },
   {
     "key": "Sacred-Texts/romanian",
@@ -1180,7 +1180,7 @@
       "Sikh"
     ],
     "depth": 1,
-    "count": 2
+    "count": 3
   },
   {
     "key": "Sacred-Texts/slavic",
@@ -1309,7 +1309,7 @@
       "Scripture"
     ],
     "depth": 0,
-    "count": 117
+    "count": 145
   },
   {
     "key": "Scripture/Apocrypha and Pseudepigrapha",
@@ -1319,7 +1319,7 @@
       "Apocrypha and Pseudepigrapha"
     ],
     "depth": 1,
-    "count": 11
+    "count": 27
   },
   {
     "key": "Scripture/Bahai",
@@ -1339,7 +1339,7 @@
       "Buddhism"
     ],
     "depth": 1,
-    "count": 16
+    "count": 21
   },
   {
     "key": "Scripture/Christian",
@@ -1349,7 +1349,7 @@
       "Christian"
     ],
     "depth": 1,
-    "count": 24
+    "count": 25
   },
   {
     "key": "Scripture/Early Church Fathers",
@@ -1359,7 +1359,7 @@
       "Early Church Fathers"
     ],
     "depth": 1,
-    "count": 13
+    "count": 16
   },
   {
     "key": "Scripture/Gnostic",
@@ -1379,7 +1379,7 @@
       "Hinduism"
     ],
     "depth": 1,
-    "count": 19
+    "count": 20
   },
   {
     "key": "Scripture/Islam",
@@ -1399,7 +1399,7 @@
       "Judaism"
     ],
     "depth": 1,
-    "count": 8
+    "count": 9
   },
   {
     "key": "Scripture/Taoism",
@@ -1419,6 +1419,6 @@
       "Zoroastrianism"
     ],
     "depth": 1,
-    "count": 2
+    "count": 3
   }
 ]

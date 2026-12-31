@@ -1,0 +1,30 @@
+{
+  "id": "herodotus-history-vol-2-macaulay-1890",
+  "title": "The History of Herodotus, Volume 2",
+  "author": "Herodotus",
+  "translator": "G. C. Macaulay",
+  "language": "English",
+  "period": "5th century BCE (trans. 1890)",
+  "editionNote": "Translated by G. C. Macaulay. Edition dated 1890. Publisher: London Macmillan. EPUB from Project Gutenberg eBook #2456.",
+  "description": "Completing G. C. Macaulay’s translation of Herodotus’s Histories (Books V–IX), Volume 2 chronicles Thracian and Persian customs, Marathon, Thermopylae, Artemisium, Salamis, and Plataea—framing the clash of empire and civic liberty through reflections on hubris and destiny.",
+  "shortDescription": "Books V–IX completing G. C. Macaulay’s translation of Herodotus’s Histories from the Ionian Revolt to Marathon, Thermopylae, and Salamis.",
+  "accent": "gold",
+  "rights": "Public-domain edition retrieved from Project Gutenberg. Translation credit: G. C. Macaulay. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/2456",
+  "tags": [
+    "ancient history",
+    "Greece",
+    "Egypt",
+    "Persia",
+    "primary source"
+  ],
+  "rightsMetadata": {
+    "status": "public_domain",
+    "notes": "Public-domain edition retrieved from Project Gutenberg. Translation credit: G. C. Macaulay. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+    "personal_use": "allowed",
+    "download": "allowed",
+    "redistribution": "subject_to_source_terms"
+  },
+  "sourceId": 2456,
+  "primaryFormat": "epub"
+}

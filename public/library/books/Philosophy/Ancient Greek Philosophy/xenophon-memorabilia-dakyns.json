@@ -1,0 +1,30 @@
+{
+  "id": "xenophon-memorabilia-dakyns",
+  "title": "The Memorabilia (Recollections of Socrates)",
+  "author": "Xenophon",
+  "translator": "H. G. Dakyns",
+  "language": "English",
+  "period": "4th century BCE (trans. 1897)",
+  "editionNote": "Project Gutenberg EPUB, eBook #1177.",
+  "description": "Alongside Plato, Xenophon of Athens was the principal eyewitness disciple to preserve the living voice of Socrates. His four-book Memorabilia defends his teacher’s memory by recounting everyday conversations with artisans, statesmen, and youths on gratitude, temperance, friendship, vocation, and divine providence.",
+  "shortDescription": "H. G. Dakyns’s translation of Xenophon’s firsthand recollections of Socrates’s daily conversations on piety, friendship, and self-command.",
+  "accent": "gold",
+  "rights": "Public-domain edition retrieved from Project Gutenberg. Translation credit: H. G. Dakyns. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1177",
+  "tags": [
+    "Socrates",
+    "Ancient Greek philosophy",
+    "ethics",
+    "self-mastery",
+    "primary text"
+  ],
+  "rightsMetadata": {
+    "status": "public_domain",
+    "notes": "Public-domain edition retrieved from Project Gutenberg. Translation credit: H. G. Dakyns. Available via Acuity.Institute for free personal study and download; Acuity.Institute acts as curator and claims no ownership, copyright, or licensing authority over the source material. Sharing and redistribution remain subject to original source terms and local copyright law.",
+    "personal_use": "allowed",
+    "download": "allowed",
+    "redistribution": "subject_to_source_terms"
+  },
+  "sourceId": 1177,
+  "primaryFormat": "epub"
+}
